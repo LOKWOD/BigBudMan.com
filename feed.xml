@@ -4,16 +4,80 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
   <entry>
     <title>Vape Battery &amp; Cartridge Disposal Guide</title>
     <id>https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/</id>
     <link href="https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
+    <updated>2026-11-29T00:00:00Z</updated>
     <published>2026-09-22T00:00:00Z</published>
-    <summary>Use a format-specific cannabis vape disposal matrix for batteries, devices, cartridges, residue, damage, recalls, local acceptance, and the next purchase.</summary>
+    <summary>Route cannabis vape batteries, devices, cartridges and residue with a local acceptance call sheet, damage exception, lifecycle comparison, and documented exit.</summary>
+  </entry>
+  <entry>
+    <title>Soil vs Coco vs Hydro: Home-Grow Media Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/</id>
+    <link href="https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-11-24T00:00:00Z</published>
+    <summary>Compare soil, potting mixes, coco coir, aggregate media, and water culture by root support, water, air, monitoring, sanitation, waste, and total cost.</summary>
+  </entry>
+  <entry>
+    <title>New York Home Cannabis Grow Planner</title>
+    <id>https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/</id>
+    <link href="https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-09-21T00:00:00Z</published>
+    <summary>Plan a New York home cannabis grow around plant limits, residence rules, access, electrical load, moisture, records, storage, and lawful starter sources.</summary>
+  </entry>
+  <entry>
+    <title>NY Home Cannabis Pest, Mold &amp; IPM Guide</title>
+    <id>https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/</id>
+    <link href="https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-10-06T00:00:00Z</published>
+    <summary>Build a New York home-cannabis scouting record for pests, moisture, mold, plant movement, IPM decisions, pesticide-label checks, and disposal.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Sanitation &amp; Reset Checklist</title>
+    <id>https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/</id>
+    <link href="https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-11-29T00:00:00Z</published>
+    <summary>Reset a lawful home-grow space between cycles with a source-preserving cleanup map, clean-before-disinfect sequence, equipment screen, and scouting baseline.</summary>
+  </entry>
+  <entry>
+    <title>Disposable Cannabis Vape vs 510 Cartridge</title>
+    <id>https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/</id>
+    <link href="https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-09-27T00:00:00Z</published>
+    <summary>Compare a cannabis single-use vape pen with a 510 cartridge system by identity, compatibility, serviceability, total cost, storage, and disposal.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Tool Cleaning Kit &amp; Cost Planner</title>
+    <id>https://bigbudman.com/gear/cannabis-tool-cleaning-kit/</id>
+    <link href="https://bigbudman.com/gear/cannabis-tool-cleaning-kit/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Build a compatible cannabis-tool cleaning kit, compare cleaners and parts, and calculate first-year cost, recurring cost, and maintenance time.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Product Disposal Decision Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Dispose of cannabis products, packaging, vape devices, batteries, glass, recalled lots, and residue with a format-first local decision record.</summary>
+  </entry>
+  <entry>
+    <title>510 Vape Battery Safety &amp; Compatibility</title>
+    <id>https://bigbudman.com/gear/510-thread-vape-battery-safety/</id>
+    <link href="https://bigbudman.com/gear/510-thread-vape-battery-safety/"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Check 510 vape battery compatibility, voltage, charging, lockouts, damage, recalls, storage, and recycling with a printable hardware record.</summary>
   </entry>
   <entry>
     <title>How to Talk to Your Doctor About Cannabis</title>
@@ -120,22 +184,6 @@
     <summary>Identify CBD and hemp flower using the package, lot, cannabinoid report, total-THC basis, seller, state rules, smoke risks, and claim limits—not appearance.</summary>
   </entry>
   <entry>
-    <title>510 Vape Battery Safety &amp; Compatibility</title>
-    <id>https://bigbudman.com/gear/510-thread-vape-battery-safety/</id>
-    <link href="https://bigbudman.com/gear/510-thread-vape-battery-safety/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Check 510 vape battery compatibility, voltage, charging, lockouts, damage, recalls, storage, and recycling with a printable hardware record.</summary>
-  </entry>
-  <entry>
-    <title>New York Home Cannabis Grow Planner</title>
-    <id>https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/</id>
-    <link href="https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-09-21T00:00:00Z</published>
-    <summary>Plan a New York home cannabis grow around plant limits, residence rules, access, electrical load, moisture, records, storage, and lawful starter sources.</summary>
-  </entry>
-  <entry>
     <title>Home-Grow Ventilation Fan Buying Guide</title>
     <id>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</id>
     <link href="https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/"/>
@@ -198,53 +246,5 @@
     <updated>2026-11-27T00:00:00Z</updated>
     <published>2026-11-27T00:00:00Z</published>
     <summary>Separate cannabis and mood claims from depression, bipolar disorder, mania, withdrawal, medicines, crisis signs, and a clinician-ready timeline.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Tolerance &amp; Withdrawal Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/</id>
-    <link href="https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Separate cannabis tolerance, dependence, withdrawal, and use disorder; build a seven-day pattern record and find qualified support without self-diagnosis.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Grow-Light Comparison &amp; Cost Planner</title>
-    <id>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</id>
-    <link href="https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-09-23T00:00:00Z</published>
-    <summary>Compare three grow-light systems by actual watts, coverage evidence, controls, setup, annual electricity, maintenance, warranty, and ownership cost.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Anxiety, Paranoia &amp; Psychosis</title>
-    <id>https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/</id>
-    <link href="https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-09-26T00:00:00Z</published>
-    <summary>Separate cannabis anxiety, panic, paranoia, disorientation, and psychosis warning signs; use an urgent-help gate and prepare an exact product record.</summary>
-  </entry>
-  <entry>
-    <title>Disposable Cannabis Vape vs 510 Cartridge</title>
-    <id>https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/</id>
-    <link href="https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <published>2026-09-27T00:00:00Z</published>
-    <summary>Compare a cannabis single-use vape pen with a 510 cartridge system by identity, compatibility, serviceability, total cost, storage, and disposal.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis, CBD &amp; Sleep Evidence</title>
-    <id>https://bigbudman.com/guides/cannabis-cbd-and-sleep/</id>
-    <link href="https://bigbudman.com/guides/cannabis-cbd-and-sleep/"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Understand cannabis and CBD sleep claims, study limits, next-day impairment, tolerance, withdrawal, medication risks, and when insomnia needs clinical care.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Vape Guide: Carts &amp; Warning Signs</title>
-    <id>https://bigbudman.com/guides/vapes/</id>
-    <link href="https://bigbudman.com/guides/vapes/"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Identify a cannabis cartridge, disposable, pod, oil, battery, ingredients, lot evidence, hardware fit, stop-use signs, lung symptoms, and disposal route.</summary>
   </entry>
 </feed>

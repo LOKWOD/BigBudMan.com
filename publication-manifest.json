@@ -1,74 +1,67 @@
 {
-  "publication_date": "2026-11-28",
+  "publication_date": "2026-11-29",
   "page_count": 3,
   "pages": [
     {
-      "title": "Cannabis, Nausea, Appetite & Digestive Symptoms Guide",
-      "url": "https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/",
+      "title": "Vape Battery & Cartridge Disposal Guide",
+      "url": "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
+      "department": "gear",
+      "portfolio_label": "Data-led",
+      "search_intent": "route a cannabis vape's battery, device, cartridge, residue, damage state and recall through an explicitly confirmed local program, then compare the next exact system by lifecycle"
+    },
+    {
+      "title": "Home-Grow Sanitation & Reset Checklist",
+      "url": "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "separate prescription cannabinoid evidence from retail cannabis while mapping nausea, appetite, bowel symptoms, CHS, dehydration and a clinician-ready timeline"
+      "search_intent": "reset a lawful home-grow space between crop cycles while preserving diagnostic evidence, cleaning before labeled disinfection, screening reusable materials and establishing a new scouting baseline"
     },
     {
-      "title": "Cold-Weather Cannabis Storage & Transport Checklist",
-      "url": "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
-      "department": "guides",
+      "title": "Current Interactive Site Index",
+      "url": "https://bigbudman.com/site-index/",
+      "department": "technical",
       "portfolio_label": "Exploration",
-      "search_intent": "plan a lawful cold-weather cannabis handoff with original packaging, locked storage, condensation checks, battery warm-up and damage exit rules"
-    },
-    {
-      "title": "Cherry Blossom CBD Hemp Research Field Note",
-      "url": "https://bigbudman.com/strains/cherry-blossom-cbd-hemp/",
-      "department": "strains",
-      "portfolio_label": "Exploration",
-      "search_intent": "separate USDA accession G 33435, supplier-coded Cherry Blossom OCH and BFF research entries, Vermont trial material, crop-lot compliance and finished retail lots"
+      "search_intent": "ensure the complete site index and every generated page load the current cache-busted search, filter, accessibility and safety behavior"
     }
   ],
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvement connects the cold-weather checklist to the existing lockbox, 510 battery and disposal guides and adds a reusable comparison table with no-buy checks. No merchant, product, price, stock, discount, rating, fabricated test or commission-weighted conclusion was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvement materially expands the disposal guide with an intact-device decision tree and a three-system lifecycle worksheet covering identity, battery architecture, charger evidence, service parts, returns, recalls, normal and damaged-device collection routes, and first-year burden. No merchant, product, price, stock, rating, discount, availability claim, fabricated test, product image or commission-weighted winner was added; repair, continued use of supported hardware, a different lawful format, or no purchase remain valid outcomes."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "All three new assets use original tables, checklists and existing interface assets. No patient, symptom, cannabis product, cultivar, battery, lockbox, merchant, affiliate, generated or third-party image was added or changed. The Cherry Blossom profile explicitly withholds a cultivar photograph because one accession image cannot verify every material or product using the name."
+    "note": "No new or changed image was needed for this batch. The new checklist and expanded disposal guide use original tables, decision records and existing interface assets; no plant, pest, crop, chemical, vape, battery, cartridge, merchant, affiliate, generated or third-party image was added, so there is no exact-product mismatch or new licensing question."
   },
   "search_console": {
     "report_date": "2026-11-25",
-    "decision": "The October 26\u2013November 22 report is current: 796 impressions, four clicks, 0.503% CTR and average position 18.966. A top-page row exposed the HTTP chronic-pain URL at position 7, and live testing confirmed HTTP returned 200 instead of redirecting, so the Data-led item is sitewide HTTPS transport/canonical hardening. The two-impression \u2018510 vs disposable\u2019 query, single-impression health rows, Blue Dream positions around 49\u201355, navigational rows and state-law pages were ignored as too weak, already reinforced, navigational, out of range or owned by weekly legal review."
+    "decision": "The October 26\u2013November 22 report is current: 796 impressions, four clicks, 0.503% CTR and average position 18.966. The vape battery and cartridge disposal guide is the strongest supported page-level opportunity at one click, 19 impressions, 5.3% CTR and average position 8.9, so the Data-led action preserves that URL and materially expands local acceptance, damage-state and lifecycle decision utility rather than creating a cannibalizing page. The two-impression \u2018510 vs disposable\u2019 query, single-impression rows, Blue Dream queries at positions about 49\u201355, navigational noise, the already-addressed HTTP chronic-pain row, and state pages reserved for the weekly legal review were ignored as too weak, out of range, already handled or out of scope."
   },
   "authority": {
-    "action": "Published a citation-ready digestive symptom question map connecting NCCIH, NCI, AGA, NIDDK and Poison Control to explicit prescription-versus-retail, CHS, dehydration and clinical-handoff boundaries. Added a Cherry Blossom CBD-hemp research map that keeps USDA accession G 33435, OCH, BFF, Vermont trial material, crop-lot compliance and finished lots separate. Reciprocal links strengthen the health-evidence and cultivar-identity clusters. Logged one qualified resource opportunity; no outreach was sent."
+    "action": "Published a citation-ready between-cycle grow sanitation checklist grounded in University of Minnesota Extension, UConn Extension IPM and EPA label guidance. Its evidence-preserving reset map, clean-before-disinfect sequence, material screen and next-cycle baseline strengthen the home-grow planning, IPM, tool-care, media and monitoring cluster through reciprocal contextual links. Logged one qualified extension-resource opportunity; no outreach was sent."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/": "2026-11-28",
-    "https://bigbudman.com/guides/": "2026-11-28",
-    "https://bigbudman.com/strains/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/": "2026-11-28",
-    "https://bigbudman.com/strains/cherry-blossom-cbd-hemp/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-health-evidence-library/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/": "2026-11-28",
-    "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/": "2026-11-28",
-    "https://bigbudman.com/guides/storage/": "2026-11-28",
-    "https://bigbudman.com/gear/510-thread-vape-battery-safety/": "2026-11-28",
-    "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/": "2026-11-28",
-    "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-moving-day-relocation-checklist/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-11-28",
-    "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-11-28",
-    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-11-28",
-    "https://bigbudman.com/editorial-policy/": "2026-11-28",
-    "https://bigbudman.com/updates/": "2026-11-28",
-    "https://bigbudman.com/site-index/": "2026-11-28"
+    "https://bigbudman.com/": "2026-11-29",
+    "https://bigbudman.com/guides/": "2026-11-29",
+    "https://bigbudman.com/gear/": "2026-11-29",
+    "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/": "2026-11-29",
+    "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-11-29",
+    "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/": "2026-11-29",
+    "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/": "2026-11-29",
+    "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/": "2026-11-29",
+    "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/": "2026-11-29",
+    "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/": "2026-11-29",
+    "https://bigbudman.com/gear/510-thread-vape-battery-safety/": "2026-11-29",
+    "https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/": "2026-11-29",
+    "https://bigbudman.com/editorial-policy/": "2026-11-29",
+    "https://bigbudman.com/updates/": "2026-11-29",
+    "https://bigbudman.com/site-index/": "2026-11-29"
   },
   "surfaces": [
-    "sitewide HTTPS canonical and same-host browser transport fallback",
-    "digestive symptom evidence matrix, urgent gate, CHS boundary, timeline, claim screen and primary sources",
-    "cold-weather trip, transition, format, lithium-battery, comparison, arrival and source checklists",
-    "Cherry Blossom accession, supplier-code, trial, compliance-lot and finished-product evidence map",
-    "reciprocal health, CHS, medicine, clinician, storage, lockbox, battery, disposal, relocation, cultivar-identity, CBD-hemp and CoA links",
-    "homepage, guide and strain hubs, editorial policy, updates, site index, feed, search, sitemaps, robots, content inventory and publication gates"
+    "vape intact-device decision tree, local acceptance record, three-system lifecycle worksheet and current EPA battery sources",
+    "between-cycle evidence record, zone map, one-direction reset, clean/disinfect/pesticide boundaries, material screen, scouting baseline and extension/EPA sources",
+    "reciprocal disposal, battery, home-grow, IPM, tool-care and media links",
+    "release-dated app-20261129.js on every generated page",
+    "homepage, guide and gear hubs, editorial policy, updates, site index, feed, search, sitemaps, robots, content inventory and publication gates"
   ]
 }

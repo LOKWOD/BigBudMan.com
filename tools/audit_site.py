@@ -802,7 +802,7 @@ def main() -> int:
     except Exception as exc:
         failures.append(f"Invalid legal hub: {exc}")
 
-    for required in ["CNAME","robots.txt","sitemap.xml","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
+    for required in ["CNAME","robots.txt","sitemap.xml","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
         if not (ROOT/required).exists(): failures.append(f"Missing required file: {required}")
     for image in sorted((ROOT/"assets/images").glob("*.webp")):
         raw=image.read_bytes()
@@ -867,7 +867,7 @@ def main() -> int:
             if marker not in app: failures.append(f"Age-gate dialog description is missing JavaScript marker: {marker}")
         for marker in ("routes.concentrate", "cannabis-concentrates-dabs-label-safety-guide"):
             if marker not in app: failures.append(f"Homepage router is missing concentrate marker: {marker}")
-        for marker in ('role="status" aria-live="polite"', 'role="group" aria-labelledby="quiz-question-1"', 'role="group" aria-labelledby="quiz-question-2" hidden', 'role="group" aria-labelledby="quiz-question-3" hidden', 'data-quiz-result aria-live="polite" hidden', 'app-20261110.js'):
+        for marker in ('role="status" aria-live="polite"', 'role="group" aria-labelledby="quiz-question-1"', 'role="group" aria-labelledby="quiz-question-2" hidden', 'role="group" aria-labelledby="quiz-question-3" hidden', 'data-quiz-result aria-live="polite" hidden', 'app-20261129.js'):
             if marker not in home: failures.append(f"Homepage guide finder is missing accessible progression marker: {marker}")
         quiz_buttons = re.findall(r'<button\b[^>]+data-answer="[^"]+"[^>]*>', home)
         if not quiz_buttons or any('type="button"' not in button for button in quiz_buttons):
@@ -948,7 +948,7 @@ def main() -> int:
             "index.html": ("guides/cannabis-next-day-impairment-evidence-guide/", "guides/cbn-products-label-evidence-guide/", "legal/cannabis-federal-property-rules-guide/", "legal/marijuana-rescheduling-status-november-2026/", "guides/cannabis-social-hosting-guest-safety-plan/", "guides/terpenes/", "gear/cannabis-loupe-pocket-microscope-guide/", "guides/cannabis-cbd-chronic-pain-evidence-guide/", "guides/storage/", "gear/cannabis-accessibility-tools-buying-guide/", "guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/", "strains/baox-hemp/", "gear/cannabis-product-photo-documentation-kit-buying-guide/", "guides/cannabis-tools-calculators-checklists-hub/"),
             "strains/index.html": ("stem-cell-cbg/", "panakeia-beta-hurv19pan/", "cherry-blonde-cbd/", "cherry-blossom-cbd-hemp/", "abacus-cbd-hemp/", "hash-plant/", "henola-hemp/", "baox-hemp/", "arkryder-hemp/", "tjs-cbd-hemp/", "nbs-cbd-1-hemp/", "santiam-hemp/", "bialobrzeskie-hemp/", "finola-industrial-hemp/", "133 STRAIN FIELD NOTES", "NO VERIFIED CULTIVAR IMAGE", 'data-cannabinoid-filter="hemp"', 'data-cannabinoid-filter="industrial"'),
             "guides/index.html": ("cannabis-lab-report-detection-quantitation-limits-guide/", "cannabis-memory-attention-cognition-evidence-guide/", "indica-sativa-hybrid-label-evidence-guide/", "cannabis-fertility-preconception-evidence-guide/", "cannabis-product-dates-condition-decision-guide/", "cannabis-shared-kitchen-edible-safety-plan/", "new-york-cannabis-seed-clone-buying-guide/", "cannabis-home-fire-safety-plan/", "cannabis-nicotine-tobacco-co-use-guide/", "cannabis-allergy-symptom-exposure-guide/", "cannabis-next-day-impairment-evidence-guide/", "cannabis-cbd-chronic-pain-evidence-guide/", "cannabis-cbd-cancer-claims-evidence-guide/", "cannabis-menu-package-receipt-match-checklist/", "cannabis-exercise-workout-heat-safety/", "new-york-home-cannabis-pest-mold-ipm-guide/", "new-york-home-cannabis-harvest-drying-curing-log/", "cannabis-cbd-epilepsy-seizure-care-guide/", "cannabis-glaucoma-eye-pressure-vision-guide/", "cbd-patches-transdermal-label-evidence-guide/", "cannabis-package-seal-tamper-evidence-checklist/", "cannabis-dry-mouth-dental-oral-health-guide/", "cannabis-edible-label-math-checker/", "cbg-products-label-evidence-guide/", "cannabis-contaminant-test-results-guide/", "cannabis-child-resistant-packaging-home-storage-guide/", "cannabis-official-source-directory/", "cannabis-gummies-drinks-oils-capsules-comparison/", "cannabis-claim-fact-check-worksheet/", "Store cannabis safely by product type", "Thirty useful paths", "Comparing packaged cannabis flower", 'data-guide-sort', 'data-updated="2026-11-05"', 'data-guide-filter="health"', 'data-guide-filter="workplace"'),
-            "gear/index.html": ("home-grow-tent-room-fit-buying-guide/", "cannabis-replacement-parts-compatibility-guide/", "home-grow-plant-support-trellis-buying-guide/", "cbd-oil-dropper-replacement-bottle-fit-guide/", "cannabis-product-photo-documentation-kit-buying-guide/", "cannabis-drying-rack-buying-guide/", "cannabis-liquid-measuring-tool-buying-guide/", "cannabis-label-magnifier-task-light-buying-guide/", "cannabis-harvest-trimming-scissors-buying-guide/", "home-grow-timer-controller-buying-guide/", "cannabis-rolling-machine-buying-guide/", "home-grow-ph-ec-meter-buying-guide/", "home-grow-temperature-humidity-monitor-buying-guide/", "cannabis-home-testing-kit-buying-guide/", "used-cannabis-accessory-buying-safety-guide/", "cannabis-accessibility-tools-buying-guide/", "smell-proof-storage/", "cannabis-rolling-tray-buying-guide/", "cannabis-rolling-paper-cone-guide/", "digital-scale-buying-calibration-guide/", "cannabis-tool-cleaning-kit/", "indoor-cannabis-grow-light-buying-cost-planner/", "cannabis-gear-comparison-worksheet/", "cannabis-accessory-return-warranty-recall-guide/", "dry-herb-vaporizer-dosing-capsule-guide/", "home-grow-soil-coco-hydro-media-comparison/", "Choose a home testing system", "All 49", "2026-11-27"),
+            "gear/index.html": ("home-grow-tent-room-fit-buying-guide/", "cannabis-replacement-parts-compatibility-guide/", "home-grow-plant-support-trellis-buying-guide/", "cbd-oil-dropper-replacement-bottle-fit-guide/", "cannabis-product-photo-documentation-kit-buying-guide/", "cannabis-drying-rack-buying-guide/", "cannabis-liquid-measuring-tool-buying-guide/", "cannabis-label-magnifier-task-light-buying-guide/", "cannabis-harvest-trimming-scissors-buying-guide/", "home-grow-timer-controller-buying-guide/", "cannabis-rolling-machine-buying-guide/", "home-grow-ph-ec-meter-buying-guide/", "home-grow-temperature-humidity-monitor-buying-guide/", "cannabis-home-testing-kit-buying-guide/", "used-cannabis-accessory-buying-safety-guide/", "cannabis-accessibility-tools-buying-guide/", "smell-proof-storage/", "cannabis-rolling-tray-buying-guide/", "cannabis-rolling-paper-cone-guide/", "digital-scale-buying-calibration-guide/", "cannabis-tool-cleaning-kit/", "indoor-cannabis-grow-light-buying-cost-planner/", "cannabis-gear-comparison-worksheet/", "cannabis-accessory-return-warranty-recall-guide/", "dry-herb-vaporizer-dosing-capsule-guide/", "home-grow-soil-coco-hydro-media-comparison/", "Choose a home testing system", "All 49", "2026-11-29"),
             "guides/read-a-label/index.html": ("Build a date chain", "Preserve a label-to-lot evidence card", "cannabis.ny.gov/part-128-guidance", "cannabis-certificate-of-analysis-coa-guide/", "cannabis-product-recall-batch-checker/"),
             "responsible-use/index.html": ("guides/cannabis-exercise-workout-heat-safety/",),
             "guides/cannabis-exercise-workout-heat-safety/index.html": ("cdc.gov/cannabis/health-effects/brain-health", "cdc.gov/heat-health/risk-factors/heat-and-athletes", "nhtsa.gov/risky-driving/drug-impaired-driving", "2026list_en_final_clean"),
@@ -973,7 +973,7 @@ def main() -> int:
             "guides/cannabis-101/index.html": ("delta-8-thc-label-safety-guide/",),
             "guides/flower/index.html": ("cannabis-flower-freshness-package-date-buying-guide/",),
             "legal/shop-legal/index.html": ("cannabis-menu-package-receipt-match-checklist/", "new-york-cannabis-delivery-online-order-verification-guide/"),
-            "guides/cannabis-product-price-label-comparison-calculator/index.html": ("data-compare-tax", "data-compare-fees", "data-compare-total", "Pass the comparison gate", "valid result is no purchase", "cannabis-product-dates-condition-decision-guide/", "app-20261102.js"),
+            "guides/cannabis-product-price-label-comparison-calculator/index.html": ("data-compare-tax", "data-compare-fees", "data-compare-total", "Pass the comparison gate", "valid result is no purchase", "cannabis-product-dates-condition-decision-guide/", "app-20261129.js"),
             "guides/cbd-gummies-label-buying-guide/index.html": ("cannabis-edible-allergen-ingredient-label-guide/",),
             "guides/cannabis-product-complaint-adverse-event-reporting/index.html": ("cannabis-accessory-return-warranty-recall-guide/", "cannabis-menu-package-receipt-match-checklist/", "cannabis-edible-allergen-ingredient-label-guide/"),
             "guides/terpenes/index.html": ("1%", "10 mg/g", "pubmed.ncbi.nlm.nih.gov/40603590", "25-term descriptive vocabulary"),
@@ -1110,7 +1110,7 @@ def main() -> int:
             "updates/",
             "data-site-index-filter",
             "data-site-index-item",
-            "app-20261111.js",
+            "app-20261129.js",
         )
         discovery_checks["index.html"] += (
             "guides/first-cannabis-dispensary-visit-checklist/",
@@ -1171,7 +1171,7 @@ def main() -> int:
             "Kidney-health evidence boundaries",
             "Heated concentrate hardware boundaries",
             "Rental-housing documentation boundaries",
-            "Policy reviewed November 28, 2026",
+            "Policy reviewed November 29, 2026",
         )
         discovery_checks["updates/index.html"] = (
             "guides/cannabis-cbd-kidney-health-safety-guide/",
@@ -1189,7 +1189,7 @@ def main() -> int:
             "updates/",
             "data-site-index-filter",
             "data-site-index-item",
-            "app-20261111.js",
+            "app-20261129.js",
         )
         discovery_checks["index.html"] += (
             "guides/cannabis-cbd-kidney-health-safety-guide/",
@@ -1224,7 +1224,7 @@ def main() -> int:
             "Menopause evidence boundaries",
             "Vape end-of-life and conversion boundaries",
             "Daily discovery integration integrity",
-            "Policy reviewed November 28, 2026",
+            "Policy reviewed November 29, 2026",
         )
         discovery_checks["updates/index.html"] = (
             "guides/cannabis-menopause-symptoms-evidence-safety-guide/",
@@ -1240,7 +1240,7 @@ def main() -> int:
             "updates/",
             "data-site-index-filter",
             "data-site-index-item",
-            "app-20261111.js",
+            "app-20261129.js",
         )
         discovery_checks["index.html"] += (
             "guides/cannabis-menopause-symptoms-evidence-safety-guide/",
@@ -1253,7 +1253,7 @@ def main() -> int:
         discovery_checks["gear/index.html"] += (
             "cannabis-vape-battery-cartridge-disposal-guide/",
             "Route every vape component",
-            "2026-11-27",
+            "2026-11-29",
         )
         discovery_checks["guides/cannabis-menopause-symptoms-evidence-safety-guide/index.html"] = (
             "Run the eight-part evidence-transfer screen",
@@ -1267,12 +1267,12 @@ def main() -> int:
             "Verify the destination and keep a disposal receipt",
             "Put end-of-life proof on the checkout screen",
             "Active affiliate links: none",
-            "Sources reviewed November 26, 2026",
+            "Sources reviewed November 29, 2026",
         )
         discovery_checks["editorial-policy/index.html"] += (
             "Mood-disorder evidence and crisis boundaries",
             "Home-grow enclosure and commercial boundaries",
-            "Policy reviewed November 28, 2026",
+            "Policy reviewed November 29, 2026",
         )
         discovery_checks["updates/index.html"] = (
             "guides/cannabis-depression-bipolar-mood-evidence-safety-guide/",
@@ -1288,7 +1288,7 @@ def main() -> int:
             "updates/",
             "data-site-index-filter",
             "data-site-index-item",
-            "app-20261111.js",
+            "app-20261129.js",
         )
         discovery_checks["index.html"] += (
             "guides/cannabis-depression-bipolar-mood-evidence-safety-guide/",
@@ -1296,12 +1296,12 @@ def main() -> int:
         )
         discovery_checks["guides/index.html"] += (
             "cannabis-depression-bipolar-mood-evidence-safety-guide/",
-            'data-updated="2026-11-27"',
+            'data-updated="2026-11-29"',
         )
         discovery_checks["gear/index.html"] += (
             "home-grow-tent-room-fit-buying-guide/",
             "Choose a home-grow tent system",
-            "2026-11-27",
+            "2026-11-29",
         )
         discovery_checks["guides/cannabis-depression-bipolar-mood-evidence-safety-guide/index.html"] = (
             "Read the current evidence at its actual strength",
@@ -1316,6 +1316,55 @@ def main() -> int:
             "Run a product-free dry acceptance test",
             "No merchant, model, live price, stock, discount, rating, product image, or affiliate link appears",
             "Sources reviewed November 27, 2026",
+        )
+        discovery_checks["index.html"] += (
+            "guides/home-grow-between-cycle-sanitation-reset-checklist/",
+            "gear/cannabis-vape-battery-cartridge-disposal-guide/",
+        )
+        discovery_checks["guides/index.html"] += (
+            "home-grow-between-cycle-sanitation-reset-checklist/",
+            'data-updated="2026-11-29"',
+        )
+        discovery_checks["gear/index.html"] += (
+            "cannabis-vape-battery-cartridge-disposal-guide/",
+            "Route every vape component",
+            "2026-11-29",
+        )
+        discovery_checks["guides/home-grow-between-cycle-sanitation-reset-checklist/index.html"] = (
+            "Preserve the evidence before the room changes",
+            "Run the reset in one direction",
+            "Keep cleaning, sanitizing and pest control in separate lanes",
+            "extension.umn.edu/garden-and-home/yard-and-garden",
+            "ipm.cahnr.uconn.edu",
+            "epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        )
+        discovery_checks["gear/cannabis-vape-battery-cartridge-disposal-guide/index.html"] = (
+            "Use the intact-device decision tree",
+            "Compare three exact systems by lifecycle",
+            "frequent-questions-lithium-ion-batteries",
+            "Active affiliate links: none",
+            "Sources reviewed November 29, 2026",
+        )
+        discovery_checks["editorial-policy/index.html"] += (
+            "Between-cycle cultivation sanitation",
+            "Versioned interactive assets",
+            "Policy reviewed November 29, 2026",
+        )
+        discovery_checks["updates/index.html"] = (
+            "guides/home-grow-between-cycle-sanitation-reset-checklist/",
+            "gear/cannabis-vape-battery-cartridge-disposal-guide/",
+            "editorial-policy/",
+            "November 29, 2026",
+        )
+        discovery_checks["site-index/index.html"] = (
+            "guides/home-grow-between-cycle-sanitation-reset-checklist/",
+            "gear/cannabis-vape-battery-cartridge-disposal-guide/",
+            "editorial-policy/",
+            "November 29, 2026",
+            "updates/",
+            "data-site-index-filter",
+            "data-site-index-item",
+            "app-20261129.js",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")
@@ -1536,7 +1585,7 @@ def main() -> int:
             failures.append("Editorial policy or Atom feed is missing the feed authorship standard")
         if "Age-gate focus isolation" not in policy:
             failures.append("Editorial policy is missing the age-gate focus-isolation standard")
-        if "Contextual inbound-link floor" not in policy or "Visible citation parity" not in policy or "Heading hierarchy integrity" not in policy or "Print and PDF citation integrity" not in policy or "Forced-color interface integrity" not in policy or "Checked-in source entry-point integrity" not in policy or "Checked-in publication parity" not in policy or "Documented publication-inventory parity" not in policy or "Deployed discovery-response integrity" not in policy or "Search-result review-date parity" not in policy or "Visible publication-history parity" not in policy or "Semantic table-header integrity" not in policy or "Brand-image loading integrity" not in policy or "Mobile-navigation state integrity" not in policy or "Site-search dialog naming integrity" not in policy or "Guide-finder progression integrity" not in policy or "Fresh static discovery path" not in policy or "Nested 404 route integrity" not in policy or "Collection-control outcome relationship" not in policy or "QR destination and product-evidence boundary" not in policy or "Plant-name and chemical-class boundary" not in policy or "Source-review chronology integrity" not in policy or "Named-product research boundary" not in policy or "External-source transport and relationship integrity" not in policy or "Behavior-change content boundary" not in policy or "Dated source-review freshness gate" not in policy or "Machine-readable coverage and link inventory" not in policy or "content-inventory.json" not in policy or "Emergency-readiness and first-visit boundaries" not in policy or "Live legacy-sitemap parity" not in policy or "Water-activity and retail-form boundaries" not in policy or "Canonical-host fallback" not in policy or "Fast-acting edible claim boundaries" not in policy or "Home-grow system comparison boundaries" not in policy or "Tool and calculator boundaries" not in policy or "Kidney-health evidence boundaries" not in policy or "Heated concentrate hardware boundaries" not in policy or "Rental-housing documentation boundaries" not in policy or "Menopause evidence boundaries" not in policy or "Vape end-of-life and conversion boundaries" not in policy or "Daily discovery integration integrity" not in policy or "Mood-disorder evidence and crisis boundaries" not in policy or "Home-grow enclosure and commercial boundaries" not in policy or "Digestive-symptom and prescription-product boundaries" not in policy or "Cold-weather storage and device boundaries" not in policy or "HTTPS transport fallback" not in policy or "November 28, 2026" not in policy:
+        if "Contextual inbound-link floor" not in policy or "Visible citation parity" not in policy or "Heading hierarchy integrity" not in policy or "Print and PDF citation integrity" not in policy or "Forced-color interface integrity" not in policy or "Checked-in source entry-point integrity" not in policy or "Checked-in publication parity" not in policy or "Documented publication-inventory parity" not in policy or "Deployed discovery-response integrity" not in policy or "Search-result review-date parity" not in policy or "Visible publication-history parity" not in policy or "Semantic table-header integrity" not in policy or "Brand-image loading integrity" not in policy or "Mobile-navigation state integrity" not in policy or "Site-search dialog naming integrity" not in policy or "Guide-finder progression integrity" not in policy or "Fresh static discovery path" not in policy or "Nested 404 route integrity" not in policy or "Collection-control outcome relationship" not in policy or "QR destination and product-evidence boundary" not in policy or "Plant-name and chemical-class boundary" not in policy or "Source-review chronology integrity" not in policy or "Named-product research boundary" not in policy or "External-source transport and relationship integrity" not in policy or "Behavior-change content boundary" not in policy or "Dated source-review freshness gate" not in policy or "Machine-readable coverage and link inventory" not in policy or "content-inventory.json" not in policy or "Emergency-readiness and first-visit boundaries" not in policy or "Live legacy-sitemap parity" not in policy or "Water-activity and retail-form boundaries" not in policy or "Canonical-host fallback" not in policy or "Fast-acting edible claim boundaries" not in policy or "Home-grow system comparison boundaries" not in policy or "Tool and calculator boundaries" not in policy or "Kidney-health evidence boundaries" not in policy or "Heated concentrate hardware boundaries" not in policy or "Rental-housing documentation boundaries" not in policy or "Menopause evidence boundaries" not in policy or "Vape end-of-life and conversion boundaries" not in policy or "Daily discovery integration integrity" not in policy or "Mood-disorder evidence and crisis boundaries" not in policy or "Home-grow enclosure and commercial boundaries" not in policy or "Digestive-symptom and prescription-product boundaries" not in policy or "Cold-weather storage and device boundaries" not in policy or "HTTPS transport fallback" not in policy or "Between-cycle cultivation sanitation" not in policy or "Versioned interactive assets" not in policy or "November 29, 2026" not in policy:
             failures.append("Editorial policy is missing the current link and collection-date integrity standards")
         verify_live_source = (REPOSITORY / "tools/verify_live.py").read_text(encoding="utf-8")
         for marker in ("index.php?xml_sitemap=params=", "live legacy sitemap endpoint", "live legacy sitemap parity"):

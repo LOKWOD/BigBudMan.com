@@ -1,6 +1,21 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: November 28, 2026
+Last reviewed: November 29, 2026
+
+## November 29, 2026 authority action
+
+- **Authority action:** Published a citation-ready between-cycle home-grow sanitation checklist grounded in University of Minnesota Extension tool and hydroponic-system guidance, UConn Extension greenhouse IPM guidance, and current EPA disinfectant-label requirements. The asset preserves the outgoing crop record, maps plant-contact, water, air, structural, electrical, staging and waste zones, separates physical removal from cleaning, labeled disinfection and pesticide use, screens serviceable versus unrecoverable materials, and opens the next lawful cycle with a dated scouting baseline.
+- **Cluster strengthened:** New York home-grow planner ↔ pest and mold IPM ↔ tool cleaning ↔ soil/coco/hydro media ↔ temperature and humidity monitoring. Established pages link contextually to the new checklist, which returns readers to the correct legal, diagnostic, room-control, equipment and monitoring paths.
+- **Trust and technical action:** The guide never invents a chemical recipe, transfers ornamental or surface directions to cannabis, certifies a contaminated crop, or substitutes a clean room for diagnosis. The build now emits `app-20261129.js` and every generated page references that release-dated bundle, preventing a stale November 11 filename from hiding current search, filter, accessibility and safety behavior.
+- **Conversion action:** Materially expanded the existing vape battery and cartridge disposal guide—the strongest supported Search Console page opportunity—with an intact-device decision tree, exact local-acceptance record and three-system lifecycle comparison. No approved affiliate program or tracking ID is configured, so no merchant, device, cartridge, price, stock, rating, discount, product image, fabricated test or commission-weighted winner was added.
+
+### Qualified opportunity logged
+
+| Exact target | Contact route | Exact asset match | Honest pitch angle |
+|---|---|---|---|
+| UConn Extension Integrated Pest Management Program — Greenhouse resources | Official program contact route: <https://ipm.cahnr.uconn.edu/contact/> · greenhouse library: <https://ipm.cahnr.uconn.edu/greenhouse/> | [Home-Grow Sanitation & Reset Checklist](https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/) | A consumer-facing between-cycle workflow that applies UConn's debris, bench, walkway, moisture, sanitation and monitoring principles while explicitly keeping cannabis law, pesticide labels, crop disposition and equipment manuals separate. Invite factual correction or resource consideration; do not imply UConn review, a cannabis pesticide approval, diagnosis, crop clearance, legal advice or endorsement. |
+
+No outreach was sent.
 
 ## November 28, 2026 authority action
 
