@@ -752,7 +752,7 @@ def main() -> int:
 
     try:
         strain_hub = (ROOT / "strains/index.html").read_text(encoding="utf-8")
-        if strain_hub.count("data-strain-card") != 133: failures.append("Strain hub does not contain exactly 133 cards")
+        if strain_hub.count("data-strain-card") != 134: failures.append("Strain hub does not contain exactly 134 cards")
         for marker in ('data-cannabinoid-filter="cbd"', 'data-cannabinoid-filter="cbg"', 'data-cannabinoid-filter="ratio"', 'lance ridgeline lantz'):
             if marker not in strain_hub: failures.append(f"Strain hub is missing expected marker: {marker}")
     except Exception as exc:
@@ -827,12 +827,22 @@ def main() -> int:
             failures.append("November 23 publication manifest must describe exactly three new pages")
         if batch.get("publication_date") == "2026-11-27" and len(pages) != 3:
             failures.append("November 27 publication manifest must describe exactly three improvements")
+        if batch.get("publication_date") == "2026-11-29" and len(pages) != 3:
+            failures.append("November 29 publication manifest must describe exactly three genuinely new pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):
             failures.append("Publication manifest contains an invalid portfolio label")
         for rel_path in batch_paths:
-            if not (ROOT / rel_path).exists(): failures.append(f"Publication manifest target is missing: {rel_path}")
+            target = ROOT / rel_path
+            if not target.exists():
+                failures.append(f"Publication manifest target is missing: {rel_path}")
+                continue
+            if batch.get("publication_date") == "2026-11-29":
+                markup = target.read_text(encoding="utf-8")
+                published = re.search(r'<meta property="article:published_time" content="(\d{4}-\d{2}-\d{2})">', markup)
+                if not published or published.group(1) != "2026-11-29":
+                    failures.append(f"November 29 manifest target is not a genuinely new November 29 article: {rel_path}")
         if batch.get("monetization", {}).get("affiliate_links_added") != 0:
             failures.append("Publication manifest monetization count is not zero")
         if batch.get("image_qa", {}).get("editorial_placements") != 0 or batch.get("image_qa", {}).get("affiliate_or_product_images") != 0:
@@ -946,7 +956,7 @@ def main() -> int:
             failures.append("Article script does not synchronize mobile section navigation")
         discovery_checks = {
             "index.html": ("guides/cannabis-next-day-impairment-evidence-guide/", "guides/cbn-products-label-evidence-guide/", "legal/cannabis-federal-property-rules-guide/", "legal/marijuana-rescheduling-status-november-2026/", "guides/cannabis-social-hosting-guest-safety-plan/", "guides/terpenes/", "gear/cannabis-loupe-pocket-microscope-guide/", "guides/cannabis-cbd-chronic-pain-evidence-guide/", "guides/storage/", "gear/cannabis-accessibility-tools-buying-guide/", "guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/", "strains/baox-hemp/", "gear/cannabis-product-photo-documentation-kit-buying-guide/", "guides/cannabis-tools-calculators-checklists-hub/"),
-            "strains/index.html": ("stem-cell-cbg/", "panakeia-beta-hurv19pan/", "cherry-blonde-cbd/", "cherry-blossom-cbd-hemp/", "abacus-cbd-hemp/", "hash-plant/", "henola-hemp/", "baox-hemp/", "arkryder-hemp/", "tjs-cbd-hemp/", "nbs-cbd-1-hemp/", "santiam-hemp/", "bialobrzeskie-hemp/", "finola-industrial-hemp/", "133 STRAIN FIELD NOTES", "NO VERIFIED CULTIVAR IMAGE", 'data-cannabinoid-filter="hemp"', 'data-cannabinoid-filter="industrial"'),
+            "strains/index.html": ("stem-cell-cbg/", "panakeia-beta-hurv19pan/", "cherry-blonde-cbd/", "cherry-blossom-cbd-hemp/", "maverick-cbd-hemp/", "abacus-cbd-hemp/", "hash-plant/", "henola-hemp/", "baox-hemp/", "arkryder-hemp/", "tjs-cbd-hemp/", "nbs-cbd-1-hemp/", "santiam-hemp/", "bialobrzeskie-hemp/", "finola-industrial-hemp/", "134 STRAIN FIELD NOTES", "NO VERIFIED CULTIVAR IMAGE", 'data-cannabinoid-filter="hemp"', 'data-cannabinoid-filter="industrial"'),
             "guides/index.html": ("cannabis-lab-report-detection-quantitation-limits-guide/", "cannabis-memory-attention-cognition-evidence-guide/", "indica-sativa-hybrid-label-evidence-guide/", "cannabis-fertility-preconception-evidence-guide/", "cannabis-product-dates-condition-decision-guide/", "cannabis-shared-kitchen-edible-safety-plan/", "new-york-cannabis-seed-clone-buying-guide/", "cannabis-home-fire-safety-plan/", "cannabis-nicotine-tobacco-co-use-guide/", "cannabis-allergy-symptom-exposure-guide/", "cannabis-next-day-impairment-evidence-guide/", "cannabis-cbd-chronic-pain-evidence-guide/", "cannabis-cbd-cancer-claims-evidence-guide/", "cannabis-menu-package-receipt-match-checklist/", "cannabis-exercise-workout-heat-safety/", "new-york-home-cannabis-pest-mold-ipm-guide/", "new-york-home-cannabis-harvest-drying-curing-log/", "cannabis-cbd-epilepsy-seizure-care-guide/", "cannabis-glaucoma-eye-pressure-vision-guide/", "cbd-patches-transdermal-label-evidence-guide/", "cannabis-package-seal-tamper-evidence-checklist/", "cannabis-dry-mouth-dental-oral-health-guide/", "cannabis-edible-label-math-checker/", "cbg-products-label-evidence-guide/", "cannabis-contaminant-test-results-guide/", "cannabis-child-resistant-packaging-home-storage-guide/", "cannabis-official-source-directory/", "cannabis-gummies-drinks-oils-capsules-comparison/", "cannabis-claim-fact-check-worksheet/", "Store cannabis safely by product type", "Thirty useful paths", "Comparing packaged cannabis flower", 'data-guide-sort', 'data-updated="2026-11-05"', 'data-guide-filter="health"', 'data-guide-filter="workplace"'),
             "gear/index.html": ("home-grow-tent-room-fit-buying-guide/", "cannabis-replacement-parts-compatibility-guide/", "home-grow-plant-support-trellis-buying-guide/", "cbd-oil-dropper-replacement-bottle-fit-guide/", "cannabis-product-photo-documentation-kit-buying-guide/", "cannabis-drying-rack-buying-guide/", "cannabis-liquid-measuring-tool-buying-guide/", "cannabis-label-magnifier-task-light-buying-guide/", "cannabis-harvest-trimming-scissors-buying-guide/", "home-grow-timer-controller-buying-guide/", "cannabis-rolling-machine-buying-guide/", "home-grow-ph-ec-meter-buying-guide/", "home-grow-temperature-humidity-monitor-buying-guide/", "cannabis-home-testing-kit-buying-guide/", "used-cannabis-accessory-buying-safety-guide/", "cannabis-accessibility-tools-buying-guide/", "smell-proof-storage/", "cannabis-rolling-tray-buying-guide/", "cannabis-rolling-paper-cone-guide/", "digital-scale-buying-calibration-guide/", "cannabis-tool-cleaning-kit/", "indoor-cannabis-grow-light-buying-cost-planner/", "cannabis-gear-comparison-worksheet/", "cannabis-accessory-return-warranty-recall-guide/", "dry-herb-vaporizer-dosing-capsule-guide/", "home-grow-soil-coco-hydro-media-comparison/", "Choose a home testing system", "All 49", "2026-11-29"),
             "guides/read-a-label/index.html": ("Build a date chain", "Preserve a label-to-lot evidence card", "cannabis.ny.gov/part-128-guidance", "cannabis-certificate-of-analysis-coa-guide/", "cannabis-product-recall-batch-checker/"),
@@ -1143,7 +1153,7 @@ def main() -> int:
         discovery_checks["strains/index.html"] += (
             "the-wife-cbd-hemp/",
             "bialobrzeskie-hemp/",
-            '"dateModified":"2026-11-28"',
+            '"dateModified":"2026-11-29"',
         )
         discovery_checks["strains/the-wife-cbd-hemp/index.html"] = (
             "Keep the two 2021 comparisons separate",
@@ -1319,11 +1329,18 @@ def main() -> int:
         )
         discovery_checks["index.html"] += (
             "guides/home-grow-between-cycle-sanitation-reset-checklist/",
+            "guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
+            "strains/maverick-cbd-hemp/",
             "gear/cannabis-vape-battery-cartridge-disposal-guide/",
         )
         discovery_checks["guides/index.html"] += (
             "home-grow-between-cycle-sanitation-reset-checklist/",
+            "cannabis-tinnitus-hearing-evidence-safety-guide/",
             'data-updated="2026-11-29"',
+        )
+        discovery_checks["strains/index.html"] += (
+            "maverick-cbd-hemp/",
+            '"dateModified":"2026-11-29"',
         )
         discovery_checks["gear/index.html"] += (
             "cannabis-vape-battery-cartridge-disposal-guide/",
@@ -1338,6 +1355,20 @@ def main() -> int:
             "ipm.cahnr.uconn.edu",
             "epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
         )
+        discovery_checks["guides/cannabis-tinnitus-hearing-evidence-safety-guide/index.html"] = (
+            "Use the hearing-care gate before the cannabis question",
+            "Read each evidence lane at its actual strength",
+            "pubmed.ncbi.nlm.nih.gov/33364406",
+            "nidcd.nih.gov/health/sudden-deafness",
+            "No cannabis product, CBD brand, hearing device, supplement, clinic, seller, rating, coupon or affiliate link appears",
+        )
+        discovery_checks["strains/maverick-cbd-hemp/index.html"] = (
+            "Keep the four Maverick evidence objects separate",
+            "Read the 2020 numbers as site-year results",
+            "2020%20CBD%20Hemp%20Report.pdf",
+            "2020-UW-Madison-Wisconsin-Hemp-Cultivar-Trial.pdf",
+            "No verified cultivar photograph",
+        )
         discovery_checks["gear/cannabis-vape-battery-cartridge-disposal-guide/index.html"] = (
             "Use the intact-device decision tree",
             "Compare three exact systems by lifecycle",
@@ -1347,17 +1378,23 @@ def main() -> int:
         )
         discovery_checks["editorial-policy/index.html"] += (
             "Between-cycle cultivation sanitation",
+            "Tinnitus, hearing and association boundaries",
+            "Multi-site hemp trial boundaries",
             "Versioned interactive assets",
             "Policy reviewed November 29, 2026",
         )
         discovery_checks["updates/index.html"] = (
             "guides/home-grow-between-cycle-sanitation-reset-checklist/",
+            "guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
+            "strains/maverick-cbd-hemp/",
             "gear/cannabis-vape-battery-cartridge-disposal-guide/",
             "editorial-policy/",
             "November 29, 2026",
         )
         discovery_checks["site-index/index.html"] = (
             "guides/home-grow-between-cycle-sanitation-reset-checklist/",
+            "guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
+            "strains/maverick-cbd-hemp/",
             "gear/cannabis-vape-battery-cartridge-disposal-guide/",
             "editorial-policy/",
             "November 29, 2026",

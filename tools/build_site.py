@@ -86,7 +86,7 @@ from content_nov25 import EDITORIAL_POLICY_APPEND as NOV25_POLICY_APPEND, NEW_GE
 from content_nov26 import EDITORIAL_POLICY_APPEND as NOV26_POLICY_APPEND, GEAR_OVERRIDES as NOV26_GEAR_OVERRIDES, NEW_GUIDES as NOV26_GUIDES, PUBLICATION_MANIFEST as NOV26_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV26_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV26_REVIEWED_RELATED_PATHS
 from content_nov27 import EDITORIAL_POLICY_APPEND as NOV27_POLICY_APPEND, NEW_GEAR as NOV27_GEAR, NEW_GUIDES as NOV27_GUIDES, NEW_STRAIN_PAGES as NOV27_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV27_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV27_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV27_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV27_REVIEWED_RELATED_PATHS
 from content_nov28 import EDITORIAL_POLICY_APPEND as NOV28_POLICY_APPEND, NEW_GEAR as NOV28_GEAR, NEW_GUIDES as NOV28_GUIDES, NEW_STRAIN_PAGES as NOV28_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV28_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV28_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV28_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV28_REVIEWED_RELATED_PATHS
-from content_nov29 import EDITORIAL_POLICY_APPEND as NOV29_POLICY_APPEND, GEAR_OVERRIDES as NOV29_GEAR_OVERRIDES, NEW_GUIDES as NOV29_GUIDES, PUBLICATION_MANIFEST as NOV29_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV29_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV29_REVIEWED_RELATED_PATHS
+from content_nov29 import EDITORIAL_POLICY_APPEND as NOV29_POLICY_APPEND, GEAR_OVERRIDES as NOV29_GEAR_OVERRIDES, NEW_GUIDES as NOV29_GUIDES, NEW_STRAIN_PAGES as NOV29_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV29_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV29_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV29_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV29_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -277,6 +277,8 @@ STRAIN_PAGES = STRAIN_PAGES + NOV28_STRAIN_PAGES
 GUIDE_PAGES = GUIDE_PAGES + NOV29_GUIDES
 _nov29_gear = {item["path"]: item for item in NOV29_GEAR_OVERRIDES}
 OTHER_ARTICLES = [_nov29_gear.get(item["path"], item) for item in OTHER_ARTICLES]
+STRAINS = STRAINS + NOV29_STRAIN_RECORDS
+STRAIN_PAGES = STRAIN_PAGES + NOV29_STRAIN_PAGES
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -2351,7 +2353,7 @@ def render_home() -> tuple[Page, str]:
     )
     main = main.replace(
         '<div class="story-stack">',
-        '<div class="story-stack"><a href="guides/home-grow-between-cycle-sanitation-reset-checklist/"><p class="kicker">HOME GROW + SANITATION</p><h3>Preserve the evidence, reset the room, and open a new scouting baseline</h3>' + icon('arrow') + '</a>',
+        '<div class="story-stack"><a href="guides/home-grow-between-cycle-sanitation-reset-checklist/"><p class="kicker">HOME GROW + SANITATION</p><h3>Preserve the evidence, reset the room, and open a new scouting baseline</h3>' + icon('arrow') + '</a><a href="guides/cannabis-tinnitus-hearing-evidence-safety-guide/"><p class="kicker">TINNITUS + HEARING</p><h3>Protect urgent hearing decisions before the cannabis evidence debate</h3>' + icon('arrow') + '</a><a href="strains/maverick-cbd-hemp/"><p class="kicker">CBD HEMP + UNIVERSITY TRIALS</p><h3>Compare Maverick across two 2020 trial contexts without inventing a permanent profile</h3>' + icon('arrow') + '</a>',
         1,
     )
     return page, layout(page, main)
@@ -2404,6 +2406,7 @@ def render_guides_hub() -> tuple[Page,str]:
     p="../"
     cards="".join([
       card("guides/home-grow-between-cycle-sanitation-reset-checklist/","HOME GROW + SANITATION","Home-grow sanitation and reset checklist","Preserve the outgoing crop record, clean before labeled disinfection, screen reusable materials, dry-run the room, and open a new scouting baseline.","leaf",p),
+      card("guides/cannabis-tinnitus-hearing-evidence-safety-guide/","HEALTH + EVIDENCE","Cannabis and tinnitus evidence","Protect sudden-hearing decisions, separate observational association from treatment or cause, and build a product, medicine, noise, hearing, and function timeline.","heart",p),
       card("guides/cannabis-depression-bipolar-mood-evidence-safety-guide/","HEALTH + EVIDENCE","Cannabis, depression, and bipolar disorder","Separate treatment evidence, association, depression, mania, withdrawal, medicines, function, crisis signs, and the clinical handoff.","heart",p),
       card("guides/cannabis-menopause-symptoms-evidence-safety-guide/","HEALTH + EVIDENCE","Cannabis and menopause symptoms","Separate symptom reports, treatment evidence, product identity, medicines, function, urgent signs, and the clinician handoff.","heart",p),
       card("guides/cannabis-cbd-kidney-health-safety-guide/","HEALTH + EVIDENCE","Cannabis, CBD, and kidney health","Separate kidney-function evidence, severe-CKD pharmacokinetics, vomiting and dehydration, transplant medicines, urgent signs, product records, and the kidney-team handoff.","heart",p),
@@ -2605,7 +2608,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="November 28, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="November 29, 2026",kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))

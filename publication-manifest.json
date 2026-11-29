@@ -3,13 +3,6 @@
   "page_count": 3,
   "pages": [
     {
-      "title": "Vape Battery & Cartridge Disposal Guide",
-      "url": "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
-      "department": "gear",
-      "portfolio_label": "Data-led",
-      "search_intent": "route a cannabis vape's battery, device, cartridge, residue, damage state and recall through an explicitly confirmed local program, then compare the next exact system by lifecycle"
-    },
-    {
       "title": "Home-Grow Sanitation & Reset Checklist",
       "url": "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
       "department": "guides",
@@ -17,11 +10,18 @@
       "search_intent": "reset a lawful home-grow space between crop cycles while preserving diagnostic evidence, cleaning before labeled disinfection, screening reusable materials and establishing a new scouting baseline"
     },
     {
-      "title": "Current Interactive Site Index",
-      "url": "https://bigbudman.com/site-index/",
-      "department": "technical",
+      "title": "Cannabis & Tinnitus Evidence and Safety Guide",
+      "url": "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
+      "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "ensure the complete site index and every generated page load the current cache-busted search, filter, accessibility and safety behavior"
+      "search_intent": "separate cannabis-and-tinnitus treatment claims and observational associations from sudden-hearing-loss triage, exact product records, medicines, noise and clinician-ready questions"
+    },
+    {
+      "title": "Maverick CBD Hemp Cultivar Field Note",
+      "url": "https://bigbudman.com/strains/maverick-cbd-hemp/",
+      "department": "strains",
+      "portfolio_label": "Exploration",
+      "search_intent": "compare the Kayagene-attributed Maverick entry across 2020 Michigan and Wisconsin day-neutral hemp trials without inventing lineage, permanent chemistry, effects or lot compliance"
     }
   ],
   "monetization": {
@@ -31,20 +31,23 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed for this batch. The new checklist and expanded disposal guide use original tables, decision records and existing interface assets; no plant, pest, crop, chemical, vape, battery, cartridge, merchant, affiliate, generated or third-party image was added, so there is no exact-product mismatch or new licensing question."
+    "note": "No new or changed editorial or product image was needed. All three new pages use original tables, checklists and existing interface assets. The Maverick profile explicitly withholds a cultivar photograph because one trial image could not verify every seed lot, crop or retail product; no patient, ear, hemp, plant, crop, chemical, vape, battery, merchant, affiliate, generated or third-party image was added."
   },
   "search_console": {
     "report_date": "2026-11-25",
     "decision": "The October 26\u2013November 22 report is current: 796 impressions, four clicks, 0.503% CTR and average position 18.966. The vape battery and cartridge disposal guide is the strongest supported page-level opportunity at one click, 19 impressions, 5.3% CTR and average position 8.9, so the Data-led action preserves that URL and materially expands local acceptance, damage-state and lifecycle decision utility rather than creating a cannibalizing page. The two-impression \u2018510 vs disposable\u2019 query, single-impression rows, Blue Dream queries at positions about 49\u201355, navigational noise, the already-addressed HTTP chronic-pain row, and state pages reserved for the weekly legal review were ignored as too weak, out of range, already handled or out of scope."
   },
   "authority": {
-    "action": "Published a citation-ready between-cycle grow sanitation checklist grounded in University of Minnesota Extension, UConn Extension IPM and EPA label guidance. Its evidence-preserving reset map, clean-before-disinfect sequence, material screen and next-cycle baseline strengthen the home-grow planning, IPM, tool-care, media and monitoring cluster through reciprocal contextual links. Logged one qualified extension-resource opportunity; no outreach was sent."
+    "action": "Published a citation-ready between-cycle grow sanitation checklist grounded in University of Minnesota Extension, UConn Extension IPM and EPA label guidance. Its evidence-preserving reset map, clean-before-disinfect sequence, material screen and next-cycle baseline strengthen the home-grow planning, IPM, tool-care, media and monitoring cluster through reciprocal contextual links. Added a tinnitus evidence map and a multi-site Maverick hemp trial record with explicit association, trial-transfer and exact-lot boundaries. Logged one qualified extension-resource opportunity; no outreach was sent."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/": "2026-11-29",
     "https://bigbudman.com/guides/": "2026-11-29",
+    "https://bigbudman.com/strains/": "2026-11-29",
     "https://bigbudman.com/gear/": "2026-11-29",
     "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/": "2026-11-29",
+    "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/": "2026-11-29",
+    "https://bigbudman.com/strains/maverick-cbd-hemp/": "2026-11-29",
     "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-11-29",
     "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/": "2026-11-29",
     "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/": "2026-11-29",
@@ -58,10 +61,12 @@
     "https://bigbudman.com/site-index/": "2026-11-29"
   },
   "surfaces": [
-    "vape intact-device decision tree, local acceptance record, three-system lifecycle worksheet and current EPA battery sources",
+    "vape intact-device decision tree, local acceptance record, three-system lifecycle worksheet and current EPA battery sources as a non-counted Data-led improvement to the established URL",
     "between-cycle evidence record, zone map, one-direction reset, clean/disinfect/pesticide boundaries, material screen, scouting baseline and extension/EPA sources",
-    "reciprocal disposal, battery, home-grow, IPM, tool-care and media links",
+    "tinnitus triage, evidence map, contributor timeline, claim screen, clinician record and primary/peer-reviewed sources",
+    "Maverick Michigan/Wisconsin trial identity map, site-year numbers, transfer screen, crop-lot compliance and finished-product verification",
+    "reciprocal disposal, battery, home-grow, IPM, tool-care, health-evidence, study-literacy, clinician, CBD-hemp, CoA and cultivar-identity links",
     "release-dated app-20261129.js on every generated page",
-    "homepage, guide and gear hubs, editorial policy, updates, site index, feed, search, sitemaps, robots, content inventory and publication gates"
+    "homepage, guide, gear and strain hubs, editorial policy, updates, site index, feed, search, sitemaps, robots, content inventory and publication gates"
   ]
 }
