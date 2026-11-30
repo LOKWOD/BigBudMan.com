@@ -4,9 +4,81 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Cannabis Shared-Kitchen Safety Plan</title>
+    <id>https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/</id>
+    <link href="https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-01T00:00:00Z</published>
+    <summary>Keep cannabis edibles identifiable and separate in a shared kitchen with an ingredient, allergen, handoff, storage, cleanup, and emergency record.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis QR Code Safety &amp; CoA Verification</title>
+    <id>https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-15T00:00:00Z</published>
+    <summary>Scan a cannabis package QR code more safely, verify its destination and exact-lot certificate, and respond to a suspicious or mismatched link.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Product Complaint &amp; Adverse Event</title>
+    <id>https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/</id>
+    <link href="https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-09-27T00:00:00Z</published>
+    <summary>Preserve a cannabis product problem, separate an adverse event from a quality or business complaint, and send the right facts to the right official route.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Lab Report Limits: ND, LOD &amp; LOQ</title>
+    <id>https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-14T00:00:00Z</published>
+    <summary>Read ND, LOD, LOQ, reporting limits, estimated results, units, pass/fail decisions, and measurement uncertainty on a cannabis certificate of analysis.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Infusion Thermometer Buying Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <summary>Choose a kitchen thermometer for lawful cannabis infusion by measurement point, probe, range, verification, cleanup, and total cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Infusion Appliance Buying Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-13T00:00:00Z</published>
+    <summary>Compare a cannabis infusion appliance by intended task, food-contact materials, capacity, heat, cleaning, safety, recalls, returns, and first-year cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
+    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
+    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-09-20T00:00:00Z</published>
+    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis CoA Retest &amp; Amended Report Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/</id>
+    <link href="https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <summary>Compare original, amended, corrected, retest, and post-remediation cannabis lab reports without hiding the sample, reason, approval, or lot history.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Certificate of Analysis (CoA) Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-09-19T00:00:00Z</published>
+    <summary>Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.</summary>
+  </entry>
   <entry>
     <title>Vape Battery &amp; Cartridge Disposal Guide</title>
     <id>https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/</id>
@@ -120,14 +192,6 @@
     <summary>Route a cannabis health question to the right evidence lane, official source, safety gate, product record, and clinician conversation.</summary>
   </entry>
   <entry>
-    <title>Cannabis Certificate of Analysis (CoA) Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-09-19T00:00:00Z</published>
-    <summary>Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.</summary>
-  </entry>
-  <entry>
     <title>Cannabis &amp; Tinnitus Evidence and Safety Guide</title>
     <id>https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/</id>
     <link href="https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/"/>
@@ -182,69 +246,5 @@
     <updated>2026-11-28T00:00:00Z</updated>
     <published>2026-11-28T00:00:00Z</published>
     <summary>Cherry Blossom CBD-hemp field note: separate USDA accession G 33435, supplier-coded university trials, crop-lot compliance, CoAs, and retail products.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis, CBD &amp; Medication Interactions Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-cbd-medication-interactions/</id>
-    <link href="https://bigbudman.com/guides/cannabis-cbd-medication-interactions/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Build a pharmacist-ready cannabis and CBD interaction record with the exact product, medicine list, timing, symptoms, monitoring, and follow-up.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Moving Day Checklist</title>
-    <id>https://bigbudman.com/guides/cannabis-moving-day-relocation-checklist/</id>
-    <link href="https://bigbudman.com/guides/cannabis-moving-day-relocation-checklist/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-11-09T00:00:00Z</published>
-    <summary>Plan a cannabis move without hiding jurisdiction changes, state-line travel, movers, vehicles, batteries, storage, disposal, or the arrival handoff.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Lockbox Buying Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-lockbox-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-lockbox-buying-guide/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-11-08T00:00:00Z</published>
-    <summary>Compare a cannabis lockbox by users, contents, lock behavior, access, portability, mounting, evidence, recalls, return terms, and first-year cost.</summary>
-  </entry>
-  <entry>
-    <title>Cannabinoid Hyperemesis: Signs &amp; Next Steps</title>
-    <id>https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/</id>
-    <link href="https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-09-19T00:00:00Z</published>
-    <summary>Cannabinoid hyperemesis syndrome warning signs, emergency red flags, evidence limits, hot-water risks, clinical evaluation, cessation, and follow-up.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Ventilation Fan Buying Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-11-07T00:00:00Z</published>
-    <summary>Compare a home-grow fan by air job, airflow evidence, pressure, controls, environment, cleaning, noise, electrical safety, recalls, and cost.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Tent Buying &amp; Room-Fit Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-11-27T00:00:00Z</published>
-    <summary>Compare a lawful home-grow tent by room fit, access, frame and light loads, air and moisture paths, electrical boundaries, cleaning, returns, and system cost.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Temperature &amp; Humidity Monitor</title>
-    <id>https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-10-27T00:00:00Z</published>
-    <summary>Compare grow-room temperature and humidity monitors by accuracy claims, logging, alarms, placement, verification, power loss, export, and ownership cost.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Dehumidifier Buying Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <published>2026-11-12T00:00:00Z</published>
-    <summary>Choose a lawful home-grow dehumidifier by measured moisture load, capacity conditions, efficiency, drainage, heat, electrical fit, recalls, and cost.</summary>
   </entry>
 </feed>

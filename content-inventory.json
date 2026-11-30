@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 373,
+  "page_count": 375,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -11,7 +11,7 @@
       "core_angle": "Independent cannabis guides for adults 21+: strains, edibles, labels, gear, responsible use, and reviewed legal starting points for all 50 states.",
       "department": "home",
       "published": "2026-08-17",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -23,6 +23,7 @@
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
@@ -44,6 +45,7 @@
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-depression-bipolar-mood-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
@@ -162,7 +164,7 @@
       "core_angle": "How Big Bud Man researches, writes, reviews, updates, corrects, and monetizes independent legal-cannabis education.",
       "department": "editorial-policy",
       "published": "2026-08-17",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/site-index/"
@@ -176,10 +178,10 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 49 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 50 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -200,6 +202,7 @@
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
@@ -485,7 +488,7 @@
       "core_angle": "Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.",
       "department": "gear",
       "published": "2026-09-20",
-      "updated": "2026-11-21",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
@@ -495,7 +498,6 @@
         "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
-        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
@@ -518,9 +520,9 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
-        "https://bigbudman.com/gear/dry-herb-vaporizer-dosing-capsule-guide/",
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/"
       ]
     },
@@ -622,18 +624,43 @@
       "core_angle": "Compare a cannabis infusion appliance by intended task, food-contact materials, capacity, heat, cleaning, safety, recalls, returns, and first-year cost.",
       "department": "gear",
       "published": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
+        "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
+        "https://bigbudman.com/guides/edibles/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+      "slug": "gear/cannabis-infusion-kitchen-thermometer-buying-guide",
+      "title": "Cannabis Infusion Thermometer Buying Guide",
+      "topic": "Cannabis infusion and decarboxylation kitchen thermometer buying guide",
+      "core_angle": "Choose a kitchen thermometer for lawful cannabis infusion by measurement point, probe, range, verification, cleanup, and total cost.",
+      "department": "gear",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "contextual_inlinks": [
+        "https://bigbudman.com/",
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
+        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
         "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
-        "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
-        "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
-        "https://bigbudman.com/guides/edibles/"
+        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/",
+        "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
+        "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/"
       ]
     },
     {
@@ -725,6 +752,7 @@
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
         "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
@@ -1130,6 +1158,7 @@
       "updated": "2026-10-06",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/guides/new-york-home-cannabis-harvest-drying-curing-log/",
         "https://bigbudman.com/site-index/",
@@ -1178,7 +1207,6 @@
       "updated": "2026-11-15",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
-        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/dry-herb-vaporizer-buying-safety-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -1533,7 +1561,7 @@
       "core_angle": "Search practical cannabis guides for official sources, product formats, labels, safety, testing, storage, and responsible use.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -1559,6 +1587,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
@@ -2126,7 +2155,7 @@
       "core_angle": "Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.",
       "department": "guides",
       "published": "2026-09-19",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
@@ -2135,6 +2164,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-101/",
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
@@ -2180,14 +2210,14 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/strains/cherry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
-        "https://bigbudman.com/strains/maverick-cbd-hemp/",
-        "https://bigbudman.com/strains/the-wife-cbd-hemp/"
+        "https://bigbudman.com/strains/maverick-cbd-hemp/"
       ]
     },
     {
@@ -2247,6 +2277,32 @@
         "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/legal/shop-legal/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
+      "slug": "guides/cannabis-coa-retest-amended-report-comparison",
+      "title": "Cannabis CoA Retest & Amended Report Guide",
+      "topic": "Cannabis CoA retest, amendment, and version-comparison guide",
+      "core_angle": "Compare original, amended, corrected, retest, and post-remediation cannabis lab reports without hiding the sample, reason, approval, or lot history.",
+      "department": "guides",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "contextual_inlinks": [
+        "https://bigbudman.com/",
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
+        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
+        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/"
       ]
     },
     {
@@ -2318,7 +2374,6 @@
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/guides/",
-        "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
         "https://bigbudman.com/site-index/",
@@ -2889,9 +2944,10 @@
       "core_angle": "Read ND, LOD, LOQ, reporting limits, estimated results, units, pass/fail decisions, and measurement uncertainty on a cannabis certificate of analysis.",
       "department": "guides",
       "published": "2026-11-14",
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
@@ -2900,7 +2956,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
-        "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/"
       ]
@@ -3335,13 +3391,14 @@
       "core_angle": "Preserve a cannabis product problem, separate an adverse event from a quality or business complaint, and send the right facts to the right official route.",
       "department": "guides",
       "published": "2026-09-27",
-      "updated": "2026-11-21",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
@@ -3356,6 +3413,7 @@
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
         "https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/",
@@ -3548,10 +3606,11 @@
       "core_angle": "Scan a cannabis package QR code more safely, verify its destination and exact-lot certificate, and respond to a suspicious or mismatched link.",
       "department": "guides",
       "published": "2026-11-15",
-      "updated": "2026-11-16",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
@@ -3563,9 +3622,9 @@
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
-        "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
@@ -3653,9 +3712,10 @@
       "core_angle": "Keep cannabis edibles identifiable and separate in a shared kitchen with an ingredient, allergen, handoff, storage, cleanup, and emergency record.",
       "department": "guides",
       "published": "2026-11-01",
-      "updated": "2026-11-13",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
@@ -3665,7 +3725,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
         "https://bigbudman.com/guides/storage/"
@@ -4626,7 +4686,6 @@
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
-        "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -6559,7 +6618,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -6585,6 +6644,7 @@
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
@@ -6640,6 +6700,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
@@ -9812,7 +9873,6 @@
       "published": "2026-11-22",
       "updated": "2026-11-22",
       "contextual_inlinks": [
-        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10040,7 +10100,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -10060,6 +10120,7 @@
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
@@ -10114,6 +10175,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
+        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",

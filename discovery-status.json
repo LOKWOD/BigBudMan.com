@@ -1,0 +1,14 @@
+{
+  "generated": "2026-11-30",
+  "canonical_sitemap": "https://bigbudman.com/sitemap.xml",
+  "canonical_url_count": 375,
+  "sitemap_sha256": "025f3562935ac29b533d516dd2e9aa25a273edddf51685f41d24e8a6c38e51e6",
+  "robots": "https://bigbudman.com/robots.txt",
+  "robots_sitemap_declaration": "Sitemap: https://bigbudman.com/sitemap.xml",
+  "human_index": "https://bigbudman.com/site-index/",
+  "content_inventory": "https://bigbudman.com/content-inventory.json",
+  "atom_feed": "https://bigbudman.com/feed.xml",
+  "legacy_compatibility_endpoint": "https://bigbudman.com/index.php?xml_sitemap=params=",
+  "legacy_payload_matches_canonical": true,
+  "scope_note": "This publication diagnostic verifies generated discovery surfaces; it cannot report or change a search engine account's submission, crawl, index, or ranking state."
+}

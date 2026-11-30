@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import time
@@ -78,6 +79,28 @@ def verify_once(base_url: str, timeout: int) -> str:
     if live_records != expected_records:
         raise RuntimeError("canonical sitemap: live URL/lastmod records do not match the checked-in release")
 
+    expected_xsl = (ROOT / "sitemap.xsl").read_bytes()
+    live_xsl, xsl_type = request(urljoin(base_url, "sitemap.xsl"), timeout)
+    if not any(token in xsl_type.lower() for token in ("xml", "text/")):
+        raise RuntimeError(f"sitemap stylesheet: expected XML or text content type, received {xsl_type!r}")
+    if live_xsl != expected_xsl:
+        raise RuntimeError("sitemap stylesheet: live payload does not match the checked-in release")
+
+    expected_discovery = json.loads((ROOT / "discovery-status.json").read_text(encoding="utf-8"))
+    live_discovery_bytes, discovery_type = request(urljoin(base_url, "discovery-status.json"), timeout)
+    if "json" not in discovery_type.lower():
+        raise RuntimeError(f"discovery status: expected JSON content type, received {discovery_type!r}")
+    live_discovery = json.loads(live_discovery_bytes)
+    if live_discovery != expected_discovery:
+        raise RuntimeError("discovery status: live payload does not match the checked-in release")
+    if (
+        live_discovery.get("canonical_url_count") != len(live_records)
+        or live_discovery.get("sitemap_sha256") != hashlib.sha256(live_sitemap).hexdigest()
+        or live_discovery.get("canonical_sitemap") != urljoin(DEFAULT_BASE, "sitemap.xml")
+        or live_discovery.get("legacy_payload_matches_canonical") is not True
+    ):
+        raise RuntimeError("discovery status: URL count, canonical sitemap, or SHA-256 evidence is inconsistent")
+
     legacy_url = urljoin(base_url, "index.php?xml_sitemap=params=")
     live_legacy_sitemap, _legacy_type = request(legacy_url, timeout)
     live_legacy_records = sitemap_records(live_legacy_sitemap, "live legacy sitemap endpoint")
@@ -151,7 +174,7 @@ def verify_once(base_url: str, timeout: int) -> str:
             if marker not in bundle:
                 raise RuntimeError(f"{bundle_url}: canonical-host fallback marker {marker!r} is missing")
 
-    return f"manifest, robots, content inventory, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
+    return f"manifest, robots, content inventory, discovery-status evidence, sitemap stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
 
 
 def main() -> int:

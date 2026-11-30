@@ -1,6 +1,17 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: November 29, 2026
+Last reviewed: November 30, 2026
+
+## November 30, 2026 authority action
+
+- **Authority action:** Published a citation-ready CoA version-comparison guide grounded in current California Department of Cannabis Control rules and laboratory guidance, New York Office of Cannabis Management laboratory Q&A, and USDA hemp laboratory guidance. Its event map separates correction, reanalysis, retest, resampling, remediation, and independent testing; its frozen evidence card, cell-by-cell comparison, change log, and consumer route preserve every report instead of allowing a later result to erase the history.
+- **Cluster strengthened:** CoA interpretation ↔ ND/LOD/LOQ and qualifier literacy ↔ QR destination verification ↔ complaint and adverse-event records. Each established page links contextually to the new guide, which returns readers to the correct package, lot, sample, method, version, disposition, and regulator paths.
+- **Trust and technical action:** Added explicit CoA-version, kitchen-temperature, and public-discovery boundaries to the editorial policy. A public `discovery-status.json` record now binds the canonical sitemap URL and URL count to a SHA-256 payload hash, robots declaration, content inventory, feed, and legacy endpoint; a responsive `sitemap.xsl` gives people the same URL and review-date records that crawlers receive. These surfaces document publication state but do not claim to control Search Console, indexing, or ranking.
+- **Conversion action:** Published a product-neutral infusion kitchen-thermometer buying guide with a measurement-point map, specification translator, three-candidate worksheet, product-free return-window acceptance test, nine-gate checkout screen, recall route, total-cost record, and valid no-purchase outcome. No approved affiliate program or tracking ID is configured, so no merchant, model, price, stock, rating, discount, product image, fabricated test, or commission-weighted winner was added.
+
+### Qualified opportunity status
+
+No new target was added merely to increase the count. The existing ACS Cannabis Chemistry and regulator-education opportunities remain more tightly qualified for the laboratory-literacy cluster. No outreach was sent.
 
 ## November 29, 2026 authority action
 
