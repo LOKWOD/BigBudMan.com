@@ -8,6 +8,14 @@
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
   <entry>
+    <title>Cannabis Strain, Cultivar, Chemotype &amp; Lot</title>
+    <id>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-16T00:00:00Z</published>
+    <summary>Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.</summary>
+  </entry>
+  <entry>
     <title>Cannabis Shared-Kitchen Safety Plan</title>
     <id>https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/</id>
     <link href="https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/"/>
@@ -78,6 +86,22 @@
     <updated>2026-11-30T00:00:00Z</updated>
     <published>2026-09-19T00:00:00Z</published>
     <summary>Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.</summary>
+  </entry>
+  <entry>
+    <title>CRS-1 Grain Hemp Cultivar Field Note</title>
+    <id>https://bigbudman.com/strains/crs-1-grain-hemp/</id>
+    <link href="https://bigbudman.com/strains/crs-1-grain-hemp/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <summary>CRS-1 hemp field note: separate its Canadian approved-list status and Michigan grain trial from seed, yield, chemistry, and product claims.</summary>
+  </entry>
+  <entry>
+    <title>Białobrzeskie Hemp Cultivar Field Note</title>
+    <id>https://bigbudman.com/strains/bialobrzeskie-hemp/</id>
+    <link href="https://bigbudman.com/strains/bialobrzeskie-hemp/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-23T00:00:00Z</published>
+    <summary>Białobrzeskie hemp field note: compare three university trials without turning one site-year into a seed, yield, compliance, or product promise.</summary>
   </entry>
   <entry>
     <title>Vape Battery &amp; Cartridge Disposal Guide</title>
@@ -160,14 +184,6 @@
     <summary>Build a compatible cannabis-tool cleaning kit, compare cleaners and parts, and calculate first-year cost, recurring cost, and maintenance time.</summary>
   </entry>
   <entry>
-    <title>Cannabis Strain, Cultivar, Chemotype &amp; Lot</title>
-    <id>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-16T00:00:00Z</published>
-    <summary>Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.</summary>
-  </entry>
-  <entry>
     <title>Cannabis Safety for Older Adults</title>
     <id>https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/</id>
     <link href="https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/"/>
@@ -230,21 +246,5 @@
     <updated>2026-11-28T00:00:00Z</updated>
     <published>2026-11-28T00:00:00Z</published>
     <summary>Separate prescription cannabinoids from retail cannabis, map nausea and appetite symptoms, spot CHS and dehydration, and prepare a clinician timeline.</summary>
-  </entry>
-  <entry>
-    <title>Cold-Weather Cannabis Storage Checklist</title>
-    <id>https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/</id>
-    <link href="https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-11-28T00:00:00Z</published>
-    <summary>Plan lawful cold-weather cannabis transport with original packaging, locked storage, a condensation check, battery warm-up, and damage screening.</summary>
-  </entry>
-  <entry>
-    <title>Cherry Blossom CBD Hemp Research Field Note</title>
-    <id>https://bigbudman.com/strains/cherry-blossom-cbd-hemp/</id>
-    <link href="https://bigbudman.com/strains/cherry-blossom-cbd-hemp/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <published>2026-11-28T00:00:00Z</published>
-    <summary>Cherry Blossom CBD-hemp field note: separate USDA accession G 33435, supplier-coded university trials, crop-lot compliance, CoAs, and retail products.</summary>
   </entry>
 </feed>

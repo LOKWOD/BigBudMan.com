@@ -88,7 +88,7 @@ from content_nov26 import EDITORIAL_POLICY_APPEND as NOV26_POLICY_APPEND, GEAR_O
 from content_nov27 import EDITORIAL_POLICY_APPEND as NOV27_POLICY_APPEND, NEW_GEAR as NOV27_GEAR, NEW_GUIDES as NOV27_GUIDES, NEW_STRAIN_PAGES as NOV27_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV27_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV27_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV27_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV27_REVIEWED_RELATED_PATHS
 from content_nov28 import EDITORIAL_POLICY_APPEND as NOV28_POLICY_APPEND, NEW_GEAR as NOV28_GEAR, NEW_GUIDES as NOV28_GUIDES, NEW_STRAIN_PAGES as NOV28_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV28_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV28_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV28_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV28_REVIEWED_RELATED_PATHS
 from content_nov29 import EDITORIAL_POLICY_APPEND as NOV29_POLICY_APPEND, GEAR_OVERRIDES as NOV29_GEAR_OVERRIDES, NEW_GUIDES as NOV29_GUIDES, NEW_STRAIN_PAGES as NOV29_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV29_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV29_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV29_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV29_REVIEWED_RELATED_PATHS
-from content_nov30 import EDITORIAL_POLICY_APPEND as NOV30_POLICY_APPEND, NEW_GEAR as NOV30_GEAR, NEW_GUIDES as NOV30_GUIDES, PUBLICATION_MANIFEST as NOV30_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV30_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV30_REVIEWED_RELATED_PATHS
+from content_nov30 import EDITORIAL_POLICY_APPEND as NOV30_POLICY_APPEND, NEW_GEAR as NOV30_GEAR, NEW_GUIDES as NOV30_GUIDES, NEW_STRAIN_PAGES as NOV30_STRAIN_PAGES, NEW_STRAIN_RECORDS as NOV30_STRAIN_RECORDS, PUBLICATION_MANIFEST as NOV30_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as NOV30_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as NOV30_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -283,6 +283,8 @@ STRAINS = STRAINS + NOV29_STRAIN_RECORDS
 STRAIN_PAGES = STRAIN_PAGES + NOV29_STRAIN_PAGES
 GUIDE_PAGES = GUIDE_PAGES + NOV30_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + NOV30_GEAR
+STRAINS = STRAINS + NOV30_STRAIN_RECORDS
+STRAIN_PAGES = STRAIN_PAGES + NOV30_STRAIN_PAGES
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -2087,7 +2089,7 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in NOV29_REVIEWED_RELATED_PATHS:
         _item["updated"] = "November 29, 2026"
-for _item in GUIDE_PAGES + OTHER_ARTICLES:
+for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
     if _item["path"] in NOV30_REVIEWED_RELATED_PATHS:
         _item["updated"] = "November 30, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
@@ -2122,6 +2124,19 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES:
             else:
                 _related_limit = 4
             if len(_item["related"]) == _related_limit:
+                break
+
+for _item in STRAIN_PAGES:
+    if _item["path"] in NOV30_RECIPROCAL_LINKS:
+        _candidates = NOV30_RECIPROCAL_LINKS[_item["path"]] + list(_item["related"])
+        _seen_related: set[str] = set()
+        _item["related"] = []
+        for _related in _candidates:
+            if _related[0] in _seen_related:
+                continue
+            _seen_related.add(_related[0])
+            _item["related"].append(_related)
+            if len(_item["related"]) == 4:
                 break
 
 for _strain_page in STRAIN_PAGES:
@@ -2377,7 +2392,7 @@ def render_home() -> tuple[Page, str]:
     )
     main = main.replace(
         '<div class="story-stack">',
-        '<div class="story-stack"><a href="guides/cannabis-coa-retest-amended-report-comparison/"><p class="kicker">COA VERSION HISTORY</p><h3>Compare corrected, retested, resampled, and post-remediation reports without erasing the trail</h3>' + icon('arrow') + '</a><a href="gear/cannabis-infusion-kitchen-thermometer-buying-guide/"><p class="kicker">KITCHEN TEMPERATURE TOOLS</p><h3>Match the measurement point, probe, verification, care, and full cost before buying</h3>' + icon('arrow') + '</a>',
+        '<div class="story-stack"><a href="guides/cannabis-coa-retest-amended-report-comparison/"><p class="kicker">COA VERSION HISTORY</p><h3>Compare corrected, retested, resampled, and post-remediation reports without erasing the trail</h3>' + icon('arrow') + '</a><a href="gear/cannabis-infusion-kitchen-thermometer-buying-guide/"><p class="kicker">KITCHEN TEMPERATURE TOOLS</p><h3>Match the measurement point, probe, verification, care, and full cost before buying</h3>' + icon('arrow') + '</a><a href="strains/crs-1-grain-hemp/"><p class="kicker">GRAIN HEMP + SITE-YEAR EVIDENCE</p><h3>Keep CRS-1’s approved-list status, seed lot, field trial, compliance sample, and product claims separate</h3>' + icon('arrow') + '</a>',
         1,
     )
     return page, layout(page, main)
@@ -2633,7 +2648,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="November 29, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="November 30, 2026",kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))

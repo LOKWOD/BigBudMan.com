@@ -17,11 +17,11 @@
       "search_intent": "choose and verify a kitchen thermometer for lawful cannabis infusion or decarboxylation by the exact measurement point, sensor, range, accuracy, response, care, acceptance test and ownership cost"
     },
     {
-      "title": "Public Discovery Diagnostic",
-      "url": "https://bigbudman.com/site-index/",
-      "department": "technical",
-      "portfolio_label": "Data-led",
-      "search_intent": "verify the canonical sitemap, URL count, content hash, inventory, feed, robots declaration, legacy compatibility endpoint and current publication date without relying on a search-engine account"
+      "title": "CRS-1 Grain Hemp Cultivar Field Note",
+      "url": "https://bigbudman.com/strains/crs-1-grain-hemp/",
+      "department": "strains",
+      "portfolio_label": "Exploration",
+      "search_intent": "understand what CRS-1's 2026 Canadian approved-list entry and 2020 Northern Michigan grain trial do and do not establish about cultivar identity, seed lots, site-year performance, crop compliance, and finished products"
     }
   ],
   "monetization": {
@@ -31,14 +31,14 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed editorial or product image was needed. The new pages use original tables, checklists and existing interface assets; the sitemap uses a code-native stylesheet. No laboratory report screenshot, cannabis product, thermometer, appliance, merchant, patient, affiliate, generated or third-party image was added, avoiding ambiguous report versions, exact-model mismatches and new licensing questions."
+    "note": "No new or changed editorial or product image was needed. The three new pages use original tables, checklists and existing interface assets; the CRS-1 page explicitly withholds a cultivar image because no exact licensed photograph was verified. No laboratory report screenshot, generic hemp photo, thermometer, appliance, merchant, affiliate, generated or third-party image was added, avoiding ambiguous report versions, cultivar misidentification, exact-model mismatches and new licensing questions."
   },
   "search_console": {
     "report_date": "2026-11-25",
     "decision": "The October 26\u2013November 22 report is current: 796 impressions, four clicks, 0.503% CTR and average position 18.966. Its strongest supported content signal\u2014the vape-disposal page at one click, 19 impressions, 5.3% CTR and position 8.9\u2014was materially reinforced on November 29, so it was not repeated. The report also shows the canonical sitemap pending with one error and a retired WordPress endpoint with two errors; direct live verification found the current canonical sitemap valid with 373 URL records, so today's one Data-led action adds a public discovery-status record, human-readable sitemap view, and matching build/live gates while documenting that repository code cannot remove or resubmit Search Console property entries. The two-impression \u2018510 vs disposable\u2019 query, single-impression rows, Blue Dream queries around positions 49\u201355, navigational noise, and weekly legal-review pages were ignored as too weak, duplicative, out of range or reserved."
   },
   "authority": {
-    "action": "Published a citation-ready CoA version-comparison asset grounded in current California DCC rules and plain-language laboratory guidance, New York OCM laboratory Q&A, and USDA hemp laboratory guidance. Its event taxonomy, frozen evidence card, cell-by-cell comparison, minimum change log and consumer route strengthen the CoA, QR, reporting-limit and complaint cluster through reciprocal contextual links. The thermometer guide adds NIST-grounded measurement literacy without pretending a temperature proves potency. No new outreach target was manufactured; the existing ACS Cannabis Chemistry and regulator-education opportunities remain better qualified, and no outreach was sent."
+    "action": "Published a citation-ready CoA version-comparison asset grounded in current California DCC rules, New York OCM laboratory Q&A, and USDA hemp laboratory guidance. Its event taxonomy, frozen evidence card, cell-by-cell comparison, minimum change log and consumer route strengthen the CoA, QR, reporting-limit and complaint cluster through reciprocal contextual links. The CRS-1 field note adds a primary-source approved-list-versus-site-year evidence map, and the thermometer guide adds NIST-grounded measurement literacy without pretending a temperature proves potency. No new outreach target was manufactured; the existing ACS Cannabis Chemistry and regulator-education opportunities remain better qualified, and no outreach was sent."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/": "2026-11-30",
@@ -46,6 +46,10 @@
     "https://bigbudman.com/gear/": "2026-11-30",
     "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/": "2026-11-30",
     "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/": "2026-11-30",
+    "https://bigbudman.com/strains/": "2026-11-30",
+    "https://bigbudman.com/strains/crs-1-grain-hemp/": "2026-11-30",
+    "https://bigbudman.com/strains/bialobrzeskie-hemp/": "2026-11-30",
+    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-11-30",
     "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-11-30",
     "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/": "2026-11-30",
     "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/": "2026-11-30",
@@ -60,6 +64,7 @@
   "surfaces": [
     "CoA correction, reanalysis, retest, resample and remediation map; frozen version record; cell comparison; change log; stop signs; primary sources",
     "thermometer measurement-point map, specification translator, three-tool comparison, no-cannabis acceptance test, food/potency boundary, checkout screen and NIST/USDA/CPSC sources",
+    "CRS-1 approved-list versus trial map, site-year transfer table, seed-to-product identity chain, buyer screen and Health Canada, CFIA, MSU and USDA sources",
     "reciprocal CoA, QR, reporting-limit, complaint, infusion-appliance, measurement-tool, gear-comparison and kitchen-safety links",
     "human-readable sitemap stylesheet and machine-readable discovery-status record with canonical count and SHA-256 hash",
     "homepage, guide and gear hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemaps, robots, inventory and publication gates"
