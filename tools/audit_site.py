@@ -813,7 +813,7 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-11-30"
+            discovery_status.get("generated") != "2026-12-01"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -1472,6 +1472,56 @@ def main() -> int:
             "Machine-readable discovery",
             "cannot clear or resubmit a sitemap",
             "November 30, 2026",
+        )
+        # December 1 materially updates the guide and gear hubs plus every
+        # contextual parent page. Normalize yesterday's current-date markers
+        # to this release while retaining all substantive historical gates.
+        discovery_checks["gear/index.html"] = tuple(
+            "2026-12-01" if marker == "2026-11-30" else marker
+            for marker in discovery_checks["gear/index.html"]
+            if marker != "All 50"
+        ) + (
+            "home-grow-ppe-eye-hand-respiratory-protection-guide/",
+            "Choose eye, hand, and respiratory protection",
+        )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 1, 2026" if marker == "Policy reviewed November 30, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "Extract-term comparison boundaries",
+            "Home-grow PPE buying boundaries",
+            "Dispensary return and refund boundaries",
+        )
+        discovery_checks["index.html"] += (
+            "guides/live-resin-live-rosin-distillate-comparison/",
+            "gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
+            "guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+        )
+        discovery_checks["guides/index.html"] += (
+            "live-resin-live-rosin-distillate-comparison/",
+            "cannabis-dispensary-return-refund-product-problem-checklist/",
+            'data-updated="2026-12-01"',
+        )
+        discovery_checks["guides/live-resin-live-rosin-distillate-comparison/index.html"] = (
+            "Put the terms in the right evidence lane",
+            "Trace input → separation → refinement → finished product",
+            "New York OCM: 2026 product-category crosswalk",
+            "California DCC: Manufacturing license types",
+            "A process word can describe a lane",
+        )
+        discovery_checks["gear/home-grow-ppe-eye-hand-respiratory-protection-guide/index.html"] = (
+            "Do not shop before controlling the source",
+            "Build a task-to-hazard map",
+            "NIOSH: Eye safety",
+            "OSHA: Respirator selection",
+            "No exact product, merchant, price, rating, discount, or affiliate link is recommended",
+        )
+        discovery_checks["guides/cannabis-dispensary-return-refund-product-problem-checklist/index.html"] = (
+            "Protect health, access, and evidence first",
+            "Classify the case before choosing a route",
+            "California DCC: What consumers need to know about recalls",
+            "CFPB: Credit-card charge disputes",
+            "do not claim a universal refund right",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

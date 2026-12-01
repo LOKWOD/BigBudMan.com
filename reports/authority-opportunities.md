@@ -1,6 +1,17 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: November 30, 2026
+Last reviewed: December 1, 2026
+
+## December 1, 2026 authority action
+
+- **Authority action:** Published a citation-ready live resin, live rosin, and distillate comparison grounded in current New York OCM product categories and packaging guidance plus California DCC manufacturing and finished-form labeling lanes. Its process map, exact-product evidence card, claims translator, and seven-gate checkout screen keep input, extraction, refinement, formulation, ingredients, lot, and report attached without ranking flavor, quality, safety, purity, or effects.
+- **Cluster strengthened:** Concentrate format and safety ↔ terpene evidence ↔ exact-lot CoA interpretation ↔ product-problem reporting. Established pages now link contextually to the comparison, and the new page returns readers to the broader format, laboratory, terpene, and complaint paths.
+- **Trust and technical action:** Added public editorial boundaries for extract terminology, home-grow PPE, and dispensary return/refund content. The build also updates homepage discovery, guide and gear hubs, contextual links, searchable inventory, feed, sitemap, structured data, publication manifest, and audit gates as one release.
+- **Conversion action:** Published a product-neutral home-grow PPE buying guide with a hierarchy-of-controls screen, task-to-hazard map, category translator, three-candidate evidence card, clean return-window fit test, recall/support/care checks, and explicit redesign or no-purchase outcomes. No approved affiliate program or tracking ID is configured, so no merchant, exact model, price, stock, rating, discount, product image, fabricated test, or commission-weighted winner was added.
+
+### Qualified opportunity status
+
+No new target was added merely to increase the count. The existing extension, regulator-education, and cannabis-chemistry opportunities remain more tightly qualified than an unsolicited PPE or retail-return pitch. No outreach was sent.
 
 ## November 30, 2026 authority action
 
