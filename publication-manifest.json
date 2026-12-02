@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-02",
-  "page_count": 2,
+  "page_count": 3,
   "pages": [
     {
       "title": "Cannabis Clinical Trials: Find & Read a Study",
@@ -15,6 +15,13 @@
       "department": "gear",
       "portfolio_label": "Exploration",
       "search_intent": "compare a humidifier for a lawful home-grow space by measured need, delivery type, water, cleaning, controls, leaks, electrical fit, recalls, cost, and clean return-window testing"
+    },
+    {
+      "title": "Falkowski CBD Mix Hemp Germplasm Field Note",
+      "url": "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
+      "department": "strains",
+      "portfolio_label": "Exploration",
+      "search_intent": "read USDA-ARS accession G 33270 as a variable CBD-forward hemp population while separating source narrative, inventory observations, current crop compliance, seed identity, and finished-product lots"
     }
   ],
   "monetization": {
@@ -24,27 +31,32 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. Both pages and the hub improvement use original tables, checklists, interface components, and existing brand assets. Omitting trial, participant, plant, appliance, and product imagery avoids implying a specific study, condition, crop result, tested model, merchant relationship, or licensed image that was not verified."
+    "note": "No new or changed image was needed. All three pages and the hub improvements use original tables, checklists, interface components, existing brand assets, and an explicit IMAGE WITHHELD panel for the germplasm profile. Omitting trial, participant, accession, plant, appliance, and product imagery avoids implying a specific study, condition, crop result, tested model, merchant relationship, or licensed image that was not verified."
   },
   "search_console": {
     "report_date": "2026-11-25",
     "decision": "The October 26\u2013November 22 report is valid and exactly seven days old: 796 impressions, four clicks, 0.50% CTR, and average position 18.97. The strongest supported content signal was the vape-disposal page at one click, 19 impressions, and position 8.9, but it was materially reinforced November 29, so it was not repeated. Arkansas and Delaware had one click on only eight and five impressions and belong to the separate weekly legal review; the two-impression 510 query already maps to an existing page; Blue Dream terms sat around positions 49\u201355; single-impression and navigational rows were too weak. No untouched signal supported a Data-led page, so analytics constrained duplication while today's batch expands a distinct research-literacy cluster, explores an underserved equipment decision, and strengthens crawl paths."
   },
   "authority": {
-    "action": "Published a citation-ready ClinicalTrials.gov finder and record-reading asset grounded in the registry's own study-record guidance and HHS OHRP participation questions. It adds a reusable study card, evidence-state ladder, and reciprocal paths from the established research, health-evidence, and clinician-conversation pages. The Guides hub now exposes an evidence-and-tools route connecting registered studies, study appraisal, health evidence, claim checking, official sources, and calculators. No speculative outreach target was logged and no outreach was sent."
+    "action": "Published two citation-ready primary-source assets: a ClinicalTrials.gov finder and record-reading workflow grounded in the registry and HHS OHRP, plus a USDA-ARS G 33270 accession translator that preserves population variability, sample limits, and the crop-to-product identity chain. Reciprocal paths strengthen the research-literacy, health-evidence, cultivar-identity, CBD-hemp label, CoA, humidity-monitoring, and lawful home-grow clusters. No speculative outreach target was logged and no outreach was sent."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/": "2026-12-02",
     "https://bigbudman.com/guides/": "2026-12-02",
     "https://bigbudman.com/gear/": "2026-12-02",
+    "https://bigbudman.com/strains/": "2026-12-02",
     "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/": "2026-12-02",
     "https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/": "2026-12-02",
+    "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/": "2026-12-02",
     "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/": "2026-12-02",
     "https://bigbudman.com/guides/cannabis-health-evidence-library/": "2026-12-02",
     "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/": "2026-12-02",
     "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/": "2026-12-02",
     "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/": "2026-12-02",
     "https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/": "2026-12-02",
+    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-02",
+    "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-02",
+    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-02",
     "https://bigbudman.com/editorial-policy/": "2026-12-02",
     "https://bigbudman.com/updates/": "2026-12-02",
     "https://bigbudman.com/site-index/": "2026-12-02"
@@ -52,8 +64,9 @@
   "surfaces": [
     "clinical-trial search workflow, registry-record translator, reusable study card, informed-consent question set, evidence-state ladder, and ClinicalTrials.gov/HHS sources",
     "humidifier need gate, delivery-type comparison, exact-model worksheet, water and cleaning plan, clean acceptance test, no-purchase exit, and EPA/NIOSH/CPSC sources",
+    "USDA-ARS G 33270 accession profile, identity chain, source-narrative boundary, observation table, current-lot decision workflow, and explicit no-photo panel",
     "evidence-and-tools Guides-hub route connecting registered studies, study appraisal, health evidence, claim checking, official sources, and calculators",
-    "reciprocal research, health-evidence, clinician, humidity-monitor, dehumidifier, and ventilation links",
-    "guide and gear hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemap payloads, discovery status, robots, inventory, structured data, and publication gates"
+    "reciprocal research, health-evidence, clinician, cultivar-identity, CBD-hemp label, CoA, humidity-monitor, dehumidifier, and ventilation links",
+    "guide, gear, and strain hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemap payloads, discovery status, robots, inventory, structured data, and publication gates"
   ]
 }
