@@ -4,9 +4,73 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>How to Talk to Your Doctor About Cannabis</title>
+    <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
+    <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-10-27T00:00:00Z</published>
+    <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
+  </entry>
+  <entry>
+    <title>How to Read Cannabis Research: Study Checklist</title>
+    <id>https://bigbudman.com/guides/cannabis-research-study-reading-checklist/</id>
+    <link href="https://bigbudman.com/guides/cannabis-research-study-reading-checklist/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-11-21T00:00:00Z</published>
+    <summary>Read a cannabis study without overclaiming it: identify the design, population, product, route, outcome, result, harms, conflicts, and transfer limits.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Ventilation Fan Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-11-07T00:00:00Z</published>
+    <summary>Compare a home-grow fan by air job, airflow evidence, pressure, controls, environment, cleaning, noise, electrical safety, recalls, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Temperature &amp; Humidity Monitor</title>
+    <id>https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-10-27T00:00:00Z</published>
+    <summary>Compare grow-room temperature and humidity monitors by accuracy claims, logging, alarms, placement, verification, power loss, export, and ownership cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Humidifier Buying &amp; Safety Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-12-02T00:00:00Z</published>
+    <summary>Compare a home-grow humidifier by measured need, type, water and cleaning plan, controls, leaks, electrical fit, recalls, cost, and a clean return-window test.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Dehumidifier Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-11-12T00:00:00Z</published>
+    <summary>Choose a lawful home-grow dehumidifier by measured moisture load, capacity conditions, efficiency, drainage, heat, electrical fit, recalls, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Health Evidence Library</title>
+    <id>https://bigbudman.com/guides/cannabis-health-evidence-library/</id>
+    <link href="https://bigbudman.com/guides/cannabis-health-evidence-library/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-11-19T00:00:00Z</published>
+    <summary>Route a cannabis health question to the right evidence lane, official source, safety gate, product record, and clinician conversation.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Clinical Trials: Find &amp; Read a Study</title>
+    <id>https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-12-02T00:00:00Z</published>
+    <summary>Find a cannabis or cannabinoid study on ClinicalTrials.gov, read the record, separate recruitment from results, and prepare informed-consent questions.</summary>
+  </entry>
   <entry>
     <title>Live Resin vs Live Rosin vs Distillate</title>
     <id>https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/</id>
@@ -182,69 +246,5 @@
     <updated>2026-11-30T00:00:00Z</updated>
     <published>2026-11-23T00:00:00Z</published>
     <summary>Białobrzeskie hemp field note: compare three university trials without turning one site-year into a seed, yield, compliance, or product promise.</summary>
-  </entry>
-  <entry>
-    <title>Vape Battery &amp; Cartridge Disposal Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-09-22T00:00:00Z</published>
-    <summary>Route cannabis vape batteries, devices, cartridges and residue with a local acceptance call sheet, damage exception, lifecycle comparison, and documented exit.</summary>
-  </entry>
-  <entry>
-    <title>Soil vs Coco vs Hydro: Home-Grow Media Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/</id>
-    <link href="https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-24T00:00:00Z</published>
-    <summary>Compare soil, potting mixes, coco coir, aggregate media, and water culture by root support, water, air, monitoring, sanitation, waste, and total cost.</summary>
-  </entry>
-  <entry>
-    <title>New York Home Cannabis Grow Planner</title>
-    <id>https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/</id>
-    <link href="https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-09-21T00:00:00Z</published>
-    <summary>Plan a New York home cannabis grow around plant limits, residence rules, access, electrical load, moisture, records, storage, and lawful starter sources.</summary>
-  </entry>
-  <entry>
-    <title>NY Home Cannabis Pest, Mold &amp; IPM Guide</title>
-    <id>https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/</id>
-    <link href="https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-10-06T00:00:00Z</published>
-    <summary>Build a New York home-cannabis scouting record for pests, moisture, mold, plant movement, IPM decisions, pesticide-label checks, and disposal.</summary>
-  </entry>
-  <entry>
-    <title>Maverick CBD Hemp Cultivar Field Note</title>
-    <id>https://bigbudman.com/strains/maverick-cbd-hemp/</id>
-    <link href="https://bigbudman.com/strains/maverick-cbd-hemp/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-29T00:00:00Z</published>
-    <summary>Maverick CBD-hemp field note: compare 2020 Michigan and Wisconsin trials without inventing lineage, permanent chemistry, effects, or lot compliance.</summary>
-  </entry>
-  <entry>
-    <title>How to Talk to Your Doctor About Cannabis</title>
-    <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
-    <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-10-27T00:00:00Z</published>
-    <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
-  </entry>
-  <entry>
-    <title>How to Read Cannabis Research: Study Checklist</title>
-    <id>https://bigbudman.com/guides/cannabis-research-study-reading-checklist/</id>
-    <link href="https://bigbudman.com/guides/cannabis-research-study-reading-checklist/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-21T00:00:00Z</published>
-    <summary>Read a cannabis study without overclaiming it: identify the design, population, product, route, outcome, result, harms, conflicts, and transfer limits.</summary>
-  </entry>
-  <entry>
-    <title>Disposable Cannabis Vape vs 510 Cartridge</title>
-    <id>https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/</id>
-    <link href="https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-09-27T00:00:00Z</published>
-    <summary>Compare a cannabis single-use vape pen with a 510 cartridge system by identity, compatibility, serviceability, total cost, storage, and disposal.</summary>
   </entry>
 </feed>

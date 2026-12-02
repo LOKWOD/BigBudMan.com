@@ -1,70 +1,59 @@
 {
-  "publication_date": "2026-12-01",
-  "page_count": 3,
+  "publication_date": "2026-12-02",
+  "page_count": 2,
   "pages": [
     {
-      "title": "Live Resin vs Live Rosin vs Distillate",
-      "url": "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
+      "title": "Cannabis Clinical Trials: Find & Read a Study",
+      "url": "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "compare three common cannabis extract terms by starting material, process, finished-product ingredients, label, exact-lot evidence, and claim limits without ranking effects or quality"
+      "search_intent": "find a cannabis or cannabinoid study in ClinicalTrials.gov, translate the current registry record, separate recruitment from results, and prepare informed-consent questions"
     },
     {
-      "title": "Home-Grow PPE Buying Guide",
-      "url": "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
+      "title": "Home-Grow Humidifier Buying & Safety Guide",
+      "url": "https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "choose eye, hand, respiratory, hearing, body, and foot protection for a lawful home-grow task only after controlling and characterizing the exact hazard"
-    },
-    {
-      "title": "Cannabis Dispensary Return & Product-Problem Checklist",
-      "url": "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
-      "department": "guides",
-      "portfolio_label": "Exploration",
-      "search_intent": "preserve a cannabis purchase record, classify the observed problem, check the retailer policy, and separate return, recall, health, regulator, and payment routes"
+      "search_intent": "compare a humidifier for a lawful home-grow space by measured need, delivery type, water, cleaning, controls, leaks, electrical fit, recalls, cost, and clean return-window testing"
     }
   ],
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvement is a product-neutral grow-PPE guide with a hierarchy-of-controls screen, task-to-hazard map, three-candidate evidence card, clean return-window fit test, recall/support/care check, and explicit no-purchase or task-redesign outcomes. No merchant, exact model, live price, stock, rating, discount, product image, fabricated test, or commission-weighted winner was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvement is a product-neutral humidifier decision system with a measurement gate, type comparison, exact-model worksheet, water and cleaning plan, recall check, first-year cost fields, and a clean return-window test. No merchant, model, live price, availability, rating, discount, product image, fabricated test, generic shopping link, paid placement, or commission-weighted winner was added; fixing the measurement or building condition, using a safe existing appliance, or buying nothing remains a valid outcome."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. The three pages use original tables, checklists, and existing interface assets; omitting product imagery avoids implying that an unverified extract, PPE model, or returned item is the exact subject. No generated, merchant, affiliate, or third-party image was added, so there is no new licensing or exact-model ambiguity."
+    "note": "No new or changed image was needed. Both pages and the hub improvement use original tables, checklists, interface components, and existing brand assets. Omitting trial, participant, plant, appliance, and product imagery avoids implying a specific study, condition, crop result, tested model, merchant relationship, or licensed image that was not verified."
   },
   "search_console": {
     "report_date": "2026-11-25",
-    "decision": "The October 26\u2013November 22 report is current. Its strongest supported content signal\u2014the vape-disposal page at one click, 19 impressions, 5.3% CTR, and position 8.9\u2014was materially reinforced on November 29, so it was not repeated. No untouched query or page in positions 4\u201320 had enough support to justify a Data-led publication. The two-impression 510 query, single-impression rows, Blue Dream terms around positions 49\u201355, navigational noise, and weekly legal-review signals were ignored as too weak, duplicative, out of range, irrelevant, or reserved. Today's batch therefore uses one adjacent authority expansion and two distinct explorations while strengthening crawl paths from established pages."
+    "decision": "The October 26\u2013November 22 report is valid and exactly seven days old: 796 impressions, four clicks, 0.50% CTR, and average position 18.97. The strongest supported content signal was the vape-disposal page at one click, 19 impressions, and position 8.9, but it was materially reinforced November 29, so it was not repeated. Arkansas and Delaware had one click on only eight and five impressions and belong to the separate weekly legal review; the two-impression 510 query already maps to an existing page; Blue Dream terms sat around positions 49\u201355; single-impression and navigational rows were too weak. No untouched signal supported a Data-led page, so analytics constrained duplication while today's batch expands a distinct research-literacy cluster, explores an underserved equipment decision, and strengthens crawl paths."
   },
   "authority": {
-    "action": "Published a citation-ready live-resin/live-rosin/distillate process-and-evidence matrix grounded in current New York OCM and California DCC categories, labeling, and manufacturing lanes. Reciprocal links from the established concentrates, terpene, and CoA pages create a coherent extraction-label cluster. The PPE guide adds an OSHA/NIOSH-grounded hierarchy-of-controls and selection worksheet, while the return checklist connects transaction, complaint, seal, and payment records. No outreach opportunity was manufactured and no outreach was sent."
+    "action": "Published a citation-ready ClinicalTrials.gov finder and record-reading asset grounded in the registry's own study-record guidance and HHS OHRP participation questions. It adds a reusable study card, evidence-state ladder, and reciprocal paths from the established research, health-evidence, and clinician-conversation pages. The Guides hub now exposes an evidence-and-tools route connecting registered studies, study appraisal, health evidence, claim checking, official sources, and calculators. No speculative outreach target was logged and no outreach was sent."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/": "2026-12-01",
-    "https://bigbudman.com/guides/": "2026-12-01",
-    "https://bigbudman.com/gear/": "2026-12-01",
-    "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/": "2026-12-01",
-    "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/": "2026-12-01",
-    "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/": "2026-12-01",
-    "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/": "2026-12-01",
-    "https://bigbudman.com/guides/terpenes/": "2026-12-01",
-    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-01",
-    "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/": "2026-12-01",
-    "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/": "2026-12-01",
-    "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/": "2026-12-01",
-    "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/": "2026-12-01",
-    "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/": "2026-12-01",
-    "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/": "2026-12-01",
-    "https://bigbudman.com/editorial-policy/": "2026-12-01",
-    "https://bigbudman.com/updates/": "2026-12-01",
-    "https://bigbudman.com/site-index/": "2026-12-01"
+    "https://bigbudman.com/": "2026-12-02",
+    "https://bigbudman.com/guides/": "2026-12-02",
+    "https://bigbudman.com/gear/": "2026-12-02",
+    "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/": "2026-12-02",
+    "https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/": "2026-12-02",
+    "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/": "2026-12-02",
+    "https://bigbudman.com/guides/cannabis-health-evidence-library/": "2026-12-02",
+    "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/": "2026-12-02",
+    "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/": "2026-12-02",
+    "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/": "2026-12-02",
+    "https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/": "2026-12-02",
+    "https://bigbudman.com/editorial-policy/": "2026-12-02",
+    "https://bigbudman.com/updates/": "2026-12-02",
+    "https://bigbudman.com/site-index/": "2026-12-02"
   },
   "surfaces": [
-    "live resin, live rosin, and distillate comparison matrix; process chain; exact-product evidence card; claims translator; checkout gates; primary sources",
-    "home-grow hierarchy of controls, task/hazard map, protection-category translator, three-product evidence card, clean acceptance test, and OSHA/NIOSH sources",
-    "dispensary product-problem route map, purchase evidence card, factual contact script, return/recall/health/regulator/payment decision tree, and official routes",
-    "reciprocal extraction, terpene, CoA, grow sanitation, lighting, room-fit, complaint, order-match, payment, and package-condition links",
-    "homepage, guide and gear hubs, editorial policy, updates, site index, feed, search, sitemap, discovery status, robots, inventory, structured data, and publication gates"
+    "clinical-trial search workflow, registry-record translator, reusable study card, informed-consent question set, evidence-state ladder, and ClinicalTrials.gov/HHS sources",
+    "humidifier need gate, delivery-type comparison, exact-model worksheet, water and cleaning plan, clean acceptance test, no-purchase exit, and EPA/NIOSH/CPSC sources",
+    "evidence-and-tools Guides-hub route connecting registered studies, study appraisal, health evidence, claim checking, official sources, and calculators",
+    "reciprocal research, health-evidence, clinician, humidity-monitor, dehumidifier, and ventilation links",
+    "guide and gear hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemap payloads, discovery status, robots, inventory, structured data, and publication gates"
   ]
 }

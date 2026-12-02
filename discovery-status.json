@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "canonical_sitemap": "https://bigbudman.com/sitemap.xml",
-  "canonical_url_count": 379,
-  "sitemap_sha256": "b67f9047a2b214f73435c1a440f0f0babd6f91786bbc5473be3bd8636d1ca792",
+  "canonical_url_count": 381,
+  "sitemap_sha256": "8ce1595dd667ca8e801c66de4f65bbee0af9386417df7d32180c48bafb6501c0",
   "robots": "https://bigbudman.com/robots.txt",
   "robots_sitemap_declaration": "Sitemap: https://bigbudman.com/sitemap.xml",
   "human_index": "https://bigbudman.com/site-index/",
@@ -10,5 +10,7 @@
   "atom_feed": "https://bigbudman.com/feed.xml",
   "legacy_compatibility_endpoint": "https://bigbudman.com/index.php?xml_sitemap=params=",
   "legacy_payload_matches_canonical": true,
-  "scope_note": "This publication diagnostic verifies generated discovery surfaces; it cannot report or change a search engine account's submission, crawl, index, or ranking state."
+  "scope_note": "This publication diagnostic verifies generated discovery surfaces; it cannot report or change a search engine account's submission, crawl, index, or ranking state.",
+  "search_console_state": "Account-level submission and error state is deliberately not inferred from repository files. The November 25 analytics export still lists historical sitemap errors; a verified Search Console user must inspect and resubmit there.",
+  "legacy_endpoint_note": "The legacy WordPress-style route carries the canonical XML bytes for compatibility. Its live Content-Type is host-controlled and does not replace the canonical /sitemap.xml endpoint declared in robots.txt."
 }

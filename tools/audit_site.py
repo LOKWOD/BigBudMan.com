@@ -813,7 +813,7 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-12-01"
+            discovery_status.get("generated") != "2026-12-02"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -1522,6 +1522,56 @@ def main() -> int:
             "California DCC: What consumers need to know about recalls",
             "CFPB: Credit-card charge disputes",
             "do not claim a universal refund right",
+        )
+        # December 2 adds two distinct resources and a decision-first evidence
+        # path through the guide hub. Advance the current release markers while
+        # retaining all historical content and discovery checks above.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-02" if marker == "2026-12-01" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 2, 2026" if marker == "Policy reviewed December 1, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "Clinical-trial registry boundaries",
+            "Humidifier comparison boundaries",
+            "Discovery and sitemap boundaries",
+        )
+        discovery_checks["index.html"] = tuple(
+            marker for marker in discovery_checks["index.html"]
+            if marker not in {
+                "guides/live-resin-live-rosin-distillate-comparison/",
+                "gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
+                "guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+            }
+        ) + (
+            "guides/cannabis-clinical-trial-finder-record-reading-guide/",
+            "gear/home-grow-humidifier-buying-safety-guide/",
+            "EVIDENCE + TOOLS PATH",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-clinical-trial-finder-record-reading-guide/",
+            "Move from a question to the source that can answer it",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-humidifier-buying-safety-guide/",
+            "Choose a humidifier system",
+        )
+        discovery_checks["guides/cannabis-clinical-trial-finder-record-reading-guide/index.html"] = (
+            "Search by the question—not the promise",
+            "Build one study card",
+            "Keep five evidence states separate",
+            "ClinicalTrials.gov: How to Read a Study Record",
+            "HHS OHRP: Questions to Ask About Research Participation",
+        )
+        discovery_checks["gear/home-grow-humidifier-buying-safety-guide/index.html"] = (
+            "Prove the moisture job first",
+            "Compare delivery types by their real burden",
+            "Run a clean return-window test",
+            "U.S. EPA: Use and Care of Home Humidifiers",
+            "No merchant, exact model, live price, rating, discount, stock claim, affiliate link, or winner appears here",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

@@ -380,6 +380,14 @@ This is a research log, not an outreach ledger. No email, form, account, comment
 - **Qualified outreach opportunities:** None logged. The primary clinical and regulator sources are evidence providers, not presumed promotion targets, and no narrowly qualified resource-page or education contact was verified strongly enough to justify an entry.
 - **Outreach status:** No email, form, comment, account, call, or submission was sent.
 
+## 2026-12-02 — clinical-trial registry literacy and evidence navigation
+
+- **Authority action:** Published a citation-ready ClinicalTrials.gov finder and record-reading guide grounded in the registry's own study basics, search, record-reading, and glossary material plus HHS OHRP's research-participation questions. The asset includes a query log, record-field translator, reusable NCT study card, informed-consent question set, and five-state evidence ladder that keeps registration, recruitment, completion, results, and publication separate.
+- **Cluster strengthened:** Clinical trial finder ↔ research study-reading checklist ↔ health-evidence library ↔ clinician conversation ↔ claim fact-checking ↔ official-source directory. Reciprocal contextual links reach the new resource from three established pages, and the Guides hub now exposes a six-step evidence-and-tools route rather than leaving the asset isolated.
+- **Trust action:** The guide states that a registry record is not government approval, proof of benefit, eligibility, or a participation recommendation. The public discovery diagnostic now explicitly separates generated crawl surfaces from Search Console account state and the host-controlled response type of the legacy compatibility endpoint.
+- **Qualified outreach opportunities:** None logged. ClinicalTrials.gov, HHS OHRP, EPA, NIOSH, and CPSC are primary evidence sources, not presumed promotion targets; no narrowly qualified third-party resource page or education contact was verified strongly enough to justify a pitch.
+- **Outreach status:** No email, form, comment, account, call, or submission was sent.
+
 ## 2026-11-09 — moving-day jurisdiction and household-goods handoff
 
 - **Authority action:** Published a citation-ready cannabis moving-day checklist that classifies the move before packing, separates same-jurisdiction transfer from state-line, international, federal, tribal, property, mail, carrier, and vehicle questions, and supplies a product-and-route record, lawful-disposition screen, controlled packing chain, arrival handoff, and six-gate audit. Current New York OCM, USPS, and DEA sources are attached to the decisions they support.
