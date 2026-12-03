@@ -1,72 +1,67 @@
 {
-  "publication_date": "2026-12-02",
+  "publication_date": "2026-12-03",
   "page_count": 3,
   "pages": [
     {
-      "title": "Cannabis Clinical Trials: Find & Read a Study",
-      "url": "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
-      "department": "guides",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "find a cannabis or cannabinoid study in ClinicalTrials.gov, translate the current registry record, separate recruitment from results, and prepare informed-consent questions"
-    },
-    {
-      "title": "Home-Grow Humidifier Buying & Safety Guide",
-      "url": "https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/",
+      "title": "Home-Grow Electrical Load & Circuit Planner",
+      "url": "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/",
       "department": "gear",
-      "portfolio_label": "Exploration",
-      "search_intent": "compare a humidifier for a lawful home-grow space by measured need, delivery type, water, cleaning, controls, leaks, electrical fit, recalls, cost, and clean return-window testing"
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "inventory a lawful home grow's electrical loads, map simultaneous use, estimate energy cost without confusing it with safety, compare monitoring options, and prepare a qualified-electrician handoff"
     },
     {
-      "title": "Falkowski CBD Mix Hemp Germplasm Field Note",
-      "url": "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
-      "department": "strains",
+      "title": "Cannabis Mints, Lozenges & Dissolvables: Label Guide",
+      "url": "https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/",
+      "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "read USDA-ARS accession G 33270 as a variable CBD-forward hemp population while separating source narrative, inventory observations, current crop compliance, seed identity, and finished-product lots"
+      "search_intent": "compare cannabis mints, lozenges, dissolvable tablets, strips, and similar forms by exact route wording, serving math, ingredients, lot evidence, claims, storage, and exit"
+    },
+    {
+      "title": "Reader-language site search upgrade",
+      "url": "https://bigbudman.com/site-index/",
+      "department": "technical",
+      "portfolio_label": "Exploration",
+      "search_intent": "help readers reach the correct existing page when they use common terms such as cart, gummy, bud, grow lamp, or CoA while preserving canonical topics"
     }
   ],
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvement is a product-neutral humidifier decision system with a measurement gate, type comparison, exact-model worksheet, water and cleaning plan, recall check, first-year cost fields, and a clean return-window test. No merchant, model, live price, availability, rating, discount, product image, fabricated test, generic shopping link, paid placement, or commission-weighted winner was added; fixing the measurement or building condition, using a safe existing appliance, or buying nothing remains a valid outcome."
+    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvement is a product-neutral electrical planning and monitoring comparison with a no-purchase route, exact-model evidence card, cost math, clean acceptance boundary, recall check, and qualified-electrician handoff. No merchant, exact model, live price, stock, rating, discount, product image, fabricated test, generic shopping link, paid placement, or commission-weighted winner was added."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. All three pages and the hub improvements use original tables, checklists, interface components, existing brand assets, and an explicit IMAGE WITHHELD panel for the germplasm profile. Omitting trial, participant, accession, plant, appliance, and product imagery avoids implying a specific study, condition, crop result, tested model, merchant relationship, or licensed image that was not verified."
+    "note": "No new or changed image was needed. Both new pages use original tables, checklists, and worksheets plus existing verified brand assets. Omitting device, wiring, meter, package, mint, lozenge, strip, and product imagery avoids implying an inspected installation, tested model, exact linked product, licensed asset, or affiliate relationship."
   },
   "search_console": {
-    "report_date": "2026-11-25",
-    "decision": "The October 26\u2013November 22 report is valid and exactly seven days old: 796 impressions, four clicks, 0.50% CTR, and average position 18.97. The strongest supported content signal was the vape-disposal page at one click, 19 impressions, and position 8.9, but it was materially reinforced November 29, so it was not repeated. Arkansas and Delaware had one click on only eight and five impressions and belong to the separate weekly legal review; the two-impression 510 query already maps to an existing page; Blue Dream terms sat around positions 49\u201355; single-impression and navigational rows were too weak. No untouched signal supported a Data-led page, so analytics constrained duplication while today's batch expands a distinct research-literacy cluster, explores an underserved equipment decision, and strengthens crawl paths."
+    "report_date": "2026-12-03",
+    "decision": "The November 3\u201330 report is current: 870 impressions, four clicks, about 0.5% CTR, and average position 20.5. The only page-level opportunity in the target range with a click was vape disposal (one click, 22 impressions, position 8.1), but that page was materially reinforced November 29, so repeating the cluster would violate diversity. Arkansas, Illinois, The Wife, adult-use, homepage, about, and contact rows had only two to eighteen impressions or belonged to the separate legal review; Blue Dream terms remained around positions 49\u201356. Those signals were too weak, duplicative, navigational, legal, or too distant to drive a new page. Analytics therefore constrained duplication rather than manufacturing a Data-led item."
   },
   "authority": {
-    "action": "Published two citation-ready primary-source assets: a ClinicalTrials.gov finder and record-reading workflow grounded in the registry and HHS OHRP, plus a USDA-ARS G 33270 accession translator that preserves population variability, sample limits, and the crop-to-product identity chain. Reciprocal paths strengthen the research-literacy, health-evidence, cultivar-identity, CBD-hemp label, CoA, humidity-monitoring, and lawful home-grow clusters. No speculative outreach target was logged and no outreach was sent."
+    "action": "Published a citation-ready electrical load and qualified-electrician handoff planner grounded in NFPA, CPSC, and DOE guidance. Reciprocal links connect it to fire safety, light-energy planning, controllers, and outage recovery; the dissolvables guide is likewise connected to edibles, label, allergen, and fast-acting-claims pages. No speculative outreach target was logged and no outreach was sent."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/": "2026-12-02",
-    "https://bigbudman.com/guides/": "2026-12-02",
-    "https://bigbudman.com/gear/": "2026-12-02",
-    "https://bigbudman.com/strains/": "2026-12-02",
-    "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/": "2026-12-02",
-    "https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/": "2026-12-02",
-    "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/": "2026-12-02",
-    "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/": "2026-12-02",
-    "https://bigbudman.com/guides/cannabis-health-evidence-library/": "2026-12-02",
-    "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/": "2026-12-02",
-    "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/": "2026-12-02",
-    "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/": "2026-12-02",
-    "https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/": "2026-12-02",
-    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-02",
-    "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-02",
-    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-02",
-    "https://bigbudman.com/editorial-policy/": "2026-12-02",
-    "https://bigbudman.com/updates/": "2026-12-02",
-    "https://bigbudman.com/site-index/": "2026-12-02"
+    "https://bigbudman.com/guides/": "2026-12-03",
+    "https://bigbudman.com/gear/": "2026-12-03",
+    "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-03",
+    "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/": "2026-12-03",
+    "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/": "2026-12-03",
+    "https://bigbudman.com/guides/edibles/": "2026-12-03",
+    "https://bigbudman.com/guides/read-a-label/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/": "2026-12-03",
+    "https://bigbudman.com/editorial-policy/": "2026-12-03",
+    "https://bigbudman.com/updates/": "2026-12-03",
+    "https://bigbudman.com/site-index/": "2026-12-03"
   },
   "surfaces": [
-    "clinical-trial search workflow, registry-record translator, reusable study card, informed-consent question set, evidence-state ladder, and ClinicalTrials.gov/HHS sources",
-    "humidifier need gate, delivery-type comparison, exact-model worksheet, water and cleaning plan, clean acceptance test, no-purchase exit, and EPA/NIOSH/CPSC sources",
-    "USDA-ARS G 33270 accession profile, identity chain, source-narrative boundary, observation table, current-lot decision workflow, and explicit no-photo panel",
-    "evidence-and-tools Guides-hub route connecting registered studies, study appraisal, health evidence, claim checking, official sources, and calculators",
-    "reciprocal research, health-evidence, clinician, cultivar-identity, CBD-hemp label, CoA, humidity-monitor, dehumidifier, and ventilation links",
-    "guide, gear, and strain hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemap payloads, discovery status, robots, inventory, structured data, and publication gates"
+    "electrical warning-sign stop gate, full load inventory, energy-cost boundary, monitoring-option comparison, electrician handoff, checkout gates, and NFPA/CPSC/DOE sources",
+    "mint, lozenge, tablet, strip, and chewable identity map, exact-package card, serving math, three-package comparison, claims screen, storage plan, and CDC/NY/FDA sources",
+    "reader-language search normalization and phrase scoring without changing canonical topics",
+    "reciprocal fire-safety, light-cost, controller, outage, edible, label, allergen, and fast-acting-claim links",
+    "guide and gear hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemap payloads, discovery status, robots, inventory, structured data, and publication gates"
   ]
 }

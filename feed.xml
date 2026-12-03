@@ -4,9 +4,89 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Home-Grow Timer &amp; Controller Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-11-01T00:00:00Z</published>
+    <summary>Compare a home-grow timer or controller by exact loads, ratings, fail state, manual override, schedule evidence, support, recall status, and total cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Electrical Load &amp; Circuit Planner</title>
+    <id>https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/</id>
+    <link href="https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-12-03T00:00:00Z</published>
+    <summary>Inventory home-grow electrical loads, map simultaneous use, compare monitoring options, estimate energy cost, and prepare an electrician handoff.</summary>
+  </entry>
+  <entry>
+    <title>Fast-Acting Cannabis Edibles: Claims Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-11-24T00:00:00Z</published>
+    <summary>Evaluate fast-acting, rapid-onset, nano, and water-soluble cannabis edible claims using the exact label, lot, evidence, timing, and safety boundaries.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Power-Outage &amp; Evacuation Plan</title>
+    <id>https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/</id>
+    <link href="https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-11-22T00:00:00Z</published>
+    <summary>Cannabis power-outage and evacuation plan for locked storage, batteries, medicines, pets, damaged products, transport, and return-home records.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Mints &amp; Lozenges: Label Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-12-03T00:00:00Z</published>
+    <summary>Compare cannabis mints, lozenges, dissolvable tablets, and oral strips by route wording, serving math, ingredients, lot evidence, claims, and storage.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Label Field Guide &amp; Checklist</title>
+    <id>https://bigbudman.com/guides/read-a-label/</id>
+    <link href="https://bigbudman.com/guides/read-a-label/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Decode a cannabis label by format, reconcile serving and package math, match the lot to the CoA, and preserve a reusable package evidence record.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Home Fire Safety Plan</title>
+    <id>https://bigbudman.com/guides/cannabis-home-fire-safety-plan/</id>
+    <link href="https://bigbudman.com/guides/cannabis-home-fire-safety-plan/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <summary>Build a cannabis-aware home fire plan covering alarms, escape, flames, embers, lithium batteries, indoor-grow electrical loads, and incident records.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Grow-Light Comparison &amp; Cost Planner</title>
+    <id>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</id>
+    <link href="https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-09-23T00:00:00Z</published>
+    <summary>Compare three grow-light systems by actual watts, coverage evidence, controls, setup, annual electricity, maintenance, warranty, and ownership cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Edibles: Label, Timing &amp; Buying Guide</title>
+    <id>https://bigbudman.com/guides/edibles/</id>
+    <link href="https://bigbudman.com/guides/edibles/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Compare cannabis edibles by licensed source, serving and package math, ingredients, timing uncertainty, lot evidence, storage, and emergency planning.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Edible Allergen &amp; Ingredient Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-09-28T00:00:00Z</published>
+    <summary>Check cannabis gummies, chocolates, drinks, and capsules for ingredients, major allergens, cross-contact language, label gaps, and exact-lot records.</summary>
+  </entry>
   <entry>
     <title>How to Talk to Your Doctor About Cannabis</title>
     <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
@@ -166,85 +246,5 @@
     <updated>2026-12-01T00:00:00Z</updated>
     <published>2026-10-07T00:00:00Z</published>
     <summary>Compare a cannabis menu, cart, sealed package, lot evidence, and receipt before purchase without treating marketing copy as the product record.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Grow-Light Comparison &amp; Cost Planner</title>
-    <id>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</id>
-    <link href="https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-09-23T00:00:00Z</published>
-    <summary>Compare three grow-light systems by actual watts, coverage evidence, controls, setup, annual electricity, maintenance, warranty, and ownership cost.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Dispensary Payment &amp; Receipt Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-11-20T00:00:00Z</published>
-    <summary>Compare dispensary payment methods, fees, receipt fields, statement descriptors, privacy, and error records without assuming one tender works everywhere.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Concentrates &amp; Dabs Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <published>2026-09-15T00:00:00Z</published>
-    <summary>Understand cannabis concentrates, dabs, wax, shatter, rosin, resin, potency labels, licensed sourcing, equipment heat, storage, and safer decisions.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Shared-Kitchen Safety Plan</title>
-    <id>https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/</id>
-    <link href="https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-11-01T00:00:00Z</published>
-    <summary>Keep cannabis edibles identifiable and separate in a shared kitchen with an ingredient, allergen, handoff, storage, cleanup, and emergency record.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis QR Code Safety &amp; CoA Verification</title>
-    <id>https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-11-15T00:00:00Z</published>
-    <summary>Scan a cannabis package QR code more safely, verify its destination and exact-lot certificate, and respond to a suspicious or mismatched link.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Lab Report Limits: ND, LOD &amp; LOQ</title>
-    <id>https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-11-14T00:00:00Z</published>
-    <summary>Read ND, LOD, LOQ, reporting limits, estimated results, units, pass/fail decisions, and measurement uncertainty on a cannabis certificate of analysis.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Infusion Thermometer Buying Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-11-30T00:00:00Z</published>
-    <summary>Choose a kitchen thermometer for lawful cannabis infusion by measurement point, probe, range, verification, cleanup, and total cost.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Infusion Appliance Buying Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-11-13T00:00:00Z</published>
-    <summary>Compare a cannabis infusion appliance by intended task, food-contact materials, capacity, heat, cleaning, safety, recalls, returns, and first-year cost.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
-    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
-    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-09-20T00:00:00Z</published>
-    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis CoA Retest &amp; Amended Report Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/</id>
-    <link href="https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <published>2026-11-30T00:00:00Z</published>
-    <summary>Compare original, amended, corrected, retest, and post-remediation cannabis lab reports without hiding the sample, reason, approval, or lot history.</summary>
   </entry>
 </feed>

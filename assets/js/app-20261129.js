@@ -161,6 +161,22 @@
 
   const localHref = (url) => url === '/' ? prefix || './' : `${prefix}${url.replace(/^\//, '')}`;
   const escapeHtml = (value) => String(value).replace(/[&<>'"]/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
+  const SEARCH_EQUIVALENTS = Object.freeze({
+    bud: ['flower'], flower: ['bud'],
+    cart: ['cartridge', 'vape'], carts: ['cartridge', 'vape'], cartridge: ['cart', 'vape'],
+    gummy: ['gummies', 'edible'], gummies: ['gummy', 'edible'],
+    weed: ['cannabis'], marijuana: ['cannabis'],
+    coa: ['certificate', 'lab report'], certificate: ['coa', 'lab report'],
+    lamp: ['light', 'lighting'], lamps: ['light', 'lighting'],
+    lozenge: ['dissolvable', 'troche'], lozenges: ['dissolvable', 'troche'], troche: ['lozenge', 'dissolvable'],
+    sublingual: ['oral', 'dissolvable'],
+    childproof: ['child-resistant'],
+  });
+  const searchGroups = (value) => value.trim().toLowerCase()
+    .replace(/[^a-z0-9-]+/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((word) => [...new Set([word, ...(SEARCH_EQUIVALENTS[word] || [])])]);
   const resultMeta = (item) => `<span>${escapeHtml(item.category)}<small>Reviewed <time datetime="${escapeHtml(item.updated)}">${escapeHtml(item.updatedLabel)}</time></small></span>`;
   const articleActions = $('.article-actions');
   let saveButton = $('[data-save-article]');
@@ -234,20 +250,31 @@
       renderSaved(items);
       return;
     }
-    const words = normalized.split(/\s+/).filter(Boolean);
+    const groups = searchGroups(normalized);
     const scored = items.map((item) => {
       const title = item.title.toLowerCase();
       const description = item.description.toLowerCase();
       const category = item.category.toLowerCase();
       const keywords = (item.keywords || '').toLowerCase();
-      let score = 0;
-      for (const word of words) {
-        if (title.includes(word)) score += 8;
-        if (category.includes(word)) score += 4;
-        if (description.includes(word)) score += 2;
-        if (keywords.includes(word)) score += 6;
+      const fields = [title, category, description, keywords];
+      if (!groups.every((group) => group.some((term) => fields.some((field) => field.includes(term))))) {
+        return {item, score: 0};
       }
-      if (title.startsWith(normalized)) score += 6;
+      let score = 0;
+      for (const group of groups) {
+        let groupScore = 0;
+        for (const term of group) {
+          let termScore = 0;
+          if (title.includes(term)) termScore += 8;
+          if (category.includes(term)) termScore += 4;
+          if (description.includes(term)) termScore += 2;
+          if (keywords.includes(term)) termScore += 6;
+          groupScore = Math.max(groupScore, termScore);
+        }
+        score += groupScore;
+      }
+      if (title.includes(normalized)) score += 12;
+      if (title.startsWith(normalized)) score += 8;
       return {item, score};
     }).filter(({score}) => score > 0).sort((a, b) => b.score - a.score).slice(0, 9);
 
@@ -1678,10 +1705,11 @@
     const items = $$('[data-site-index-item]', results || document);
     const empty = $('[data-site-index-empty]');
     const renderSiteIndex = () => {
-      const words = (input?.value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const queryGroups = searchGroups(input?.value || '');
       let visible = 0;
       items.forEach((item) => {
-        const show = words.every((word) => (item.dataset.search || '').includes(word));
+        const haystack = item.dataset.search || '';
+        const show = queryGroups.every((group) => group.some((term) => haystack.includes(term)));
         item.hidden = !show;
         if (show) visible += 1;
       });

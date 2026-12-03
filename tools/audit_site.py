@@ -813,7 +813,7 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-12-02"
+            discovery_status.get("generated") != "2026-12-03"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -1562,6 +1562,29 @@ def main() -> int:
         discovery_checks["gear/index.html"] += (
             "home-grow-humidifier-buying-safety-guide/",
             "Choose a humidifier system",
+        )
+        # December 3 adds two distinct reader resources plus a search-quality
+        # improvement. Advance only the surfaces materially changed today.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-03" if marker == "2026-12-02" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 3, 2026" if marker == "Policy reviewed December 2, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "Home-grow electrical planning boundaries",
+            "Mints, lozenges, and dissolvables boundaries",
+            "Search terminology boundaries",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-mints-lozenges-dissolvables-label-guide/",
+            "Cannabis mints, lozenges, and dissolvables",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-electrical-load-circuit-planner/",
+            "Plan a home-grow electrical system",
         )
         discovery_checks["guides/cannabis-clinical-trial-finder-record-reading-guide/index.html"] = (
             "Search by the question—not the promise",

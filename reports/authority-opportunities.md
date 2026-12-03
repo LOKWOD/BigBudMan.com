@@ -1,6 +1,17 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: December 1, 2026
+Last reviewed: December 3, 2026
+
+## December 3, 2026 authority action
+
+- **Authority action:** Published a citation-ready home-grow electrical load and circuit-planning asset grounded in current NFPA, U.S. Consumer Product Safety Commission, and U.S. Department of Energy guidance. Its warning-sign stop gate, exact-device inventory, simultaneous-use record, cost-math boundary, monitoring comparison, qualified-electrician handoff, and nine-gate checkout screen are useful without claiming to inspect wiring or certify capacity.
+- **Cluster strengthened:** Whole-home fire safety ↔ grow-light energy planning ↔ timers and controllers ↔ outage recovery ↔ qualified electrical review. Established pages now link contextually to the planner, and the new page returns readers to each of those safety and equipment paths. A second reciprocal cluster connects mints, lozenges, dissolvables, oral strips, and chewables to the established edible, label, allergen, storage, and fast-acting-claim guides.
+- **Trust and technical action:** Added explicit editorial boundaries for electrical planning and oral-format terminology. Search now expands a small, disclosed set of ordinary reader terms—such as cart/cartridge, bud/flower, gummy/edible, grow lamp/light, CoA/certificate, and lozenge/dissolvable—while still requiring every query concept to match and preserving canonical page topics.
+- **Conversion action:** The electrical planner compares no-purchase documentation, plug-in energy meters, energy-reporting smart plugs, professionally installed monitoring, and utility data by compatibility, limits, control failure, privacy, support, recalls, cost, and exit. No approved affiliate program or tracking ID is configured, so no merchant, model, price, stock, rating, discount, product image, fabricated test, generic shopping link, or commission-weighted winner was added.
+
+### Qualified opportunity status
+
+No new target was added merely to increase the count. The primary agencies cited today are evidence sources, not assumed promoters, and the existing qualified list remains stronger than manufacturing a marginal electrical-safety or product-format pitch. No outreach was sent.
 
 ## December 1, 2026 authority action
 
