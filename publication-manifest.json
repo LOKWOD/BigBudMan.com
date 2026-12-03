@@ -17,11 +17,11 @@
       "search_intent": "compare cannabis mints, lozenges, dissolvable tablets, strips, and similar forms by exact route wording, serving math, ingredients, lot evidence, claims, storage, and exit"
     },
     {
-      "title": "Reader-language site search upgrade",
-      "url": "https://bigbudman.com/site-index/",
-      "department": "technical",
+      "title": "TCB S1 CBD Hemp Germplasm Field Note",
+      "url": "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
+      "department": "strains",
       "portfolio_label": "Exploration",
-      "search_intent": "help readers reach the correct existing page when they use common terms such as cart, gummy, bud, grow lamp, or CoA while preserving canonical topics"
+      "search_intent": "read USDA-ARS accession G 33462 as a small-sample CBD-hemp research record while separating passport identity, inventory observations, current crop compliance, seed offers, and finished-product lots"
     }
   ],
   "monetization": {
@@ -31,20 +31,22 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. Both new pages use original tables, checklists, and worksheets plus existing verified brand assets. Omitting device, wiring, meter, package, mint, lozenge, strip, and product imagery avoids implying an inspected installation, tested model, exact linked product, licensed asset, or affiliate relationship."
+    "note": "No new or changed image was needed. All three new pages use original tables, checklists, worksheets, and existing verified brand assets; the TCB S1 profile explicitly withholds a cultivar image because a separately licensed, inventory-verified photograph was not established. Omitting device, wiring, meter, package, mint, lozenge, strip, plant, and product imagery avoids implying an inspected installation, tested model, exact linked product, authenticated cultivar, licensed asset, or affiliate relationship."
   },
   "search_console": {
     "report_date": "2026-12-03",
-    "decision": "The November 3\u201330 report is current: 870 impressions, four clicks, about 0.5% CTR, and average position 20.5. The only page-level opportunity in the target range with a click was vape disposal (one click, 22 impressions, position 8.1), but that page was materially reinforced November 29, so repeating the cluster would violate diversity. Arkansas, Illinois, The Wife, adult-use, homepage, about, and contact rows had only two to eighteen impressions or belonged to the separate legal review; Blue Dream terms remained around positions 49\u201356. Those signals were too weak, duplicative, navigational, legal, or too distant to drive a new page. Analytics therefore constrained duplication rather than manufacturing a Data-led item."
+    "decision": "The November 3\u201330 report is current: 870 impressions, four clicks, about 0.5% CTR, and average position 20.5. The only page-level opportunity in the target range with a click was vape disposal (one click, 22 impressions, position 8.1), but that page was materially reinforced November 29, so repeating the cluster would violate diversity. Arkansas, Illinois, The Wife, adult-use, homepage, about, and contact rows had only two to eighteen impressions or belonged to existing or separately reviewed URLs; Blue Dream terms remained around positions 49\u201356. Those signals were too weak, duplicative, navigational, legal, or too distant to drive a new page. The report also shows stale submitted-sitemap errors from 2023, so this batch reinforces the canonical sitemap, robots declaration, complete HTML index, content inventory, feed, hubs, reciprocal crawl paths, and live discovery gate rather than adding isolated pages. Analytics constrained duplication and discovery architecture rather than manufacturing a Data-led item."
   },
   "authority": {
-    "action": "Published a citation-ready electrical load and qualified-electrician handoff planner grounded in NFPA, CPSC, and DOE guidance. Reciprocal links connect it to fire safety, light-energy planning, controllers, and outage recovery; the dissolvables guide is likewise connected to edibles, label, allergen, and fast-acting-claims pages. No speculative outreach target was logged and no outreach was sent."
+    "action": "Published a citation-ready electrical load and qualified-electrician handoff planner grounded in NFPA, CPSC, and DOE guidance. Reciprocal links connect it to fire safety, light-energy planning, controllers, and outage recovery; the dissolvables guide connects to edibles and label literacy; and the TCB S1 accession-to-lot translator strengthens the cultivar-identity, CBD-hemp, and CoA cluster with a primary USDA record and explicit small-sample limits. No speculative outreach target was logged and no outreach was sent."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/guides/": "2026-12-03",
     "https://bigbudman.com/gear/": "2026-12-03",
     "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-03",
     "https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/": "2026-12-03",
+    "https://bigbudman.com/strains/": "2026-12-03",
+    "https://bigbudman.com/strains/tcb-s1-cbd-hemp/": "2026-12-03",
     "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-03",
     "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/": "2026-12-03",
     "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/": "2026-12-03",
@@ -53,6 +55,10 @@
     "https://bigbudman.com/guides/read-a-label/": "2026-12-03",
     "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/": "2026-12-03",
     "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-03",
+    "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-03",
+    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-03",
+    "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/": "2026-12-03",
     "https://bigbudman.com/editorial-policy/": "2026-12-03",
     "https://bigbudman.com/updates/": "2026-12-03",
     "https://bigbudman.com/site-index/": "2026-12-03"
@@ -60,6 +66,7 @@
   "surfaces": [
     "electrical warning-sign stop gate, full load inventory, energy-cost boundary, monitoring-option comparison, electrician handoff, checkout gates, and NFPA/CPSC/DOE sources",
     "mint, lozenge, tablet, strip, and chewable identity map, exact-package card, serving math, three-package comparison, claims screen, storage plan, and CDC/NY/FDA sources",
+    "TCB S1 G 33462 accession profile, evidence-object map, small-sample observation translator, research/crop/product decision lanes, accession-to-lot card, explicit image withholding, and USDA/FDA sources",
     "reader-language search normalization and phrase scoring without changing canonical topics",
     "reciprocal fire-safety, light-cost, controller, outage, edible, label, allergen, and fast-acting-claim links",
     "guide and gear hubs, editorial policy, updates, site index, feed, search, canonical and legacy sitemap payloads, discovery status, robots, inventory, structured data, and publication gates"
