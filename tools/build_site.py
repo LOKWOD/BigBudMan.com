@@ -92,6 +92,7 @@ from content_nov30 import EDITORIAL_POLICY_APPEND as NOV30_POLICY_APPEND, NEW_GE
 from content_dec1 import EDITORIAL_POLICY_APPEND as DEC1_POLICY_APPEND, NEW_GEAR as DEC1_GEAR, NEW_GUIDES as DEC1_GUIDES, PUBLICATION_MANIFEST as DEC1_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC1_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as DEC1_REVIEWED_RELATED_PATHS
 from content_dec2 import EDITORIAL_POLICY_APPEND as DEC2_POLICY_APPEND, NEW_GEAR as DEC2_GEAR, NEW_GUIDES as DEC2_GUIDES, NEW_STRAIN_PAGES as DEC2_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC2_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC2_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC2_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as DEC2_REVIEWED_RELATED_PATHS
 from content_dec3 import EDITORIAL_POLICY_APPEND as DEC3_POLICY_APPEND, NEW_GEAR as DEC3_GEAR, NEW_GUIDES as DEC3_GUIDES, NEW_STRAIN_PAGES as DEC3_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC3_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC3_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC3_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as DEC3_REVIEWED_RELATED_PATHS
+from content_dec4 import EDITORIAL_POLICY_APPEND as DEC4_POLICY_APPEND, NEW_GEAR as DEC4_GEAR, NEW_GUIDES as DEC4_GUIDES, PUBLICATION_MANIFEST as DEC4_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC4_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as DEC4_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -298,6 +299,8 @@ GUIDE_PAGES = GUIDE_PAGES + DEC3_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC3_GEAR
 STRAINS = STRAINS + DEC3_STRAIN_RECORDS
 STRAIN_PAGES = STRAIN_PAGES + DEC3_STRAIN_PAGES
+GUIDE_PAGES = GUIDE_PAGES + DEC4_GUIDES
+OTHER_ARTICLES = OTHER_ARTICLES + DEC4_GEAR
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -1233,6 +1236,15 @@ for _standard in STANDARD_PAGES:
         )
         _standard["body"] += DEC3_POLICY_APPEND
 
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 4, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 3, 2026</p>',
+            '<p class="update-line">Policy reviewed December 4, 2026</p>',
+        )
+        _standard["body"] += DEC4_POLICY_APPEND
+
 RECIPROCAL_RELATED = {
     "guides/full-spectrum-broad-spectrum-cbd-isolate/index.html": [
         ("guides/cbd-drinks-powders-label-buying-guide/", "CBD DRINKS", "Apply spectrum language to a beverage lot"),
@@ -2087,6 +2099,9 @@ for _source, _links in DEC2_RECIPROCAL_LINKS.items():
 for _source, _links in DEC3_RECIPROCAL_LINKS.items():
     for _link in reversed(_links):
         RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC4_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
 for _source in (
     "guides/read-a-label/index.html",
     "guides/cannabis-terms-label-lab-glossary/index.html",
@@ -2150,6 +2165,9 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
 for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
     if _item["path"] in DEC3_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 3, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES:
+    if _item["path"] in DEC4_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 4, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in RECIPROCAL_RELATED:
         _candidates = RECIPROCAL_RELATED[_item["path"]] + list(_item["related"])
@@ -2521,7 +2539,7 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides for clinical trials, evidence, official sources, product formats, labels, safety, testing, storage, and responsible use.","Guide library","The guide library.","Search by the decision in front of you, then sort by editorial order, recent review date, or title.","",updated="December 3, 2026",kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides for clinical trials, evidence, official sources, product formats, labels, safety, testing, storage, and responsible use.","Guide library","The guide library.","Search by the decision in front of you, then sort by editorial order, recent review date, or title.","",updated="December 4, 2026",kind="website")
     p="../"
     cards="".join([
       card("guides/cannabis-mints-lozenges-dissolvables-label-guide/","FORMATS + LABELS","Cannabis mints, lozenges, and dissolvables","Identify the exact form and route wording, then compare serving math, ingredients, lot evidence, claims, storage, and exit without assuming fast absorption.","tag",p),
@@ -2699,6 +2717,22 @@ def render_guides_hub() -> tuple[Page,str]:
         "book",
         p,
     ) + cards
+    cards = card(
+        "guides/cannabis-concert-festival-stadium-venue-safety-checklist/",
+        "RESPONSIBLE USE + EVENTS",
+        "Cannabis at concerts, festivals, and stadiums",
+        "Verify jurisdiction, property, venue, ticket, entry, reentry, crowd, heat, sober transport, emergency, and group-handoff plans.",
+        "shield",
+        p,
+    ) + cards
+    cards = card(
+        "guides/cannabis-caffeine-co-use-energy-drinks-guide/",
+        "HEALTH + CO-USE",
+        "Cannabis and caffeine",
+        "Separate both products, labels, clocks, overlapping symptoms, task demands, urgent help, and the limit that alertness is not sobriety.",
+        "heart",
+        p,
+    ) + cards
     guide_count = cards.count('data-guide-card')
     decision_router=f'''<section class="container guide-paths"><div class="section-head"><p class="eyebrow">START WITH THE DECISION</p><h2>Seven high-stakes paths. One useful next page.</h2><p>These paths move a reader from the hub to the task—not to a product ranking. Search Console is one guardrail; the library keeps broader reader needs visible when samples are weak.</p></div><div class="comparison-grid"><div><span>FIRST PURCHASE</span><h3>Plan before the menu</h3><p>Set purpose, hard limits, format, budget, seller verification, storage, transport, and a no-buy exit.</p><a href="../start-here/">Open the first-purchase planner →</a></div><div><span>PACKAGE IN HAND</span><h3>Rebuild the label</h3><p>Match identity, route, serving and package math, ingredients, dates, lot, report, warnings, and storage.</p><a href="read-a-label/">Open the label guide →</a></div><div><span>SCAN + VERIFY</span><h3>Preview the route, then match the lot</h3><p>Check the destination owner, exact report, suspicious requests, accessible alternative, and recovery route.</p><a href="cannabis-qr-code-coa-verification-safety-guide/">Open the QR verification guide →</a></div><div><span>PRODUCT PROBLEM</span><h3>Protect the person first</h3><p>Use the urgency gate, preserve product and lot evidence, then choose the official reporting owner.</p><a href="cannabis-product-complaint-adverse-event-reporting/">Open the reporting guide →</a></div><div><span>PUBLIC EVENT</span><h3>Verify the temporary sale</h3><p>Check the event permit, seller, participant roles, package, total price, receipt, and use boundary.</p><a href="new-york-cannabis-showcase-event-verification-guide/">Open the event checklist →</a></div><div><span>WORK + TESTING</span><h3>Identify the policy and specimen</h3><p>Keep employer policy, test stage, laboratory result, CBD risk, review, and legal advice in separate lanes.</p><a href="cannabis-drug-testing-thc-results-guide/">Open the drug-test guide →</a></div><div><span>USE + TRANSPORT</span><h3>Build the sober exit</h3><p>Plan around driving, other substances, obligations, locked storage, urgent help, and patterns worth discussing.</p><a href="../responsible-use/">Open responsible use →</a></div></div><p class="micro">No paid placement, product, merchant, ticket, price, coupon, rating, or affiliate link appears in this router. The repository contains no approved affiliate program or tracking ID.</p></section>'''
     evidence_path=f'''<section class="container guide-paths"><div class="section-head"><p class="eyebrow">EVIDENCE + TOOLS</p><h2>Move from a question to the source that can answer it.</h2><p>Keep a registered study, published result, health claim, official rule, and calculator output in the evidence lane it actually belongs to.</p></div><div class="comparison-grid"><div><span>01 · REGISTERED STUDY</span><h3>Find the current record</h3><p>Search by condition, intervention, recruitment status, and location; preserve the NCT identity and last update.</p><a href="cannabis-clinical-trial-finder-record-reading-guide/">Open the clinical-trial finder →</a></div><div><span>02 · PUBLISHED STUDY</span><h3>Read design before headline</h3><p>Check population, intervention, comparator, outcome, result, harms, conflicts, and transfer limits.</p><a href="cannabis-research-study-reading-checklist/">Open the study checklist →</a></div><div><span>03 · HEALTH QUESTION</span><h3>Choose the condition lane</h3><p>Start with urgency, current evidence, exact product, medicines, function, and clinician handoff.</p><a href="cannabis-health-evidence-library/">Open the health-evidence library →</a></div><div><span>04 · CLAIM</span><h3>Make it falsifiable</h3><p>Capture the exact wording, speaker, product, source, match, limitations, and controlling rule.</p><a href="cannabis-claim-fact-check-worksheet/">Open the claim worksheet →</a></div><div><span>05 · OFFICIAL OWNER</span><h3>Find the right agency</h3><p>Route legal, label, recall, health, workplace, travel, poison, and complaint questions to their source owner.</p><a href="cannabis-official-source-directory/">Open the source directory →</a></div><div><span>06 · CALCULATOR</span><h3>Use math without inventing facts</h3><p>Choose a package, price, storage, tolerance, measurement, or response tool and keep inputs visible.</p><a href="cannabis-tools-calculators-checklists-hub/">Open tools and calculators →</a></div></div></section>'''
@@ -2783,6 +2817,7 @@ def render_strains_hub() -> tuple[Page,str]:
 
 def render_gear_hub() -> tuple[Page,str]:
     items = [
+        ("cannabis-accessory-gift-buying-guide/","compare storage preparation powered care","GIFT FIT + EXIT","Choose an accessory gift without guessing","Start with lawful-adult consent and the exact job, then compare compatibility, privacy, safety, care, recalls, returns, ownership cost, and no purchase.","check",None,None),
         ("home-grow-electrical-load-circuit-planner/","compare powered care","HOME GROW + ELECTRICAL","Plan a home-grow electrical system","Inventory every load, map simultaneous use, compare monitoring, keep energy math separate from safety, and prepare an electrician handoff.","spark",None,None),
         ("home-grow-humidifier-buying-safety-guide/","compare powered care","HOME GROW + HUMIDITY","Choose a humidifier system","Verify the measurement and building moisture limit, then compare type, water, cleaning, controls, leaks, electrical fit, recalls, return testing, and cost.","clock",None,None),
         ("home-grow-ppe-eye-hand-respiratory-protection-guide/","compare powered care","HOME GROW + PPE SELECTION","Choose eye, hand, and respiratory protection","Control the source, map the exact task and hazard, then compare fit, compatibility, standards, care, recalls, clean acceptance testing, and cost.","shield",None,None),
@@ -2837,7 +2872,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-ashtray-ember-disposal-guide/","care","FIRE-SAFE DISPOSAL","Choose an ashtray","Compare stability, depth, materials, wind, placement, extinguishing, cleaning, waste, and smoke-exposure limits.","alert",None,None),
         ("cannabis-glass-pipe-water-pipe-buying-guide/","preparation care","GLASSWARE","Choose a pipe or water pipe","Check format, material claims, joint fit, stability, cleaning access, replacement parts, and smoke-exposure limits.","search",None,None),
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 3, 2026",kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 4, 2026",kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3083,7 +3118,7 @@ def write_content_inventory(pages: list[Page]) -> None:
             "contextual_outlinks": outgoing[url],
         })
     payload = {
-        "generated": DEC3_PUBLICATION_MANIFEST["publication_date"],
+        "generated": DEC4_PUBLICATION_MANIFEST["publication_date"],
         "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
         "page_count": len(records),
         "pages": records,
@@ -3242,6 +3277,7 @@ def build() -> None:
     publication_manifest = DEC1_PUBLICATION_MANIFEST
     publication_manifest = DEC2_PUBLICATION_MANIFEST
     publication_manifest = DEC3_PUBLICATION_MANIFEST
+    publication_manifest = DEC4_PUBLICATION_MANIFEST
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
@@ -3262,7 +3298,8 @@ def build() -> None:
         "updated": datetime.strptime(page.updated, "%B %d, %Y").strftime("%Y-%m-%d"),
         "updatedLabel": page.updated,
     } for page in indexable]
-    write_text(OUT,"assets/js/search-index.js",f"window.BBM_SEARCH_INDEX = {json.dumps(search_entries, ensure_ascii=False, separators=(',', ':'))};\n")
+    search_payload = f"window.BBM_SEARCH_INDEX = {json.dumps(search_entries, ensure_ascii=False, separators=(',', ':'))};\n"
+    write_text(OUT,"assets/js/search-index.js",search_payload)
     sitemap='''<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'''+"".join(f"  <url><loc>{canonical(p.path)}</loc><lastmod>{datetime.strptime(p.updated, '%B %d, %Y').strftime('%Y-%m-%d')}</lastmod></url>\n" for p in sorted(indexable,key=lambda x:x.path))+"</urlset>\n"
     write_text(OUT,"sitemap.xml",sitemap)
     # Search Console still lists the site's former WordPress sitemap endpoint.
@@ -3278,10 +3315,15 @@ def build() -> None:
 '''
     write_text(OUT,"sitemap.xsl",sitemap_xsl)
     discovery_status={
-        "generated": DEC3_PUBLICATION_MANIFEST["publication_date"],
+        "generated": DEC4_PUBLICATION_MANIFEST["publication_date"],
         "canonical_sitemap": f"{DOMAIN}/sitemap.xml",
         "canonical_url_count": len(indexable),
         "sitemap_sha256": hashlib.sha256(sitemap.encode("utf-8")).hexdigest(),
+        "legacy_sitemap_sha256": hashlib.sha256(sitemap.encode("utf-8")).hexdigest(),
+        "search_index_url_count": len(search_entries),
+        "search_index_sha256": hashlib.sha256(search_payload.encode("utf-8")).hexdigest(),
+        "content_inventory_url_count": len(indexable),
+        "content_inventory_sha256": hashlib.sha256((OUT / "content-inventory.json").read_bytes()).hexdigest(),
         "robots": f"{DOMAIN}/robots.txt",
         "robots_sitemap_declaration": f"Sitemap: {DOMAIN}/sitemap.xml",
         "human_index": f"{DOMAIN}/site-index/",
@@ -3289,7 +3331,7 @@ def build() -> None:
         "atom_feed": f"{DOMAIN}/feed.xml",
         "legacy_compatibility_endpoint": f"{DOMAIN}/index.php?xml_sitemap=params=",
         "legacy_payload_matches_canonical": True,
-        "scope_note": "This publication diagnostic verifies generated discovery surfaces; it cannot report or change a search engine account's submission, crawl, index, or ranking state.",
+        "scope_note": "This publication diagnostic verifies generated discovery surfaces and byte-level synchronization across the canonical sitemap, legacy sitemap payload, search index, and content inventory; it cannot report or change a search engine account's submission, crawl, index, or ranking state.",
         "search_console_state": "Account-level submission, crawl, and error state is deliberately not inferred from repository files. The December 3 analytics export supplies performance data but does not prove current sitemap submission or indexing status; a verified Search Console user must inspect those account surfaces.",
         "legacy_endpoint_note": "The legacy WordPress-style route carries the canonical XML bytes for compatibility. Its live Content-Type is host-controlled and does not replace the canonical /sitemap.xml endpoint declared in robots.txt."
     }

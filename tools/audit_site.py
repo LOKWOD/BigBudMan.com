@@ -813,10 +813,15 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-12-03"
+            discovery_status.get("generated") != "2026-12-04"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
+            or discovery_status.get("legacy_sitemap_sha256") != hashlib.sha256((ROOT / "index.php").read_bytes()).hexdigest()
+            or discovery_status.get("search_index_url_count") != len(expected_search)
+            or discovery_status.get("search_index_sha256") != hashlib.sha256((ROOT / "assets/js/search-index.js").read_bytes()).hexdigest()
+            or discovery_status.get("content_inventory_url_count") != len(expected_sitemap)
+            or discovery_status.get("content_inventory_sha256") != hashlib.sha256((ROOT / "content-inventory.json").read_bytes()).hexdigest()
             or discovery_status.get("robots_sitemap_declaration") != "Sitemap: https://bigbudman.com/sitemap.xml"
             or discovery_status.get("legacy_payload_matches_canonical") is not True
         ):
@@ -1622,6 +1627,52 @@ def main() -> int:
             "Translate the 2024 record without promoting it",
             "npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=2139571",
             "No verified cultivar photograph",
+        )
+        # December 4 expands three deliberately different reader problems and
+        # advances only the hubs and trust surfaces changed by this release.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-04" if marker == "2026-12-03" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 4, 2026" if marker == "Policy reviewed December 3, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "Cannabis-and-caffeine boundaries",
+            "Public-venue planning boundaries",
+            "Gift and commercial-intent boundaries",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-caffeine-co-use-energy-drinks-guide/",
+            "Cannabis and caffeine",
+            "cannabis-concert-festival-stadium-venue-safety-checklist/",
+            "Cannabis at concerts, festivals, and stadiums",
+        )
+        discovery_checks["gear/index.html"] += (
+            "cannabis-accessory-gift-buying-guide/",
+            "Choose an accessory gift without guessing",
+        )
+        discovery_checks["guides/cannabis-caffeine-co-use-energy-drinks-guide/index.html"] = (
+            "Two substances. One honest clock.",
+            "Do not turn caffeine into an impairment test",
+            "Audit the caffeine label without pretending it is complete",
+            "FDA: Spilling the Beans on Caffeine",
+            "Awake is not the same as unimpaired",
+        )
+        discovery_checks["guides/cannabis-concert-festival-stadium-venue-safety-checklist/index.html"] = (
+            "Verify the venue. Plan the exit.",
+            "Verify the rule owner—not a crowd rumor",
+            "Run the leave-it-home gate",
+            "CDC Yellow Book: Mass Gatherings",
+            "Protect the sober ride from the first decision",
+        )
+        discovery_checks["gear/cannabis-accessory-gift-buying-guide/index.html"] = (
+            "Gift the solved problem. Not the theme.",
+            "Pass the permission gate before the product gate",
+            "Make the return path part of the gift",
+            "FTC: Buying From an Online Marketplace",
+            "No merchant, model, price, discount, score, product image, stock claim, personal test, or affiliate link appears here",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")
