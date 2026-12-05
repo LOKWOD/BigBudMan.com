@@ -1,0 +1,87 @@
+{
+  "generated": "2026-12-05",
+  "scope_note": "This ledger covers only official sources materially reviewed for the December 5, 2026 release. It is not a claim that every historical source on BigBudMan.com was rechecked on this date, and it cannot certify later changes on an external site.",
+  "entries": [
+    {
+      "page": "https://bigbudman.com/guides/cannabis-workplace-policy-testing-safety-handoff/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-05",
+      "official_sources": [
+        {
+          "url": "https://www.samhsa.gov/substance-use/drug-free-workplace/employer-resources",
+          "role": "Workplace program components"
+        },
+        {
+          "url": "https://www.samhsa.gov/substance-use/drug-free-workplace/employer-resources/toolkit/develop-policy",
+          "role": "Written policy elements"
+        },
+        {
+          "url": "https://www.samhsa.gov/substance-use/drug-free-workplace/drug-testing-resources",
+          "role": "Testing and result boundaries"
+        },
+        {
+          "url": "https://www.cdc.gov/niosh/substance-use/cannabis/index.html",
+          "role": "Worker safety and research gaps"
+        },
+        {
+          "url": "https://www.transportation.gov/odapc/marijuana-notice",
+          "role": "DOT-specific current boundary"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-05",
+      "official_sources": [
+        {
+          "url": "https://www.epa.gov/recycle/composting-home",
+          "role": "Home compost inputs and exclusions"
+        },
+        {
+          "url": "https://www.epa.gov/hw/household-hazardous-waste-hhw",
+          "role": "Household hazardous waste handling"
+        },
+        {
+          "url": "https://www.epa.gov/pesticide-worker-safety/requirements-pesticide-disposal",
+          "role": "Pesticide disposal boundaries"
+        },
+        {
+          "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+          "role": "Batteries, lamps, electronics, and local verification"
+        },
+        {
+          "url": "https://cannabis.ny.gov/adult-use-information",
+          "role": "Current state home-cultivation example"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-05",
+      "official_sources": [
+        {
+          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
+          "role": "Smoking and lung-health boundary"
+        },
+        {
+          "url": "https://www.cdc.gov/cannabis/health-effects/secondhand-smoke.html",
+          "role": "Secondhand smoke boundary"
+        },
+        {
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Product recall search"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/online-shopping",
+          "role": "Seller, delivery, return, and refund checks"
+        },
+        {
+          "url": "https://www.iso.org/standard/24774.html",
+          "role": "Borosilicate standard scope"
+        }
+      ]
+    }
+  ]
+}

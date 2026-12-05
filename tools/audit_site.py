@@ -803,7 +803,7 @@ def main() -> int:
     except Exception as exc:
         failures.append(f"Invalid legal hub: {exc}")
 
-    for required in ["CNAME","robots.txt","sitemap.xml","sitemap.xsl","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","discovery-status.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
+    for required in ["CNAME","robots.txt","sitemap.xml","sitemap.xsl","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","release-source-ledger.json","discovery-status.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
         if not (ROOT/required).exists(): failures.append(f"Missing required file: {required}")
     try:
         sitemap_bytes = (ROOT / "sitemap.xml").read_bytes()
@@ -813,7 +813,7 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-12-04"
+            discovery_status.get("generated") != "2026-12-05"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -822,10 +822,18 @@ def main() -> int:
             or discovery_status.get("search_index_sha256") != hashlib.sha256((ROOT / "assets/js/search-index.js").read_bytes()).hexdigest()
             or discovery_status.get("content_inventory_url_count") != len(expected_sitemap)
             or discovery_status.get("content_inventory_sha256") != hashlib.sha256((ROOT / "content-inventory.json").read_bytes()).hexdigest()
+            or discovery_status.get("release_source_ledger") != "https://bigbudman.com/release-source-ledger.json"
+            or discovery_status.get("release_source_ledger_sha256") != hashlib.sha256((ROOT / "release-source-ledger.json").read_bytes()).hexdigest()
             or discovery_status.get("robots_sitemap_declaration") != "Sitemap: https://bigbudman.com/sitemap.xml"
             or discovery_status.get("legacy_payload_matches_canonical") is not True
         ):
             failures.append("Discovery status does not match the canonical sitemap evidence")
+        source_ledger = json.loads((ROOT / "release-source-ledger.json").read_text(encoding="utf-8"))
+        if source_ledger.get("generated") != "2026-12-05" or len(source_ledger.get("entries", [])) != 3:
+            failures.append("Release source ledger does not describe the December 5 three-page review")
+        for entry in source_ledger.get("entries", []):
+            if entry.get("reviewed") != "2026-12-05" or not entry.get("official_sources"):
+                failures.append("Release source ledger entry is missing its review date or official sources")
         stylesheet = (ROOT / "sitemap.xsl").read_text(encoding="utf-8")
         for marker in ("Big Bud Man XML Sitemap", "canonical URLs", "/discovery-status.json", "count(s:urlset/s:url)"):
             if marker not in stylesheet:
@@ -1674,11 +1682,62 @@ def main() -> int:
             "FTC: Buying From an Online Marketplace",
             "No merchant, model, price, discount, score, product image, stock claim, personal test, or affiliate link appears here",
         )
+        # December 5 expands employment, lawful home-grow cleanup, and a
+        # mature commercial-intent accessory page without duplicating the
+        # already-reinforced Search Console clusters.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-05" if marker == "2026-12-04" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 5, 2026" if marker == "Policy reviewed December 4, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "Workplace content distinguishes written policy",
+            "Home-grow cleanup separates plant material",
+            "Glassware guidance compares exact-system fit",
+            "Source-review ledger",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-workplace-policy-testing-safety-handoff/",
+            "Cannabis workplace policy, testing, and safety",
+            "home-grow-crop-waste-compost-disposal-guide/",
+            "Crop waste, compost, and disposal",
+        )
+        discovery_checks["gear/index.html"] += (
+            "cannabis-glass-pipe-water-pipe-buying-guide/",
+            "Compare a pipe or water pipe",
+        )
+        discovery_checks["guides/cannabis-workplace-policy-testing-safety-handoff/index.html"] = (
+            "Name the workplace question. Then use the right lane.",
+            "Classify the work before interpreting the rule",
+            "Audit the current written policy as a system",
+            "Respond to a safety concern without diagnosing",
+            "CDC/NIOSH: Cannabis Use and Workers",
+        )
+        discovery_checks["guides/home-grow-crop-waste-compost-disposal-guide/index.html"] = (
+            "Name the waste. Protect the next system.",
+            "Use a conservative home-compost gate",
+            "Treat spent media as a composition record",
+            "EPA: Household Hazardous Waste",
+            "No drain, storm sewer, yard, street, or water-body dumping",
+        )
+        discovery_checks["gear/cannabis-glass-pipe-water-pipe-buying-guide/index.html"] = (
+            "Build the exact-system record before comparing",
+            "Compare three options—including no purchase",
+            "Run the unused acceptance test before the return clock expires",
+            "CPSC: Recalls and Product Safety Warnings",
+            "https://www.iso.org/standard/24774.html",
+            "active affiliate-link count remains zero",
+        )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")
             for marker in markers:
                 if marker not in discovery_text:
                     failures.append(f"{discovery_page}: missing current discovery marker {marker}")
+        if "https://www.iso.org/standard/23525.html" in (ROOT / "gear/cannabis-glass-pipe-water-pipe-buying-guide/index.html").read_text(encoding="utf-8"):
+            failures.append("Glassware guide still links ISO 3585 to the unrelated ISO/IEC 13961 record")
         for marker in ("data-loupe-comparison", "data-loupe-device", "renderLoupeComparison", "Short ${Math.abs(margin)"):
             if marker not in app: failures.append(f"Loupe comparison script is missing marker: {marker}")
         if '"url":"/guides/terpenes/"' not in search_raw or 'mg g aroma limonene' not in search_raw.lower():
