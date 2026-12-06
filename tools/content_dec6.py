@@ -1,8 +1,10 @@
 """December 6, 2026 editorial release.
 
 The release spans emergency-care communication, product-neutral root-zone
-measurement, and publisher-trust metadata. Search Console is used as a
-duplication guardrail rather than a reason to repeat a thin query family.
+measurement, and an evidence-bounded CBD-hemp field-trial profile. Publisher
+trust metadata is improved alongside the three new URLs. Search Console is
+used as a duplication guardrail rather than a reason to repeat a thin query
+family.
 """
 
 from content_guides import table
@@ -200,8 +202,126 @@ SOIL_MOISTURE_GUIDE = {
 }
 
 
+QUEEN_DREAM_RECORD = {
+    "slug": "queen-dream-cbd-hemp",
+    "name": "Queen Dream CBD Hemp Field-Trial Note",
+    "type": "CBD hemp cultivar name in a university variety trial",
+    "color": "pale",
+    "image": "",
+    "lean": "cbd",
+    "cannabinoid": "hemp",
+    "aliases": ["Queen Dream"],
+    "lineage": "No pedigree is established by the University of Arizona trial; the report lists Blue Forest Farms in its company-name field and does not identify a breeder or lineage",
+    "era": "Entered in two University of Arizona Cooperative Extension field sites near Yuma during spring 2020; peer-reviewed report published September 2021",
+    "shorthand": "University of Arizona trial entry 14; every number stays attached to its site, date, method, treatment, and measured plot",
+    "story": "Queen Dream is useful as a research-literacy profile because one peer-reviewed public trial records the named entry under two hot-arid field environments while also exposing how quickly a trial row can be overextended into a universal cultivar promise.",
+    "reality": "The Arizona report documents one commercial-source entry in one season and location system. It does not authenticate today's seed, establish a pedigree, or guarantee chemistry, compliance, yield, disease response, aroma, effect, or finished-product identity.",
+    "caution": "Do not transfer the 2020 emergence, flowering, harvest, cannabinoid, or disease observations to another lot, field, jurisdiction, product, or person. Current official sampling and testing—not a cultivar name—decide crop compliance.",
+    "aromas": ["No verified universal aroma", "No effect prediction", "Trial row first", "Exact lot required"],
+    "source_url": "https://extension.arizona.edu/publication/university-arizona-2020-cbd-hemp-variety-trial",
+    "source_label": "University of Arizona Cooperative Extension — 2020 CBD Hemp Variety Trial",
+    "hub_label": "CBD HEMP · UNIVERSITY FIELD TRIAL",
+    "updated": "December 6, 2026",
+}
+
+
+QUEEN_DREAM_PAGE = {
+    "path": "strains/queen-dream-cbd-hemp/index.html",
+    "title": "Queen Dream CBD Hemp: Arizona Field-Trial Note | Big Bud Man",
+    "description": "Read Queen Dream as University of Arizona trial entry 14—not a universal pedigree, potency, effect, seed identity, or crop-compliance promise.",
+    "category": "Queen Dream CBD-hemp cultivar-name and University of Arizona field-trial note",
+    "keywords": "Queen Dream CBD hemp University Arizona field trial entry 14 Yuma cultivar variety trial exact lot compliance",
+    "h1": "Read the trial.<br>Keep its borders.",
+    "dek": "University of Arizona Cooperative Extension recorded Queen Dream as entry 14 in a 2020 Yuma County CBD-hemp variety trial. That row can describe its tested plots; it cannot authenticate today's seed, supply a pedigree, predict an effect, or clear another crop.",
+    "read_time": "18 min read",
+    "published": "December 6, 2026",
+    "updated": "December 6, 2026",
+    "notice": "Adult 21+ hemp-record and research-literacy education—not legal advice, seed authentication, a cultivation plan, crop recommendation, chemistry or compliance guarantee, disease diagnosis, or medical guidance. Production, sampling, testing, seed movement, sale, flower products, and extracts vary by jurisdiction and date. Verify the current official program and exact lot before acting.",
+    "takeaways": [
+        "The peer-reviewed University of Arizona report lists Queen Dream as entry 14, Blue Forest Farms in the company-name field, and day-length dependent in two spring 2020 field trials near Yuma. It does not identify a breeder or publish a pedigree.",
+        "At the mesa site, the report records 92% emergence, no male plants observed in its stated count, no early flowering at the recorded observation, and 50% flowering at 130 days after planting. Those are plot observations—not permanent cultivar specifications.",
+        "The mesa harvest table records entry 14 at 170 days after planting with plot-level plant, biomass, flower-yield, and cannabinoid observations. None of those values is a retail potency claim, seed guarantee, personal effect, or forecast for another environment.",
+        "The trial also reports beet curly top virus incidence over time and describes major environmental and disease pressure. A percentage at a survey date does not prove resistance, susceptibility, or performance outside the trial.",
+        "USDA's current production rules attach hemp compliance to an authorized crop sample, total-THC result, measurement uncertainty, plan, and final decision. The Queen Dream name and a historical trial row cannot replace that chain.",
+    ],
+    "sections": [
+        (
+            "profile",
+            "The evidence-bounded profile",
+            '''<div class="strain-profile-intro strain-profile-intro--pale"><div class="strain-profile-photo strain-profile-photo--no-image"><span>IMAGE WITHHELD</span><b>No verified cultivar photograph</b><small>The university report documents trial plots, but this publication does not have a separately licensed image with a defensible plant-to-entry chain for republishing. A generic hemp photograph would not authenticate Queen Dream, entry 14, a seed lot, or a finished product.</small></div><dl><div><dt>RECORDED NAME</dt><dd>Queen Dream</dd></div><div><dt>TRIAL IDENTITY</dt><dd>Entry 14 · spring 2020 CBD-hemp variety trial</dd></div><div><dt>REPORT FIELD</dt><dd>Blue Forest Farms listed under company name</dd></div><div><dt>PHOTOPERIOD CLASS</dt><dd>Day-length dependent in the report</dd></div><div><dt>TRIAL SETTING</dt><dd>Two University of Arizona field sites near Yuma, Arizona</dd></div><div><dt>PEDIGREE</dt><dd>Not established by this source</dd></div><div><dt>CONSUMER BOUNDARY</dt><dd>No universal potency, terpene, aroma, effect, medical use, compliance, yield, availability, or product identity</dd></div></dl></div>''',
+        ),
+        (
+            "objects",
+            "Separate five evidence objects",
+            table(
+                ["Evidence object", "What it identifies", "What it cannot authenticate"],
+                [
+                    ["Published trial entry", "Queen Dream as entry 14 in publication AZ1945 and its table rows", "A breeder, pedigree, trademark owner, or every use of the name"],
+                    ["Mesa plot observations", "The trial's recorded emergence, flowering, harvest, cannabinoid, and disease observations at that site", "A guaranteed trait in another field, year, protocol, or seed lot"],
+                    ["Valley plot observations", "A separately managed environment with its own soil, irrigation, disease pressure, survival, and measurements", "A replicate that erases site differences or proves broad adaptation"],
+                    ["Offered seed lot", "A supplier, lot, invoice, label, germination/sex claims, transfer terms, and current availability", "Identity merely because Queen Dream appears in a listing"],
+                    ["Finished product lot", "A responsible business, regulated category, package, lot, ingredients, report, dates, and recall route", "Equivalence to the 2020 field entry or its plot chemistry"],
+                ],
+            ) + '<p>The name is the starting point, not the chain of identity. Preserve the publication number, entry, site, date, unit, method, and comparison whenever a number is repeated.</p>',
+        ),
+        (
+            "trial-reading",
+            "Read the mesa row without turning it into an advertisement",
+            table(
+                ["Reported item", "University of Arizona record", "Responsible interpretation"],
+                [
+                    ["Establishment", "92% emergence in the mesa table", "A result for the report's seed source, planting, field, season, counting method, and plot—not a current germination warranty"],
+                    ["Sex and early flowering", "0% male and 0% early flowering in the recorded mesa observations", "No observed count in that row is not a permanent guarantee about another population or lot"],
+                    ["Flowering", "50% flowering at 130 days after planting at the mesa site", "A trial timing under that environment, planting date, day length, and protocol—not a universal calendar"],
+                    ["Plant height", "18.5 inches at 60 days and 44.4 inches at 123 days in the mesa table", "Measured plot values, not an indoor target, seller specification, or mature-height promise"],
+                    ["Harvest", "The mesa harvest table records 170 days after planting, 51.2-inch harvest height, 1.97 pounds biomass per plant, and 1.06 pounds flower per plant", "Research observations under the report's harvest and weighing methods—not a yield forecast or production recommendation"],
+                    ["Cannabinoid observations", "The mesa row reports a maximum observed 11.2% CBD and 0.76% THC, plus model-derived values tied to its compliance analysis", "Not a current seed specification, product label, certificate of analysis, legal clearance, or personal outcome"],
+                ],
+            ) + '<p>The table contains more precision than can safely travel by name alone. Each figure loses meaning when detached from the field site, sampling schedule, analytical basis, and report definitions.</p>',
+        ),
+        (
+            "environment",
+            "Keep the Yuma conditions in the citation",
+            '''<ul class="checklist"><li><b>Two sites:</b> the trial used mesa and valley fields; different soils, irrigation management, disease pressure, mortality, and surviving plants mean the sites should not be collapsed into one generic Queen Dream result.</li><li><b>Specific season:</b> seed was planted in spring 2020. Day length, temperature, water, pests, disease, and management belong to that season and geography.</li><li><b>Stress context:</b> the report describes sodium stress and confirmed <i>Pythium aphanidermatum</i> at the valley location. These conditions affected interpretation of the broader trial.</li><li><b>Disease survey:</b> the report records beet curly top virus incidence for Queen Dream at dated observations. Incidence at a survey date is not proof of genetic resistance, susceptibility, cause, or expected loss.</li><li><b>Research purpose:</b> the study compared commercially available CBD-hemp entries under arid desert Southwest conditions; it was not a sensory panel, medical study, retail product review, or national variety certification.</li></ul>''',
+        ),
+        (
+            "compliance",
+            "A cultivar name never clears a crop",
+            table(
+                ["Decision", "Evidence needed now", "Historical trial cannot replace"],
+                [
+                    ["Produce hemp", "Current State, Tribal, or USDA plan; valid authorization; registered site; current official requirements", "A 2020 Arizona entry or a company name"],
+                    ["Sample before harvest", "Authorized sampling agent, exact crop lot, required timing and method, chain of custody", "A plot average, maximum, ratio, or modeled threshold from the paper"],
+                    ["Decide compliance", "Total-THC result, dry-weight basis, measurement uncertainty, controlling plan, and official decision", "The Queen Dream name, CBD marketing, or a previous compliant result"],
+                    ["Move or sell material", "Current crop/product status, jurisdiction, category, transport and sale rules, records", "A university publication or historical company listing"],
+                    ["Evaluate a consumer product", "Exact package, responsible business, ingredients, lot, dates, laboratory report, warnings, claims, recall route", "Seed identity, field-trial chemistry, or assumed CBD effect"],
+                ],
+            ) + '<p>USDA says production rules govern crops, while FDA and state or Tribal authorities may govern manufactured consumer products. This page supplies neither legal advice nor a shortcut between those systems.</p>',
+        ),
+        (
+            "record-card",
+            "Build the trial-to-lot record",
+            '''<div class="note-template"><div><span>PUBLICATION</span><i>University of Arizona AZ1945 · publication date · current URL · retrieval date</i></div><div><span>TRIAL ROW</span><i>Queen Dream · entry 14 · site · plot · observation date/DAP · unit</i></div><div><span>METHOD</span><i>Field design · sampling · analytical basis · comparator · missing detail</i></div><div><span>BOUNDARY</span><i>What the row measures · what it cannot establish · uncertainty</i></div><div><span>OFFERED MATERIAL</span><i>Seller · supplier · exact seed or plant lot · label · invoice · current claims</i></div><div><span>CROP CHAIN</span><i>License/plan · site · crop lot · sampler · sample ID · laboratory · uncertainty · decision</i></div><div><span>PRODUCT CHAIN</span><i>Category · responsible business · package · lot · dates · ingredients · exact-lot report</i></div><div><span>EXIT</span><i>Name collision · missing pedigree · mismatched lot · unsupported claim · unlawful transfer · recall</i></div></div><p>If the seller, seed lot, crop lot, laboratory sample, or package cannot be connected, stop at “same name.” Do not bridge the gap with a photograph, aroma description, retailer copy, or effect anecdote.</p>''',
+        ),
+        (
+            "sources",
+            "Primary field-trial and hemp-program sources",
+            '''<div class="official-links"><a href="https://extension.arizona.edu/publication/university-arizona-2020-cbd-hemp-variety-trial" rel="noopener"><b>University of Arizona Cooperative Extension: 2020 CBD Hemp Variety Trial</b><span>Peer-reviewed publication page, author, date, publication number, purpose, and PDF route ↗</span></a><a href="https://extension.arizona.edu/sites/default/files/2024-08/az1945-2021.pdf" rel="noopener"><b>University of Arizona: Publication AZ1945 PDF</b><span>Methods, site context, Queen Dream entry 14 tables, results, disease observations, and limits ↗</span></a><a href="https://www.ams.usda.gov/rules-regulations/hemp/HempLawsandRegulations" rel="noopener"><b>USDA AMS: Hemp Laws and Regulations</b><span>Current federal production framework and route to 7 CFR Part 990 ↗</span></a><a href="https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq" rel="noopener"><b>USDA AMS: Hemp Production FAQ</b><span>Total-THC, sampling, testing, uncertainty, and production-plan boundaries ↗</span></a><a href="https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd" rel="noopener"><b>FDA: Cannabis and Cannabis-Derived Products</b><span>Consumer-product and therapeutic-claim boundaries after the farm gate ↗</span></a></div><p class="micro">Sources reviewed December 6, 2026. Reopen the current publication, production rule, jurisdiction, and product rule before citing or acting. No breeder, pedigree, permanent chemistry, terpene profile, aroma, effect, medical outcome, current seed availability, price, rating, crop recommendation, or nationwide legal conclusion is inferred.</p>''',
+        ),
+    ],
+    "related": [
+        ("guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/", "IDENTITY TERMS", "Keep cultivar name, trial entry, seed lot, crop lot, sample, chemotype, and finished product separate"),
+        ("guides/cbd-hemp-flower-label-legal-guide/", "CBD-HEMP PACKAGE", "Verify the responsible business, category, package, lot, cannabinoids, report, claims, and current rule"),
+        ("guides/cannabis-certificate-of-analysis-coa-guide/", "EXACT-LOT REPORT", "Match crop or product lot, sample, laboratory, methods, units, limits, uncertainty, and status"),
+        ("strains/tcb-s1-cbd-hemp/", "PUBLIC-RECORD CONTRAST", "Compare a USDA accession record with a university field-trial entry without transferring identity or observations"),
+    ],
+}
+
+
 NEW_GUIDES = [EMERGENCY_HANDOFF_GUIDE]
 NEW_GEAR = [SOIL_MOISTURE_GUIDE]
+NEW_STRAIN_RECORDS = [QUEEN_DREAM_RECORD]
+NEW_STRAIN_PAGES = [QUEEN_DREAM_PAGE]
 
 
 RECIPROCAL_LINKS = {
@@ -228,6 +348,18 @@ RECIPROCAL_LINKS = {
     ],
     "guides/new-york-home-cannabis-grow-planner/index.html": [
         ("gear/home-grow-soil-moisture-meter-sensor-buying-guide/", "ROOT-ZONE TOOL", "Compare no-purchase checks and sensor systems without inventing a crop setpoint"),
+    ],
+    "guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/index.html": [
+        ("strains/queen-dream-cbd-hemp/", "TRIAL-TO-LOT EXAMPLE", "Separate Queen Dream entry 14, its two 2020 field sites, an offered seed lot, crop sample, and finished product"),
+    ],
+    "guides/cbd-hemp-flower-label-legal-guide/index.html": [
+        ("strains/queen-dream-cbd-hemp/", "QUEEN DREAM FIELD NOTE", "Keep a university trial row separate from a current CBD-hemp package, exact lot, report, and legal decision"),
+    ],
+    "guides/cannabis-certificate-of-analysis-coa-guide/index.html": [
+        ("strains/queen-dream-cbd-hemp/", "TRIAL DATA IS NOT A COA", "Do not substitute Queen Dream plot observations for a current crop sample or finished-product lot report"),
+    ],
+    "strains/tcb-s1-cbd-hemp/index.html": [
+        ("strains/queen-dream-cbd-hemp/", "UNIVERSITY TRIAL CONTRAST", "Compare a named field-trial entry with a USDA accession without transferring identity, chemistry, compliance, or availability"),
     ],
 }
 
@@ -256,11 +388,11 @@ PUBLICATION_MANIFEST = {
             "search_intent": "compare no-purchase checks and root-zone sensor systems by technology, medium, placement, verification, ownership cost, and return fit",
         },
         {
-            "title": "Publisher Identity and Trust Schema",
-            "url": "https://bigbudman.com/editorial-policy/",
-            "department": "trust",
-            "portfolio_label": "Authority-expansion",
-            "search_intent": "connect machine-readable publisher identity, editorial principles, ownership, ethics, and corrections to the same visible trust pages readers can audit",
+            "title": "Queen Dream CBD Hemp: Arizona Field-Trial Note",
+            "url": "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
+            "department": "strains",
+            "portfolio_label": "Exploration",
+            "search_intent": "read Queen Dream as University of Arizona trial entry 14 while separating the 2020 plot observations from breeder, pedigree, current seed lot, crop compliance, finished product, and personal effects",
         },
     ],
     "search_console": {
@@ -269,14 +401,16 @@ PUBLICATION_MANIFEST = {
         "decision": "No item is primarily data-led. The actionable position-8 vape-disposal page had already been materially reinforced on November 29, so the report prevented a duplicate rather than directing another page.",
         "ignored_as_weak_or_irrelevant": "Arkansas, Illinois, and The Wife had only two to five impressions; branded navigation was not editorial demand; Blue Dream terms remained around positions 49-56. Those samples were too small, duplicative, or distant to steer this release.",
     },
-    "authority": {"action": "Published a citation-ready emergency-care handoff card; connected it to established poisoning, co-use, response-log, and clinical-handoff pages; and exposed honest publisher principles, ownership, ethics, and correction URLs through validated trust schema. No outreach was sent and no speculative target was logged."},
+    "authority": {"action": "Published a citation-ready emergency-care handoff card; connected it to established poisoning, co-use, response-log, and clinical-handoff pages; added an evidence-bounded Queen Dream trial-to-lot translator to the CBD-hemp identity cluster; and exposed honest publisher principles, ownership, ethics, and correction URLs through validated trust schema. No outreach was sent and no speculative target was logged."},
     "monetization": {"affiliate_links_added": 0, "reason": "No approved affiliate program or tracking ID is configured. The moisture-meter guide supplies a high-intent technology comparison, exact-system record, response test, first-year cost, return-window acceptance check, and no-purchase baseline without a merchant, model, live price, rating, stock, discount, image, or paid placement."},
-    "image_qa": {"editorial_placements": 0, "affiliate_or_product_images": 0, "note": "No new or changed image was needed. The emergency record, sensor tables, and established brand assets communicate the work more accurately than an unverified hospital, patient, plant, device, merchant, or product photograph."},
+    "image_qa": {"editorial_placements": 0, "affiliate_or_product_images": 0, "note": "No new or changed image was needed. The emergency record, sensor tables, evidence-bounded Queen Dream profile, and established brand assets communicate the work more accurately than an unverified hospital, patient, cultivar, plant, device, merchant, or product photograph. The cultivar page explicitly withholds a generic image."},
     "freshness_surfaces": {
         "https://bigbudman.com/guides/": "2026-12-06",
         "https://bigbudman.com/gear/": "2026-12-06",
         "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/": "2026-12-06",
         "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/": "2026-12-06",
+        "https://bigbudman.com/strains/": "2026-12-06",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/": "2026-12-06",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/": "2026-12-06",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/": "2026-12-06",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/": "2026-12-06",
@@ -285,6 +419,10 @@ PUBLICATION_MANIFEST = {
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/": "2026-12-06",
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/": "2026-12-06",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/": "2026-12-06",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-06",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-06",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-06",
+        "https://bigbudman.com/strains/tcb-s1-cbd-hemp/": "2026-12-06",
         "https://bigbudman.com/editorial-policy/": "2026-12-06",
         "https://bigbudman.com/updates/": "2026-12-06",
         "https://bigbudman.com/site-index/": "2026-12-06"
@@ -292,8 +430,9 @@ PUBLICATION_MANIFEST = {
     "surfaces": [
         "emergency escalation, exposure timeline, exact-product evidence, co-exposures, observations, printable handoff, and Poison Control/CDC/MedlinePlus sources",
         "soil-moisture measurement families, medium and placement fit, response testing, three-option comparison, ownership cost, acceptance, and EPA/USDA/Extension sources",
+        "Queen Dream trial identity, plot-observation boundaries, environment, current crop-compliance chain, exact-lot record, and University of Arizona/USDA sources",
         "NewsMediaOrganization identity, publishing principles, ethics, corrections, masthead, ownership, automated trust-schema validation, and visible editorial policy",
-        "guide and gear hubs, reciprocal topic-cluster links, updates, site index, search, feed, sitemap, inventory, source ledger, and discovery status"
+        "guide, gear, and strain hubs, reciprocal topic-cluster links, updates, site index, search, feed, sitemap, inventory, source ledger, and discovery status"
     ],
 }
 
@@ -333,6 +472,18 @@ RELEASE_SOURCE_LEDGER = {
             "official_sources": [
                 {"url": "https://schema.org/NewsMediaOrganization", "role": "Publisher type and trust-policy properties"},
                 {"url": "https://schema.org/docs/news.html", "role": "News publisher markup model and policy properties"},
+            ],
+        },
+        {
+            "page": "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
+            "label": "Exploration",
+            "reviewed": "2026-12-06",
+            "official_sources": [
+                {"url": "https://extension.arizona.edu/publication/university-arizona-2020-cbd-hemp-variety-trial", "role": "Peer-reviewed publication identity, purpose, and report route"},
+                {"url": "https://extension.arizona.edu/sites/default/files/2024-08/az1945-2021.pdf", "role": "Trial methods, site context, Queen Dream entry 14 observations, and limits"},
+                {"url": "https://www.ams.usda.gov/rules-regulations/hemp/HempLawsandRegulations", "role": "Current hemp-production legal framework"},
+                {"url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq", "role": "Current total-THC, sampling, testing, and uncertainty boundaries"},
+                {"url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd", "role": "Consumer-product and therapeutic-claim boundaries"},
             ],
         },
     ],

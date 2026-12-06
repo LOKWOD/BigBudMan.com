@@ -94,7 +94,7 @@ from content_dec2 import EDITORIAL_POLICY_APPEND as DEC2_POLICY_APPEND, NEW_GEAR
 from content_dec3 import EDITORIAL_POLICY_APPEND as DEC3_POLICY_APPEND, NEW_GEAR as DEC3_GEAR, NEW_GUIDES as DEC3_GUIDES, NEW_STRAIN_PAGES as DEC3_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC3_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC3_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC3_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as DEC3_REVIEWED_RELATED_PATHS
 from content_dec4 import EDITORIAL_POLICY_APPEND as DEC4_POLICY_APPEND, NEW_GEAR as DEC4_GEAR, NEW_GUIDES as DEC4_GUIDES, PUBLICATION_MANIFEST as DEC4_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC4_RECIPROCAL_LINKS, REVIEWED_RELATED_PATHS as DEC4_REVIEWED_RELATED_PATHS
 from content_dec5 import EDITORIAL_POLICY_APPEND as DEC5_POLICY_APPEND, GEAR_OVERRIDES as DEC5_GEAR_OVERRIDES, NEW_GUIDES as DEC5_GUIDES, PUBLICATION_MANIFEST as DEC5_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC5_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC5_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC5_REVIEWED_RELATED_PATHS
-from content_dec6 import EDITORIAL_POLICY_APPEND as DEC6_POLICY_APPEND, NEW_GEAR as DEC6_GEAR, NEW_GUIDES as DEC6_GUIDES, PUBLICATION_MANIFEST as DEC6_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC6_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC6_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC6_REVIEWED_RELATED_PATHS
+from content_dec6 import EDITORIAL_POLICY_APPEND as DEC6_POLICY_APPEND, NEW_GEAR as DEC6_GEAR, NEW_GUIDES as DEC6_GUIDES, NEW_STRAIN_PAGES as DEC6_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC6_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC6_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC6_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC6_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC6_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -308,6 +308,8 @@ _dec5_gear = {item["path"]: item for item in DEC5_GEAR_OVERRIDES}
 OTHER_ARTICLES = [_dec5_gear.get(item["path"], item) for item in OTHER_ARTICLES]
 GUIDE_PAGES = GUIDE_PAGES + DEC6_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC6_GEAR
+STRAINS = STRAINS + DEC6_STRAIN_RECORDS
+STRAIN_PAGES = STRAIN_PAGES + DEC6_STRAIN_PAGES
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -2202,7 +2204,7 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES:
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in DEC5_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 5, 2026"
-for _item in GUIDE_PAGES + OTHER_ARTICLES:
+for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
     if _item["path"] in DEC6_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 6, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
@@ -2259,6 +2261,19 @@ for _item in STRAIN_PAGES:
 for _item in STRAIN_PAGES:
     if _item["path"] in NOV30_RECIPROCAL_LINKS:
         _candidates = NOV30_RECIPROCAL_LINKS[_item["path"]] + list(_item["related"])
+        _seen_related: set[str] = set()
+        _item["related"] = []
+        for _related in _candidates:
+            if _related[0] in _seen_related:
+                continue
+            _seen_related.add(_related[0])
+            _item["related"].append(_related)
+            if len(_item["related"]) == 4:
+                break
+
+for _item in STRAIN_PAGES:
+    if _item["path"] in DEC6_RECIPROCAL_LINKS:
+        _candidates = DEC6_RECIPROCAL_LINKS[_item["path"]] + list(_item["related"])
         _seen_related: set[str] = set()
         _item["related"] = []
         for _related in _candidates:
@@ -2814,7 +2829,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 3, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 6, 2026",kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3276,7 +3291,7 @@ def build() -> None:
         "freshness_surfaces":{
             "https://bigbudman.com/legal/":"2026-11-12",
             "https://bigbudman.com/legal/arkansas/":"2026-11-12",
-            "https://bigbudman.com/strains/":"2026-11-12",
+            "https://bigbudman.com/strains/":"2026-12-06",
             "https://bigbudman.com/strains/cherry-blonde-cbd/":"2026-11-12",
             "https://bigbudman.com/strains/cherry-wine/":"2026-11-12",
             "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/":"2026-11-12",

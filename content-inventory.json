@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-06",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 392,
+  "page_count": 393,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -2331,7 +2331,7 @@
       "core_angle": "Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.",
       "department": "guides",
       "published": "2026-09-19",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
@@ -2379,6 +2379,7 @@
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/stem-cell-cbg/",
@@ -2390,13 +2391,13 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
-        "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/"
       ]
     },
@@ -2495,7 +2496,6 @@
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
-        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
@@ -4180,7 +4180,7 @@
       "core_angle": "Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.",
       "department": "guides",
       "published": "2026-11-16",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4198,6 +4198,7 @@
         "https://bigbudman.com/strains/finola-industrial-hemp/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
@@ -4207,7 +4208,7 @@
         "https://bigbudman.com/strains/baox-hemp/",
         "https://bigbudman.com/strains/crs-1-grain-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
-        "https://bigbudman.com/strains/maverick-cbd-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/"
       ]
     },
@@ -4501,7 +4502,7 @@
       "core_angle": "Identify CBD and hemp flower using the package, lot, cannabinoid report, total-THC basis, seller, state rules, smoke risks, and claim limits—not appearance.",
       "department": "guides",
       "published": "2026-09-26",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4516,6 +4517,7 @@
         "https://bigbudman.com/strains/henola-hemp/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
@@ -4528,9 +4530,9 @@
         "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/strains/",
-        "https://bigbudman.com/strains/cherry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/"
       ]
     },
@@ -7378,6 +7380,7 @@
         "https://bigbudman.com/strains/platinum-og/",
         "https://bigbudman.com/strains/purple-haze/",
         "https://bigbudman.com/strains/purple-urkle/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/rainbow-belts/",
         "https://bigbudman.com/strains/red-congolese/",
         "https://bigbudman.com/strains/remedy/",
@@ -7452,12 +7455,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "137 Cannabis Strain Field Notes",
+      "title": "138 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 137 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 138 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -7560,6 +7563,7 @@
         "https://bigbudman.com/strains/platinum-og/",
         "https://bigbudman.com/strains/purple-haze/",
         "https://bigbudman.com/strains/purple-urkle/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/rainbow-belts/",
         "https://bigbudman.com/strains/red-congolese/",
         "https://bigbudman.com/strains/remedy/",
@@ -8320,7 +8324,6 @@
       "published": "2026-11-28",
       "updated": "2026-11-28",
       "contextual_inlinks": [
-        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/updates/"
@@ -8521,7 +8524,6 @@
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
-        "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -9245,7 +9247,6 @@
       "updated": "2026-11-29",
       "contextual_inlinks": [
         "https://bigbudman.com/",
-        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -9644,6 +9645,31 @@
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/strains/hindu-kush/",
         "https://bigbudman.com/strains/tahoe-og/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
+      "slug": "strains/queen-dream-cbd-hemp",
+      "title": "Queen Dream CBD Hemp: Arizona Field-Trial Note",
+      "topic": "Queen Dream CBD-hemp cultivar-name and University of Arizona field-trial note",
+      "core_angle": "Read Queen Dream as University of Arizona trial entry 14—not a universal pedigree, potency, effect, seed identity, or crop-compliance promise.",
+      "department": "strains",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/strains/tcb-s1-cbd-hemp/"
       ]
     },
     {
@@ -10323,7 +10349,7 @@
       "core_angle": "TCB S1 field note: USDA accession G 33462 identity, three-sample research observations, compliance limits, preliminary notes, and exact-lot checks.",
       "department": "strains",
       "published": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
@@ -10331,13 +10357,14 @@
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
-        "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/"
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/"
       ]
     },
     {
@@ -10816,6 +10843,7 @@
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",

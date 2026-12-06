@@ -70,6 +70,33 @@
           "role": "News publisher markup model and policy properties"
         }
       ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
+      "label": "Exploration",
+      "reviewed": "2026-12-06",
+      "official_sources": [
+        {
+          "url": "https://extension.arizona.edu/publication/university-arizona-2020-cbd-hemp-variety-trial",
+          "role": "Peer-reviewed publication identity, purpose, and report route"
+        },
+        {
+          "url": "https://extension.arizona.edu/sites/default/files/2024-08/az1945-2021.pdf",
+          "role": "Trial methods, site context, Queen Dream entry 14 observations, and limits"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/HempLawsandRegulations",
+          "role": "Current hemp-production legal framework"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
+          "role": "Current total-THC, sampling, testing, and uncertainty boundaries"
+        },
+        {
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
+          "role": "Consumer-product and therapeutic-claim boundaries"
+        }
+      ]
     }
   ]
 }
