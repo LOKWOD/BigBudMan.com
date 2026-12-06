@@ -352,7 +352,6 @@ def main() -> int:
                 failures.append(f"{rel}: duplicate JSON-LD @id values: {', '.join(sorted(duplicate_graph_ids))}")
             canonical_value = parser.canonical
             required_ids = {
-                f"https://bigbudman.com/#organization": "Organization",
                 f"https://bigbudman.com/#website": "WebSite",
                 f"{canonical_value}#webpage": "WebPage",
             }
@@ -360,6 +359,23 @@ def main() -> int:
             for node_id, node_type in required_ids.items():
                 if nodes_by_id.get(node_id, {}).get("@type") != node_type:
                     failures.append(f"{rel}: missing {node_type} node {node_id}")
+            publisher_node = nodes_by_id.get("https://bigbudman.com/#organization", {})
+            if rel.as_posix() in {"about/index.html", "editorial-policy/index.html"}:
+                publisher_types = publisher_node.get("@type", [])
+                if not isinstance(publisher_types, list) or set(publisher_types) != {"Organization", "NewsMediaOrganization"}:
+                    failures.append(f"{rel}: trust surface does not identify the publisher as an Organization and NewsMediaOrganization")
+                trust_urls = {
+                    "publishingPrinciples": "https://bigbudman.com/editorial-policy/",
+                    "ethicsPolicy": "https://bigbudman.com/editorial-policy/",
+                    "correctionsPolicy": "https://bigbudman.com/editorial-policy/",
+                    "masthead": "https://bigbudman.com/about/",
+                    "ownershipFundingInfo": "https://bigbudman.com/about/#ownership",
+                }
+                for field, expected in trust_urls.items():
+                    if publisher_node.get(field) != expected:
+                        failures.append(f"{rel}: publisher {field} does not match the visible trust surface")
+            elif publisher_node.get("@type") != "Organization":
+                failures.append(f"{rel}: missing Organization node https://bigbudman.com/#organization")
             if 'property="og:type" content="article"' in text:
                 article_id = f"{canonical_value}#article"
                 webpage_id = f"{canonical_value}#webpage"
@@ -813,7 +829,7 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-12-05"
+            discovery_status.get("generated") != "2026-12-06"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -829,10 +845,10 @@ def main() -> int:
         ):
             failures.append("Discovery status does not match the canonical sitemap evidence")
         source_ledger = json.loads((ROOT / "release-source-ledger.json").read_text(encoding="utf-8"))
-        if source_ledger.get("generated") != "2026-12-05" or len(source_ledger.get("entries", [])) != 3:
-            failures.append("Release source ledger does not describe the December 5 three-page review")
+        if source_ledger.get("generated") != "2026-12-06" or len(source_ledger.get("entries", [])) != 3:
+            failures.append("Release source ledger does not describe the December 6 three-item review")
         for entry in source_ledger.get("entries", []):
-            if entry.get("reviewed") != "2026-12-05" or not entry.get("official_sources"):
+            if entry.get("reviewed") != "2026-12-06" or not entry.get("official_sources"):
                 failures.append("Release source ledger entry is missing its review date or official sources")
         stylesheet = (ROOT / "sitemap.xsl").read_text(encoding="utf-8")
         for marker in ("Big Bud Man XML Sitemap", "canonical URLs", "/discovery-status.json", "count(s:urlset/s:url)"):
@@ -1730,6 +1746,44 @@ def main() -> int:
             "CPSC: Recalls and Product Safety Warnings",
             "https://www.iso.org/standard/24774.html",
             "active affiliate-link count remains zero",
+        )
+        # December 6 adds a clinical-emergency communication asset, a
+        # product-neutral measurement guide, and visible publisher-trust
+        # metadata. The three actions have separate intents and evidence.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-06" if marker == "2026-12-05" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 6, 2026" if marker == "Policy reviewed December 5, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "Publisher identity and trust-schema boundary",
+            "Emergency content leads with 911 and Poison Help",
+            "Soil-moisture coverage keeps container weight",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-emergency-care-handoff-record/",
+            "Emergency care handoff record",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-soil-moisture-meter-sensor-buying-guide/",
+            "Choose a soil-moisture measurement system",
+        )
+        discovery_checks["guides/cannabis-emergency-care-handoff-record/index.html"] = (
+            "Get help first. Build the handoff second.",
+            "Use the help lane before the record lane",
+            "Copy or print the one-page handoff card",
+            "Poison Control: First Aid for Poisonings",
+            "do not wait to finish this worksheet",
+        )
+        discovery_checks["gear/home-grow-soil-moisture-meter-sensor-buying-guide/index.html"] = (
+            "Measure the root zone. Not the gadget story.",
+            "Keep sensor types and claims in separate lanes",
+            "Run a response and repeatability check",
+            "University of Minnesota Extension: Soil Moisture Sensors",
+            "No affiliate link was added",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

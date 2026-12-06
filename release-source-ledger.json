@@ -1,85 +1,73 @@
 {
-  "generated": "2026-12-05",
-  "scope_note": "This ledger covers only official sources materially reviewed for the December 5, 2026 release. It is not a claim that every historical source on BigBudMan.com was rechecked on this date, and it cannot certify later changes on an external site.",
+  "generated": "2026-12-06",
+  "scope_note": "This ledger covers only official or primary sources materially reviewed for the December 6, 2026 release. It is not a claim that every historical source on BigBudMan.com was rechecked on this date, and it cannot certify later changes on an external site.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-workplace-policy-testing-safety-handoff/",
+      "page": "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-06",
       "official_sources": [
         {
-          "url": "https://www.samhsa.gov/substance-use/drug-free-workplace/employer-resources",
-          "role": "Workplace program components"
+          "url": "https://www.poison.org/first-aid-for-poisonings",
+          "role": "Emergency red flags and immediate response"
         },
         {
-          "url": "https://www.samhsa.gov/substance-use/drug-free-workplace/employer-resources/toolkit/develop-policy",
-          "role": "Written policy elements"
+          "url": "https://www.poison.org/how-to-get-help-from-poison-control",
+          "role": "Poison Help questions and container record"
         },
         {
-          "url": "https://www.samhsa.gov/substance-use/drug-free-workplace/drug-testing-resources",
-          "role": "Testing and result boundaries"
+          "url": "https://www.cdc.gov/cannabis/faq/",
+          "role": "Severe cannabis reactions and help route"
         },
         {
-          "url": "https://www.cdc.gov/niosh/substance-use/cannabis/index.html",
-          "role": "Worker safety and research gaps"
+          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
+          "role": "Edible poisoning and child-exposure risks"
         },
         {
-          "url": "https://www.transportation.gov/odapc/marijuana-notice",
-          "role": "DOT-specific current boundary"
+          "url": "https://medlineplus.gov/ency/patientinstructions/000718.htm",
+          "role": "Poisoning information and emergency evaluation"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-06",
       "official_sources": [
         {
-          "url": "https://www.epa.gov/recycle/composting-home",
-          "role": "Home compost inputs and exclusions"
+          "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-for-irrigation-scheduling",
+          "role": "Sensor families, placement, calibration, and limitations"
         },
         {
-          "url": "https://www.epa.gov/hw/household-hazardous-waste-hhw",
-          "role": "Household hazardous waste handling"
+          "url": "https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers",
+          "role": "Soil-moisture controller purpose"
         },
         {
-          "url": "https://www.epa.gov/pesticide-worker-safety/requirements-pesticide-disposal",
-          "role": "Pesticide disposal boundaries"
+          "url": "https://www.epa.gov/sites/production/files/2021-02/documents/watersense_specification_for_soil_moisture-based_irrigation_controllers.pdf",
+          "role": "Sensor/controller scope and specification"
         },
         {
-          "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
-          "role": "Batteries, lamps, electronics, and local verification"
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=337720",
+          "role": "Major sensor technologies"
         },
         {
-          "url": "https://cannabis.ny.gov/adult-use-information",
-          "role": "Current state home-cultivation example"
+          "url": "https://www.nrcs.usda.gov/getting-assistance/other-topics/organic/nrcs-assistance-for-organic-farmers/irrigation-and-water-management",
+          "role": "Site-specific irrigation-management context"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-05",
+      "page": "https://bigbudman.com/editorial-policy/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-06",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
-          "role": "Smoking and lung-health boundary"
+          "url": "https://schema.org/NewsMediaOrganization",
+          "role": "Publisher type and trust-policy properties"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/secondhand-smoke.html",
-          "role": "Secondhand smoke boundary"
-        },
-        {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Product recall search"
-        },
-        {
-          "url": "https://consumer.ftc.gov/articles/online-shopping",
-          "role": "Seller, delivery, return, and refund checks"
-        },
-        {
-          "url": "https://www.iso.org/standard/24774.html",
-          "role": "Borosilicate standard scope"
+          "url": "https://schema.org/docs/news.html",
+          "role": "News publisher markup model and policy properties"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 390,
+  "page_count": 392,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -167,7 +167,7 @@
       "core_angle": "How Big Bud Man researches, writes, reviews, updates, corrects, and monetizes independent legal-cannabis education.",
       "department": "editorial-policy",
       "published": "2026-08-17",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/site-index/"
@@ -181,10 +181,10 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 54 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 55 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -236,6 +236,7 @@
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/",
         "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/",
@@ -550,6 +551,7 @@
         "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/",
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
@@ -1363,19 +1365,18 @@
       "core_angle": "Compare pH and EC meters by measurement job, range, accuracy evidence, calibration, probe care, temperature, records, and first-year system cost.",
       "department": "gear",
       "published": "2026-10-30",
-      "updated": "2026-11-24",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
-        "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
-        "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
-        "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"
       ]
@@ -1436,20 +1437,46 @@
       "core_angle": "Compare soil, potting mixes, coco coir, aggregate media, and water culture by root support, water, air, monitoring, sanitation, waste, and total cost.",
       "department": "gear",
       "published": "2026-11-24",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
+      "slug": "gear/home-grow-soil-moisture-meter-sensor-buying-guide",
+      "title": "Home-Grow Soil Moisture Meter & Sensor Guide",
+      "topic": "Home-grow soil moisture meter and sensor buying guide",
+      "core_angle": "Compare no-purchase checks, moisture probes, capacitance sensors, resistance blocks, and tensiometers by medium, placement, reference testing, care, and cost.",
+      "department": "gear",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
+        "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
+        "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
+        "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
+        "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/"
       ]
     },
     {
@@ -1466,7 +1493,6 @@
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
         "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
         "https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/",
-        "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/",
         "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/",
         "https://bigbudman.com/site-index/",
@@ -1568,19 +1594,20 @@
       "core_angle": "Compare lawful home-grow watering cans, wands, reservoirs, and pumps by the task, measured delivery, materials, spills, power, cleaning, parts, and cost.",
       "department": "gear",
       "published": "2026-11-09",
-      "updated": "2026-11-24",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"
       ]
     },
@@ -1675,7 +1702,7 @@
       "core_angle": "Search cannabis guides for clinical trials, evidence, official sources, product formats, labels, safety, testing, storage, and responsible use.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -1719,6 +1746,7 @@
         "https://bigbudman.com/guides/cannabis-dry-mouth-dental-oral-health-guide/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
         "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/",
         "https://bigbudman.com/guides/cannabis-fertility-preconception-evidence-guide/",
@@ -1897,7 +1925,7 @@
       "core_angle": "Cannabis and alcohol mixing risks, impairment limits, a two-substance event record, emergency warning signs, and a practical sober-host plan.",
       "department": "guides",
       "published": "2026-09-10",
-      "updated": "2026-10-14",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -1909,6 +1937,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/"
       ]
@@ -2388,7 +2417,6 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
         "https://bigbudman.com/guides/cannabis-caregiving-sober-adult-handoff-plan/",
-        "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -2890,6 +2918,31 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
+      "slug": "guides/cannabis-emergency-care-handoff-record",
+      "title": "Cannabis Emergency Care Handoff Record",
+      "topic": "Cannabis emergency care and Poison Control handoff record",
+      "core_angle": "Build a fast cannabis exposure record for Poison Control, 911, urgent care, or the emergency department without delaying emergency help.",
+      "department": "guides",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
+        "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
+        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
+        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
       "slug": "guides/cannabis-exercise-workout-heat-safety",
       "title": "Cannabis, Exercise & Heat Safety",
@@ -3369,7 +3422,6 @@
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
-        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -3492,13 +3544,14 @@
       "core_angle": "Too much cannabis or accidental exposure: emergency warning signs, Poison Control, product details to preserve, safer monitoring, and prevention.",
       "department": "guides",
       "published": "2026-09-20",
-      "updated": "2026-12-04",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/",
         "https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-diabetes-blood-sugar-dka-safety/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-intoxication-impairment-detection/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
@@ -3509,8 +3562,8 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
-        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
         "https://bigbudman.com/guides/edibles/",
         "https://bigbudman.com/guides/read-a-label/",
@@ -3668,6 +3721,7 @@
         "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
@@ -3828,10 +3882,11 @@
       "core_angle": "Record a cannabis product, lot, route, timing, context, observed response, function, warning signs, and clinical or adverse-event handoff without dose advice.",
       "department": "guides",
       "published": "2026-11-21",
-      "updated": "2026-11-24",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
@@ -3839,10 +3894,10 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
-        "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
-        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"
+        "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/"
       ]
     },
     {
@@ -4949,7 +5004,7 @@
       "core_angle": "Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.",
       "department": "guides",
       "published": "2026-10-27",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
@@ -4959,6 +5014,7 @@
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
         "https://bigbudman.com/guides/cannabis-cut-down-quit-support-plan/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-fertility-preconception-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-menopause-symptoms-evidence-safety-guide/",
@@ -4966,7 +5022,6 @@
         "https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-nicotine-tobacco-co-use-guide/",
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
-        "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
         "https://bigbudman.com/guides/cannabis-ptsd-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-sleep-apnea-osa-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
@@ -4977,7 +5032,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
-        "https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-workplace-policy-testing-safety-handoff/"
       ]
@@ -5111,7 +5166,7 @@
       "core_angle": "Plan a New York home cannabis grow around plant limits, residence rules, access, electrical load, moisture, records, storage, and lawful starter sources.",
       "department": "guides",
       "published": "2026-09-21",
-      "updated": "2026-11-29",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
@@ -5133,6 +5188,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/",
         "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/",
@@ -6971,7 +7027,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -7028,6 +7084,7 @@
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/",
         "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/",
@@ -7075,6 +7132,7 @@
         "https://bigbudman.com/guides/cannabis-dry-mouth-dental-oral-health-guide/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
         "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/",
         "https://bigbudman.com/guides/cannabis-fertility-preconception-evidence-guide/",
@@ -10539,7 +10597,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -10590,6 +10648,7 @@
         "https://bigbudman.com/gear/home-grow-plant-support-trellis-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
+        "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/",
         "https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/",
@@ -10636,6 +10695,7 @@
         "https://bigbudman.com/guides/cannabis-dry-mouth-dental-oral-health-guide/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
+        "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
         "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/",
         "https://bigbudman.com/guides/cannabis-fertility-preconception-evidence-guide/",

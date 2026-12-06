@@ -4,24 +4,88 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
   <entry>
     <title>Soil vs Coco vs Hydro: Home-Grow Media Guide</title>
     <id>https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/</id>
     <link href="https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
+    <updated>2026-12-06T00:00:00Z</updated>
     <published>2026-11-24T00:00:00Z</published>
     <summary>Compare soil, potting mixes, coco coir, aggregate media, and water culture by root support, water, air, monitoring, sanitation, waste, and total cost.</summary>
+  </entry>
+  <entry>
+    <title>New York Home Cannabis Grow Planner</title>
+    <id>https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/</id>
+    <link href="https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-09-21T00:00:00Z</published>
+    <summary>Plan a New York home cannabis grow around plant limits, residence rules, access, electrical load, moisture, records, storage, and lawful starter sources.</summary>
   </entry>
   <entry>
     <title>How to Talk to Your Doctor About Cannabis</title>
     <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
     <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
+    <updated>2026-12-06T00:00:00Z</updated>
     <published>2026-10-27T00:00:00Z</published>
     <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow pH &amp; EC Meter Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <summary>Compare pH and EC meters by measurement job, range, accuracy evidence, calibration, probe care, temperature, records, and first-year system cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Watering Tools Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-11-09T00:00:00Z</published>
+    <summary>Compare lawful home-grow watering cans, wands, reservoirs, and pumps by the task, measured delivery, materials, spills, power, cleaning, parts, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Soil Moisture Meter &amp; Sensor Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-12-06T00:00:00Z</published>
+    <summary>Compare no-purchase checks, moisture probes, capacitance sensors, resistance blocks, and tensiometers by medium, placement, reference testing, care, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis and Alcohol: Risks &amp; Emergency Signs</title>
+    <id>https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/</id>
+    <link href="https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-09-10T00:00:00Z</published>
+    <summary>Cannabis and alcohol mixing risks, impairment limits, a two-substance event record, emergency warning signs, and a practical sober-host plan.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Product Response &amp; Adverse-Event Log</title>
+    <id>https://bigbudman.com/guides/cannabis-product-response-experience-log/</id>
+    <link href="https://bigbudman.com/guides/cannabis-product-response-experience-log/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-11-21T00:00:00Z</published>
+    <summary>Record a cannabis product, lot, route, timing, context, observed response, function, warning signs, and clinical or adverse-event handoff without dose advice.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Overconsumption: What to Do</title>
+    <id>https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/</id>
+    <link href="https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-09-20T00:00:00Z</published>
+    <summary>Too much cannabis or accidental exposure: emergency warning signs, Poison Control, product details to preserve, safer monitoring, and prevention.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Emergency Care Handoff Record</title>
+    <id>https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/</id>
+    <link href="https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <published>2026-12-06T00:00:00Z</published>
+    <summary>Build a fast cannabis exposure record for Poison Control, 911, urgent care, or the emergency department without delaying emergency help.</summary>
   </entry>
   <entry>
     <title>Home-Grow Sanitation &amp; Reset Checklist</title>
@@ -152,14 +216,6 @@
     <summary>Plan an adult cannabis gathering with consent, original packaging, locked storage, sober transportation, impairment limits and emergency response.</summary>
   </entry>
   <entry>
-    <title>Cannabis Overconsumption: What to Do</title>
-    <id>https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/</id>
-    <link href="https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-09-20T00:00:00Z</published>
-    <summary>Too much cannabis or accidental exposure: emergency warning signs, Poison Control, product details to preserve, safer monitoring, and prevention.</summary>
-  </entry>
-  <entry>
     <title>Cannabis Device Charger &amp; Cable Guide</title>
     <id>https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/</id>
     <link href="https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/"/>
@@ -190,61 +246,5 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <published>2026-12-04T00:00:00Z</published>
     <summary>Choose a cannabis accessory gift by adult consent, exact task, compatibility, safety, returns, recalls, ownership cost, and a no-buy option.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis &amp; Caffeine: Co-Use Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-caffeine-co-use-energy-drinks-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-caffeine-co-use-energy-drinks-guide/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-12-04T00:00:00Z</published>
-    <summary>Separate cannabis and caffeine effects, audit coffee and energy-drink labels, record timing and symptoms, and keep a sober safety plan.</summary>
-  </entry>
-  <entry>
-    <title>Accessible Cannabis Tools: Buying Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-10-17T00:00:00Z</published>
-    <summary>Compare cannabis aids for grip, one-handed tasks, tremor, low vision, reach, memory, and locked storage without defeating child resistance.</summary>
-  </entry>
-  <entry>
-    <title>TCB S1 CBD Hemp Germplasm Field Note</title>
-    <id>https://bigbudman.com/strains/tcb-s1-cbd-hemp/</id>
-    <link href="https://bigbudman.com/strains/tcb-s1-cbd-hemp/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <published>2026-12-03T00:00:00Z</published>
-    <summary>TCB S1 field note: USDA accession G 33462 identity, three-sample research observations, compliance limits, preliminary notes, and exact-lot checks.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Timer &amp; Controller Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <published>2026-11-01T00:00:00Z</published>
-    <summary>Compare a home-grow timer or controller by exact loads, ratings, fail state, manual override, schedule evidence, support, recall status, and total cost.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Electrical Load &amp; Circuit Planner</title>
-    <id>https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/</id>
-    <link href="https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <published>2026-12-03T00:00:00Z</published>
-    <summary>Inventory home-grow electrical loads, map simultaneous use, compare monitoring options, estimate energy cost, and prepare an electrician handoff.</summary>
-  </entry>
-  <entry>
-    <title>Fast-Acting Cannabis Edibles: Claims Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <published>2026-11-24T00:00:00Z</published>
-    <summary>Evaluate fast-acting, rapid-onset, nano, and water-soluble cannabis edible claims using the exact label, lot, evidence, timing, and safety boundaries.</summary>
-  </entry>
-  <entry>
-    <title>Falkowski CBD Mix Hemp Germplasm Field Note</title>
-    <id>https://bigbudman.com/strains/falkowski-cbd-mix-hemp/</id>
-    <link href="https://bigbudman.com/strains/falkowski-cbd-mix-hemp/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <published>2026-12-02T00:00:00Z</published>
-    <summary>Falkowski CBD Mix field note: USDA accession identity, population variability, research-sample limits, crop compliance, and exact-lot product checks.</summary>
   </entry>
 </feed>

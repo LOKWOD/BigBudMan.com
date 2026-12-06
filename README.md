@@ -6,7 +6,7 @@ Big Bud Man is a fast, zero-dependency editorial publication for adults 21+. It 
 
 ## Included
 
-- 390 indexable pages, including 137 strain field notes, 50 state-law guides, 129 practical guide-library entries, 54 gear guides, a chronological updates page, a dated searchable site index, and machine-readable coverage, source-review, link, and discovery-status inventories, plus custom thank-you and 404 pages
+- 392 indexable pages, including 137 strain field notes, 50 state-law guides, 130 practical guide-library entries, 55 gear guides, a chronological updates page, a dated searchable site index, and machine-readable coverage, source-review, link, and discovery-status inventories, plus custom thank-you and 404 pages
 - 21+ age gate stored only in browser local storage
 - Responsive editorial design with original studio imagery, custom graphics, and operating-system forced-color support
 - Client-side site search with an on-device saved-reading manager and copyable reading list, searchable topic-filtered guide and gear libraries, strain filters, a searchable status-filtered 50-state law library, semantic current-page navigation, and a keyboard- and screen-reader-aware three-step guide finder
@@ -46,3 +46,4 @@ A push to `main` verifies the deployable source archive against its committed SH
 ## Editorial maintenance
 
 Legal pages show a review date and link to the responsible state regulator, health department, commission, or legislature, plus the NCSL 50-state baseline and current DEA rulemaking record. Recheck every legal and health claim before materially changing those pages. See `/editorial-policy/` and `/affiliate-disclosure/` for publishing standards.
+
