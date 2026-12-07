@@ -1,10 +1,10 @@
 """December 7, 2026 editorial release.
 
 This release adds a respiratory-safety handoff for people with asthma or
-COPD, a product-neutral home-grow leak-protection buying guide, and a clearer
-health decision map on the guide hub. Search Console is used as a restraint:
-the available samples are too small, distant, or recently reinforced to
-justify another page in those query families.
+COPD, a product-neutral home-grow leak-protection buying guide, and an
+evidence-bounded Berry Blossom CBD-hemp public-record field note. Search
+Console is used as a restraint: the available samples are too small, distant,
+or recently reinforced to justify another page in those query families.
 """
 
 from content_guides import table
@@ -207,8 +207,112 @@ LEAK_GUIDE = {
 }
 
 
+BERRY_BLOSSOM_RECORD = {
+    "slug": "berry-blossom-cbd-hemp",
+    "name": "Berry Blossom CBD Hemp Public-Record Field Note",
+    "type": "CBD-dominant floral hemp name across research and regulator records",
+    "color": "pale",
+    "image": "",
+    "lean": "cbd",
+    "cannabinoid": "hemp",
+    "aliases": ["Berry Blossom", "G 33269"],
+    "lineage": "No pedigree or breeder is established by the public records reviewed; USDA records accession G 33269 as donated by Cornell University researchers",
+    "era": "Named in 2020-2021 Utah field trials, a 2021 Nevada field study, state program summaries through 2023, and a USDA accession received in 2022",
+    "shorthand": "One cultivar name; separate accession, study entry, crop sample, state program result, seed lot, and finished product",
+    "story": "Berry Blossom is a useful research-literacy case because USDA, university, and state program records all use the name while documenting different biological material, places, years, sampling systems, and decision purposes.",
+    "reality": "The public records do not establish that every item sold as Berry Blossom is the USDA accession or a tested research entry. They do not supply a universal lineage, chemistry, terpene profile, aroma, effect, medical outcome, crop performance, or legal status.",
+    "caution": "Do not transfer a Utah plot result, a USDA accession observation, or a state program aggregate to another seed lot, crop, package, jurisdiction, or person. Current official sampling, testing, and the controlling program decide a crop lot; exact-package evidence governs a consumer product.",
+    "aromas": ["No verified universal aroma", "No effect prediction", "Records are not interchangeable", "Exact lot required"],
+    "source_url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah",
+    "source_label": "Utah State University Extension — Outdoor Floral Hemp Research in Utah",
+    "hub_label": "CBD HEMP · PUBLIC-RECORD CROSSCHECK",
+    "updated": "December 7, 2026",
+}
+
+
+BERRY_BLOSSOM_PAGE = {
+    "path": "strains/berry-blossom-cbd-hemp/index.html",
+    "title": "Berry Blossom CBD Hemp Field Note | Big Bud Man",
+    "description": "Compare Berry Blossom across USDA, university, and state records without turning a shared name or historical result into a lot or compliance promise.",
+    "category": "Berry Blossom CBD-hemp cultivar-name and public-record comparison",
+    "keywords": "Berry Blossom CBD hemp cultivar USDA G 33269 Utah trial Arkansas California compliance public record exact lot",
+    "h1": "One name.<br>Five evidence lanes.",
+    "dek": "Berry Blossom appears in a USDA accession, university field research, and state hemp-program summaries. Those records can be compared; they cannot be merged into a universal plant, potency, effect, seed, or compliance claim.",
+    "read_time": "20 min read",
+    "published": "December 7, 2026",
+    "updated": "December 7, 2026",
+    "notice": "Adult 21+ hemp-record and research-literacy education—not legal advice, seed authentication, a cultivation plan, crop recommendation, chemistry or compliance guarantee, medical guidance, or a product review. Hemp production, sampling, testing, seed movement, flower products, and extracts vary by jurisdiction and date. Verify the current official program, exact material, and exact lot before acting.",
+    "takeaways": [
+        "USDA GRIN records Berry Blossom as Cannabis sativa accession G 33269, received in 2022 and donated by Cornell University researchers. An accession record identifies maintained germplasm; it does not authenticate every commercial use of the name.",
+        "Utah State University reports Berry Blossom in 2020-2021 outdoor trials. Its published ranges describe those site-years and methods—not a permanent CBD, THC, biomass, yield, maturity, or compliance specification.",
+        "The Arkansas and California program summaries do not tell the same simple story. Their counts came from different jurisdictions, years, samples, rules, and decision systems; neither aggregate clears a new crop lot elsewhere.",
+        "A research plot, USDA accession, state compliance sample, offered seed lot, harvested crop lot, and finished retail product are different evidence objects even when they share the words Berry Blossom.",
+        "No reviewed primary record supports a universal aroma, terpene profile, consumer effect, medical use, price, availability, or breeder pedigree. Preserve those unknowns instead of filling them with retailer folklore.",
+    ],
+    "sections": [
+        (
+            "profile",
+            "The evidence-bounded profile",
+            '''<div class="strain-profile-intro strain-profile-intro--pale"><div class="strain-profile-photo strain-profile-photo--no-image"><span>IMAGE WITHHELD</span><b>No verified cultivar photograph</b><small>The reviewed records contain research and program context, but Big Bud Man does not have a separately licensed photograph with a defensible chain to USDA accession G 33269, a Utah trial entry, a state sample, or a current finished lot. A generic hemp image would authenticate none of them.</small></div><dl><div><dt>RECORDED NAME</dt><dd>Berry Blossom</dd></div><div><dt>USDA ACCESSION</dt><dd>G 33269 · Cannabis sativa L.</dd></div><div><dt>UTAH STUDY YEARS</dt><dd>2020-2021 within a broader 2020-2022 cultivar program</dd></div><div><dt>NEVADA STUDY</dt><dd>One of three floral-hemp cultivars in a 2021 nitrogen field experiment</dd></div><div><dt>STATE SUMMARIES</dt><dd>California data through 2023 · Arkansas list dated December 5, 2025</dd></div><div><dt>PEDIGREE</dt><dd>Not established by the reviewed primary records</dd></div><div><dt>CONSUMER BOUNDARY</dt><dd>No universal potency, terpene, aroma, effect, medical use, compliance, yield, availability, or product identity</dd></div></dl></div>''',
+        ),
+        (
+            "objects",
+            "Keep six objects separate",
+            table(
+                ["Evidence object", "What it can identify", "What it cannot prove"],
+                [
+                    ["USDA accession", "Maintained germplasm G 33269, donor and receipt record, curator notes, and observations tied to that accession", "Every commercial Berry Blossom seed, crop, package, breeder claim, or future performance"],
+                    ["University trial entry", "Named material evaluated at a stated place, year, design, treatment, harvest, and method", "A universal cultivar specification or result in another environment"],
+                    ["State-program aggregate", "Counts or outcomes collected under that program's dates, definitions, samples, and rules", "A nationwide rate, genetic cause, or legal decision for a new lot"],
+                    ["Offered seed or clone lot", "Current seller, source, lot, invoice, label, quantity, transfer terms, and claims", "Connection to an accession or study merely because the name matches"],
+                    ["Crop lot and compliance sample", "Registered site or lot, authorized sampler, sample ID, laboratory result, uncertainty, and official decision", "Every plant, another field, another harvest, or a finished product"],
+                    ["Finished product lot", "Responsible business, category, package, ingredients, lot, dates, report, warnings, and recall route", "Seed identity, field performance, personal effect, or medical outcome"],
+                ],
+            ) + '<p>Use the narrowest truthful noun. “Berry Blossom appeared in this record” is defensible. “Berry Blossom is always compliant” is not.</p>',
+        ),
+        (
+            "records",
+            "Read the public records side by side",
+            table(
+                ["Record", "What it reports", "Boundary that must travel with it"],
+                [
+                    ["USDA GRIN · G 33269", "Cultivar name Berry Blossom; accession received March 31, 2022; donated by Cornell researchers; curator notes include very late flowering in a 2024 research context", "An accession observation is not a seller specification, crop forecast, or authentication of same-name material"],
+                    ["Utah State University", "Berry Blossom appears in 2020-2021 outdoor trials; the extension synthesis reports 1.37-1.44 tons/acre floral biomass, 92-121 pounds/acre CBD yield, and 0.15-0.21% THC at harvest", "Ranges belong to those two site-years, harvests, calculations, and study threshold; they are not a current label or guarantee"],
+                    ["University of Nevada, Reno", "A 2021 field experiment included Berry Blossom, Red Bordeaux, and Tahoe Cinco under no supplemental nitrogen and 90 kg/ha nitrogen treatments", "A treatment study can describe its design and measured response; it does not supply a consumer dose, cultivation prescription, or universal cultivar ranking"],
+                    ["California program update · March 2024", "The summary lists five years tested through 2023, with 139 results below 0.3%, one between 0.3% and 1%, none above 1%, and a displayed 99.29% passing figure", "A historical state aggregate does not reveal identity of each lot, establish genetics as the cause, or clear a future lot"],
+                    ["Arkansas variety list · December 5, 2025", "The list labels Berry Blossom a variety of concern; last tested in 2023; maximum 0.50%; 21 results at or below 0.30%, nine from 0.31-0.36%, and eight at or above 0.37%", "Arkansas program categories and counts serve that program; do not import them as a national ban, permanent trait, or product judgment"],
+                ],
+            ) + '<p>The California and Arkansas rows are not a head-to-head experiment. Different programs can sample different lots, populations, environments, dates, and decision thresholds. The responsible conclusion is that the name cannot replace a current lot-specific compliance chain.</p>',
+        ),
+        (
+            "claim-audit",
+            "Audit a Berry Blossom claim before repeating it",
+            '''<ol class="numbered-list"><li><b>Name the object.</b><p>Is the claim about G 33269, a named research entry, a commercial seed lot, a registered crop lot, a state sample, or a retail package?</p></li><li><b>Attach place and time.</b><p>Record jurisdiction, site, season, observation or sample date, harvest point, and report date. A result without its setting is not portable evidence.</p></li><li><b>Preserve the method and unit.</b><p>Keep dry-weight basis, analyte, total-versus-delta-9 wording, sample type, laboratory or field method, uncertainty, yield basis, and denominator with the number.</p></li><li><b>Identify the decision maker.</b><p>Separate a researcher describing observations from a regulator deciding crop status and a business making a package claim.</p></li><li><b>Look for the identity bridge.</b><p>Require documentation connecting the offered material to the cited accession, study, crop sample, or package lot. A matching name or photograph is not a bridge.</p></li><li><b>Stop at the source limit.</b><p>If the primary record does not establish pedigree, breeder, aroma, terpene profile, effect, medical use, price, or current availability, leave the field unknown.</p></li></ol>''',
+        ),
+        (
+            "current-lot",
+            "Build the current lot record",
+            '''<div class="note-template"><div><span>OBJECT</span><i>USDA accession · trial entry · seed lot · crop lot · compliance sample · package lot</i></div><div><span>IDENTITY</span><i>Exact name · accession/lot/sample ID · source · invoice or package · chain documents</i></div><div><span>SETTING</span><i>Jurisdiction · site · year · material · treatment · harvest/sample date</i></div><div><span>METHOD</span><i>Sampler · laboratory/research method · analyte · dry-weight basis · unit · uncertainty</i></div><div><span>DECISION</span><i>Research observation · program category · official lot status · product claim</i></div><div><span>CURRENT CHECK</span><i>Controlling agency · current rule · license/registration · recall or enforcement route</i></div><div><span>UNKNOWN</span><i>Pedigree · breeder · identity bridge · chemistry · aroma/effect · availability</i></div><div><span>EXIT</span><i>Name-only match · missing lot · stale rule · mismatched report · unsupported medical/effect claim</i></div></div><p>A complete-looking record is not necessarily a connected record. If the identity bridge is missing, label the source as background and evaluate the current lot on its own evidence.</p>''',
+        ),
+        (
+            "sources",
+            "Primary research and regulator records",
+            '''<div class="official-links"><a href="https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah" rel="noopener"><b>Utah State University Extension: Outdoor Floral Hemp Research</b><span>Study design, cultivar years, Berry Blossom ranges, harvest timing, and transfer limits ↗</span></a><a href="https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=2137332" rel="noopener"><b>USDA GRIN-Global: Berry Blossom accession G 33269</b><span>Taxonomy, accession identity, receipt, donors, identifiers, and curator narrative ↗</span></a><a href="https://naes.unr.edu/publication.aspx?PubID=5017" rel="noopener"><b>University of Nevada, Reno: Floral Hemp Nitrogen Field Study</b><span>2021 study purpose, cultivar set, treatments, and research boundary ↗</span></a><a href="https://www.cdfa.ca.gov/plant/industrialhemp/docs/2024/20240315_hemp_program_updates.pdf" rel="noopener"><b>California Department of Food and Agriculture: March 2024 Hemp Update</b><span>Displayed Berry Blossom testing years, result counts, and passing percentage ↗</span></a><a href="https://media.ark.org/agri/SUMMARY-OF-VARIETIES-LIST-AR-HEMP-PROGRAM-20251205.pdf" rel="noopener"><b>Arkansas Department of Agriculture: December 2025 Variety Summary</b><span>Program designation, last test year, maximum, and result bands ↗</span></a><a href="https://www.ams.usda.gov/rules-regulations/hemp" rel="noopener"><b>USDA AMS: Domestic Hemp Production Program</b><span>Current federal production framework and official check-current route ↗</span></a></div><p class="micro">Sources reviewed December 7, 2026. State summaries are dated historical records; reopen the current controlling program before acting. The cross-record matrix and current-lot worksheet are original editorial tools. No seed, plant, crop, package, laboratory result, price, availability, aroma, effect, or medical outcome was tested or verified by Big Bud Man.</p>''',
+        ),
+    ],
+    "related": [
+        ("guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/", "IDENTITY TERMS", "Keep cultivar name, accession, seed lot, crop lot, sample, chemotype, and finished product separate"),
+        ("guides/cbd-hemp-flower-label-legal-guide/", "CBD-HEMP PACKAGE", "Verify the category, responsible business, package, exact lot, report, claims, and current rule"),
+        ("guides/cannabis-certificate-of-analysis-coa-guide/", "EXACT-LOT REPORT", "Match the sample, product lot, methods, analytes, units, limits, uncertainty, and decision"),
+        ("strains/queen-dream-cbd-hemp/", "FIELD-TRIAL CONTRAST", "Compare a single university trial entry with a name spanning accession, research, and state-program records"),
+    ],
+}
+
+
 NEW_GUIDES = [RESPIRATORY_GUIDE]
 NEW_GEAR = [LEAK_GUIDE]
+NEW_STRAIN_RECORDS = [BERRY_BLOSSOM_RECORD]
+NEW_STRAIN_PAGES = [BERRY_BLOSSOM_PAGE]
 
 
 RECIPROCAL_LINKS = {
@@ -236,17 +340,29 @@ RECIPROCAL_LINKS = {
     "gear/cannabis-gear-comparison-worksheet/index.html": [
         ("gear/home-grow-leak-detector-water-shutoff-buying-guide/", "LEAK-SYSTEM COMPARISON", "Compare no purchase, local detection, and connected shutoff by fit, fail state, test, service, return, and first-year cost"),
     ],
+    "guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/index.html": [
+        ("strains/berry-blossom-cbd-hemp/", "PUBLIC-RECORD CROSSCHECK", "Separate the Berry Blossom name, USDA accession, university entry, state samples, seed lot, crop lot, and finished product"),
+    ],
+    "guides/cbd-hemp-flower-label-legal-guide/index.html": [
+        ("strains/berry-blossom-cbd-hemp/", "BERRY BLOSSOM RECORDS", "Keep research and state-program records separate from a current CBD-hemp package, exact lot, report, and legal decision"),
+    ],
+    "guides/cannabis-certificate-of-analysis-coa-guide/index.html": [
+        ("strains/berry-blossom-cbd-hemp/", "HISTORICAL DATA IS NOT A COA", "Do not substitute an accession note, Utah plot range, or state aggregate for the exact current sample and lot report"),
+    ],
+    "strains/queen-dream-cbd-hemp/index.html": [
+        ("strains/berry-blossom-cbd-hemp/", "MULTI-RECORD CONTRAST", "Compare one Arizona field-trial entry with a name appearing across USDA, university, and state-program records"),
+    ],
 }
 
 REVIEWED_RELATED_PATHS = set(RECIPROCAL_LINKS)
 
 
-EDITORIAL_POLICY_APPEND = '''<section><h2>December 7 respiratory and leak-control protocol</h2><p>Respiratory coverage puts emergency signs and the person’s clinician-written asthma or COPD action plan ahead of route comparisons, keeps smoke and aerosol evidence inside current source limits, and records the exact exposure, baseline change, other triggers, prescribed response, function, and handoff without diagnosing or recommending a substitute route. Leak-control coverage separates point sensors, cable sensors, level sensors, flow monitors, point-of-use valves, and whole-home shutoffs; requires the plumbing, fire-sprinkler, power, alert, manual-override, acceptance-test, and response-owner boundaries; and keeps no purchase valid. The guide hub now exposes a health decision map so urgent, medicine, pregnancy, mental-health, respiratory, and clinician-handoff needs reach established pages through explicit crawl paths. Search Console’s small legal, strain, branded, and distant-position samples were too weak or recently addressed to redirect the release.</p></section>'''
+EDITORIAL_POLICY_APPEND = '''<section><h2>December 7 respiratory, leak-control, and cultivar-record protocol</h2><p>Respiratory coverage puts emergency signs and the person’s clinician-written asthma or COPD action plan ahead of route comparisons, keeps smoke and aerosol evidence inside current source limits, and records the exact exposure, baseline change, other triggers, prescribed response, function, and handoff without diagnosing or recommending a substitute route. Leak-control coverage separates point sensors, cable sensors, level sensors, flow monitors, point-of-use valves, and whole-home shutoffs; requires the plumbing, fire-sprinkler, power, alert, manual-override, acceptance-test, and response-owner boundaries; and keeps no purchase valid. Cultivar coverage keeps a name, USDA accession, university entry, state-program aggregate, seed lot, crop lot, compliance sample, and finished product in separate evidence lanes; dated California and Arkansas summaries are not blended into a national rate or current legal decision. The guide hub now exposes a health decision map, while reciprocal links connect the Berry Blossom field note to identity, CBD-hemp label, exact-lot report, and established cultivar pages. Search Console’s small legal, strain, branded, and distant-position samples were too weak or recently addressed to redirect the release.</p></section>'''
 
 
 PUBLICATION_MANIFEST = {
     "publication_date": "2026-12-07",
-    "page_count": 2,
+    "page_count": 3,
     "pages": [
         {
             "title": "Cannabis, Asthma & COPD: Respiratory Safety",
@@ -262,24 +378,34 @@ PUBLICATION_MANIFEST = {
             "portfolio_label": "Exploration",
             "search_intent": "compare local water alarms, sensor cables, flow monitors, point-of-use valves, and whole-home shutoff systems by leak map, fit, fail state, response, testing, and ownership cost",
         },
+        {
+            "title": "Berry Blossom CBD Hemp: Public-Record Field Note",
+            "url": "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
+            "department": "strains",
+            "portfolio_label": "Authority-expansion",
+            "search_intent": "compare Berry Blossom across a USDA accession, university trials, state hemp-program summaries, and current lot evidence without turning a shared name or historical result into identity, compliance, effect, or product claims",
+        },
     ],
     "improvements": [
         {"portfolio_label": "Authority-expansion", "name": "Respiratory safety and clinician-handoff asset"},
         {"portfolio_label": "Exploration", "name": "Leak detection and automatic shutoff buying guide"},
+        {"portfolio_label": "Authority-expansion", "name": "Berry Blossom public-record and current-lot evidence translator"},
         {"portfolio_label": "Authority-expansion", "name": "Health decision map and reciprocal crawl-path upgrade"},
     ],
     "search_console": {
         "report_generated": "2026-12-03",
         "window": "2026-11-03 through 2026-11-30",
-        "decision": "No item is primarily Data-led. The position-8 vape-disposal opportunity was materially reinforced on November 29 and is not repeated; the report therefore served as a duplication guardrail while the release expands distinct respiratory and property-risk needs.",
+        "decision": "No item is primarily Data-led. The position-8 vape-disposal opportunity was materially reinforced on November 29 and is not repeated; the report therefore served as a duplication guardrail while the release expands distinct respiratory, property-risk, and CBD-hemp research-literacy needs.",
         "ignored_as_weak_or_irrelevant": "Arkansas, Illinois, The Wife, and adult-use terms had two to five impressions; branded navigation is not editorial demand; Blue Dream terms were around positions 49-56. Those samples were too small, duplicative, branded, or distant to steer the batch.",
     },
-    "authority": {"action": "Published a citation-ready respiratory exposure and symptom handoff card, added an explicit health decision map to the guide hub, and created reciprocal contextual paths from established lung-health, allergy, nicotine, clinician, watering, electrical, fire-safety, and gear-comparison pages. No outreach was sent and no speculative target was logged."},
+    "authority": {"action": "Published a citation-ready respiratory exposure and symptom handoff card and a Berry Blossom public-record comparison with a reusable current-lot worksheet; added an explicit health decision map to the guide hub; and created reciprocal contextual paths from established lung-health, allergy, nicotine, clinician, watering, electrical, fire-safety, gear-comparison, cultivar-identity, CBD-label, CoA, and Queen Dream pages. No outreach was sent and no speculative target was logged."},
     "monetization": {"affiliate_links_added": 0, "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a high-intent, product-neutral leak-system comparison with a leak map, no-purchase baseline, three-option framework, first-year cost fields, exact-system fit, return-window acceptance test, recalls/support checks, and clear exit conditions—without a merchant, model, live price, rating, stock claim, discount, or paid placement."},
-    "image_qa": {"editorial_placements": 0, "affiliate_or_product_images": 0, "note": "No new or changed image was needed. Evidence tables, decision maps, and printable records communicate the work without an unverifiable patient, device, plumbing, grow-room, merchant, or product photograph. Existing brand assets remain unchanged."},
+    "image_qa": {"editorial_placements": 0, "affiliate_or_product_images": 0, "note": "No new or changed image was needed. Evidence tables, decision maps, and printable records communicate the work without an unverifiable patient, device, plumbing, grow-room, cultivar, seed, merchant, or product photograph. The Berry Blossom page explicitly withholds a generic cultivar image. Existing brand assets remain unchanged."},
     "freshness_surfaces": {
         "https://bigbudman.com/guides/": "2026-12-07",
         "https://bigbudman.com/gear/": "2026-12-07",
+        "https://bigbudman.com/strains/": "2026-12-07",
+        "https://bigbudman.com/strains/berry-blossom-cbd-hemp/": "2026-12-07",
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/": "2026-12-07",
         "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/": "2026-12-07",
         "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/": "2026-12-07",
@@ -290,6 +416,10 @@ PUBLICATION_MANIFEST = {
         "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-07",
         "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-07",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-07",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-07",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-07",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-07",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/": "2026-12-07",
         "https://bigbudman.com/editorial-policy/": "2026-12-07",
         "https://bigbudman.com/updates/": "2026-12-07",
         "https://bigbudman.com/site-index/": "2026-12-07"
@@ -297,6 +427,7 @@ PUBLICATION_MANIFEST = {
     "surfaces": [
         "respiratory emergency gate, smoke and vape evidence boundaries, baseline-change record, action-plan boundary, printable handoff, household source control, and CDC/NHLBI/MedlinePlus sources",
         "leak-source map, technology comparison, shutoff and fire-sprinkler boundary, alert and data chain, three-option comparison, first-year cost, acceptance test, wet-electrical response, and EPA/CPSC sources",
+        "Berry Blossom accession, university-trial, state-program, seed-lot, crop-lot, compliance-sample, and finished-product boundaries; five-record comparison; claim audit; current-lot worksheet; and USDA/USU/UNR/CDFA/Arkansas sources",
         "guide-hub health decision map, guide and gear cards, reciprocal topic-cluster paths, editorial policy, updates, site index, search, feed, canonical and legacy sitemap, inventory, source ledger, and discovery status"
     ],
 }
@@ -329,6 +460,19 @@ RELEASE_SOURCE_LEDGER = {
                 {"url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P10180TF.txt", "role": "Point-of-entry and point-of-use system considerations"},
                 {"url": "https://www.cpsc.gov/safety-education/safety-guides/electronics-and-electrical-home/gfci-fact-sheet", "role": "GFCI wet-location electrical safety context"},
                 {"url": "https://www.cpsc.gov/safety-education/safety-guides/home/electrical-safety", "role": "Household electrical safety and qualified repair"},
+            ],
+        },
+        {
+            "page": "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
+            "label": "Authority-expansion",
+            "reviewed": "2026-12-07",
+            "official_sources": [
+                {"url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah", "role": "Utah cultivar-study years, Berry Blossom ranges, harvest timing, and study-transfer limits"},
+                {"url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=2137332", "role": "USDA accession G 33269 identity, receipt, donors, identifiers, and curator narrative"},
+                {"url": "https://naes.unr.edu/publication.aspx?PubID=5017", "role": "Nevada 2021 nitrogen field-study design and cultivar set"},
+                {"url": "https://www.cdfa.ca.gov/plant/industrialhemp/docs/2024/20240315_hemp_program_updates.pdf", "role": "California historical Berry Blossom testing counts through 2023"},
+                {"url": "https://media.ark.org/agri/SUMMARY-OF-VARIETIES-LIST-AR-HEMP-PROGRAM-20251205.pdf", "role": "Arkansas dated variety designation, maximum, and result bands"},
+                {"url": "https://www.ams.usda.gov/rules-regulations/hemp", "role": "Current federal hemp-production framework and check-current route"},
             ],
         },
         {

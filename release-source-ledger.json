@@ -61,6 +61,37 @@
       ]
     },
     {
+      "page": "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-07",
+      "official_sources": [
+        {
+          "url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah",
+          "role": "Utah cultivar-study years, Berry Blossom ranges, harvest timing, and study-transfer limits"
+        },
+        {
+          "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=2137332",
+          "role": "USDA accession G 33269 identity, receipt, donors, identifiers, and curator narrative"
+        },
+        {
+          "url": "https://naes.unr.edu/publication.aspx?PubID=5017",
+          "role": "Nevada 2021 nitrogen field-study design and cultivar set"
+        },
+        {
+          "url": "https://www.cdfa.ca.gov/plant/industrialhemp/docs/2024/20240315_hemp_program_updates.pdf",
+          "role": "California historical Berry Blossom testing counts through 2023"
+        },
+        {
+          "url": "https://media.ark.org/agri/SUMMARY-OF-VARIETIES-LIST-AR-HEMP-PROGRAM-20251205.pdf",
+          "role": "Arkansas dated variety designation, maximum, and result bands"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp",
+          "role": "Current federal hemp-production framework and check-current route"
+        }
+      ]
+    },
+    {
       "page": "https://bigbudman.com/guides/",
       "label": "Authority-expansion",
       "reviewed": "2026-12-07",

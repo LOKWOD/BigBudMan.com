@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-07",
-  "page_count": 2,
+  "page_count": 3,
   "pages": [
     {
       "title": "Cannabis, Asthma & COPD: Respiratory Safety",
@@ -15,6 +15,13 @@
       "department": "gear",
       "portfolio_label": "Exploration",
       "search_intent": "compare local water alarms, sensor cables, flow monitors, point-of-use valves, and whole-home shutoff systems by leak map, fit, fail state, response, testing, and ownership cost"
+    },
+    {
+      "title": "Berry Blossom CBD Hemp: Public-Record Field Note",
+      "url": "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "compare Berry Blossom across a USDA accession, university trials, state hemp-program summaries, and current lot evidence without turning a shared name or historical result into identity, compliance, effect, or product claims"
     }
   ],
   "improvements": [
@@ -28,17 +35,21 @@
     },
     {
       "portfolio_label": "Authority-expansion",
+      "name": "Berry Blossom public-record and current-lot evidence translator"
+    },
+    {
+      "portfolio_label": "Authority-expansion",
       "name": "Health decision map and reciprocal crawl-path upgrade"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "decision": "No item is primarily Data-led. The position-8 vape-disposal opportunity was materially reinforced on November 29 and is not repeated; the report therefore served as a duplication guardrail while the release expands distinct respiratory and property-risk needs.",
+    "decision": "No item is primarily Data-led. The position-8 vape-disposal opportunity was materially reinforced on November 29 and is not repeated; the report therefore served as a duplication guardrail while the release expands distinct respiratory, property-risk, and CBD-hemp research-literacy needs.",
     "ignored_as_weak_or_irrelevant": "Arkansas, Illinois, The Wife, and adult-use terms had two to five impressions; branded navigation is not editorial demand; Blue Dream terms were around positions 49-56. Those samples were too small, duplicative, branded, or distant to steer the batch."
   },
   "authority": {
-    "action": "Published a citation-ready respiratory exposure and symptom handoff card, added an explicit health decision map to the guide hub, and created reciprocal contextual paths from established lung-health, allergy, nicotine, clinician, watering, electrical, fire-safety, and gear-comparison pages. No outreach was sent and no speculative target was logged."
+    "action": "Published a citation-ready respiratory exposure and symptom handoff card and a Berry Blossom public-record comparison with a reusable current-lot worksheet; added an explicit health decision map to the guide hub; and created reciprocal contextual paths from established lung-health, allergy, nicotine, clinician, watering, electrical, fire-safety, gear-comparison, cultivar-identity, CBD-label, CoA, and Queen Dream pages. No outreach was sent and no speculative target was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -47,11 +58,13 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. Evidence tables, decision maps, and printable records communicate the work without an unverifiable patient, device, plumbing, grow-room, merchant, or product photograph. Existing brand assets remain unchanged."
+    "note": "No new or changed image was needed. Evidence tables, decision maps, and printable records communicate the work without an unverifiable patient, device, plumbing, grow-room, cultivar, seed, merchant, or product photograph. The Berry Blossom page explicitly withholds a generic cultivar image. Existing brand assets remain unchanged."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/guides/": "2026-12-07",
     "https://bigbudman.com/gear/": "2026-12-07",
+    "https://bigbudman.com/strains/": "2026-12-07",
+    "https://bigbudman.com/strains/berry-blossom-cbd-hemp/": "2026-12-07",
     "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/": "2026-12-07",
     "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/": "2026-12-07",
     "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/": "2026-12-07",
@@ -62,6 +75,10 @@
     "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-07",
     "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-07",
     "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-07",
+    "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-07",
+    "https://bigbudman.com/strains/queen-dream-cbd-hemp/": "2026-12-07",
     "https://bigbudman.com/editorial-policy/": "2026-12-07",
     "https://bigbudman.com/updates/": "2026-12-07",
     "https://bigbudman.com/site-index/": "2026-12-07"
@@ -69,6 +86,7 @@
   "surfaces": [
     "respiratory emergency gate, smoke and vape evidence boundaries, baseline-change record, action-plan boundary, printable handoff, household source control, and CDC/NHLBI/MedlinePlus sources",
     "leak-source map, technology comparison, shutoff and fire-sprinkler boundary, alert and data chain, three-option comparison, first-year cost, acceptance test, wet-electrical response, and EPA/CPSC sources",
+    "Berry Blossom accession, university-trial, state-program, seed-lot, crop-lot, compliance-sample, and finished-product boundaries; five-record comparison; claim audit; current-lot worksheet; and USDA/USU/UNR/CDFA/Arkansas sources",
     "guide-hub health decision map, guide and gear cards, reciprocal topic-cluster paths, editorial policy, updates, site index, search, feed, canonical and legacy sitemap, inventory, source ledger, and discovery status"
   ]
 }
