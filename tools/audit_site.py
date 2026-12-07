@@ -829,7 +829,7 @@ def main() -> int:
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
         if (
-            discovery_status.get("generated") != "2026-12-06"
+            discovery_status.get("generated") != "2026-12-07"
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -848,10 +848,10 @@ def main() -> int:
         ledger_entries = source_ledger.get("entries", [])
         manifest_pages = {entry.get("url") for entry in batch.get("pages", [])}
         ledger_pages = {entry.get("page") for entry in ledger_entries}
-        if source_ledger.get("generated") != "2026-12-06" or len(ledger_entries) < 3 or not manifest_pages.issubset(ledger_pages):
-            failures.append("Release source ledger does not cover every December 6 publication item")
+        if source_ledger.get("generated") != "2026-12-07" or len(ledger_entries) < 3 or not manifest_pages.issubset(ledger_pages):
+            failures.append("Release source ledger does not cover every December 7 publication item")
         for entry in source_ledger.get("entries", []):
-            if entry.get("reviewed") != "2026-12-06" or not entry.get("official_sources"):
+            if entry.get("reviewed") != "2026-12-07" or not entry.get("official_sources"):
                 failures.append("Release source ledger entry is missing its review date or official sources")
         stylesheet = (ROOT / "sitemap.xsl").read_text(encoding="utf-8")
         for marker in ("Big Bud Man XML Sitemap", "canonical URLs", "/discovery-status.json", "count(s:urlset/s:url)"):
@@ -1802,6 +1802,44 @@ def main() -> int:
             "A cultivar name never clears a crop",
             "University of Arizona Cooperative Extension: 2020 CBD Hemp Variety Trial",
             "No verified cultivar photograph",
+        )
+        # December 7 adds a respiratory action-plan handoff, a product-neutral
+        # leak-protection buying system, and an explicit health decision map.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-07" if marker == "2026-12-06" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 7, 2026" if marker == "Policy reviewed December 6, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 7 respiratory and leak-control protocol",
+            "Respiratory coverage puts emergency signs",
+            "Leak-control coverage separates point sensors",
+        )
+        discovery_checks["guides/index.html"] += (
+            "HEALTH DECISION MAP",
+            "cannabis-asthma-copd-respiratory-symptom-guide/",
+            "Cannabis, asthma, and COPD safety",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-leak-detector-water-shutoff-buying-guide/",
+            "Choose leak detection and shutoff protection",
+        )
+        discovery_checks["guides/cannabis-asthma-copd-respiratory-symptom-guide/index.html"] = (
+            "Protect the breath. Preserve the evidence.",
+            "Use the breathing-safety gate before the worksheet",
+            "Copy or print the respiratory exposure handoff",
+            "CDC: Cannabis and Lung Health",
+            "A route change is a clinician conversation",
+        )
+        discovery_checks["gear/home-grow-leak-detector-water-shutoff-buying-guide/index.html"] = (
+            "Map the leak. Then choose the control.",
+            "Match the technology to the failure",
+            "Compare three complete options—including no purchase",
+            "EPA WaterSense: Leak Detection Guide for Homeowners",
+            "No product, model, merchant, image, price, rating, or affiliate offer was tested, ranked, or endorsed",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

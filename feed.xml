@@ -4,9 +4,89 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>How to Talk to Your Doctor About Cannabis</title>
+    <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
+    <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-10-27T00:00:00Z</published>
+    <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Watering Tools Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-11-09T00:00:00Z</published>
+    <summary>Compare lawful home-grow watering cans, wands, reservoirs, and pumps by the task, measured delivery, materials, spills, power, cleaning, parts, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Leak Detector &amp; Water Shutoff Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <summary>Compare water alarms, sensor cables, flow monitors, and shutoff systems by leak map, installation, alerts, fail state, testing, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Electrical Load &amp; Circuit Planner</title>
+    <id>https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/</id>
+    <link href="https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-03T00:00:00Z</published>
+    <summary>Inventory home-grow electrical loads, map simultaneous use, compare monitoring options, estimate energy cost, and prepare an electrician handoff.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis, Asthma &amp; COPD: Respiratory Safety</title>
+    <id>https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <summary>Separate cannabis smoke and vape exposure from asthma or COPD symptoms, urgent warning signs, action plans, exact-product records, and the clinician handoff.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Smoke, Vaping &amp; Lung Health</title>
+    <id>https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-09-25T00:00:00Z</published>
+    <summary>Compare cannabis smoke, vapor, dabs, and non-inhaled formats by lung exposure, evidence limits, urgent symptoms, and questions for a clinician.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Home Fire Safety Plan</title>
+    <id>https://bigbudman.com/guides/cannabis-home-fire-safety-plan/</id>
+    <link href="https://bigbudman.com/guides/cannabis-home-fire-safety-plan/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-10-30T00:00:00Z</published>
+    <summary>Build a cannabis-aware home fire plan covering alarms, escape, flames, embers, lithium batteries, indoor-grow electrical loads, and incident records.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
+    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
+    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-09-20T00:00:00Z</published>
+    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Allergy &amp; Exposure Record</title>
+    <id>https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-10-28T00:00:00Z</published>
+    <summary>Separate emergency allergy signs from irritant symptoms, preserve the exact cannabis exposure, and prepare a useful record for an allergist or clinician.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis &amp; Nicotine Co-Use Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-nicotine-tobacco-co-use-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-nicotine-tobacco-co-use-guide/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-10-29T00:00:00Z</published>
+    <summary>Separate cannabis, cigarettes, tobacco wraps, nicotine vapes, timing, symptoms, withdrawal, and quit support in one clinician-ready co-use record.</summary>
+  </entry>
   <entry>
     <title>TCB S1 CBD Hemp Germplasm Field Note</title>
     <id>https://bigbudman.com/strains/tcb-s1-cbd-hemp/</id>
@@ -40,28 +120,12 @@
     <summary>Plan a New York home cannabis grow around plant limits, residence rules, access, electrical load, moisture, records, storage, and lawful starter sources.</summary>
   </entry>
   <entry>
-    <title>How to Talk to Your Doctor About Cannabis</title>
-    <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
-    <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <published>2026-10-27T00:00:00Z</published>
-    <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
-  </entry>
-  <entry>
     <title>Home-Grow pH &amp; EC Meter Buying Guide</title>
     <id>https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/</id>
     <link href="https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/"/>
     <updated>2026-12-06T00:00:00Z</updated>
     <published>2026-10-30T00:00:00Z</published>
     <summary>Compare pH and EC meters by measurement job, range, accuracy evidence, calibration, probe care, temperature, records, and first-year system cost.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Watering Tools Buying Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/"/>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <published>2026-11-09T00:00:00Z</published>
-    <summary>Compare lawful home-grow watering cans, wands, reservoirs, and pumps by the task, measured delivery, materials, spills, power, cleaning, parts, and cost.</summary>
   </entry>
   <entry>
     <title>Home-Grow Soil Moisture Meter &amp; Sensor Guide</title>
@@ -182,69 +246,5 @@
     <updated>2026-12-05T00:00:00Z</updated>
     <published>2026-10-15T00:00:00Z</published>
     <summary>Separate cannabis intoxication, functional impairment, cannabinoid detection, poisoning, tolerance, and legal conclusions with a primary-source decision guide.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Glass Pipe &amp; Water Pipe Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <published>2026-09-13T00:00:00Z</published>
-    <summary>Compare cannabis glassware by format, materials, complete-system fit, stability, cleaning, first-year cost, returns, recalls, and retirement.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
-    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
-    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <published>2026-09-20T00:00:00Z</published>
-    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Drug Testing &amp; THC Results</title>
-    <id>https://bigbudman.com/guides/cannabis-drug-testing-thc-results-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-drug-testing-thc-results-guide/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <published>2026-09-18T00:00:00Z</published>
-    <summary>Understand cannabis drug-test screens, confirmation, specimen types, THC metabolites, CBD risk, result records, and why no universal detection countdown exists.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Accessory Return &amp; Warranty Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <published>2026-10-13T00:00:00Z</published>
-    <summary>Compare cannabis accessory return terms, warranty coverage, recall identity, evidence, deadlines, support, and safe exit routes with a date checkpoint tool.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis, Heart Rate &amp; Blood Pressure</title>
-    <id>https://bigbudman.com/guides/cannabis-heart-rate-blood-pressure-safety/</id>
-    <link href="https://bigbudman.com/guides/cannabis-heart-rate-blood-pressure-safety/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-09-13T00:00:00Z</published>
-    <summary>Understand cannabis heart-rate and blood-pressure effects, evidence limits, smoke and interaction concerns, emergency signs, and clinician questions.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis, Exercise &amp; Heat Safety</title>
-    <id>https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/</id>
-    <link href="https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-10-07T00:00:00Z</published>
-    <summary>Plan around cannabis, workouts, outdoor heat, coordination, heart symptoms, hydration, transport, medicines, and competition rules without performance claims.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis at Concerts &amp; Festivals: Checklist</title>
-    <id>https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/</id>
-    <link href="https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-12-04T00:00:00Z</published>
-    <summary>Verify cannabis rules for a concert, festival, or stadium; plan entry, heat, crowds, sober transport, storage, and emergency handoffs.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis and Driving: No Sober Timer</title>
-    <id>https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/</id>
-    <link href="https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <published>2026-09-11T00:00:00Z</published>
-    <summary>Why no universal cannabis sober timer proves driving fitness, what THC tests can and cannot show, and how to make a reliable transportation plan.</summary>
   </entry>
 </feed>

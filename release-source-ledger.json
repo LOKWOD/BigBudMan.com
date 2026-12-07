@@ -1,100 +1,77 @@
 {
-  "generated": "2026-12-06",
-  "scope_note": "This ledger covers only official or primary sources materially reviewed for the December 6, 2026 release. It is not a claim that every historical source on BigBudMan.com was rechecked on this date, and it cannot certify later changes on an external site.",
+  "generated": "2026-12-07",
+  "scope_note": "This ledger covers official sources materially reviewed for the December 7, 2026 release. It does not claim that every historical external source was rechecked on this date and cannot certify later changes.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
+      "page": "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-06",
+      "reviewed": "2026-12-07",
       "official_sources": [
         {
-          "url": "https://www.poison.org/first-aid-for-poisonings",
-          "role": "Emergency red flags and immediate response"
+          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
+          "role": "Cannabis smoke constituents, respiratory symptoms, and evidence limits"
         },
         {
-          "url": "https://www.poison.org/how-to-get-help-from-poison-control",
-          "role": "Poison Help questions and container record"
+          "url": "https://www.nhlbi.nih.gov/health/asthma/treatment-action-plan",
+          "role": "Clinician-written asthma action plans"
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/asthma/attacks",
+          "role": "Asthma-attack escalation"
+        },
+        {
+          "url": "https://www.nhlbi.nih.gov/health/copd/symptoms",
+          "role": "COPD flare triggers and emergency signs"
         },
         {
           "url": "https://www.cdc.gov/cannabis/faq/",
-          "role": "Severe cannabis reactions and help route"
+          "role": "THC vaping and EVALI background"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Edible poisoning and child-exposure risks"
-        },
-        {
-          "url": "https://medlineplus.gov/ency/patientinstructions/000718.htm",
-          "role": "Poisoning information and emergency evaluation"
+          "url": "https://medlineplus.gov/asthma.html",
+          "role": "Asthma symptoms, triggers, and care overview"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-06",
+      "reviewed": "2026-12-07",
       "official_sources": [
         {
-          "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-for-irrigation-scheduling",
-          "role": "Sensor families, placement, calibration, and limitations"
+          "url": "https://www.epa.gov/watersense/leak-detection-and-flow-monitoring-devices",
+          "role": "Device categories, alerts, shutoff, installation, and label boundary"
         },
         {
-          "url": "https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers",
-          "role": "Soil-moisture controller purpose"
+          "url": "https://www.epa.gov/system/files/documents/2026-02/ws-products-leak-flow-guide.pdf",
+          "role": "Homeowner selection, testing, maintenance, and sprinkler cautions"
         },
         {
-          "url": "https://www.epa.gov/sites/production/files/2021-02/documents/watersense_specification_for_soil_moisture-based_irrigation_controllers.pdf",
-          "role": "Sensor/controller scope and specification"
+          "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P10180TF.txt",
+          "role": "Point-of-entry and point-of-use system considerations"
         },
         {
-          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=337720",
-          "role": "Major sensor technologies"
+          "url": "https://www.cpsc.gov/safety-education/safety-guides/electronics-and-electrical-home/gfci-fact-sheet",
+          "role": "GFCI wet-location electrical safety context"
         },
         {
-          "url": "https://www.nrcs.usda.gov/getting-assistance/other-topics/organic/nrcs-assistance-for-organic-farmers/irrigation-and-water-management",
-          "role": "Site-specific irrigation-management context"
+          "url": "https://www.cpsc.gov/safety-education/safety-guides/home/electrical-safety",
+          "role": "Household electrical safety and qualified repair"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/editorial-policy/",
+      "page": "https://bigbudman.com/guides/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-06",
+      "reviewed": "2026-12-07",
       "official_sources": [
         {
-          "url": "https://schema.org/NewsMediaOrganization",
-          "role": "Publisher type and trust-policy properties"
+          "url": "https://www.nhlbi.nih.gov/health/asthma/treatment-action-plan",
+          "role": "Respiratory action-plan routing boundary"
         },
         {
-          "url": "https://schema.org/docs/news.html",
-          "role": "News publisher markup model and policy properties"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
-      "label": "Exploration",
-      "reviewed": "2026-12-06",
-      "official_sources": [
-        {
-          "url": "https://extension.arizona.edu/publication/university-arizona-2020-cbd-hemp-variety-trial",
-          "role": "Peer-reviewed publication identity, purpose, and report route"
-        },
-        {
-          "url": "https://extension.arizona.edu/sites/default/files/2024-08/az1945-2021.pdf",
-          "role": "Trial methods, site context, Queen Dream entry 14 observations, and limits"
-        },
-        {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/HempLawsandRegulations",
-          "role": "Current hemp-production legal framework"
-        },
-        {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
-          "role": "Current total-THC, sampling, testing, and uncertainty boundaries"
-        },
-        {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
-          "role": "Consumer-product and therapeutic-claim boundaries"
+          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
+          "role": "Respiratory exposure routing boundary"
         }
       ]
     }

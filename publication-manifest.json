@@ -1,75 +1,74 @@
 {
-  "publication_date": "2026-12-06",
-  "page_count": 3,
+  "publication_date": "2026-12-07",
+  "page_count": 2,
   "pages": [
     {
-      "title": "Cannabis Emergency Care Handoff Record",
-      "url": "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
+      "title": "Cannabis, Asthma & COPD: Respiratory Safety",
+      "url": "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "prepare a fast, source-backed exposure record for Poison Control, 911, urgent care, or the emergency department without delaying help or diagnosing"
+      "search_intent": "separate urgent respiratory signs, a current asthma or COPD action plan, cannabis smoke or vape exposure, other triggers, response, function, and the clinician handoff"
     },
     {
-      "title": "Home-Grow Soil Moisture Meter & Sensor Guide",
-      "url": "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/",
+      "title": "Home-Grow Leak Detector & Water Shutoff Guide",
+      "url": "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "compare no-purchase checks and root-zone sensor systems by technology, medium, placement, verification, ownership cost, and return fit"
+      "search_intent": "compare local water alarms, sensor cables, flow monitors, point-of-use valves, and whole-home shutoff systems by leak map, fit, fail state, response, testing, and ownership cost"
+    }
+  ],
+  "improvements": [
+    {
+      "portfolio_label": "Authority-expansion",
+      "name": "Respiratory safety and clinician-handoff asset"
     },
     {
-      "title": "Queen Dream CBD Hemp: Arizona Field-Trial Note",
-      "url": "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
-      "department": "strains",
       "portfolio_label": "Exploration",
-      "search_intent": "read Queen Dream as University of Arizona trial entry 14 while separating the 2020 plot observations from breeder, pedigree, current seed lot, crop compliance, finished product, and personal effects"
+      "name": "Leak detection and automatic shutoff buying guide"
+    },
+    {
+      "portfolio_label": "Authority-expansion",
+      "name": "Health decision map and reciprocal crawl-path upgrade"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "decision": "No item is primarily data-led. The actionable position-8 vape-disposal page had already been materially reinforced on November 29, so the report prevented a duplicate rather than directing another page.",
-    "ignored_as_weak_or_irrelevant": "Arkansas, Illinois, and The Wife had only two to five impressions; branded navigation was not editorial demand; Blue Dream terms remained around positions 49-56. Those samples were too small, duplicative, or distant to steer this release."
+    "decision": "No item is primarily Data-led. The position-8 vape-disposal opportunity was materially reinforced on November 29 and is not repeated; the report therefore served as a duplication guardrail while the release expands distinct respiratory and property-risk needs.",
+    "ignored_as_weak_or_irrelevant": "Arkansas, Illinois, The Wife, and adult-use terms had two to five impressions; branded navigation is not editorial demand; Blue Dream terms were around positions 49-56. Those samples were too small, duplicative, branded, or distant to steer the batch."
   },
   "authority": {
-    "action": "Published a citation-ready emergency-care handoff card; connected it to established poisoning, co-use, response-log, and clinical-handoff pages; added an evidence-bounded Queen Dream trial-to-lot translator to the CBD-hemp identity cluster; and exposed honest publisher principles, ownership, ethics, and correction URLs through validated trust schema. No outreach was sent and no speculative target was logged."
+    "action": "Published a citation-ready respiratory exposure and symptom handoff card, added an explicit health decision map to the guide hub, and created reciprocal contextual paths from established lung-health, allergy, nicotine, clinician, watering, electrical, fire-safety, and gear-comparison pages. No outreach was sent and no speculative target was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The moisture-meter guide supplies a high-intent technology comparison, exact-system record, response test, first-year cost, return-window acceptance check, and no-purchase baseline without a merchant, model, live price, rating, stock, discount, image, or paid placement."
+    "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a high-intent, product-neutral leak-system comparison with a leak map, no-purchase baseline, three-option framework, first-year cost fields, exact-system fit, return-window acceptance test, recalls/support checks, and clear exit conditions\u2014without a merchant, model, live price, rating, stock claim, discount, or paid placement."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. The emergency record, sensor tables, evidence-bounded Queen Dream profile, and established brand assets communicate the work more accurately than an unverified hospital, patient, cultivar, plant, device, merchant, or product photograph. The cultivar page explicitly withholds a generic image."
+    "note": "No new or changed image was needed. Evidence tables, decision maps, and printable records communicate the work without an unverifiable patient, device, plumbing, grow-room, merchant, or product photograph. Existing brand assets remain unchanged."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/": "2026-12-06",
-    "https://bigbudman.com/gear/": "2026-12-06",
-    "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/": "2026-12-06",
-    "https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/": "2026-12-06",
-    "https://bigbudman.com/strains/": "2026-12-06",
-    "https://bigbudman.com/strains/queen-dream-cbd-hemp/": "2026-12-06",
-    "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/": "2026-12-06",
-    "https://bigbudman.com/guides/cannabis-product-response-experience-log/": "2026-12-06",
-    "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/": "2026-12-06",
-    "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/": "2026-12-06",
-    "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/": "2026-12-06",
-    "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/": "2026-12-06",
-    "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/": "2026-12-06",
-    "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/": "2026-12-06",
-    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-06",
-    "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/": "2026-12-06",
-    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-06",
-    "https://bigbudman.com/strains/tcb-s1-cbd-hemp/": "2026-12-06",
-    "https://bigbudman.com/editorial-policy/": "2026-12-06",
-    "https://bigbudman.com/updates/": "2026-12-06",
-    "https://bigbudman.com/site-index/": "2026-12-06"
+    "https://bigbudman.com/guides/": "2026-12-07",
+    "https://bigbudman.com/gear/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/": "2026-12-07",
+    "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-nicotine-tobacco-co-use-guide/": "2026-12-07",
+    "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/": "2026-12-07",
+    "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/": "2026-12-07",
+    "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-07",
+    "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-07",
+    "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-07",
+    "https://bigbudman.com/editorial-policy/": "2026-12-07",
+    "https://bigbudman.com/updates/": "2026-12-07",
+    "https://bigbudman.com/site-index/": "2026-12-07"
   },
   "surfaces": [
-    "emergency escalation, exposure timeline, exact-product evidence, co-exposures, observations, printable handoff, and Poison Control/CDC/MedlinePlus sources",
-    "soil-moisture measurement families, medium and placement fit, response testing, three-option comparison, ownership cost, acceptance, and EPA/USDA/Extension sources",
-    "Queen Dream trial identity, plot-observation boundaries, environment, current crop-compliance chain, exact-lot record, and University of Arizona/USDA sources",
-    "NewsMediaOrganization identity, publishing principles, ethics, corrections, masthead, ownership, automated trust-schema validation, and visible editorial policy",
-    "guide, gear, and strain hubs, reciprocal topic-cluster links, updates, site index, search, feed, sitemap, inventory, source ledger, and discovery status"
+    "respiratory emergency gate, smoke and vape evidence boundaries, baseline-change record, action-plan boundary, printable handoff, household source control, and CDC/NHLBI/MedlinePlus sources",
+    "leak-source map, technology comparison, shutoff and fire-sprinkler boundary, alert and data chain, three-option comparison, first-year cost, acceptance test, wet-electrical response, and EPA/CPSC sources",
+    "guide-hub health decision map, guide and gear cards, reciprocal topic-cluster paths, editorial policy, updates, site index, search, feed, canonical and legacy sitemap, inventory, source ledger, and discovery status"
   ]
 }
