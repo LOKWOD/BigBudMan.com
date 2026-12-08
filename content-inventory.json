@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 396,
+  "page_count": 399,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -167,7 +167,7 @@
       "core_angle": "How Big Bud Man researches, writes, reviews, updates, corrects, and monetizes independent legal-cannabis education.",
       "department": "editorial-policy",
       "published": "2026-08-17",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/site-index/"
@@ -181,10 +181,10 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 56 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 57 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -213,6 +213,7 @@
         "https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
@@ -527,7 +528,7 @@
       "core_angle": "Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.",
       "department": "gear",
       "published": "2026-09-20",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
@@ -540,6 +541,7 @@
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
@@ -565,7 +567,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
-        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/"
       ]
     },
@@ -670,16 +672,17 @@
       "core_angle": "Compare a cannabis infusion appliance by intended task, food-contact materials, capacity, heat, cleaning, safety, recalls, returns, and first-year cost.",
       "department": "gear",
       "published": "2026-11-13",
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
-        "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
         "https://bigbudman.com/guides/edibles/"
       ]
@@ -692,12 +695,12 @@
       "core_angle": "Choose a kitchen thermometer for lawful cannabis infusion by measurement point, probe, range, verification, cleanup, and total cost.",
       "department": "gear",
       "published": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
-        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -705,8 +708,8 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
         "https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/",
-        "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
-        "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/"
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
+        "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/"
       ]
     },
     {
@@ -820,20 +823,21 @@
       "core_angle": "Compare a cannabis lockbox by users, contents, lock behavior, access, portability, mounting, evidence, recalls, return terms, and first-year cost.",
       "department": "gear",
       "published": "2026-11-08",
-      "updated": "2026-11-28",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/storage/"
       ]
     },
@@ -859,6 +863,31 @@
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
+      "slug": "gear/cannabis-parchment-silicone-nonstick-surface-buying-guide",
+      "title": "Parchment & Silicone Surface Guide",
+      "topic": "Cannabis parchment, silicone, and nonstick work-surface buying guide",
+      "core_angle": "Compare parchment, silicone, PTFE, and other work surfaces by intended use, food contact, heat, pressure, chemistry, reuse, and failure.",
+      "department": "gear",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
+        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
+        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/"
       ]
     },
     {
@@ -1020,11 +1049,12 @@
       "core_angle": "Compare a cannabis rosin press by job, force, plate geometry, controls, guarding, utilities, service, recalls, return testing, and ownership cost.",
       "department": "gear",
       "published": "2026-11-21",
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -1032,8 +1062,8 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
-        "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
-        "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/"
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/"
       ]
     },
     {
@@ -1072,7 +1102,6 @@
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-concentrate-container-buying-guide/",
-        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
@@ -1109,7 +1138,6 @@
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
         "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
-        "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
@@ -1730,7 +1758,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -1738,6 +1766,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
         "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
@@ -1786,6 +1815,7 @@
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-heart-rate-blood-pressure-safety/",
         "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-intoxication-impairment-detection/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-memory-attention-cognition-evidence-guide/",
@@ -1921,6 +1951,31 @@
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
         "https://bigbudman.com/guides/read-a-label/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
+      "slug": "guides/cannabis-adhd-evidence-medication-safety-guide",
+      "title": "Cannabis & ADHD: Evidence and Safety Guide",
+      "topic": "Cannabis, ADHD, attention, and medication safety",
+      "core_angle": "Separate ADHD treatment evidence from cannabis claims, attention effects, medicines, sleep, impairment, product records, and a clinician handoff.",
+      "department": "guides",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-health-evidence-library/",
+        "https://bigbudman.com/guides/cannabis-memory-attention-cognition-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
+        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
+        "https://bigbudman.com/guides/cannabis-memory-attention-cognition-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
+        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"
       ]
     },
     {
@@ -2333,6 +2388,7 @@
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-blood-donation-eligibility-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-and-sleep/",
@@ -2500,8 +2556,6 @@
         "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
-        "https://bigbudman.com/guides/cannabis-memory-attention-cognition-evidence-guide/",
-        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/site-index/",
@@ -2530,7 +2584,6 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
-        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -2633,11 +2686,12 @@
       "core_angle": "Verify cannabis rules for a concert, festival, or stadium; plan entry, heat, crowds, sober transport, storage, and emergency handoffs.",
       "department": "guides",
       "published": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
         "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
         "https://bigbudman.com/site-index/",
@@ -2646,7 +2700,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
         "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
-        "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/"
       ]
     },
@@ -2711,7 +2765,6 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
-        "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -3178,7 +3231,7 @@
       "core_angle": "Route a cannabis health question to the right evidence lane, official source, safety gate, product record, and clinician conversation.",
       "department": "guides",
       "published": "2026-11-19",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -3194,10 +3247,10 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
-        "https://bigbudman.com/guides/cannabis-depression-bipolar-mood-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
@@ -3245,7 +3298,6 @@
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
-        "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-smoke-air-quality-monitor-buying-guide/",
         "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/",
         "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/",
@@ -3261,6 +3313,31 @@
         "https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/",
         "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
+      "slug": "guides/cannabis-hotel-vacation-rental-safety-checklist",
+      "title": "Cannabis Hotel & Vacation Rental Checklist",
+      "topic": "Cannabis hotel and vacation-rental policy and safety checklist",
+      "core_angle": "Verify cannabis law, lodging policy, smoking rules, storage, guests, fire safety, batteries, transport, and checkout.",
+      "department": "guides",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/",
+        "https://bigbudman.com/guides/cannabis-rental-housing-lease-smoke-documentation-guide/",
+        "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/",
+        "https://bigbudman.com/guides/cannabis-rental-housing-lease-smoke-documentation-guide/",
+        "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/"
       ]
     },
     {
@@ -3321,16 +3398,17 @@
       "core_angle": "Separate acute, residual, and longer-term cannabis cognition evidence, then build a useful memory, attention, product, timing, and task record.",
       "department": "guides",
       "published": "2026-11-05",
-      "updated": "2026-11-05",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-next-day-impairment-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
         "https://bigbudman.com/guides/cannabis-next-day-impairment-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/"
@@ -3607,7 +3685,6 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/",
-        "https://bigbudman.com/guides/cannabis-concert-festival-stadium-venue-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-diabetes-blood-sugar-dka-safety/",
         "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-intoxication-impairment-detection/",
@@ -4018,20 +4095,21 @@
       "core_angle": "Audit cannabis rental-housing rules by lease, housing program, smoke and vapor policy, storage, guests, complaints, records, and current official sources.",
       "department": "guides",
       "published": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-smoke-odor-neighbor-shared-air-plan/",
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-moving-day-relocation-checklist/",
         "https://bigbudman.com/guides/cannabis-smoke-odor-neighbor-shared-air-plan/",
-        "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
-        "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/"
+        "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/"
       ]
     },
     {
@@ -4042,10 +4120,11 @@
       "core_angle": "Read a cannabis study without overclaiming it: identify the design, population, product, route, outcome, result, harms, conflicts, and transfer limits.",
       "department": "guides",
       "published": "2026-11-21",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
         "https://bigbudman.com/guides/cannabis-official-source-directory/",
@@ -4055,7 +4134,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/"
@@ -4097,7 +4176,6 @@
       "updated": "2026-11-30",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
-        "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
@@ -5065,9 +5143,10 @@
       "core_angle": "Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.",
       "department": "guides",
       "published": "2026-10-27",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
         "https://bigbudman.com/guides/cannabis-before-surgery-anesthesia/",
@@ -5093,8 +5172,8 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
-        "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
         "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
         "https://bigbudman.com/guides/cannabis-workplace-policy-testing-safety-handoff/"
       ]
@@ -5958,7 +6037,6 @@
       "published": "2026-10-24",
       "updated": "2026-11-25",
       "contextual_inlinks": [
-        "https://bigbudman.com/guides/cannabis-rental-housing-lease-smoke-documentation-guide/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
@@ -6065,9 +6143,10 @@
       "core_angle": "A dated guide to TSA cannabis screening, federal status, airport and state rules, CBD uncertainty, vape batteries, connections, and foreign travel.",
       "department": "legal",
       "published": "2026-09-16",
-      "updated": "2026-09-16",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-official-source-directory/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
@@ -6076,6 +6155,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cbd-gummies-label-buying-guide/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/legal/",
@@ -7087,7 +7167,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -7121,6 +7201,7 @@
         "https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
@@ -7157,6 +7238,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
         "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
@@ -7205,6 +7287,7 @@
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-heart-rate-blood-pressure-safety/",
         "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-intoxication-impairment-detection/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-memory-attention-cognition-evidence-guide/",
@@ -10709,7 +10792,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -10737,6 +10820,7 @@
         "https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
+        "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
@@ -10772,6 +10856,7 @@
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
         "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
@@ -10820,6 +10905,7 @@
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-heart-rate-blood-pressure-safety/",
         "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/",
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-intoxication-impairment-detection/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-memory-attention-cognition-evidence-guide/",

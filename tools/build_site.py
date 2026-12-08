@@ -96,6 +96,7 @@ from content_dec4 import EDITORIAL_POLICY_APPEND as DEC4_POLICY_APPEND, NEW_GEAR
 from content_dec5 import EDITORIAL_POLICY_APPEND as DEC5_POLICY_APPEND, GEAR_OVERRIDES as DEC5_GEAR_OVERRIDES, NEW_GUIDES as DEC5_GUIDES, PUBLICATION_MANIFEST as DEC5_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC5_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC5_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC5_REVIEWED_RELATED_PATHS
 from content_dec6 import EDITORIAL_POLICY_APPEND as DEC6_POLICY_APPEND, NEW_GEAR as DEC6_GEAR, NEW_GUIDES as DEC6_GUIDES, NEW_STRAIN_PAGES as DEC6_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC6_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC6_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC6_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC6_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC6_REVIEWED_RELATED_PATHS
 from content_dec7 import EDITORIAL_POLICY_APPEND as DEC7_POLICY_APPEND, NEW_GEAR as DEC7_GEAR, NEW_GUIDES as DEC7_GUIDES, NEW_STRAIN_PAGES as DEC7_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC7_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC7_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC7_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC7_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC7_REVIEWED_RELATED_PATHS
+from content_dec8 import EDITORIAL_POLICY_APPEND as DEC8_POLICY_APPEND, NEW_GEAR as DEC8_GEAR, NEW_GUIDES as DEC8_GUIDES, PUBLICATION_MANIFEST as DEC8_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC8_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC8_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC8_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -315,6 +316,8 @@ GUIDE_PAGES = GUIDE_PAGES + DEC7_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC7_GEAR
 STRAINS = STRAINS + DEC7_STRAIN_RECORDS
 STRAIN_PAGES = STRAIN_PAGES + DEC7_STRAIN_PAGES
+GUIDE_PAGES = GUIDE_PAGES + DEC8_GUIDES
+OTHER_ARTICLES = OTHER_ARTICLES + DEC8_GEAR
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -1286,6 +1289,15 @@ for _standard in STANDARD_PAGES:
         )
         _standard["body"] += DEC7_POLICY_APPEND
 
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 8, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 7, 2026</p>',
+            '<p class="update-line">Policy reviewed December 8, 2026</p>',
+        )
+        _standard["body"] += DEC8_POLICY_APPEND
+
 RECIPROCAL_RELATED = {
     "guides/full-spectrum-broad-spectrum-cbd-isolate/index.html": [
         ("guides/cbd-drinks-powders-label-buying-guide/", "CBD DRINKS", "Apply spectrum language to a beverage lot"),
@@ -2152,6 +2164,9 @@ for _source, _links in DEC6_RECIPROCAL_LINKS.items():
 for _source, _links in DEC7_RECIPROCAL_LINKS.items():
     for _link in reversed(_links):
         RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC8_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
 for _source in (
     "guides/read-a-label/index.html",
     "guides/cannabis-terms-label-lab-glossary/index.html",
@@ -2227,6 +2242,9 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
 for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
     if _item["path"] in DEC7_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 7, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES:
+    if _item["path"] in DEC8_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 8, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in RECIPROCAL_RELATED:
         _candidates = RECIPROCAL_RELATED[_item["path"]] + list(_item["related"])
@@ -2624,9 +2642,11 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 7, 2026",kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 8, 2026",kind="website")
     p="../"
     cards="".join([
+      card("guides/cannabis-adhd-evidence-medication-safety-guide/","HEALTH + EVIDENCE","Cannabis and ADHD evidence","Separate treatment claims, attention effects, medicines, sleep, other substances, task function, impairment, and the clinician handoff.","heart",p),
+      card("guides/cannabis-hotel-vacation-rental-safety-checklist/","TRAVEL + TEMPORARY LODGING","Cannabis at hotels and vacation rentals","Verify jurisdiction, property, booking, smoke, storage, guests, fire safety, batteries, transport, and checkout before the trip.","lock",p),
       card("guides/cannabis-asthma-copd-respiratory-symptom-guide/","HEALTH + RESPIRATORY","Cannabis, asthma, and COPD safety","Use the urgent gate, current action plan, exact smoke or vape exposure, baseline change, other triggers, response, function, and clinician handoff.","heart",p),
       card("guides/cannabis-workplace-policy-testing-safety-handoff/","WORKPLACE + RECORDS","Cannabis workplace policy, testing, and safety","Classify the job and policy; separate testing, observable safety, medicines, confidentiality, employment questions, and the proper handoff.","check",p),
       card("guides/home-grow-crop-waste-compost-disposal-guide/","HOME GROW + WASTE","Crop waste, compost, and disposal","Sort plant material, media, liquids, chemicals, sharps, lamps, batteries, electronics, and packaging before choosing a verified local route.","leaf",p),
@@ -2907,6 +2927,7 @@ def render_strains_hub() -> tuple[Page,str]:
 
 def render_gear_hub() -> tuple[Page,str]:
     items = [
+        ("cannabis-parchment-silicone-nonstick-surface-buying-guide/","compare preparation care","CONTACT SURFACE + EVIDENCE","Choose parchment or a reusable work surface","Compare parchment, silicone, PTFE, and other surfaces by contact, food-contact evidence, heat, pressure, chemistry, release, reuse, cleaning, and failure.","check",None,None),
         ("home-grow-leak-detector-water-shutoff-buying-guide/","compare powered care","HOME GROW + WATER RISK","Choose leak detection and shutoff protection","Compare point alarms, sensor cables, flow monitors, point-of-use valves, and whole-home shutoff by leak map, fit, alerts, fail state, testing, and cost.","alert",None,None),
         ("cannabis-accessory-gift-buying-guide/","compare storage preparation powered care","GIFT FIT + EXIT","Choose an accessory gift without guessing","Start with lawful-adult consent and the exact job, then compare compatibility, privacy, safety, care, recalls, returns, ownership cost, and no purchase.","check",None,None),
         ("home-grow-electrical-load-circuit-planner/","compare powered care","HOME GROW + ELECTRICAL","Plan a home-grow electrical system","Inventory every load, map simultaneous use, compare monitoring, keep energy math separate from safety, and prepare an electrician handoff.","spark",None,None),
@@ -2964,7 +2985,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-ashtray-ember-disposal-guide/","care","FIRE-SAFE DISPOSAL","Choose an ashtray","Compare stability, depth, materials, wind, placement, extinguishing, cleaning, waste, and smoke-exposure limits.","alert",None,None),
         ("cannabis-glass-pipe-water-pipe-buying-guide/","compare preparation care","GLASSWARE FIT + COST","Compare a pipe or water pipe","Compare exact identity, material map, complete-system fit, stability, serviceability, unused acceptance, first-year cost, recalls, and retirement.","search",None,None),
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 7, 2026",kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 8, 2026",kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3210,7 +3231,7 @@ def write_content_inventory(pages: list[Page]) -> None:
             "contextual_outlinks": outgoing[url],
         })
     payload = {
-        "generated": DEC7_PUBLICATION_MANIFEST["publication_date"],
+        "generated": DEC8_PUBLICATION_MANIFEST["publication_date"],
         "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
         "page_count": len(records),
         "pages": records,
@@ -3373,8 +3394,9 @@ def build() -> None:
     publication_manifest = DEC5_PUBLICATION_MANIFEST
     publication_manifest = DEC6_PUBLICATION_MANIFEST
     publication_manifest = DEC7_PUBLICATION_MANIFEST
+    publication_manifest = DEC8_PUBLICATION_MANIFEST
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC7_RELEASE_SOURCE_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC8_RELEASE_SOURCE_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {
@@ -3411,7 +3433,7 @@ def build() -> None:
 '''
     write_text(OUT,"sitemap.xsl",sitemap_xsl)
     discovery_status={
-        "generated": DEC7_PUBLICATION_MANIFEST["publication_date"],
+        "generated": DEC8_PUBLICATION_MANIFEST["publication_date"],
         "canonical_sitemap": f"{DOMAIN}/sitemap.xml",
         "canonical_url_count": len(indexable),
         "sitemap_sha256": hashlib.sha256(sitemap.encode("utf-8")).hexdigest(),

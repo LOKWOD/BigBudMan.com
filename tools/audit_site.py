@@ -828,8 +828,9 @@ def main() -> int:
         sitemap_url_count = sitemap_text.count("<url>")
         if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in sitemap_text:
             failures.append("Canonical sitemap does not expose its human-readable stylesheet")
+        expected_release_date = batch.get("publication_date")
         if (
-            discovery_status.get("generated") != "2026-12-07"
+            discovery_status.get("generated") != expected_release_date
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
@@ -848,10 +849,10 @@ def main() -> int:
         ledger_entries = source_ledger.get("entries", [])
         manifest_pages = {entry.get("url") for entry in batch.get("pages", [])}
         ledger_pages = {entry.get("page") for entry in ledger_entries}
-        if source_ledger.get("generated") != "2026-12-07" or len(ledger_entries) < 3 or not manifest_pages.issubset(ledger_pages):
-            failures.append("Release source ledger does not cover every December 7 publication item")
+        if source_ledger.get("generated") != expected_release_date or len(ledger_entries) < 3 or not manifest_pages.issubset(ledger_pages):
+            failures.append(f"Release source ledger does not cover every {expected_release_date} publication item")
         for entry in source_ledger.get("entries", []):
-            if entry.get("reviewed") != "2026-12-07" or not entry.get("official_sources"):
+            if entry.get("reviewed") != expected_release_date or not entry.get("official_sources"):
                 failures.append("Release source ledger entry is missing its review date or official sources")
         stylesheet = (ROOT / "sitemap.xsl").read_text(encoding="utf-8")
         for marker in ("Big Bud Man XML Sitemap", "canonical URLs", "/discovery-status.json", "count(s:urlset/s:url)"):
@@ -1827,6 +1828,32 @@ def main() -> int:
             "home-grow-leak-detector-water-shutoff-buying-guide/",
             "Choose leak detection and shutoff protection",
         )
+        # December 8 keeps the prior release checks and advances the two hubs,
+        # policy, and new-page discovery markers to the active publication.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-08" if marker == "2026-12-07" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 8, 2026" if marker == "Policy reviewed December 7, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 8 ADHD, temporary-lodging, and contact-surface protocol",
+            "ADHD coverage separates diagnosis",
+            "Temporary-lodging coverage keeps jurisdiction law",
+            "Contact-surface coverage requires exact material",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-adhd-evidence-medication-safety-guide/",
+            "Cannabis and ADHD evidence",
+            "cannabis-hotel-vacation-rental-safety-checklist/",
+            "Cannabis at hotels and vacation rentals",
+        )
+        discovery_checks["gear/index.html"] += (
+            "cannabis-parchment-silicone-nonstick-surface-buying-guide/",
+            "Choose parchment or a reusable work surface",
+        )
         discovery_checks["strains/index.html"] = tuple(
             '"dateModified":"2026-12-07"' if marker == '"dateModified":"2026-12-06"' else marker
             for marker in discovery_checks["strains/index.html"]
@@ -1854,6 +1881,27 @@ def main() -> int:
             "Read the public records side by side",
             "Utah State University Extension: Outdoor Floral Hemp Research",
             "No verified cultivar photograph",
+        )
+        discovery_checks["guides/cannabis-adhd-evidence-medication-safety-guide/index.html"] = (
+            "Protect the plan. Test the claim.",
+            "Identify the claim before judging it",
+            "Measure function instead of the feeling label",
+            "NIMH: Attention-Deficit/Hyperactivity Disorder",
+            "Cannabis is not an evidence-supported ADHD treatment",
+        )
+        discovery_checks["guides/cannabis-hotel-vacation-rental-safety-checklist/index.html"] = (
+            "Temporary room. Permanent consequences.",
+            "Verify the full permission stack",
+            "Close the room before checkout",
+            "U.S. Fire Administration: Hotel and Vacation Rental Fire Safety",
+            "Odor control does not create permission",
+        )
+        discovery_checks["gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/index.html"] = (
+            "Match the surface. To the process.",
+            "Do not shop by ‘nonstick’ alone",
+            "Require an evidence packet, not a badge",
+            "FDA: Food Packaging and Food-Contact Substances",
+            "No sheet, roll, mat, coating, brand, merchant, image, price, rating, or affiliate offer was tested, ranked, or endorsed",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")
