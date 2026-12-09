@@ -849,8 +849,13 @@ def main() -> int:
         ledger_entries = source_ledger.get("entries", [])
         manifest_pages = {entry.get("url") for entry in batch.get("pages", [])}
         ledger_pages = {entry.get("page") for entry in ledger_entries}
-        if source_ledger.get("generated") != expected_release_date or len(ledger_entries) < 3 or not manifest_pages.issubset(ledger_pages):
-            failures.append(f"Release source ledger does not cover every {expected_release_date} publication item")
+        if (
+            source_ledger.get("generated") != expected_release_date
+            or len(ledger_entries) != len(manifest_pages)
+            or len(ledger_pages) != len(ledger_entries)
+            or ledger_pages != manifest_pages
+        ):
+            failures.append(f"Release source ledger is not in exact parity with the {expected_release_date} publication manifest")
         for entry in source_ledger.get("entries", []):
             if entry.get("reviewed") != expected_release_date or not entry.get("official_sources"):
                 failures.append("Release source ledger entry is missing its review date or official sources")
@@ -875,8 +880,8 @@ def main() -> int:
     try:
         pages = batch.get("pages", [])
         actual_urls = [item.get("url") for item in pages]
-        if batch.get("page_count") != len(pages) or not 1 <= len(pages) <= 3:
-            failures.append("Publication manifest must describe one to three genuinely new pages")
+        if batch.get("page_count") != len(pages) or len(pages) != 3:
+            failures.append("Publication manifest must describe exactly three genuinely new pages")
         if batch.get("publication_date") == "2026-11-22" and len(pages) != 3:
             failures.append("November 22 publication manifest must describe exactly three new pages")
         if batch.get("publication_date") == "2026-11-23" and len(pages) != 3:
@@ -894,11 +899,10 @@ def main() -> int:
             if not target.exists():
                 failures.append(f"Publication manifest target is missing: {rel_path}")
                 continue
-            if batch.get("publication_date") == "2026-11-29":
-                markup = target.read_text(encoding="utf-8")
-                published = re.search(r'<meta property="article:published_time" content="(\d{4}-\d{2}-\d{2})">', markup)
-                if not published or published.group(1) != "2026-11-29":
-                    failures.append(f"November 29 manifest target is not a genuinely new November 29 article: {rel_path}")
+            markup = target.read_text(encoding="utf-8")
+            published = re.search(r'<meta property="article:published_time" content="(\d{4}-\d{2}-\d{2})">', markup)
+            if not published or published.group(1) != batch.get("publication_date"):
+                failures.append(f"Manifest target article publication date does not match the active release: {rel_path}")
         if batch.get("monetization", {}).get("affiliate_links_added") != 0:
             failures.append("Publication manifest monetization count is not zero")
         if batch.get("image_qa", {}).get("editorial_placements") != 0 or batch.get("image_qa", {}).get("affiliate_or_product_images") != 0:
@@ -1854,6 +1858,32 @@ def main() -> int:
             "cannabis-parchment-silicone-nonstick-surface-buying-guide/",
             "Choose parchment or a reusable work surface",
         )
+        # December 9 advances the active guide and gear collections, adds a
+        # reusable release-integrity contract, and verifies three distinct
+        # decision resources rather than a single query-family expansion.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-09" if marker == "2026-12-08" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 9, 2026" if marker == "Policy reviewed December 8, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 9 autism, THCV, and water-evidence protocol",
+            "exactly three genuinely new manifest pages",
+            "exact source-ledger parity",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-autism-evidence-caregiver-safety-guide/",
+            "Cannabis and autism evidence",
+            "thcv-products-label-evidence-guide/",
+            "THCV products and evidence",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-water-quality-test-treatment-buying-guide/",
+            "Choose water tests and treatment from evidence",
+        )
         discovery_checks["strains/index.html"] = tuple(
             '"dateModified":"2026-12-07"' if marker == '"dateModified":"2026-12-06"' else marker
             for marker in discovery_checks["strains/index.html"]
@@ -1902,6 +1932,27 @@ def main() -> int:
             "Require an evidence packet, not a badge",
             "FDA: Food Packaging and Food-Contact Substances",
             "No sheet, roll, mat, coating, brand, merchant, image, price, rating, or affiliate offer was tested, ranked, or endorsed",
+        )
+        discovery_checks["guides/cannabis-autism-evidence-caregiver-safety-guide/index.html"] = (
+            "Name the outcome.",
+            "Turn one broad claim into a testable question",
+            "Use an outcome translator",
+            "CDC: About Autism Spectrum Disorder",
+            "FDA has not approved cannabis to treat autism",
+        )
+        discovery_checks["guides/thcv-products-label-evidence-guide/index.html"] = (
+            "Read the V.",
+            "Build the identity before reading the effect",
+            "Use a no-hype shopping screen",
+            "NIH PubChem: Tetrahydrocannabivarin",
+            "does not prove that a retail gummy causes weight loss",
+        )
+        discovery_checks["gear/home-grow-water-quality-test-treatment-buying-guide/index.html"] = (
+            "Test the source.",
+            "Match the test to the decision",
+            "Compare five honest options",
+            "EPA: Consumer Confidence Reports",
+            "No product, model, merchant, image, price, rating, or affiliate offer was tested, ranked, or endorsed",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

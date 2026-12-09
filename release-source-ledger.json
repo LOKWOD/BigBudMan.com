@@ -1,85 +1,85 @@
 {
-  "generated": "2026-12-08",
-  "scope_note": "This ledger covers official and primary sources materially reviewed for the December 8, 2026 release. It does not claim that every historical external source was rechecked on this date and cannot certify later changes.",
+  "generated": "2026-12-09",
+  "scope_note": "This ledger covers official, extension, and primary evidence materially reviewed for the December 9, 2026 release. It does not claim that every historical external source was rechecked on this date and cannot certify later changes.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-09",
       "official_sources": [
         {
-          "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know",
-          "role": "ADHD diagnosis context, evidence-supported treatment, medicines, psychotherapy, and monitoring"
+          "url": "https://www.cdc.gov/autism/about/",
+          "role": "Autism definition, individual variation, diagnosis context, and support needs"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/faq/",
-          "role": "Cannabis effects on attention, memory, decision-making, impairment, and route risk"
+          "url": "https://www.cdc.gov/autism/treatment/",
+          "role": "Evidence-supported intervention categories, core-symptom medicine limits, individualized care, and monitoring"
         },
         {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/36508935/",
-          "role": "ADHD and cannabis scoping review, study-design distribution, exposure limits, and conclusions"
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
+          "role": "Cannabis drug-approval boundaries, pediatric concerns, and product uncertainty"
         },
         {
-          "url": "https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis",
-          "role": "CBD approval limits, interactions, sleepiness, liver risk, and unknowns"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41974303/",
+          "role": "Systematic review of randomized and nonrandomized cannabinoid interventions for behavioral outcomes in youth with autism"
         },
         {
-          "url": "https://www.samhsa.gov/find-help/national-helpline",
-          "role": "U.S. treatment-information and referral route"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42339654/",
+          "role": "Systematic review of cannabinoid products across pediatric neurodevelopmental conditions and routine-use limits"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
+      "page": "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-09",
       "official_sources": [
         {
-          "url": "https://www.usfa.fema.gov/prevention/hotel-fires/index.html",
-          "role": "Hotel and vacation-rental evacuation, alarms, sprinklers, address, and exit planning"
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/THCV",
+          "role": "THCV compound identity, synonyms, structure, and medical-approval context"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/secondhand-smoke.html",
-          "role": "Secondhand cannabis smoke and shared-air evidence"
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
+          "role": "Cannabis-derived product approval and therapeutic-claim boundaries"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Edible delay, accidental ingestion, children, and safe storage"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27573936/",
+          "role": "Randomized 62-participant type 2 diabetes pilot, treatment arms, endpoints, results, and limits"
         },
         {
-          "url": "https://www.faa.gov/hazmat/packsafe/e-cigarettes-vaping",
-          "role": "Air-travel vape and battery placement, activation, short-circuit, and charging rules"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25542687/",
+          "role": "Small controlled food-reward imaging study and acute-transfer limits"
         },
         {
-          "url": "https://poisonhelp.hrsa.gov/faq/calling-poison-help?language_content_entity=en",
-          "role": "Official U.S. Poison Help line, response details, and emergency boundary"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38995871/",
+          "role": "THCV-versus-THC distinction, market popularity, sparse human evidence, and diet-weed caution"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-09",
       "official_sources": [
         {
-          "url": "https://www.fda.gov/food/food-ingredients-packaging/food-packaging-other-substances-come-contact-food-information-consumers",
-          "role": "Food-contact definition, uses, authorization, and consumer context"
+          "url": "https://www.epa.gov/ccr/ccr-information-consumers",
+          "role": "Public-system Consumer Confidence Report contents and annual access"
         },
         {
-          "url": "https://www.fda.gov/food/packaging-food-contact-substances-fcs/determining-regulatory-status-components-food-contact-material",
-          "role": "Food-contact identity, specifications, intended use, authorization, and manufacturer responsibility"
+          "url": "https://www.epa.gov/privatewells/protect-your-homes-water",
+          "role": "Private-well testing frequency, certified labs, local risks, treatment, records, and emergencies"
         },
         {
-          "url": "https://www.fda.gov/food/food-ingredients-packaging/food-ingredient-packaging-inventories",
-          "role": "Current FDA food-contact notification, additive, recycled-plastic, and packaging inventory routes"
+          "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water",
+          "role": "State drinking-water certification programs and laboratory contacts"
+        },
+        {
+          "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-analysis",
+          "role": "Irrigation water sampling, laboratory parameters, pH, alkalinity, EC, ions, meters, and monitoring"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Current consumer-product recall search"
-        },
-        {
-          "url": "https://www.osha.gov/heat-exposure/hazards",
-          "role": "Hot-process burn and workplace heat context"
+          "role": "Exact consumer-product recall search"
         }
       ]
     }

@@ -1,75 +1,75 @@
 {
-  "publication_date": "2026-12-08",
+  "publication_date": "2026-12-09",
   "page_count": 3,
   "pages": [
     {
-      "title": "Cannabis & ADHD: Evidence and Safety Guide",
-      "url": "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
+      "title": "Cannabis & Autism: Evidence and Caregiver Guide",
+      "url": "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "separate cannabis-for-ADHD claims from controlled evidence, attention and executive-function measures, medicines, sleep, other substances, impairment, and the clinician handoff"
+      "search_intent": "separate cannabis-for-autism claims from core traits, co-occurring symptoms, exact products, caregiver observations, adverse effects, function, and clinician decisions"
     },
     {
-      "title": "Cannabis at Hotels & Vacation Rentals: Checklist",
-      "url": "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
+      "title": "THCV Products: Label and Evidence Guide",
+      "url": "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "verify jurisdiction, property, booking, trip-owner, smoke, storage, guest, fire, battery, transport, and checkout boundaries at temporary lodging"
+      "search_intent": "read THCV labels, lot reports, human studies, appetite and metabolic claims, whole-product chemistry, impairment, testing, and legal uncertainty without marketing shortcuts"
     },
     {
-      "title": "Cannabis Parchment & Silicone Surface Buying Guide",
-      "url": "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
+      "title": "Home-Grow Water Quality Test & Treatment Guide",
+      "url": "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "compare parchment, silicone, PTFE, waxed paper, and other work surfaces by exact intended contact, food-contact evidence, heat, pressure, chemistry, release, reuse, cleaning, failure, and replacement"
+      "search_intent": "compare public reports, certified laboratory analysis, calibrated meters, filters, treatment systems, professional service, and no purchase by measured water problem and ownership cost"
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Authority-expansion",
-      "name": "ADHD evidence, function, and clinician-handoff asset"
+      "name": "Autism outcome translator, evidence screen, exact-product record, and caregiver/clinician handoff"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Temporary-lodging permission and checkout checklist"
+      "name": "THCV compound, claim, label, lot-report, and study-transfer guide"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Product-neutral contact-surface buying guide and reciprocal topic-cluster upgrade"
+      "name": "Water-quality testing and treatment buying system plus generic daily-release integrity gate"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-03",
     "window": "2026-11-03 through 2026-11-30",
-    "decision": "No item is primarily Data-led. Vape disposal was the only page with both a click and target-range visibility (1 click, 22 impressions, position 8.1), but it was materially reinforced November 29; repeating that cluster would violate the diversity rule. The report instead served as a duplication guardrail while the release expands distinct ADHD, temporary-lodging, and material-selection needs.",
-    "ignored_as_weak_or_irrelevant": "Arkansas and The Wife had five impressions each; Illinois had two; adult-use queries had one to three; Blue Dream terms were around positions 49-56; homepage, about, and contact were navigational. Those samples were too small, already covered, legal-review-bound, branded, navigational, or too distant to steer a page."
+    "decision": "No item is primarily Data-led. Vape disposal remains the only meaningful target-range page signal (1 click, 22 impressions, position 8.1), but that cluster was already materially reinforced November 29. The report therefore prevents a duplicate and leaves the release free to expand three distinct unmet needs.",
+    "ignored_as_weak_or_irrelevant": "Arkansas and The Wife had five impressions each; Illinois had two; adult-use terms had one to three; Blue Dream terms were near positions 49-56; home, about, and contact were navigational. They remain too small, already covered, legal-review-bound, branded, navigational, or too distant to justify another page."
   },
   "authority": {
-    "action": "Published a citation-ready ADHD claim matrix, function record, and clinician handoff; a reusable temporary-lodging permission stack and checkout checklist; and a food-contact evidence packet and failure map for nonstick work surfaces. Added reciprocal contextual links from established evidence, health, travel, housing, venue, storage, rosin, infusion, thermometer, and gear-comparison pages. Trust is strengthened with explicit evidence limits, source review dates, no-treatment/no-permission boundaries, and exact no-buy conditions. No outreach was sent and no speculative target was logged."
+    "action": "Published a citation-ready autism claim map, outcome translator, competing-explanation screen, exact-product/care record, and caregiver-clinician handoff using CDC, FDA, and current systematic reviews. Added a THCV study-transfer and label-verification asset plus a water evidence packet and first-year cost model. Reciprocal links strengthen the health-evidence, caregiver, cannabinoid-label, CoA, claim-check, lawful-grow measurement, watering, media, leak-control, and gear-comparison clusters. No outreach was sent and no speculative target was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a high-intent, product-neutral parchment/silicone/PTFE comparison with an existing-surface baseline, evidence packet, three-option table, failure map, non-product acceptance test, return-window protection, and replacement criteria\u2014without merchant, model, live price, rating, availability, discount, or paid placement."
+    "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a product-neutral water-quality decision system comparing no purchase, public/certified testing, calibrated meters, point treatment, and professional redesign by exact measured problem, performance scope, capacity, plumbing, waste, verification, returns, recalls, and first-year ownership cost. No merchant, model, live price, discount, rating, availability claim, fabricated test, or product image was added."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. The evidence matrices, printable records, permission stack, comparison tables, and acceptance checklist communicate the work without an unverifiable patient, hotel, rental, cannabis product, parchment, silicone, PTFE, merchant, or equipment photograph. Existing brand assets remain unchanged."
+    "note": "No new or changed image was needed. The autism and THCV assets depend on evidence and decision records, while the water guide compares system evidence rather than unverified products. Existing licensed brand assets remain unchanged; no patient, child, caregiver, cannabinoid product, laboratory report, meter, filter, treatment system, merchant, or generated image was introduced."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/": "2026-12-08",
-    "https://bigbudman.com/gear/": "2026-12-08",
-    "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/": "2026-12-08",
-    "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/": "2026-12-08",
-    "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/": "2026-12-08",
-    "https://bigbudman.com/editorial-policy/": "2026-12-08",
-    "https://bigbudman.com/updates/": "2026-12-08",
-    "https://bigbudman.com/site-index/": "2026-12-08"
+    "https://bigbudman.com/guides/": "2026-12-09",
+    "https://bigbudman.com/gear/": "2026-12-09",
+    "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/": "2026-12-09",
+    "https://bigbudman.com/guides/thcv-products-label-evidence-guide/": "2026-12-09",
+    "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/": "2026-12-09",
+    "https://bigbudman.com/editorial-policy/": "2026-12-09",
+    "https://bigbudman.com/updates/": "2026-12-09",
+    "https://bigbudman.com/site-index/": "2026-12-09"
   },
   "surfaces": [
-    "ADHD claim matrix, evidence hierarchy, overlapping-signal table, medicine and substance clock, function measures, printable clinician handoff, and NIMH/CDC/FDA/primary-review sources",
-    "temporary-lodging permission stack, pre-booking record, arrival/fire check, use and battery boundaries, locked-storage chain, checkout checklist, and USFA/CDC/FAA/TSA/Poison Help sources",
-    "contact-process map, material-family comparison, food-contact evidence packet, failure map, three-option buying table, non-product acceptance check, and FDA/CPSC/OSHA sources",
-    "guide and gear hubs, reciprocal topic-cluster paths, editorial policy, updates, site index, search, feed, canonical and legacy sitemap, inventory, source ledger, and discovery status"
+    "autism claim map, evidence hierarchy, outcome translator, competing-explanation screen, exact-product and care record, printable handoff, and CDC/FDA/current-review sources",
+    "THCV identity map, marketing-claim translator, human-study boundaries, unit reconstruction, CoA screen, no-hype shopping workflow, and NIH/FDA/primary-study sources",
+    "water-source map, test/decision matrix, evidence packet, five-option comparison, failure map, first-year cost model, and EPA/UMass/CPSC sources",
+    "generic exactly-three-new-page, article publication-date, and source-ledger parity audit; guide and gear hubs; reciprocal clusters; editorial policy; updates; site index; search; feed; canonical and legacy sitemaps; inventory; source ledger; discovery status"
   ]
 }
