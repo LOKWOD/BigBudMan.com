@@ -1,85 +1,85 @@
 {
-  "generated": "2026-12-09",
-  "scope_note": "This ledger covers official, extension, and primary evidence materially reviewed for the December 9, 2026 release. It does not claim that every historical external source was rechecked on this date and cannot certify later changes.",
+  "generated": "2026-12-10",
+  "scope_note": "Official sources materially reviewed for the December 10, 2026 release. This cannot certify future product, program, food-safety, measurement, legal, or collection changes.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-09",
+      "page": "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
+      "label": "Data-led",
+      "reviewed": "2026-12-10",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/autism/about/",
-          "role": "Autism definition, individual variation, diagnosis context, and support needs"
+          "url": "https://www.cdc.gov/tobacco/e-cigarettes/health-effects.html",
+          "role": "Transferable aerosol and lung-health boundaries without equating nicotine and cannabis products"
         },
         {
-          "url": "https://www.cdc.gov/autism/treatment/",
-          "role": "Evidence-supported intervention categories, core-symptom medicine limits, individualized care, and monitoring"
+          "url": "https://www.fda.gov/consumers/consumer-updates/vaping-illness-update",
+          "role": "Vaping illness warning signs, source uncertainty and reporting context"
         },
         {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
-          "role": "Cannabis drug-approval boundaries, pediatric concerns, and product uncertainty"
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2021/CPSC-Issues-Consumer-Safety-Warning-Serious-Injury-or-Death-Can-Occur-if-Lithium-Ion-Battery-Cells-Are-Separated-from-Battery-Packs-and-Used-to-Power-Devices",
+          "role": "Loose-cell, exposed-terminal, charger and thermal-runaway boundary"
         },
         {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41974303/",
-          "role": "Systematic review of randomized and nonrandomized cannabinoid interventions for behavioral outcomes in youth with autism"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42339654/",
-          "role": "Systematic review of cannabinoid products across pediatric neurodevelopmental conditions and routine-use limits"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-09",
-      "official_sources": [
-        {
-          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/THCV",
-          "role": "THCV compound identity, synonyms, structure, and medical-approval context"
-        },
-        {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
-          "role": "Cannabis-derived product approval and therapeutic-claim boundaries"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/27573936/",
-          "role": "Randomized 62-participant type 2 diabetes pilot, treatment arms, endpoints, results, and limits"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/25542687/",
-          "role": "Small controlled food-reward imaging study and acute-transfer limits"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/38995871/",
-          "role": "THCV-versus-THC distinction, market popularity, sparse human evidence, and diet-weed caution"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-09",
-      "official_sources": [
-        {
-          "url": "https://www.epa.gov/ccr/ccr-information-consumers",
-          "role": "Public-system Consumer Confidence Report contents and annual access"
-        },
-        {
-          "url": "https://www.epa.gov/privatewells/protect-your-homes-water",
-          "role": "Private-well testing frequency, certified labs, local risks, treatment, records, and emergencies"
-        },
-        {
-          "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water",
-          "role": "State drinking-water certification programs and laboratory contacts"
-        },
-        {
-          "url": "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-analysis",
-          "role": "Irrigation water sampling, laboratory parameters, pH, alkalinity, EC, ions, meters, and monitoring"
+          "url": "https://www.epa.gov/recycle/used-household-batteries",
+          "role": "Lithium-ion device collection and damaged-battery guidance"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact consumer-product recall search"
+          "role": "Exact consumer-product recall and remedy lookup"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-10",
+      "official_sources": [
+        {
+          "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+          "role": "Cold-storage temperatures, time limits and shallow-container cooling"
+        },
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+          "role": "Refrigerator thermometers, prompt chilling and power-outage decisions"
+        },
+        {
+          "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
+          "role": "USDA leftover cooling, temperature and refrigerated-time guidance"
+        },
+        {
+          "url": "https://www.foodsafety.gov/keep-food-safe/foodkeeper-app",
+          "role": "Food-specific storage reference provenance and scope"
+        },
+        {
+          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
+          "role": "Edible poisoning, child exposure, locked storage and help routes"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/home-grow-noise-vibration-measurement-control-buying-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-10",
+      "official_sources": [
+        {
+          "url": "https://www.cdc.gov/niosh/noise/about/app.html",
+          "role": "NIOSH app validation, settings, accuracy and platform limits"
+        },
+        {
+          "url": "https://www.cdc.gov/niosh/noise/prevent/understand.html",
+          "role": "Noise mapping, repeatable area measurement and source control"
+        },
+        {
+          "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5",
+          "role": "Meter classes, source isolation, calibration and engineering controls"
+        },
+        {
+          "url": "https://www.osha.gov/noise/standards",
+          "role": "Occupational scope and referenced meter standards"
+        },
+        {
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Exact fan, pump, meter, controller and accessory recall lookup"
         }
       ]
     }

@@ -1,6 +1,16 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: December 3, 2026
+Last reviewed: December 10, 2026
+
+## December 10, 2026 authority action
+
+- **Authority action:** Published a citation-ready homemade infused-food storage checklist that keeps ordinary food safety, exact batch and ingredient identity, cannabinoid uncertainty, allergens, cold-chain and outage decisions, locked household access, secure discard, and Poison Help evidence in one record. Federal food-safety rules remain attached to the underlying food and are not presented as approval of a cannabis edible.
+- **Cluster strengthened:** Cannabis storage ↔ shared-kitchen safety ↔ edible ingredients/allergens ↔ overconsumption and poisoning response. Each established page links contextually to the new asset, which returns readers to the appropriate storage, kitchen, ingredient and exposure route.
+- **Trust and conversion action:** Materially expanded the established vape hub and 510 battery guide with a package-to-exit lifecycle map, exact system card, product-free return-window test and first-year burden. Published a separate product-neutral noise/vibration buying guide grounded in NIOSH, OSHA and CPSC sources. No approved affiliate program or tracking ID is configured; no merchant, model recommendation, price, rating, stock claim, fabricated test or product image was added.
+
+### Qualified opportunity status
+
+No new target was added merely to increase the count. The public agencies cited today are evidence sources rather than assumed promoters, and no external resource page was a sufficiently exact, non-speculative match for a homemade cannabis-food storage asset or home-grow acoustics guide. No outreach was sent.
 
 ## December 3, 2026 authority action
 

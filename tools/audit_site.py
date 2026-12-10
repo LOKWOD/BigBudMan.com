@@ -1884,6 +1884,32 @@ def main() -> int:
             "home-grow-water-quality-test-treatment-buying-guide/",
             "Choose water tests and treatment from evidence",
         )
+        # December 10 advances the active collections with three distinct new
+        # reader decisions while materially strengthening the established
+        # vape and 510 lifecycle paths.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-10" if marker == "2026-12-09" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 10, 2026" if marker == "Policy reviewed December 9, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 10 lifecycle, food-storage, and noise protocol",
+            "a 510 thread, QR code, report, package, or recycling symbol is not system clearance",
+            "occupational sources do not become a home legal limit",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
+            "Vape leaks, clogs, damage, and returns",
+            "homemade-cannabis-infused-food-storage-safety-checklist/",
+            "Homemade infused-food storage",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-noise-vibration-measurement-control-buying-guide/",
+            "Measure and control grow-room noise",
+        )
         discovery_checks["strains/index.html"] = tuple(
             '"dateModified":"2026-12-07"' if marker == '"dateModified":"2026-12-06"' else marker
             for marker in discovery_checks["strains/index.html"]

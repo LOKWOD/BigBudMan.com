@@ -1,75 +1,88 @@
 {
-  "publication_date": "2026-12-09",
+  "publication_date": "2026-12-10",
   "page_count": 3,
   "pages": [
     {
-      "title": "Cannabis & Autism: Evidence and Caregiver Guide",
-      "url": "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/",
+      "title": "Cannabis Vape Leak, Clog & Damage Guide",
+      "url": "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
+      "department": "guides",
+      "portfolio_label": "Data-led",
+      "search_intent": "route a leaking, clogged, burnt-tasting, cracked, hot or blinking cannabis vape through stop-use, evidence, return, recall, complaint and disposal decisions without risky repair"
+    },
+    {
+      "title": "Homemade Cannabis Edible Storage Checklist",
+      "url": "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "separate cannabis-for-autism claims from core traits, co-occurring symptoms, exact products, caregiver observations, adverse effects, function, and clinician decisions"
+      "search_intent": "store a lawful homemade cannabis-infused food with food-safety controls, exact batch identity, allergens, cold-chain and outage decisions, locked access and poison-response evidence"
     },
     {
-      "title": "THCV Products: Label and Evidence Guide",
-      "url": "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
-      "department": "guides",
-      "portfolio_label": "Exploration",
-      "search_intent": "read THCV labels, lot reports, human studies, appetite and metabolic claims, whole-product chemistry, impairment, testing, and legal uncertainty without marketing shortcuts"
-    },
-    {
-      "title": "Home-Grow Water Quality Test & Treatment Guide",
-      "url": "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
+      "title": "Home-Grow Noise & Vibration Control Guide",
+      "url": "https://bigbudman.com/gear/home-grow-noise-vibration-measurement-control-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "compare public reports, certified laboratory analysis, calibrated meters, filters, treatment systems, professional service, and no purchase by measured water problem and ownership cost"
+      "search_intent": "identify and measure lawful home-grow equipment noise and vibration, compare safe controls and quieter replacements, protect system duties, run a clean return test and calculate first-year burden"
     }
   ],
   "improvements": [
     {
+      "portfolio_label": "Data-led",
+      "name": "Vape lifecycle map, handoff card, 510 system card and product-free return-window test"
+    },
+    {
       "portfolio_label": "Authority-expansion",
-      "name": "Autism outcome translator, evidence screen, exact-product record, and caregiver/clinician handoff"
+      "name": "Infused-food batch, cold-chain, locked-access, outage, exposure and closeout checklist"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "THCV compound, claim, label, lot-report, and study-transfer guide"
-    },
-    {
-      "portfolio_label": "Exploration",
-      "name": "Water-quality testing and treatment buying system plus generic daily-release integrity gate"
+      "name": "Grow noise source/path map, measurement record, control comparison, meter screen and cost model"
     }
   ],
   "search_console": {
-    "report_generated": "2026-12-03",
-    "window": "2026-11-03 through 2026-11-30",
-    "decision": "No item is primarily Data-led. Vape disposal remains the only meaningful target-range page signal (1 click, 22 impressions, position 8.1), but that cluster was already materially reinforced November 29. The report therefore prevents a duplicate and leaves the release free to expand three distinct unmet needs.",
-    "ignored_as_weak_or_irrelevant": "Arkansas and The Wife had five impressions each; Illinois had two; adult-use terms had one to three; Blue Dream terms were near positions 49-56; home, about, and contact were navigational. They remain too small, already covered, legal-review-bound, branded, navigational, or too distant to justify another page."
+    "report_generated": "2026-12-10",
+    "window": "2026-11-10 through 2026-12-07",
+    "decision": "The vape-disposal page is the clearest supported target-range signal at 29 impressions, one click, 3.45% CTR and average position 13.55; the vapes hub also earned one click from three impressions at position 4.67. The Data-led action preserves and materially expands the established vapes hub, strengthens its 510 battery decision path, and links to the proven disposal asset instead of publishing another disposal URL.",
+    "ignored_as_weak_or_irrelevant": "The 510 page's ten impressions at position 26.7 support cluster reinforcement but not a competing URL. Adult-use cannabis had eight impressions at position 13.75 but belongs to the legal-review system; Blue Dream was around positions 48-60; The Wife and Illinois had tiny samples; home, about and contact were navigational. Those signals were too small, distant, duplicative, legal-review-bound or irrelevant to redirect the rest of the portfolio."
   },
   "authority": {
-    "action": "Published a citation-ready autism claim map, outcome translator, competing-explanation screen, exact-product/care record, and caregiver-clinician handoff using CDC, FDA, and current systematic reviews. Added a THCV study-transfer and label-verification asset plus a water evidence packet and first-year cost model. Reciprocal links strengthen the health-evidence, caregiver, cannabinoid-label, CoA, claim-check, lawful-grow measurement, watering, media, leak-control, and gear-comparison clusters. No outreach was sent and no speculative target was logged."
+    "action": "Published a citation-ready infused-food storage asset binding federal food-safety temperature and leftover rules to a separate cannabis batch, access, outage and poisoning record without inventing potency or shelf life. Reciprocal links strengthen storage, shared-kitchen, allergen and poisoning-response paths. The noise guide adds a source-preserving NIOSH/OSHA measurement translator and safety-bounded system screen. No speculative outreach target was logged and no outreach was sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a product-neutral water-quality decision system comparing no purchase, public/certified testing, calibrated meters, point treatment, and professional redesign by exact measured problem, performance scope, capacity, plumbing, waste, verification, returns, recalls, and first-year ownership cost. No merchant, model, live price, discount, rating, availability claim, fabricated test, or product image was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvements are a product-neutral 510 battery system and clean return-window test plus a noise-control comparison that can choose maintenance, an existing supported tool, professional diagnosis, a compatible control/replacement, or no purchase. No merchant, model recommendation, live price, stock, discount, rating, fabricated test, product image, generic shopping link or commission-weighted conclusion was added."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. The autism and THCV assets depend on evidence and decision records, while the water guide compares system evidence rather than unverified products. Existing licensed brand assets remain unchanged; no patient, child, caregiver, cannabinoid product, laboratory report, meter, filter, treatment system, merchant, or generated image was introduced."
+    "note": "No new or changed image was needed. The pages depend on exact records, tables, checklists and existing licensed brand/interface assets. No homemade food, child, vape, battery, fan, pump, meter, isolation product, merchant, affiliate, stock or generated image was introduced."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/": "2026-12-09",
-    "https://bigbudman.com/gear/": "2026-12-09",
-    "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/": "2026-12-09",
-    "https://bigbudman.com/guides/thcv-products-label-evidence-guide/": "2026-12-09",
-    "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/": "2026-12-09",
-    "https://bigbudman.com/editorial-policy/": "2026-12-09",
-    "https://bigbudman.com/updates/": "2026-12-09",
-    "https://bigbudman.com/site-index/": "2026-12-09"
+    "https://bigbudman.com/guides/": "2026-12-10",
+    "https://bigbudman.com/gear/": "2026-12-10",
+    "https://bigbudman.com/guides/vapes/": "2026-12-10",
+    "https://bigbudman.com/gear/510-thread-vape-battery-safety/": "2026-12-10",
+    "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/": "2026-12-10",
+    "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/": "2026-12-10",
+    "https://bigbudman.com/gear/home-grow-noise-vibration-measurement-control-buying-guide/": "2026-12-10",
+    "https://bigbudman.com/guides/storage/": "2026-12-10",
+    "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/": "2026-12-10",
+    "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/": "2026-12-10",
+    "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/": "2026-12-10",
+    "https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/": "2026-12-10",
+    "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-10",
+    "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/": "2026-12-10",
+    "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-10",
+    "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/": "2026-12-10",
+    "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-12-10",
+    "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/": "2026-12-10",
+    "https://bigbudman.com/editorial-policy/": "2026-12-10",
+    "https://bigbudman.com/updates/": "2026-12-10",
+    "https://bigbudman.com/site-index/": "2026-12-10"
   },
   "surfaces": [
-    "autism claim map, evidence hierarchy, outcome translator, competing-explanation screen, exact-product and care record, printable handoff, and CDC/FDA/current-review sources",
-    "THCV identity map, marketing-claim translator, human-study boundaries, unit reconstruction, CoA screen, no-hype shopping workflow, and NIH/FDA/primary-study sources",
-    "water-source map, test/decision matrix, evidence packet, five-option comparison, failure map, first-year cost model, and EPA/UMass/CPSC sources",
-    "generic exactly-three-new-page, article publication-date, and source-ledger parity audit; guide and gear hubs; reciprocal clusters; editorial policy; updates; site index; search; feed; canonical and legacy sitemaps; inventory; source ledger; discovery status"
+    "vape lifecycle map, handoff, 510 system card, product-free return test, burden and reciprocal disposal/charger paths",
+    "infused-food safety map, batch record, cold-chain and container screen, outage decision, exposure route, printable closeout and federal sources",
+    "noise source/path map, screening record, controls, meter screen, system guardrails, return test, cost model and NIOSH/OSHA/CPSC sources",
+    "homepage, hubs, reciprocal clusters, policy, updates, site index, search, feed, canonical and compatibility sitemaps, robots, inventory, source ledger and discovery status"
   ]
 }
