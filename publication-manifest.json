@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-10",
-  "page_count": 3,
+  "page_count": 4,
   "pages": [
     {
       "title": "Cannabis Vape Leak, Clog & Damage Guide",
@@ -22,6 +22,13 @@
       "department": "gear",
       "portfolio_label": "Exploration",
       "search_intent": "identify and measure lawful home-grow equipment noise and vibration, compare safe controls and quieter replacements, protect system duties, run a clean return test and calculate first-year burden"
+    },
+    {
+      "title": "Federal Hemp Cannabinoid Ban: December 11, 2026",
+      "url": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+      "department": "legal",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "verify effective dates, statutory thresholds, affected cannabinoid categories and federal/state legal distinction"
     }
   ],
   "improvements": [
@@ -77,12 +84,18 @@
     "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/": "2026-12-10",
     "https://bigbudman.com/editorial-policy/": "2026-12-10",
     "https://bigbudman.com/updates/": "2026-12-10",
-    "https://bigbudman.com/site-index/": "2026-12-10"
+    "https://bigbudman.com/site-index/": "2026-12-10",
+    "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/": "2026-12-10",
+    "https://bigbudman.com/legal/": "2026-12-10",
+    "https://bigbudman.com/": "2026-12-10",
+    "https://bigbudman.com/legal/new-york/": "2026-12-10"
   },
   "surfaces": [
     "vape lifecycle map, handoff, 510 system card, product-free return test, burden and reciprocal disposal/charger paths",
     "infused-food safety map, batch record, cold-chain and container screen, outage decision, exposure route, printable closeout and federal sources",
     "noise source/path map, screening record, controls, meter screen, system guardrails, return test, cost model and NIOSH/OSHA/CPSC sources",
-    "homepage, hubs, reciprocal clusters, policy, updates, site index, search, feed, canonical and compatibility sitemaps, robots, inventory, source ledger and discovery status"
-  ]
+    "homepage, hubs, reciprocal clusters, policy, updates, site index, search, feed, canonical and compatibility sitemaps, robots, inventory, source ledger and discovery status",
+    "Supplemental federal hemp bulletin, all 50 state pages, cannabinoid guides and discovery surfaces"
+  ],
+  "supplemental_legal_bulletin": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
 }

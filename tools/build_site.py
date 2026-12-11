@@ -2429,6 +2429,13 @@ for _strain_page in STRAIN_PAGES:
         ]
 
 
+# Supplemental dated federal-law review; preserve existing state-program evidence dates.
+from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
+GUIDE_PAGES = [amend_hemp(item) for item in GUIDE_PAGES]
+OTHER_ARTICLES = [amend_hemp(item) for item in OTHER_ARTICLES] + [BULLETIN]
+STRAIN_PAGES = [amend_hemp(item) for item in STRAIN_PAGES]
+DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
+
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
     values = {key:value for key,value in data.items() if key in keys}
@@ -2469,7 +2476,7 @@ def render_home() -> tuple[Page, str]:
         path="index.html", title="Big Bud Man | Legal Cannabis, Without the Haze",
         description="Independent cannabis guides for adults 21+: strains, edibles, labels, gear, responsible use, and reviewed legal starting points for all 50 states.",
         category="Home", h1="Legal weed. Clear-headed guidance.",
-        dek="Independent cannabis education for adults 21+.", body="", updated="December 2, 2026", kind="website",
+        dek="Independent cannabis education for adults 21+.", body="", updated=HEMP_DATE, kind="website",
     )
     main = f'''<main id="main-content">
 <section class="hero"><div class="hero-noise"></div><div class="container hero-grid">
@@ -2481,6 +2488,7 @@ def render_home() -> tuple[Page, str]:
   </div>
   <div class="hero-art"><img src="assets/images/hero-bud-v2.webp" alt="Macro photograph of a cannabis flower under controlled studio lighting"><div class="hero-stamp"><em>FOR</em><b>21+</b><em>ADULTS</em></div><div class="hero-caption"><span>01</span><p><b>THE BIG BUD RULE</b><br>The batch in your hand matters more than the legend on the menu.</p></div></div>
 </div></section>
+<section class="container"><div class="federal-banner">{icon('alert')}<p><b>Federal hemp law changes December 11, 2026.</b> The new total-THC definition and 0.4 mg finished-container limit affect many THC and CBD products. <a href="{HEMP_ROUTE}">Read the sourced federal update.</a></p></div></section>
 <div class="manifesto-strip"><div class="marquee">READ THE LABEL <i>✦</i> KNOW THE SOURCE <i>✦</i> WAIT FOR THE FORMAT <i>✦</i> LOCK IT UP <i>✦</i> NEVER DRIVE HIGH</div></div>
 <section class="container lane-section"><div class="section-head section-head--split"><div><p class="eyebrow">PICK A LANE</p><h2>Three better ways in</h2></div><p>Skip the endless menu. Start with the decision you actually need to make.</p></div>
 <div class="lane-grid">
@@ -3047,14 +3055,14 @@ def render_gear_hub() -> tuple[Page,str]:
 
 
 def render_legal_hub() -> tuple[Page,str]:
-    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated="November 15, 2026",kind="website")
+    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=HEMP_DATE,kind="website")
     cards=[]
     for item in STATE_LAWS:
         search_text=(item['name']+' '+item['code']+' '+STATUS_LABELS[item['status']]+' '+item['summary']+' '+item['policy_pulse']['direction']).lower()
         cards.append(f'''<a class="state-card state-card--{item['status']}" data-state-card data-status="{item['status']}" data-search="{escape(search_text)}" href="{item['slug']}/"><div class="state-card__top"><b>{item['code']}</b><span>{STATUS_LABELS[item['status']]}</span></div><span class="state-card__signal">Six-month signal · {escape(item['policy_pulse']['direction'])}</span><h2>{item['name']}</h2><p>{escape(item['summary'])}</p><em>Open state guide {icon('arrow')}</em></a>''')
     counts={key:sum(item["status"]==key for item in STATE_LAWS) for key in STATUS_LABELS}
     main=f'''<main id="main-content"><section class="hub-hero legal-hero"><div class="container"><p class="eyebrow">ALL 50 STATES · OFFICIAL LINKS · PURCHASE CREDENTIALS</p><h1>KNOW YOUR STATE.<br><em>THEN VERIFY IT.</em></h1><p>Every state page now separates recreational ID rules from medical cards, certifications, registry enrollment, official application steps, and states where patient retail is not actually available.</p><span class="legal-date">50 STATE PAGES REVIEWED <b>{REVIEW_DATE.upper()}</b></span></div></section>
-<section class="container legal-overview"><div class="legal-summary"><div><b>{counts['adult']}</b><span>adult-use states</span></div><div><b>{counts['medical']}</b><span>medical-only states</span></div><div><b>{counts['limited']}</b><span>limited CBD / defense</span></div><div><b>{counts['restricted']}</b><span>no public program</span></div></div><div class="federal-banner">{icon('alert')}<p><b>Federal law changed narrowly on April 28, 2026.</b> FDA-approved marijuana drug products and marijuana within the final rule's qualifying state medical-license scope moved to Schedule III; the broader proposal remains a separate proceeding. <a href="marijuana-rescheduling-status-november-2026/">Read the dated November 2026 status guide</a> and verify the current <a href="{DEA_SOURCE}" rel="noopener">DEA record</a>.</p></div></section>
+<section class="container legal-overview"><div class="legal-summary"><div><b>{counts['adult']}</b><span>adult-use states</span></div><div><b>{counts['medical']}</b><span>medical-only states</span></div><div><b>{counts['limited']}</b><span>limited CBD / defense</span></div><div><b>{counts['restricted']}</b><span>no public program</span></div></div><div class="federal-banner">{icon('alert')}<p><b>December 11 federal hemp changes:</b> Most amended restrictions are scheduled to apply December 11. <a href="federal-hemp-cannabinoid-ban-december-2026/">Read the current federal cannabinoid law bulletin.</a> State program categories below do not determine federal hemp status.</p></div><div class="federal-banner">{icon('alert')}<p><b>Federal law changed narrowly on April 28, 2026.</b> FDA-approved marijuana drug products and marijuana within the final rule's qualifying state medical-license scope moved to Schedule III; the broader proposal remains a separate proceeding. <a href="marijuana-rescheduling-status-november-2026/">Read the dated November 2026 status guide</a> and verify the current <a href="{DEA_SOURCE}" rel="noopener">DEA record</a>.</p></div></section>
 <section class="container state-library" data-state-library><div class="state-tools"><label><span>FIND A STATE</span><input type="search" data-state-search placeholder="Type a state or abbreviation…" autocomplete="off"></label><div class="state-filters" aria-label="Filter states by cannabis law status"><button class="is-active" data-state-filter="all">All 50</button><button data-state-filter="adult">Adult use</button><button data-state-filter="medical">Medical only</button><button data-state-filter="limited">Limited CBD</button><button data-state-filter="restricted">No public program</button></div><p aria-live="polite"><span data-state-count>50</span> state guides</p></div><p class="state-empty" data-state-empty hidden>No state matched that search and filter.</p><div class="state-grid">{''.join(cards)}</div></section>
 <section class="container legal-method"><div><p class="eyebrow">HOW TO READ THE MAP</p><h2>Legal is not one switch.</h2></div><div class="legal-method__grid">{''.join(f'<article><span>{STATUS_LABELS[key]}</span><p>{STATUS_DESCRIPTIONS[key]}</p></article>' for key in STATUS_LABELS)}</div></section>
 <section class="container legal-sources"><div><p class="eyebrow">RESEARCH BASELINE</p><h2>Current law first. Direction second.</h2><p>Program categories were cross-checked against NCSL and every page points to a state regulator, health department, commission, statute, or legislature. The six-month signal covers March 1–September 1, 2026 and labels proposals, vetoes, failed bills, and implementation separately from current law.</p></div><a class="button button--dark" href="{NCSL_SOURCE}" rel="noopener">Open the NCSL 50-state report {icon('arrow')}</a></section>
@@ -3086,7 +3094,7 @@ def render_state_page(item: dict) -> tuple[Page,str]:
         f"{item['name']}<br>cannabis laws.",
         item["summary"],
         "",
-        updated=review_date,
+        updated=max(review_date, HEMP_DATE, key=lambda d: datetime.strptime(d, "%B %d, %Y")),
         read_time=item.get("read_time", "7 min read"),
     )
     status_box=f'''<div class="state-status state-status--{item['status']}"><div><span>STATE</span><b>{item['code']}</b></div><div><span>STATUS</span><b>{label}</b></div><div><span>ADULT POSSESSION</span><b>{'Legal within limits' if item['status']=='adult' else 'Not generally legal'}</b></div><div><span>HOME GROW</span><b>{escape(item['home_grow_label'])}</b></div></div>'''
@@ -3100,6 +3108,7 @@ def render_state_page(item: dict) -> tuple[Page,str]:
         ("travel", "Travel, work, housing, and federal edges", f'''<ul class="red-list"><li><b>STATE LINES</b><span>Do not take cannabis across a state border—even between two adult-use states.</span></li><li><b>FEDERAL PROPERTY</b><span>State permission does not control federal buildings, lands, installations, or federal transportation rules.</span></li><li><b>WORK</b><span>Legal possession does not guarantee workplace use or protection from a lawful drug policy.</span></li><li><b>HOUSING</b><span>Smoking, cultivation, and possession can be restricted by leases, federal housing rules, or property policy.</span></li><li><b>TRIBAL LAND</b><span>Tribal law and jurisdiction can differ from the surrounding state; verify with the relevant tribal authority.</span></li></ul>'''),
         ("direction", "Six-month legal direction", render_policy_pulse(item)),
     ]
+    sections.insert(1, hemp_section())
     sections.extend(item.get("extra_sections", []))
     sections.append(("sources", "Official sources", f'''<div class="official-links"><a href="{item['source_url']}" rel="noopener"><b>{escape(item['source_label'])}</b><span>Primary state source for current program rules and updates ↗</span></a><a href="{NCSL_SOURCE}" rel="noopener"><b>National Conference of State Legislatures</b><span>50-state program classification and statutory overview ↗</span></a><a href="{DEA_SOURCE}" rel="noopener"><b>U.S. Drug Enforcement Administration</b><span>Current federal marijuana scheduling actions and records ↗</span></a></div><p class="micro">Research review: {review_date}. Check the linked agency again before acting; laws and implementation can change after review.</p>'''))
     peers=[peer for peer in STATE_LAWS if peer["status"] == item["status"]]
@@ -3111,7 +3120,7 @@ def render_state_page(item: dict) -> tuple[Page,str]:
         (f"legal/{following['slug']}/", "SAME STATUS", f"{following['name']} cannabis laws"),
         ("legal/", "ALL 50 STATES", "Return to the law library"),
     ]
-    notice=f'''<span class="live-dot"></span> Reviewed {review_date}. Educational overview, not legal advice. Verify current rules with <a href="{item['source_url']}" rel="noopener">{escape(item['source_label'])}</a>.'''
+    notice=f'''<span class="live-dot"></span> State-program review {review_date}; federal hemp update {HEMP_DATE}. Educational overview, not legal advice. Verify current rules with <a href="{item['source_url']}" rel="noopener">{escape(item['source_label'])}</a>.'''
     html=render_article(page,[item["summary"],item["possession"],item["home_grow"]],sections,related,[("Legal","legal/"),(item["name"],None)],notice)
     return page,html
 

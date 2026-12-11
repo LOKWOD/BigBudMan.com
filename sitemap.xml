@@ -66,7 +66,7 @@
   <url><loc>https://bigbudman.com/gear/smell-proof-storage/</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-101/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-101/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/</loc><lastmod>2026-12-06</lastmod></url>
@@ -75,20 +75,20 @@
   <url><loc>https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-before-surgery-anesthesia/</loc><lastmod>2026-09-07</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-blood-donation-eligibility-guide/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-caffeine-co-use-energy-drinks-guide/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-caregiving-sober-adult-handoff-plan/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-and-sleep/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/</loc><lastmod>2026-10-08</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/</loc><lastmod>2026-10-05</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-kidney-health-safety-guide/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-cbd-medication-interactions/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-and-sleep/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-kidney-health-safety-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-cbd-medication-interactions/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/</loc><lastmod>2026-11-28</lastmod></url>
@@ -113,7 +113,7 @@
   <url><loc>https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-glaucoma-eye-pressure-vision-guide/</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/</loc><lastmod>2026-09-30</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-health-evidence-library/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-heart-rate-blood-pressure-safety/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-home-fire-safety-plan/</loc><lastmod>2026-12-07</lastmod></url>
@@ -129,11 +129,11 @@
   <url><loc>https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-next-day-impairment-evidence-guide/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-nicotine-tobacco-co-use-guide/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-official-source-directory/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-official-source-directory/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-pre-roll-infused-label-buying-guide/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-pregnancy-breastfeeding-guidance/</loc><lastmod>2026-09-12</lastmod></url>
@@ -153,8 +153,8 @@
   <url><loc>https://bigbudman.com/guides/cannabis-smoke-odor-neighbor-shared-air-plan/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/</loc><lastmod>2026-11-24</lastmod></url>
@@ -162,26 +162,26 @@
   <url><loc>https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-workplace-policy-testing-safety-handoff/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/</loc><lastmod>2026-09-20</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/</loc><lastmod>2026-09-27</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-gummies-label-buying-guide/</loc><lastmod>2026-09-16</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-patches-transdermal-label-evidence-guide/</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-products-for-pets-veterinarian-label-guide/</loc><lastmod>2026-09-22</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-topicals-label-buying-guide/</loc><lastmod>2026-09-10</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/</loc><lastmod>2026-09-05</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbg-dominant-cannabis-chemotype-guide/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbg-products-label-evidence-guide/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbn-products-label-evidence-guide/</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/delta-8-thc-label-safety-guide/</loc><lastmod>2026-09-28</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-gummies-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-patches-transdermal-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-products-for-pets-veterinarian-label-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-topicals-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbg-dominant-cannabis-chemotype-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbg-products-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbn-products-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/delta-8-thc-label-safety-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/edibles/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/edibles/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/flower/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/</loc><lastmod>2026-09-08</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/flower/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/</loc><lastmod>2026-12-10</lastmod></url>
@@ -190,81 +190,82 @@
   <url><loc>https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/new-york-cannabis-seed-clone-buying-guide/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/new-york-cannabis-seed-clone-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/new-york-cannabis-showcase-event-verification-guide/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://bigbudman.com/guides/new-york-home-cannabis-harvest-drying-curing-log/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/read-a-label/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/read-a-label/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://bigbudman.com/guides/storage/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/terpenes/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/</loc><lastmod>2026-09-08</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/thcv-products-label-evidence-guide/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/thcv-products-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/vapes/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/alabama/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/alaska/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/arizona/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/arkansas/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/california/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/cannabis-federal-property-rules-guide/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/colorado/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/connecticut/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/delaware/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/florida/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/georgia/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/hawaii/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/idaho/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/illinois/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/indiana/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/iowa/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/kansas/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/kentucky/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/louisiana/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/</loc><lastmod>2026-09-14</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/maine/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/maryland/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/massachusetts/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/michigan/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/minnesota/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/mississippi/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/missouri/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/montana/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/nebraska/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/nevada/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/new-hampshire/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/new-jersey/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/new-mexico/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/new-york/</loc><lastmod>2026-09-21</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/north-carolina/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/north-dakota/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/ohio/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/oklahoma/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/oregon/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/pennsylvania/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/rhode-island/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/shop-legal/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/south-carolina/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/south-dakota/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/tennessee/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/texas/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/utah/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/vermont/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/virginia/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/washington/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/west-virginia/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/wisconsin/</loc><lastmod>2026-09-01</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/wyoming/</loc><lastmod>2026-09-01</lastmod></url>
+  <url><loc>https://bigbudman.com/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/alabama/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/alaska/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/arizona/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/arkansas/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/california/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/cannabis-federal-property-rules-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/colorado/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/connecticut/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/delaware/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/florida/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/georgia/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/hawaii/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/idaho/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/illinois/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/indiana/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/iowa/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/kansas/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/kentucky/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/louisiana/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/maine/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/maryland/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/massachusetts/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/michigan/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/minnesota/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/mississippi/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/missouri/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/montana/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/nebraska/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/nevada/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/new-hampshire/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/new-jersey/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/new-mexico/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/new-york/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/north-carolina/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/north-dakota/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/ohio/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/oklahoma/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/oregon/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/pennsylvania/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/rhode-island/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/shop-legal/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/south-carolina/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/south-dakota/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/tennessee/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/texas/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/utah/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/vermont/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/virginia/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/washington/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/west-virginia/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/wisconsin/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/wyoming/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/privacy/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://bigbudman.com/responsible-use/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://bigbudman.com/site-index/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/start-here/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/abacus-cbd-hemp/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/abacus-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/acapulco-gold/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/acdc/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/afghani/</loc><lastmod>2026-08-26</lastmod></url>
@@ -273,12 +274,12 @@
   <url><loc>https://bigbudman.com/strains/amnesia-haze/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/animal-cookies/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/apple-fritter/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/arkryder-hemp/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/auto-cbg/</loc><lastmod>2026-09-21</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/arkryder-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/auto-cbg/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/banana-kush/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/baox-hemp/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/berry-blossom-cbd-hemp/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/bialobrzeskie-hemp/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/baox-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/berry-blossom-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/bialobrzeskie-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/biscotti/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/black-runtz/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/blue-cheese/</loc><lastmod>2026-08-26</lastmod></url>
@@ -287,30 +288,30 @@
   <url><loc>https://bigbudman.com/strains/blueberry/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/bruce-banner/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/bubba-kush/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/cakeberry-brulee/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/cakeberry-brulee/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/canna-tsu/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cannatonic/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cbd-critical-mass/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cereal-milk/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/charlottes-web/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cheese/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/chemberry/</loc><lastmod>2026-09-14</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/chemberry/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/chemdawg/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/cherry-blonde-cbd/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/cherry-blossom-cbd-hemp/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/cherry-blonde-cbd/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/cherry-blossom-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cherry-pie/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cherry-wine/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://bigbudman.com/strains/colombian-gold/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/crs-1-grain-hemp/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/crs-1-grain-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/dancehall/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/do-si-dos/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/durban-poison/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/elektra/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/falkowski-cbd-mix-hemp/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/finola-industrial-hemp/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/falkowski-cbd-mix-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/finola-industrial-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/fire-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/forbidden-fruit/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/forbidden-v-seedless/</loc><lastmod>2026-09-07</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/forbidden-v-seedless/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/gary-payton/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/gelato/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/georgia-pie/</loc><lastmod>2026-08-26</lastmod></url>
@@ -325,7 +326,7 @@
   <url><loc>https://bigbudman.com/strains/hash-plant/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hawaiian-haze-cbd/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/headband/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hindu-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/ice-cream-cake/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-07</lastmod></url>
@@ -341,26 +342,26 @@
   <url><loc>https://bigbudman.com/strains/lifter/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/mac-1/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/maui-wowie/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/maverick-cbd-hemp/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/maverick-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/mendo-breath/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/mimosa/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/motorbreath/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/nbs-cbd-1-hemp/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/nbs-cbd-1-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/northern-lights/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/og-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/orange-creamsicle/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/panakeia-beta-hurv19pan/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/panakeia-beta-hurv19pan/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/panama-red/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/papaya/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/peanut-butter-breath/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/pennywise/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/permanent-marker/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/pine-walker-seedless/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/pine-walker-seedless/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/pineapple-express/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/platinum-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/purple-haze/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/purple-urkle/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/queen-dream-cbd-hemp/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/queen-dream-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/rainbow-belts/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/red-congolese/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/remedy/</loc><lastmod>2026-08-26</lastmod></url>
@@ -368,17 +369,17 @@
   <url><loc>https://bigbudman.com/strains/royal-cbdv-automatic/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://bigbudman.com/strains/rs11/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/runtz/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/santiam-hemp/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/santiam-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/sfv-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/skunk-1/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/skywalker-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/slurricane/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/sour-brulee/</loc><lastmod>2026-09-13</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/sour-chem-cbd/</loc><lastmod>2026-10-07</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/sour-brulee/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/sour-chem-cbd/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/sour-diesel/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/sour-hawaiian-haze/</loc><lastmod>2026-09-03</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/sour-hawaiian-haze/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/sour-space-candy/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/sour-special-sauce/</loc><lastmod>2026-09-09</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/sour-special-sauce/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/sour-tsunami/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/special-sauce/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/stem-cell-cbg/</loc><lastmod>2026-10-15</lastmod></url>
@@ -392,15 +393,15 @@
   <url><loc>https://bigbudman.com/strains/sweet-and-sour-widow/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/tahoe-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/tangie/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/tcb-s1-cbd-hemp/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/tcb-s1-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/thai/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/the-wife-cbd-hemp/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/tjs-cbd-hemp/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/the-wife-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/tjs-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/trainwreck/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/tropicana-cookies/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/vitality-seedless-cbdv/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/vitality-seedless-cbdv/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/wedding-cake/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/white-cbg/</loc><lastmod>2026-09-04</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/white-cbg/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/white-widow/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/zkittlez/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/zoap/</loc><lastmod>2026-08-26</lastmod></url>

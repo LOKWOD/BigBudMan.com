@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-10",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 405,
+  "page_count": 406,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -11,7 +11,7 @@
       "core_angle": "Independent cannabis guides for adults 21+: strains, edibles, labels, gear, responsible use, and reviewed legal starting points for all 50 states.",
       "department": "home",
       "published": "2026-08-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -91,6 +91,7 @@
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
         "https://bigbudman.com/legal/new-york/",
         "https://bigbudman.com/legal/shop-legal/",
@@ -1995,7 +1996,7 @@
       "core_angle": "A practical Cannabis 101 guide to THC, CBD, formats, labels, product identity, marketing claims, impairment, storage, and first-purchase questions.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-11-22",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -2010,7 +2011,8 @@
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
-        "https://bigbudman.com/guides/read-a-label/"
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2222,7 +2224,7 @@
       "core_angle": "Compare cannabis drinks by THC per serving and container, ingredients, timing claims, batch evidence, storage, and licensed source—not can size or hype.",
       "department": "guides",
       "published": "2026-09-16",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-caffeine-co-use-energy-drinks-guide/",
@@ -2238,6 +2240,7 @@
         "https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
     },
@@ -2320,7 +2323,7 @@
       "core_angle": "Understand cannabis and CBD sleep claims, study limits, next-day impairment, tolerance, withdrawal, medication risks, and when insomnia needs clinical care.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-exercise-workout-heat-safety/",
@@ -2336,7 +2339,8 @@
         "https://bigbudman.com/guides/cannabis-menopause-symptoms-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-sleep-apnea-osa-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/",
-        "https://bigbudman.com/guides/cbn-products-label-evidence-guide/"
+        "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2347,7 +2351,7 @@
       "core_angle": "Separate cannabis and CBD cancer-treatment claims from symptom support, approved cannabinoid medicines, interactions, product evidence, and oncology decisions.",
       "department": "guides",
       "published": "2026-10-08",
-      "updated": "2026-10-08",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -2360,7 +2364,8 @@
         "https://bigbudman.com/guides/cannabis-before-surgery-anesthesia/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
-        "https://bigbudman.com/guides/cannabis-official-source-directory/"
+        "https://bigbudman.com/guides/cannabis-official-source-directory/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2371,7 +2376,7 @@
       "core_angle": "Compare cannabis and CBD chronic-pain claims with current CDC, NCCIH, AHRQ, and FDA evidence, risks, product limits, and a clinician-ready outcome record.",
       "department": "guides",
       "published": "2026-10-09",
-      "updated": "2026-11-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -2386,7 +2391,8 @@
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-migraine-headache-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
-        "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/"
+        "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2397,7 +2403,7 @@
       "core_angle": "Separate prescription cannabidiol from retail CBD and cannabis; learn seizure first aid, treatment-record questions, interactions, and evidence limits.",
       "department": "guides",
       "published": "2026-10-05",
-      "updated": "2026-10-05",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -2410,7 +2416,8 @@
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-official-source-directory/",
-        "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/"
+        "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2421,7 +2428,7 @@
       "core_angle": "Separate cannabis and CBD kidney-health claims from limited evidence, CKD, dehydration, transplant medicines, product records, and clinician decisions.",
       "department": "guides",
       "published": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -2433,7 +2440,8 @@
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
-        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"
+        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2444,7 +2452,7 @@
       "core_angle": "Separate CBD liver-injury evidence, prescription monitoring, retail-product uncertainty, symptoms, medicines, alcohol, labs, and clinician questions.",
       "department": "guides",
       "published": "2026-10-10",
-      "updated": "2026-10-10",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -2459,7 +2467,8 @@
         "https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
-        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/"
+        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2470,7 +2479,7 @@
       "core_angle": "Build a pharmacist-ready cannabis and CBD interaction record with the exact product, medicine list, timing, symptoms, monitoring, and follow-up.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
         "https://bigbudman.com/guides/",
@@ -2520,7 +2529,8 @@
         "https://bigbudman.com/guides/cannabis-diabetes-blood-sugar-dka-safety/",
         "https://bigbudman.com/guides/cannabis-menopause-symptoms-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-nausea-appetite-digestive-symptoms-evidence-guide/",
-        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"
+        "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -2531,7 +2541,7 @@
       "core_angle": "Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.",
       "department": "guides",
       "published": "2026-09-19",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
@@ -2596,6 +2606,7 @@
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
@@ -2639,7 +2650,7 @@
       "core_angle": "Fact-check a cannabis claim by recording its exact wording, source, product, evidence, limits, conflicts, current rules, and unresolved gaps.",
       "department": "guides",
       "published": "2026-10-16",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
@@ -2657,6 +2668,7 @@
         "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
     },
@@ -3298,7 +3310,7 @@
       "core_angle": "Compare cannabis gummies, drinks, oils, capsules, lozenges, sprays, and powders by route, label unit, ingredients, storage, evidence, and total cost.",
       "department": "guides",
       "published": "2026-09-30",
-      "updated": "2026-09-30",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -3311,7 +3323,8 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
-        "https://bigbudman.com/guides/read-a-label/"
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -3711,7 +3724,7 @@
       "core_angle": "Route cannabis emergencies, evidence, licenses, recalls, product reports, fraud, work, travel, hemp, and legal questions to the official owner.",
       "department": "guides",
       "published": "2026-09-30",
-      "updated": "2026-11-21",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -3730,6 +3743,7 @@
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/"
       ]
     },
@@ -3830,7 +3844,7 @@
       "core_angle": "Translate cannabis percent, mg/g, mg/mL, per-serving, and package-total labels without mixing analytes, mass and volume bases, product formats, or dose advice.",
       "department": "guides",
       "published": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
         "https://bigbudman.com/guides/",
@@ -3848,7 +3862,8 @@
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
-        "https://bigbudman.com/guides/read-a-label/"
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4405,7 +4420,7 @@
       "core_angle": "Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.",
       "department": "guides",
       "published": "2026-11-16",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4431,6 +4446,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/baox-hemp/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
@@ -4446,7 +4462,7 @@
       "core_angle": "Search plain-language cannabis terms for labels, lab reports, cannabinoids, formats, cultivation, safety, and legal-market shopping.",
       "department": "guides",
       "published": "2026-09-25",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4466,6 +4482,7 @@
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/"
       ]
     },
@@ -4675,7 +4692,7 @@
       "core_angle": "Compare CBD capsules and softgels by per-unit math, ingredients, shell and carrier, lot-matched lab evidence, THC risk, claims, storage, and lawful source.",
       "department": "guides",
       "published": "2026-09-20",
-      "updated": "2026-09-20",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbd-gummies-label-buying-guide/",
@@ -4691,7 +4708,8 @@
         "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
-        "https://bigbudman.com/guides/storage/"
+        "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4702,7 +4720,7 @@
       "core_angle": "Compare CBD ready-to-drink beverages, liquid concentrates, and drink powders by serving math, ingredients, lot evidence, claims, storage, and interaction risk.",
       "department": "guides",
       "published": "2026-09-27",
-      "updated": "2026-09-27",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4715,7 +4733,8 @@
         "https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
-        "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/"
+        "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4726,7 +4745,7 @@
       "core_angle": "Compare CBD gummies by serving math, ingredients, lot-matched lab evidence, THC risk, claims, storage, and lawful source—not flavor or spectrum hype.",
       "department": "guides",
       "published": "2026-09-16",
-      "updated": "2026-09-16",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
@@ -4741,7 +4760,8 @@
         "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/read-a-label/",
-        "https://bigbudman.com/guides/storage/"
+        "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4752,7 +4772,7 @@
       "core_angle": "Identify CBD and hemp flower using the package, lot, cannabinoid report, total-THC basis, seller, state rules, smoke risks, and claim limits—not appearance.",
       "department": "guides",
       "published": "2026-09-26",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4780,6 +4800,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
@@ -4795,7 +4816,7 @@
       "core_angle": "Choose a CBD oil or tincture by concentration math, ingredients, serving directions, lot-matched lab evidence, THC risk, claims, and storage.",
       "department": "guides",
       "published": "2026-09-11",
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/",
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
@@ -4815,7 +4836,8 @@
         "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/read-a-label/",
-        "https://bigbudman.com/guides/storage/"
+        "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4826,7 +4848,7 @@
       "core_angle": "Compare CBD patches and transdermal products by classification, label amount, ingredients, lot evidence, skin instructions, claims, and pharmacist questions.",
       "department": "guides",
       "published": "2026-10-04",
-      "updated": "2026-10-04",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4837,7 +4859,8 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
-        "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/"
+        "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4848,7 +4871,7 @@
       "core_angle": "A veterinarian-first guide to pet CBD labels, ingredients, lot evidence, health claims, accidental exposure, storage, and questions to ask before buying.",
       "department": "guides",
       "published": "2026-09-22",
-      "updated": "2026-09-22",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
@@ -4860,7 +4883,8 @@
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
-        "https://bigbudman.com/guides/storage/"
+        "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4871,7 +4895,7 @@
       "core_angle": "Choose a CBD topical by intended use, ingredient list, cannabinoid evidence, batch report, skin tolerance, claim boundaries, and lawful source.",
       "department": "guides",
       "published": "2026-09-10",
-      "updated": "2026-09-10",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
@@ -4883,7 +4907,8 @@
         "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
         "https://bigbudman.com/guides/cbd-patches-transdermal-label-evidence-guide/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
-        "https://bigbudman.com/guides/read-a-label/"
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4894,7 +4919,7 @@
       "core_angle": "Understand CBDA, CBD, total CBD calculations, certificate-of-analysis units, decarboxylation limits, label checks, and why CBDA is not a medical claim.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-09-05",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
@@ -4907,7 +4932,8 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/flower/",
-        "https://bigbudman.com/guides/read-a-label/"
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4918,7 +4944,7 @@
       "core_angle": "Separate a CBG-dominant chemotype from a cultivar name, package claim, CBG/CBGA lot result, effect story, medical claim, and current legal category.",
       "department": "guides",
       "published": "2026-10-15",
-      "updated": "2026-11-16",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
@@ -4930,6 +4956,7 @@
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/stem-cell-cbg/"
       ]
     },
@@ -4941,7 +4968,7 @@
       "core_angle": "Read a CBG product by exact form, milligrams, cannabinoid panel, lot, report, ingredients, claims, and evidence limits—not minor-cannabinoid hype.",
       "department": "guides",
       "published": "2026-10-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbg-dominant-cannabis-chemotype-guide/",
@@ -4953,6 +4980,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cbg-dominant-cannabis-chemotype-guide/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
         "https://bigbudman.com/strains/stem-cell-cbg/"
       ]
@@ -4965,7 +4993,7 @@
       "core_angle": "Audit CBN gummies, oils and sleep claims by product identity, package math, exact-lot evidence, human research, ingredients, interactions and legal status.",
       "department": "guides",
       "published": "2026-10-11",
-      "updated": "2026-10-11",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4977,7 +5005,8 @@
         "https://bigbudman.com/guides/cannabis-cbd-and-sleep/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
-        "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/"
+        "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -4988,11 +5017,12 @@
       "core_angle": "Identify delta-8 THC products, separate intoxicating effects from CBD marketing, check exact-lot evidence, and know when to stop, get help, or report a problem.",
       "department": "guides",
       "published": "2026-09-28",
-      "updated": "2026-09-28",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -5000,7 +5030,8 @@
         "https://bigbudman.com/guides/cannabis-101/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
-        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/"
+        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5036,7 +5067,7 @@
       "core_angle": "A dated guide to U.S. DOT marijuana testing, safety-sensitive workers, CBD cautions, medical review, removal, return-to-duty, and official sources.",
       "department": "guides",
       "published": "2026-09-22",
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-drug-testing-thc-results-guide/",
@@ -5049,7 +5080,8 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-drug-testing-thc-results-guide/",
         "https://bigbudman.com/guides/cannabis-workplace-policy-testing-safety-handoff/",
-        "https://bigbudman.com/guides/cbd-products-for-pets-veterinarian-label-guide/"
+        "https://bigbudman.com/guides/cbd-products-for-pets-veterinarian-label-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5060,7 +5092,7 @@
       "core_angle": "Compare cannabis edibles by licensed source, serving and package math, ingredients, timing uncertainty, lot evidence, storage, and emergency planning.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
@@ -5079,6 +5111,7 @@
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
     },
@@ -5117,7 +5150,7 @@
       "core_angle": "Compare cannabis flower by legal source, package and lot match, dates, lab evidence, condition, aroma, storage fit, smoke exposure, and total ownership needs.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-11-23",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/",
@@ -5136,7 +5169,8 @@
         "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
         "https://bigbudman.com/guides/cannabis-pre-roll-infused-label-buying-guide/",
         "https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/",
-        "https://bigbudman.com/guides/terpenes/"
+        "https://bigbudman.com/guides/terpenes/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5147,7 +5181,7 @@
       "core_angle": "Compare full-spectrum, broad-spectrum, and CBD isolate labels; verify THC, ingredients, batch reports, units, drug-testing risk, and unsupported health claims.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-09-08",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
@@ -5159,6 +5193,7 @@
         "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
         "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/chemberry/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
@@ -5169,7 +5204,8 @@
         "https://bigbudman.com/guides/cannabis-drug-testing-thc-results-guide/",
         "https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
-        "https://bigbudman.com/guides/read-a-label/"
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5180,7 +5216,7 @@
       "core_angle": "Tell hemp seed oil from CBD oil by the ingredient list, cannabinoid amount, plant part, lot evidence, claims, intended use, and legal context.",
       "department": "guides",
       "published": "2026-09-18",
-      "updated": "2026-11-27",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
@@ -5194,6 +5230,7 @@
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/finola-industrial-hemp/"
       ]
     },
@@ -5397,7 +5434,7 @@
       "core_angle": "Compare New York cannabis seeds and clones by legal seller, source identity, plant-health evidence, care records, plant count, and acceptance checks.",
       "department": "guides",
       "published": "2026-10-31",
-      "updated": "2026-11-14",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
@@ -5412,6 +5449,7 @@
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/",
         "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
     },
@@ -5544,7 +5582,7 @@
       "core_angle": "Decode a cannabis label by format, reconcile serving and package math, match the lot to the CoA, and preserve a reusable package evidence record.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
@@ -5711,7 +5749,8 @@
         "https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
-        "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/"
+        "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5844,13 +5883,14 @@
       "core_angle": "Understand THCA, delta-9 THC, total THC, the 0.877 calculation, dry-weight reporting, decarboxylation, CoA units, and jurisdiction-specific legal limits.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-09-08",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-pre-roll-infused-label-buying-guide/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
         "https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/",
         "https://bigbudman.com/site-index/",
@@ -5860,7 +5900,8 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
         "https://bigbudman.com/guides/read-a-label/",
-        "https://bigbudman.com/legal/"
+        "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5871,7 +5912,7 @@
       "core_angle": "Read THCV product labels and claims without confusing compound identity, test results, human evidence, THC exposure, legality, or marketing.",
       "department": "guides",
       "published": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
@@ -5886,7 +5927,8 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
-        "https://bigbudman.com/guides/cbg-products-label-evidence-guide/"
+        "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -5919,6 +5961,7 @@
         "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
         "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
     },
@@ -5930,7 +5973,7 @@
       "core_angle": "Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-11-15",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
@@ -5956,6 +5999,7 @@
         "https://bigbudman.com/legal/colorado/",
         "https://bigbudman.com/legal/connecticut/",
         "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/florida/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
         "https://bigbudman.com/legal/georgia/",
@@ -6014,6 +6058,7 @@
         "https://bigbudman.com/legal/colorado/",
         "https://bigbudman.com/legal/connecticut/",
         "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/florida/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
         "https://bigbudman.com/legal/georgia/",
@@ -6070,16 +6115,18 @@
       "core_angle": "Alabama cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arkansas/",
         "https://bigbudman.com/legal/west-virginia/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arkansas/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/west-virginia/"
       ]
     },
@@ -6091,16 +6138,18 @@
       "core_angle": "Alaska cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arizona/",
         "https://bigbudman.com/legal/washington/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arizona/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/washington/"
       ]
     },
@@ -6112,17 +6161,19 @@
       "core_angle": "Arizona cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alaska/",
         "https://bigbudman.com/legal/california/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alaska/",
-        "https://bigbudman.com/legal/california/"
+        "https://bigbudman.com/legal/california/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6133,7 +6184,7 @@
       "core_angle": "Arkansas cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-11-12",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alabama/",
@@ -6144,6 +6195,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alabama/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/florida/"
       ]
     },
@@ -6155,17 +6207,19 @@
       "core_angle": "California cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arizona/",
         "https://bigbudman.com/legal/colorado/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arizona/",
-        "https://bigbudman.com/legal/colorado/"
+        "https://bigbudman.com/legal/colorado/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6176,7 +6230,7 @@
       "core_angle": "Identify federal property and agency rules before carrying cannabis into a national park, federal building, courthouse, military installation or other site.",
       "department": "legal",
       "published": "2026-10-11",
-      "updated": "2026-11-15",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/legal/",
@@ -6189,6 +6243,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
         "https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/"
@@ -6202,7 +6257,7 @@
       "core_angle": "Identify the housing program, applicant or tenant status, lease and smoke-free rules, federal marijuana limits, notice process, and qualified-help route.",
       "department": "legal",
       "published": "2026-10-24",
-      "updated": "2026-11-25",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
@@ -6214,6 +6269,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-rental-housing-lease-smoke-documentation-guide/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/new-york/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
@@ -6226,17 +6282,19 @@
       "core_angle": "Colorado cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/california/",
         "https://bigbudman.com/legal/connecticut/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/california/",
-        "https://bigbudman.com/legal/connecticut/"
+        "https://bigbudman.com/legal/connecticut/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6247,17 +6305,19 @@
       "core_angle": "Connecticut cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/colorado/",
         "https://bigbudman.com/legal/delaware/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/colorado/",
-        "https://bigbudman.com/legal/delaware/"
+        "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6268,17 +6328,167 @@
       "core_angle": "Delaware cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/connecticut/",
         "https://bigbudman.com/legal/illinois/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/connecticut/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/illinois/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+      "slug": "legal/federal-hemp-cannabinoid-ban-december-2026",
+      "title": "Federal Hemp Ban: December 11, 2026",
+      "topic": "Federal hemp law and cannabinoid restrictions",
+      "core_angle": "December 11 federal hemp restrictions: THC gummies, drinks, THCA, delta-8, CBD, industrial hemp, state law and primary sources.",
+      "department": "legal",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "contextual_inlinks": [
+        "https://bigbudman.com/",
+        "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-and-sleep/",
+        "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-kidney-health-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
+        "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
+        "https://bigbudman.com/guides/cannabis-official-source-directory/",
+        "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
+        "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
+        "https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/",
+        "https://bigbudman.com/guides/cbd-gummies-label-buying-guide/",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
+        "https://bigbudman.com/guides/cbd-patches-transdermal-label-evidence-guide/",
+        "https://bigbudman.com/guides/cbd-products-for-pets-veterinarian-label-guide/",
+        "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
+        "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
+        "https://bigbudman.com/guides/cbg-dominant-cannabis-chemotype-guide/",
+        "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
+        "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
+        "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
+        "https://bigbudman.com/guides/edibles/",
+        "https://bigbudman.com/guides/flower/",
+        "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
+        "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/guides/new-york-cannabis-seed-clone-buying-guide/",
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
+        "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/alabama/",
+        "https://bigbudman.com/legal/alaska/",
+        "https://bigbudman.com/legal/arizona/",
+        "https://bigbudman.com/legal/arkansas/",
+        "https://bigbudman.com/legal/california/",
+        "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+        "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+        "https://bigbudman.com/legal/colorado/",
+        "https://bigbudman.com/legal/connecticut/",
+        "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/florida/",
+        "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
+        "https://bigbudman.com/legal/georgia/",
+        "https://bigbudman.com/legal/hawaii/",
+        "https://bigbudman.com/legal/idaho/",
+        "https://bigbudman.com/legal/illinois/",
+        "https://bigbudman.com/legal/indiana/",
+        "https://bigbudman.com/legal/iowa/",
+        "https://bigbudman.com/legal/kansas/",
+        "https://bigbudman.com/legal/kentucky/",
+        "https://bigbudman.com/legal/louisiana/",
+        "https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/",
+        "https://bigbudman.com/legal/maine/",
+        "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
+        "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts/",
+        "https://bigbudman.com/legal/michigan/",
+        "https://bigbudman.com/legal/minnesota/",
+        "https://bigbudman.com/legal/mississippi/",
+        "https://bigbudman.com/legal/missouri/",
+        "https://bigbudman.com/legal/montana/",
+        "https://bigbudman.com/legal/nebraska/",
+        "https://bigbudman.com/legal/nevada/",
+        "https://bigbudman.com/legal/new-hampshire/",
+        "https://bigbudman.com/legal/new-jersey/",
+        "https://bigbudman.com/legal/new-mexico/",
+        "https://bigbudman.com/legal/new-york/",
+        "https://bigbudman.com/legal/north-carolina/",
+        "https://bigbudman.com/legal/north-dakota/",
+        "https://bigbudman.com/legal/ohio/",
+        "https://bigbudman.com/legal/oklahoma/",
+        "https://bigbudman.com/legal/oregon/",
+        "https://bigbudman.com/legal/pennsylvania/",
+        "https://bigbudman.com/legal/rhode-island/",
+        "https://bigbudman.com/legal/shop-legal/",
+        "https://bigbudman.com/legal/south-carolina/",
+        "https://bigbudman.com/legal/south-dakota/",
+        "https://bigbudman.com/legal/tennessee/",
+        "https://bigbudman.com/legal/texas/",
+        "https://bigbudman.com/legal/utah/",
+        "https://bigbudman.com/legal/vermont/",
+        "https://bigbudman.com/legal/virginia/",
+        "https://bigbudman.com/legal/washington/",
+        "https://bigbudman.com/legal/west-virginia/",
+        "https://bigbudman.com/legal/wisconsin/",
+        "https://bigbudman.com/legal/wyoming/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/abacus-cbd-hemp/",
+        "https://bigbudman.com/strains/arkryder-hemp/",
+        "https://bigbudman.com/strains/auto-cbg/",
+        "https://bigbudman.com/strains/baox-hemp/",
+        "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
+        "https://bigbudman.com/strains/bialobrzeskie-hemp/",
+        "https://bigbudman.com/strains/cakeberry-brulee/",
+        "https://bigbudman.com/strains/chemberry/",
+        "https://bigbudman.com/strains/cherry-blonde-cbd/",
+        "https://bigbudman.com/strains/cherry-blossom-cbd-hemp/",
+        "https://bigbudman.com/strains/crs-1-grain-hemp/",
+        "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
+        "https://bigbudman.com/strains/finola-industrial-hemp/",
+        "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/henola-hemp/",
+        "https://bigbudman.com/strains/maverick-cbd-hemp/",
+        "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
+        "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
+        "https://bigbudman.com/strains/pine-walker-seedless/",
+        "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
+        "https://bigbudman.com/strains/santiam-hemp/",
+        "https://bigbudman.com/strains/sour-brulee/",
+        "https://bigbudman.com/strains/sour-chem-cbd/",
+        "https://bigbudman.com/strains/sour-hawaiian-haze/",
+        "https://bigbudman.com/strains/sour-special-sauce/",
+        "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
+        "https://bigbudman.com/strains/the-wife-cbd-hemp/",
+        "https://bigbudman.com/strains/tjs-cbd-hemp/",
+        "https://bigbudman.com/strains/vitality-seedless-cbdv/",
+        "https://bigbudman.com/strains/white-cbg/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
+        "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
+        "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/new-york/"
       ]
     },
     {
@@ -6289,16 +6499,18 @@
       "core_angle": "Florida cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arkansas/",
         "https://bigbudman.com/legal/georgia/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/arkansas/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/georgia/"
       ]
     },
@@ -6310,7 +6522,7 @@
       "core_angle": "A dated guide to TSA cannabis screening, federal status, airport and state rules, CBD uncertainty, vape batteries, connections, and foreign travel.",
       "department": "legal",
       "published": "2026-09-16",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
@@ -6327,6 +6539,7 @@
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/"
       ]
     },
@@ -6338,15 +6551,17 @@
       "core_angle": "Georgia cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/florida/",
         "https://bigbudman.com/legal/hawaii/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/florida/",
         "https://bigbudman.com/legal/hawaii/"
       ]
@@ -6359,15 +6574,17 @@
       "core_angle": "Hawaii cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/georgia/",
         "https://bigbudman.com/legal/kentucky/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/georgia/",
         "https://bigbudman.com/legal/kentucky/"
       ]
@@ -6380,13 +6597,15 @@
       "core_angle": "Idaho cannabis laws for 2026: no public program, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/legal/"
+        "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6397,16 +6616,18 @@
       "core_angle": "Illinois cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/delaware/",
         "https://bigbudman.com/legal/maine/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/maine/"
       ]
     },
@@ -6418,15 +6639,17 @@
       "core_angle": "Indiana cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/iowa/",
         "https://bigbudman.com/legal/wyoming/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/iowa/",
         "https://bigbudman.com/legal/wyoming/"
       ]
@@ -6439,15 +6662,17 @@
       "core_angle": "Iowa cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/indiana/",
         "https://bigbudman.com/legal/kansas/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/indiana/",
         "https://bigbudman.com/legal/kansas/"
       ]
@@ -6460,15 +6685,17 @@
       "core_angle": "Kansas cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/iowa/",
         "https://bigbudman.com/legal/north-carolina/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/iowa/",
         "https://bigbudman.com/legal/north-carolina/"
       ]
@@ -6481,15 +6708,17 @@
       "core_angle": "Kentucky cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/hawaii/",
         "https://bigbudman.com/legal/louisiana/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/hawaii/",
         "https://bigbudman.com/legal/louisiana/"
       ]
@@ -6502,15 +6731,17 @@
       "core_angle": "Louisiana cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/kentucky/",
         "https://bigbudman.com/legal/mississippi/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/kentucky/",
         "https://bigbudman.com/legal/mississippi/"
       ]
@@ -6523,7 +6754,7 @@
       "core_angle": "USPS cannabis and CBD mailing rules for 2026: domestic hemp eligibility, records, international prohibition, and controlled-substance limits.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-14",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
@@ -6535,7 +6766,8 @@
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
         "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
-        "https://bigbudman.com/legal/"
+        "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6546,15 +6778,17 @@
       "core_angle": "Maine cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/illinois/",
         "https://bigbudman.com/legal/maryland/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/illinois/",
         "https://bigbudman.com/legal/maryland/"
       ]
@@ -6567,7 +6801,7 @@
       "core_angle": "Dated federal marijuana rescheduling guide: the narrow April 2026 Schedule III rule, broader pending process, and what did not change.",
       "department": "legal",
       "published": "2026-11-15",
-      "updated": "2026-11-15",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
@@ -6580,7 +6814,8 @@
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
-        "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/"
+        "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
     {
@@ -6591,15 +6826,17 @@
       "core_angle": "Maryland cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/maine/",
         "https://bigbudman.com/legal/massachusetts/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/maine/",
         "https://bigbudman.com/legal/massachusetts/"
       ]
@@ -6612,15 +6849,17 @@
       "core_angle": "Massachusetts cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/maryland/",
         "https://bigbudman.com/legal/michigan/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/maryland/",
         "https://bigbudman.com/legal/michigan/"
       ]
@@ -6633,15 +6872,17 @@
       "core_angle": "Michigan cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/massachusetts/",
         "https://bigbudman.com/legal/minnesota/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/massachusetts/",
         "https://bigbudman.com/legal/minnesota/"
       ]
@@ -6654,15 +6895,17 @@
       "core_angle": "Minnesota cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/michigan/",
         "https://bigbudman.com/legal/missouri/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/michigan/",
         "https://bigbudman.com/legal/missouri/"
       ]
@@ -6675,15 +6918,17 @@
       "core_angle": "Mississippi cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/louisiana/",
         "https://bigbudman.com/legal/nebraska/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/louisiana/",
         "https://bigbudman.com/legal/nebraska/"
       ]
@@ -6696,15 +6941,17 @@
       "core_angle": "Missouri cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/minnesota/",
         "https://bigbudman.com/legal/montana/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/minnesota/",
         "https://bigbudman.com/legal/montana/"
       ]
@@ -6717,15 +6964,17 @@
       "core_angle": "Montana cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/missouri/",
         "https://bigbudman.com/legal/nevada/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/missouri/",
         "https://bigbudman.com/legal/nevada/"
       ]
@@ -6738,15 +6987,17 @@
       "core_angle": "Nebraska cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/mississippi/",
         "https://bigbudman.com/legal/new-hampshire/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/mississippi/",
         "https://bigbudman.com/legal/new-hampshire/"
       ]
@@ -6759,15 +7010,17 @@
       "core_angle": "Nevada cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/montana/",
         "https://bigbudman.com/legal/new-jersey/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/montana/",
         "https://bigbudman.com/legal/new-jersey/"
       ]
@@ -6780,15 +7033,17 @@
       "core_angle": "New Hampshire cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/nebraska/",
         "https://bigbudman.com/legal/north-dakota/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/nebraska/",
         "https://bigbudman.com/legal/north-dakota/"
       ]
@@ -6801,15 +7056,17 @@
       "core_angle": "New Jersey cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/nevada/",
         "https://bigbudman.com/legal/new-mexico/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/nevada/",
         "https://bigbudman.com/legal/new-mexico/"
       ]
@@ -6822,14 +7079,16 @@
       "core_angle": "New Mexico cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/new-jersey/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/new-jersey/",
         "https://bigbudman.com/legal/new-york/"
       ]
@@ -6842,11 +7101,12 @@
       "core_angle": "New York cannabis laws for 2026: recreational ID, medical certification, possession limits, licensed sales, travel, home cultivation, and policy direction.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-21",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/new-mexico/",
         "https://bigbudman.com/legal/ohio/",
         "https://bigbudman.com/site-index/",
@@ -6856,6 +7116,7 @@
         "https://bigbudman.com/guides/new-york-home-cannabis-grow-planner/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/responsible-use/"
       ]
@@ -6868,15 +7129,17 @@
       "core_angle": "North Carolina cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/kansas/",
         "https://bigbudman.com/legal/south-carolina/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/kansas/",
         "https://bigbudman.com/legal/south-carolina/"
       ]
@@ -6889,15 +7152,17 @@
       "core_angle": "North Dakota cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/new-hampshire/",
         "https://bigbudman.com/legal/oklahoma/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/new-hampshire/",
         "https://bigbudman.com/legal/oklahoma/"
       ]
@@ -6910,14 +7175,16 @@
       "core_angle": "Ohio cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/oregon/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/new-york/",
         "https://bigbudman.com/legal/oregon/"
       ]
@@ -6930,15 +7197,17 @@
       "core_angle": "Oklahoma cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/north-dakota/",
         "https://bigbudman.com/legal/pennsylvania/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/north-dakota/",
         "https://bigbudman.com/legal/pennsylvania/"
       ]
@@ -6951,15 +7220,17 @@
       "core_angle": "Oregon cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/ohio/",
         "https://bigbudman.com/legal/rhode-island/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/ohio/",
         "https://bigbudman.com/legal/rhode-island/"
       ]
@@ -6972,15 +7243,17 @@
       "core_angle": "Pennsylvania cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/oklahoma/",
         "https://bigbudman.com/legal/south-dakota/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/oklahoma/",
         "https://bigbudman.com/legal/south-dakota/"
       ]
@@ -6993,15 +7266,17 @@
       "core_angle": "Rhode Island cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/oregon/",
         "https://bigbudman.com/legal/vermont/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/oregon/",
         "https://bigbudman.com/legal/vermont/"
       ]
@@ -7014,7 +7289,7 @@
       "core_angle": "Verify a New York cannabis dispensary, match the exact business and product lot, check the certificate and recall status, and preserve a useful receipt.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-11-22",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/",
@@ -7052,6 +7327,7 @@
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
         "https://bigbudman.com/guides/new-york-cannabis-seed-clone-buying-guide/",
         "https://bigbudman.com/guides/new-york-cannabis-showcase-event-verification-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/start-here/"
       ]
     },
@@ -7063,15 +7339,17 @@
       "core_angle": "South Carolina cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/north-carolina/",
         "https://bigbudman.com/legal/tennessee/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/north-carolina/",
         "https://bigbudman.com/legal/tennessee/"
       ]
@@ -7084,15 +7362,17 @@
       "core_angle": "South Dakota cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/pennsylvania/",
         "https://bigbudman.com/legal/texas/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/pennsylvania/",
         "https://bigbudman.com/legal/texas/"
       ]
@@ -7105,15 +7385,17 @@
       "core_angle": "Tennessee cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/south-carolina/",
         "https://bigbudman.com/legal/wisconsin/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/south-carolina/",
         "https://bigbudman.com/legal/wisconsin/"
       ]
@@ -7126,15 +7408,17 @@
       "core_angle": "Texas cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/south-dakota/",
         "https://bigbudman.com/legal/utah/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/south-dakota/",
         "https://bigbudman.com/legal/utah/"
       ]
@@ -7147,15 +7431,17 @@
       "core_angle": "Utah cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/texas/",
         "https://bigbudman.com/legal/west-virginia/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/texas/",
         "https://bigbudman.com/legal/west-virginia/"
       ]
@@ -7168,15 +7454,17 @@
       "core_angle": "Vermont cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/rhode-island/",
         "https://bigbudman.com/legal/virginia/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/rhode-island/",
         "https://bigbudman.com/legal/virginia/"
       ]
@@ -7189,15 +7477,17 @@
       "core_angle": "Virginia cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/vermont/",
         "https://bigbudman.com/legal/washington/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/vermont/",
         "https://bigbudman.com/legal/washington/"
       ]
@@ -7210,16 +7500,18 @@
       "core_angle": "Washington cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alaska/",
         "https://bigbudman.com/legal/virginia/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alaska/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/virginia/"
       ]
     },
@@ -7231,16 +7523,18 @@
       "core_angle": "West Virginia cannabis laws for 2026: medical only, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alabama/",
         "https://bigbudman.com/legal/utah/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alabama/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/utah/"
       ]
     },
@@ -7252,15 +7546,17 @@
       "core_angle": "Wisconsin cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/tennessee/",
         "https://bigbudman.com/legal/wyoming/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/tennessee/",
         "https://bigbudman.com/legal/wyoming/"
       ]
@@ -7273,15 +7569,17 @@
       "core_angle": "Wyoming cannabis laws for 2026: limited cbd / defense, purchase and medical-card rules, possession, home grow, retail access, and official state sources.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-09-01",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/indiana/",
         "https://bigbudman.com/legal/wisconsin/",
-        "https://bigbudman.com/site-index/"
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/indiana/",
         "https://bigbudman.com/legal/wisconsin/"
       ]
@@ -7552,6 +7850,7 @@
         "https://bigbudman.com/legal/colorado/",
         "https://bigbudman.com/legal/connecticut/",
         "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/florida/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
         "https://bigbudman.com/legal/georgia/",
@@ -7935,7 +8234,7 @@
       "core_angle": "Abacus CBD hemp field note: UVM and USU trial identity, name-collision boundaries, study-transfer checks, lot evidence, and current legal cautions.",
       "department": "strains",
       "published": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -7949,6 +8248,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
         "https://bigbudman.com/strains/cherry-blonde-cbd/"
       ]
@@ -8129,7 +8429,7 @@
       "core_angle": "ArkRyder hemp field note: multi-state trial data, AOSCA review scope, sample limits, seed-lot identity, compliance, and finished-product checks.",
       "department": "strains",
       "published": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8141,6 +8441,7 @@
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/"
       ]
     },
@@ -8152,7 +8453,7 @@
       "core_angle": "Auto CBG hemp field note: breeder-documented day-neutral context, CBG and THC report checks, finished-product identity, and legal boundaries.",
       "department": "strains",
       "published": "2026-09-21",
-      "updated": "2026-09-21",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8165,6 +8466,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
         "https://bigbudman.com/strains/sour-chem-cbd/"
       ]
@@ -8198,7 +8500,7 @@
       "core_angle": "BaOx hemp field note: USDA accession, BoAx spelling history, CBD-floral research, field variability, compliance, seed, and finished-lot boundaries.",
       "department": "strains",
       "published": "2026-11-16",
-      "updated": "2026-11-16",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
@@ -8214,6 +8516,7 @@
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/henola-hemp/"
       ]
     },
@@ -8225,7 +8528,7 @@
       "core_angle": "Compare Berry Blossom across USDA, university, and state records without turning a shared name or historical result into a lot or compliance promise.",
       "department": "strains",
       "published": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
@@ -8239,6 +8542,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/"
       ]
     },
@@ -8250,7 +8554,7 @@
       "core_angle": "Białobrzeskie hemp field note: compare three university trials without turning one site-year into a seed, yield, compliance, or product promise.",
       "department": "strains",
       "published": "2026-11-23",
-      "updated": "2026-11-30",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
@@ -8262,6 +8566,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/crs-1-grain-hemp/",
         "https://bigbudman.com/strains/henola-hemp/"
       ]
@@ -8446,7 +8751,7 @@
       "core_angle": "Cakeberry Brulee CBD hemp field note: breeder-listed W19 × KAP lineage and aroma context, product-format checks, CoA matching, and legal cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-11-13",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8457,6 +8762,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/strains/sour-special-sauce/"
@@ -8596,7 +8902,7 @@
       "core_angle": "Chemberry CBD hemp field note: named Chem4 × KAP lineage, breeder-claim boundaries, product identity, lot-matched lab evidence, and legal cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-09-14",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8608,6 +8914,7 @@
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
         "https://bigbudman.com/strains/sour-brulee/"
       ]
@@ -8641,7 +8948,7 @@
       "core_angle": "Cherry Blonde CBD hemp field note: breeder identity, University of Vermont trial context, name-collision checks, lot evidence, and legal cautions.",
       "department": "strains",
       "published": "2026-11-12",
-      "updated": "2026-11-13",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8653,6 +8960,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
         "https://bigbudman.com/strains/cherry-wine/"
       ]
@@ -8665,7 +8973,7 @@
       "core_angle": "Cherry Blossom CBD-hemp field note: separate USDA accession G 33435, supplier-coded university trials, crop-lot compliance, CoAs, and retail products.",
       "department": "strains",
       "published": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8675,6 +8983,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/cherry-wine/"
       ]
     },
@@ -8752,7 +9061,7 @@
       "core_angle": "CRS-1 hemp field note: separate its Canadian approved-list status and Michigan grain trial from seed, yield, chemistry, and product claims.",
       "department": "strains",
       "published": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/",
@@ -8763,6 +9072,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/"
       ]
@@ -8859,7 +9169,7 @@
       "core_angle": "Falkowski CBD Mix field note: USDA accession identity, population variability, research-sample limits, crop compliance, and exact-lot product checks.",
       "department": "strains",
       "published": "2026-12-02",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -8871,6 +9181,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/"
       ]
     },
@@ -8882,7 +9193,7 @@
       "core_angle": "Finola hemp field note: verify official variety identity, seed lot, licensed production, total-THC testing, oilseed use, and product claims.",
       "department": "strains",
       "published": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
         "https://bigbudman.com/site-index/",
@@ -8894,6 +9205,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/henola-hemp/"
       ]
     },
@@ -8947,7 +9259,7 @@
       "core_angle": "Forbidden V Seedless CBDV hemp field note: breeder-documented lineage and aroma claims, CBDV and CoA checks, triploid boundaries, and legal cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-09-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -8957,6 +9269,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/strains/white-cbg/"
       ]
@@ -9266,7 +9579,7 @@
       "core_angle": "Henola hemp field note: USDA cultivar identity, grain and oilseed purpose, trial evidence, seed provenance, testing, and legal boundaries.",
       "department": "strains",
       "published": "2026-11-15",
-      "updated": "2026-11-27",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -9280,6 +9593,7 @@
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/"
       ]
     },
@@ -9585,7 +9899,7 @@
       "core_angle": "Maverick CBD-hemp field note: compare 2020 Michigan and Wisconsin trials without inventing lineage, permanent chemistry, effects, or lot compliance.",
       "department": "strains",
       "published": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/",
@@ -9596,6 +9910,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/arkryder-hemp/"
       ]
     },
@@ -9670,7 +9985,7 @@
       "core_angle": "Trace NBS CBD-1 through its USDA PVP certificate, selection history, germplasm accession, applicant-described traits, and exact-lot consumer checks.",
       "department": "strains",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/",
@@ -9682,6 +9997,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/"
       ]
@@ -9758,7 +10074,7 @@
       "core_angle": "Read the official HURV19PAN (Panakeia Beta) CBG hemp variety record, then verify the seed, crop, package, cannabinoid report, contaminants, and current law.",
       "department": "strains",
       "published": "2026-10-24",
-      "updated": "2026-11-15",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/site-index/",
@@ -9771,6 +10087,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/henola-hemp/"
       ]
@@ -9888,7 +10205,7 @@
       "core_angle": "Pine Walker Seedless CBDV hemp field note: breeder-documented lineage and aroma claims, batch and CoA checks, legal caveats, and responsible-use context.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-11-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -9898,6 +10215,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/sour-hawaiian-haze/",
         "https://bigbudman.com/strains/stem-cell-cbg/",
         "https://bigbudman.com/strains/vitality-seedless-cbdv/"
@@ -9995,7 +10313,7 @@
       "core_angle": "Read Queen Dream as University of Arizona trial entry 14—not a universal pedigree, potency, effect, seed identity, or crop-compliance promise.",
       "department": "strains",
       "published": "2026-12-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
@@ -10010,6 +10328,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/"
       ]
     },
@@ -10172,7 +10491,7 @@
       "core_angle": "Trace Santiam hemp through USDA PVP and germplasm records while separating applicant-described traits from exact-lot chemistry, identity, and legal claims.",
       "department": "strains",
       "published": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10181,6 +10500,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/baox-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/"
       ]
@@ -10277,7 +10597,7 @@
       "core_angle": "Sour Brulee CBD hemp field note: breeder-listed lineage and aroma context, name-collision checks, exact-batch CoA matching, and legal cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-09-13",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10289,6 +10609,7 @@
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
         "https://bigbudman.com/strains/chemberry/"
       ]
@@ -10301,7 +10622,7 @@
       "core_angle": "Sour Chem CBD hemp field note: breeder-documented cross and aroma language, finished-batch identity, CoA checks, and legal boundaries.",
       "department": "strains",
       "published": "2026-10-07",
-      "updated": "2026-10-07",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10312,6 +10633,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/auto-cbg/",
         "https://bigbudman.com/strains/blue-dream/"
       ]
@@ -10345,15 +10667,17 @@
       "core_angle": "Sour Hawaiian Haze CBD hemp field note: breeder-listed lineage and aroma language, batch and CoA checks, hemp-law cautions, and responsible-use context.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-09-03",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
-        "https://bigbudman.com/strains/white-cbg/"
+        "https://bigbudman.com/strains/white-cbg/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/hawaiian-haze-cbd/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
         "https://bigbudman.com/strains/white-cbg/"
@@ -10388,7 +10712,7 @@
       "core_angle": "Sour Special Sauce CBD hemp field note: breeder-listed lineage and aroma context, terpene-claim limits, batch CoA matching, and legal cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-09-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10399,6 +10723,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/terpenes/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
         "https://bigbudman.com/strains/forbidden-v-seedless/"
       ]
@@ -10690,7 +11015,7 @@
       "core_angle": "TCB S1 field note: USDA accession G 33462 identity, three-sample research observations, compliance limits, preliminary notes, and exact-lot checks.",
       "department": "strains",
       "published": "2026-12-03",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
@@ -10704,6 +11029,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/"
       ]
     },
@@ -10736,7 +11062,7 @@
       "core_angle": "The Wife CBD hemp field note: Utah State University trial identity, 2021 regional evidence, harvest-timing limits, exact-lot checks, and legal cautions.",
       "department": "strains",
       "published": "2026-11-22",
-      "updated": "2026-11-22",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10746,6 +11072,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/"
       ]
     },
@@ -10757,7 +11084,7 @@
       "core_angle": "TJ's CBD hemp field note: trace clonal material across Cornell research, keep each study in scope, and verify any finished product by exact lot.",
       "department": "strains",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/",
@@ -10768,6 +11095,7 @@
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/baox-hemp/"
       ]
     },
@@ -10821,7 +11149,7 @@
       "core_angle": "Vitality Seedless CBDV hemp field note: breeder identity, independent trial context, claim boundaries, lot-report checks, and legal cautions.",
       "department": "strains",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10832,6 +11160,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/pine-walker-seedless/"
       ]
     },
@@ -10864,7 +11193,7 @@
       "core_angle": "White CBG hemp field note: breeder-documented naming context, CBG and CoA checks, batch identity, legal boundaries, and responsible-use cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-09-04",
+      "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -10874,6 +11203,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
         "https://bigbudman.com/strains/sour-hawaiian-haze/"
@@ -11164,14 +11494,63 @@
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/legal/alabama/",
+        "https://bigbudman.com/legal/alaska/",
+        "https://bigbudman.com/legal/arizona/",
         "https://bigbudman.com/legal/arkansas/",
+        "https://bigbudman.com/legal/california/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+        "https://bigbudman.com/legal/colorado/",
+        "https://bigbudman.com/legal/connecticut/",
+        "https://bigbudman.com/legal/delaware/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+        "https://bigbudman.com/legal/florida/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
+        "https://bigbudman.com/legal/georgia/",
+        "https://bigbudman.com/legal/hawaii/",
+        "https://bigbudman.com/legal/idaho/",
+        "https://bigbudman.com/legal/illinois/",
+        "https://bigbudman.com/legal/indiana/",
+        "https://bigbudman.com/legal/iowa/",
+        "https://bigbudman.com/legal/kansas/",
+        "https://bigbudman.com/legal/kentucky/",
+        "https://bigbudman.com/legal/louisiana/",
         "https://bigbudman.com/legal/mailing-cannabis-cbd-usps-rules/",
+        "https://bigbudman.com/legal/maine/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
+        "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts/",
+        "https://bigbudman.com/legal/michigan/",
+        "https://bigbudman.com/legal/minnesota/",
+        "https://bigbudman.com/legal/mississippi/",
+        "https://bigbudman.com/legal/missouri/",
+        "https://bigbudman.com/legal/montana/",
+        "https://bigbudman.com/legal/nebraska/",
+        "https://bigbudman.com/legal/nevada/",
+        "https://bigbudman.com/legal/new-hampshire/",
+        "https://bigbudman.com/legal/new-jersey/",
+        "https://bigbudman.com/legal/new-mexico/",
         "https://bigbudman.com/legal/new-york/",
+        "https://bigbudman.com/legal/north-carolina/",
+        "https://bigbudman.com/legal/north-dakota/",
+        "https://bigbudman.com/legal/ohio/",
+        "https://bigbudman.com/legal/oklahoma/",
+        "https://bigbudman.com/legal/oregon/",
+        "https://bigbudman.com/legal/pennsylvania/",
+        "https://bigbudman.com/legal/rhode-island/",
         "https://bigbudman.com/legal/shop-legal/",
+        "https://bigbudman.com/legal/south-carolina/",
+        "https://bigbudman.com/legal/south-dakota/",
+        "https://bigbudman.com/legal/tennessee/",
+        "https://bigbudman.com/legal/texas/",
+        "https://bigbudman.com/legal/utah/",
+        "https://bigbudman.com/legal/vermont/",
+        "https://bigbudman.com/legal/virginia/",
+        "https://bigbudman.com/legal/washington/",
+        "https://bigbudman.com/legal/west-virginia/",
+        "https://bigbudman.com/legal/wisconsin/",
+        "https://bigbudman.com/legal/wyoming/",
         "https://bigbudman.com/start-here/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
         "https://bigbudman.com/strains/arkryder-hemp/",
@@ -11200,6 +11579,7 @@
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
+        "https://bigbudman.com/strains/sour-hawaiian-haze/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/strains/stem-cell-cbg/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",

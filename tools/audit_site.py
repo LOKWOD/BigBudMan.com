@@ -880,8 +880,11 @@ def main() -> int:
     try:
         pages = batch.get("pages", [])
         actual_urls = [item.get("url") for item in pages]
-        if batch.get("page_count") != len(pages) or len(pages) != 3:
-            failures.append("Publication manifest must describe exactly three genuinely new pages")
+        # A single supplemental legal bulletin may accompany the unchanged three-page daily release.
+        supplemental = batch.get("supplemental_legal_bulletin")
+        allowed_count = 4 if supplemental == "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/" and actual_urls.count(supplemental) == 1 and batch.get("publication_date") == "2026-12-10" else 3
+        if batch.get("page_count") != len(pages) or len(pages) != allowed_count:
+            failures.append("Publication manifest must describe the three daily pages and, only for the dated legal supplement, one verified bulletin")
         if batch.get("publication_date") == "2026-11-22" and len(pages) != 3:
             failures.append("November 22 publication manifest must describe exactly three new pages")
         if batch.get("publication_date") == "2026-11-23" and len(pages) != 3:
@@ -1071,7 +1074,7 @@ def main() -> int:
             "site-index/index.html": ("guides/cannabis-memory-attention-cognition-evidence-guide/", "gear/cannabis-liquid-measuring-tool-buying-guide/", "editorial-policy/", "November 5, 2026", "updates/"),
         }
         discovery_checks["guides/index.html"] = tuple(
-            'data-updated="2026-11-16"' if marker == 'data-updated="2026-11-05"' else marker
+            'data-updated="2026-12-10"' if marker == 'data-updated="2026-11-05"' else marker
             for marker in discovery_checks["guides/index.html"]
         ) + ("cannabis-blood-donation-eligibility-guide/", "cannabis-migraine-headache-evidence-guide/", "cannabis-caregiving-sober-adult-handoff-plan/", "cannabis-moving-day-relocation-checklist/", "cannabis-diabetes-blood-sugar-dka-safety/", "cannabis-ptsd-evidence-safety-guide/", "cannabis-sleep-apnea-osa-evidence-safety-guide/", "cannabis-qr-code-coa-verification-safety-guide/")
         discovery_checks["gear/index.html"] = tuple(
