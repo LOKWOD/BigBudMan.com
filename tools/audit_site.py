@@ -1913,6 +1913,31 @@ def main() -> int:
             "home-grow-noise-vibration-measurement-control-buying-guide/",
             "Measure and control grow-room noise",
         )
+        # December 11 advances the active guide and gear collections with
+        # three inventory-gap decisions and preserves the prior release gates.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-11" if marker == "2026-12-10" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 11, 2026" if marker == "Policy reviewed December 10, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 11 program-policy, transplant and connected-camera protocol",
+            "never predicts eligibility or recommends changing treatment",
+            "minimum monitoring job",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-cbd-organ-transplant-care-safety-guide/",
+            "Cannabis, CBD, and organ transplant care",
+            "cannabis-college-campus-dorm-policy-verification-guide/",
+            "Cannabis on campus and in dorms",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/",
+            "Choose a camera or timelapse system",
+        )
         discovery_checks["strains/index.html"] = tuple(
             '"dateModified":"2026-12-07"' if marker == '"dateModified":"2026-12-06"' else marker
             for marker in discovery_checks["strains/index.html"]

@@ -1,112 +1,65 @@
 {
-  "generated": "2026-12-10",
-  "scope_note": "Official sources materially reviewed for the December 10, 2026 release. This cannot certify future product, program, food-safety, measurement, legal, or collection changes.",
+  "generated": "2026-12-11",
+  "scope_note": "Official sources materially reviewed for the December 11 release. This cannot certify future program, clinical, campus, legal, camera, cloud or support changes.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
-      "label": "Data-led",
-      "reviewed": "2026-12-10",
-      "official_sources": [
-        {
-          "url": "https://www.cdc.gov/tobacco/e-cigarettes/health-effects.html",
-          "role": "Transferable aerosol and lung-health boundaries without equating nicotine and cannabis products"
-        },
-        {
-          "url": "https://www.fda.gov/consumers/consumer-updates/vaping-illness-update",
-          "role": "Vaping illness warning signs, source uncertainty and reporting context"
-        },
-        {
-          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2021/CPSC-Issues-Consumer-Safety-Warning-Serious-Injury-or-Death-Can-Occur-if-Lithium-Ion-Battery-Cells-Are-Separated-from-Battery-Packs-and-Used-to-Power-Devices",
-          "role": "Loose-cell, exposed-terminal, charger and thermal-runaway boundary"
-        },
-        {
-          "url": "https://www.epa.gov/recycle/used-household-batteries",
-          "role": "Lithium-ion device collection and damaged-battery guidance"
-        },
-        {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact consumer-product recall and remedy lookup"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
+      "page": "https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-10",
+      "reviewed": "2026-12-11",
       "official_sources": [
         {
-          "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
-          "role": "Cold-storage temperatures, time limits and shallow-container cooling"
+          "url": "https://www.hrsa.gov/optn/patients/resources/kidney/kidney-transplant-faqs",
+          "role": "Program-specific evaluation and history context"
         },
         {
-          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
-          "role": "Refrigerator thermometers, prompt chilling and power-outage decisions"
+          "url": "https://www.hrsa.gov/optn/professionals/resources/ethical-considerations/general-considerations-in-assessment-for-transplant-candidacy",
+          "role": "Informational individualized-candidacy ethics boundary"
         },
         {
-          "url": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
-          "role": "USDA leftover cooling, temperature and refrigerated-time guidance"
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050708s055%2C010115s007lbl.pdf",
+          "role": "Tacrolimus-cannabidiol interaction label"
         },
         {
-          "url": "https://www.foodsafety.gov/keep-food-safe/foodkeeper-app",
-          "role": "Food-specific storage reference provenance and scope"
-        },
-        {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Edible poisoning, child exposure, locked storage and help routes"
+          "url": "https://wwwnc.cdc.gov/eid/article/26/6/19-1570_article",
+          "role": "Observational fungal-infection evidence and limits"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-noise-vibration-measurement-control-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-10",
+      "reviewed": "2026-12-11",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/niosh/noise/about/app.html",
-          "role": "NIOSH app validation, settings, accuracy and platform limits"
+          "url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
+          "role": "Camera privacy, updates, credentials and 2FA"
         },
         {
-          "url": "https://www.cdc.gov/niosh/noise/prevent/understand.html",
-          "role": "Noise mapping, repeatable area measurement and source control"
+          "url": "https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home",
+          "role": "Connected-device security and access logs"
         },
         {
-          "url": "https://www.osha.gov/otm/section-3-health-hazards/chapter-5",
-          "role": "Meter classes, source isolation, calibration and engineering controls"
-        },
-        {
-          "url": "https://www.osha.gov/noise/standards",
-          "role": "Occupational scope and referenced meter standards"
-        },
-        {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact fan, pump, meter, controller and accessory recall lookup"
+          "url": "https://www.nist.gov/blogs/taking-measure/7-tips-keep-your-smart-home-safer-and-more-private-nist-cybersecurity",
+          "role": "Smart-home updates, privacy and network separation"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+      "page": "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-10",
+      "reviewed": "2026-12-11",
       "official_sources": [
         {
-          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm",
-          "role": "Enacted definition, exclusions, product and packaging scope"
+          "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-86",
+          "role": "Drug-free schools and campuses framework"
         },
         {
-          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf",
-          "role": "Split implementation and December 11 deadline"
+          "url": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
+          "role": "Current prevention-material and biennial-review requirements"
         },
         {
-          "url": "https://www.everycrsreport.com/files/2026-09-28_IF13136_aa36fad7d69289127cbbbafef54e2aede431b2c4.html",
-          "role": "Independent legislative analysis and policy context"
-        },
-        {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
-          "role": "Separate federal food, drug and supplement requirements"
-        },
-        {
-          "url": "https://cannabis.ny.gov/cannabinoid-hemp",
-          "role": "State program and specific federal deadline warning"
+          "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/disability-discrimination-key-issues/disability-discrimination-academic-adjustments-postsecondary-students",
+          "role": "Postsecondary adjustment request framework"
         }
       ]
     }

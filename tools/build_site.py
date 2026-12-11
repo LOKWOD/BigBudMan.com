@@ -99,6 +99,7 @@ from content_dec7 import EDITORIAL_POLICY_APPEND as DEC7_POLICY_APPEND, NEW_GEAR
 from content_dec8 import EDITORIAL_POLICY_APPEND as DEC8_POLICY_APPEND, NEW_GEAR as DEC8_GEAR, NEW_GUIDES as DEC8_GUIDES, PUBLICATION_MANIFEST as DEC8_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC8_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC8_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC8_REVIEWED_RELATED_PATHS
 from content_dec9 import EDITORIAL_POLICY_APPEND as DEC9_POLICY_APPEND, NEW_GEAR as DEC9_GEAR, NEW_GUIDES as DEC9_GUIDES, PUBLICATION_MANIFEST as DEC9_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC9_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC9_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC9_REVIEWED_RELATED_PATHS
 from content_dec10 import EDITORIAL_POLICY_APPEND as DEC10_POLICY_APPEND, GEAR_OVERRIDES as DEC10_GEAR_OVERRIDES, GUIDE_OVERRIDES as DEC10_GUIDE_OVERRIDES, NEW_GEAR as DEC10_GEAR, NEW_GUIDES as DEC10_GUIDES, PUBLICATION_MANIFEST as DEC10_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC10_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC10_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC10_REVIEWED_RELATED_PATHS
+from content_dec11 import EDITORIAL_POLICY_APPEND as DEC11_POLICY_APPEND, NEW_GEAR as DEC11_GEAR, NEW_GUIDES as DEC11_GUIDES, PUBLICATION_MANIFEST as DEC11_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC11_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC11_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC11_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -326,6 +327,8 @@ _dec10_guides = {item["path"]: item for item in DEC10_GUIDE_OVERRIDES}
 GUIDE_PAGES = [_dec10_guides.get(item["path"], item) for item in GUIDE_PAGES] + DEC10_GUIDES
 _dec10_gear = {item["path"]: item for item in DEC10_GEAR_OVERRIDES}
 OTHER_ARTICLES = [_dec10_gear.get(item["path"], item) for item in OTHER_ARTICLES] + DEC10_GEAR
+GUIDE_PAGES = GUIDE_PAGES + DEC11_GUIDES
+OTHER_ARTICLES = OTHER_ARTICLES + DEC11_GEAR
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -1324,6 +1327,15 @@ for _standard in STANDARD_PAGES:
         )
         _standard["body"] += DEC10_POLICY_APPEND
 
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 11, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 10, 2026</p>',
+            '<p class="update-line">Policy reviewed December 11, 2026</p>',
+        )
+        _standard["body"] += DEC11_POLICY_APPEND
+
 RECIPROCAL_RELATED = {
     "guides/full-spectrum-broad-spectrum-cbd-isolate/index.html": [
         ("guides/cbd-drinks-powders-label-buying-guide/", "CBD DRINKS", "Apply spectrum language to a beverage lot"),
@@ -2199,6 +2211,9 @@ for _source, _links in DEC9_RECIPROCAL_LINKS.items():
 for _source, _links in DEC10_RECIPROCAL_LINKS.items():
     for _link in reversed(_links):
         RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC11_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
 for _source in (
     "guides/read-a-label/index.html",
     "guides/cannabis-terms-label-lab-glossary/index.html",
@@ -2283,6 +2298,9 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES:
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in DEC10_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 10, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES:
+    if _item["path"] in DEC11_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 11, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in RECIPROCAL_RELATED:
         _candidates = RECIPROCAL_RELATED[_item["path"]] + list(_item["related"])
@@ -2435,6 +2453,8 @@ GUIDE_PAGES = [amend_hemp(item) for item in GUIDE_PAGES]
 OTHER_ARTICLES = [amend_hemp(item) for item in OTHER_ARTICLES] + [BULLETIN]
 STRAIN_PAGES = [amend_hemp(item) for item in STRAIN_PAGES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
+DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
+DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -2688,9 +2708,11 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 10, 2026",kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 11, 2026",kind="website")
     p="../"
     cards="".join([
+      card("guides/cannabis-college-campus-dorm-policy-verification-guide/","CAMPUS + POLICY","Cannabis on campus and in dorms","Verify law, conduct, housing, program, employment, accessibility and discipline sources without guessing an exception.","scale",p),
+      card("guides/cannabis-cbd-organ-transplant-care-safety-guide/","HEALTH + TRANSPLANT","Cannabis, CBD, and organ transplant care","Separate program criteria from medicines, monitoring, infection exposure, impairment and the team handoff.","heart",p),
       card("guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/","VAPES + PRODUCT PROBLEMS","Vape leaks, clogs, damage, and returns","Classify leaking, clogging, unusual taste, cracks, heat, error codes, symptoms, evidence, remedy lanes, and the verified exit without risky repair.","alert",p),
       card("guides/homemade-cannabis-infused-food-storage-safety-checklist/","EDIBLES + HOUSEHOLD SAFETY","Homemade infused-food storage","Keep food safety, batch identity, allergens, cold-chain and outage decisions, locked access, secure discard, and Poison Help evidence together.","lock",p),
       card("guides/cannabis-autism-evidence-caregiver-safety-guide/","HEALTH + EVIDENCE","Cannabis and autism evidence","Separate core traits, co-occurring conditions, exact products, caregiver observations, adverse effects, daily function, and clinician decisions.","heart",p),
@@ -2977,6 +2999,7 @@ def render_strains_hub() -> tuple[Page,str]:
 
 def render_gear_hub() -> tuple[Page,str]:
     items = [
+        ("home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/","compare powered care","HOME GROW + PRIVACY","Choose a camera or timelapse system","Define the minimum monitoring job, then compare field of view, local/cloud storage, security, support, return testing, cost, and no purchase.","search",None,None),
         ("home-grow-noise-vibration-measurement-control-buying-guide/","compare powered care","HOME GROW + NOISE CONTROL","Measure and control grow-room noise","Map the source, mode and structure path, compare measurement and control options, protect system duties, run a return test, and price the complete path.","search",None,None),
         ("home-grow-water-quality-test-treatment-buying-guide/","compare powered care","HOME GROW + WATER EVIDENCE","Choose water tests and treatment from evidence","Separate household safety from irrigation questions, then compare reports, certified labs, meters, treatment, waste, verification, and no purchase.","search",None,None),
         ("cannabis-parchment-silicone-nonstick-surface-buying-guide/","compare preparation care","CONTACT SURFACE + EVIDENCE","Choose parchment or a reusable work surface","Compare parchment, silicone, PTFE, and other surfaces by contact, food-contact evidence, heat, pressure, chemistry, release, reuse, cleaning, and failure.","check",None,None),
@@ -3037,7 +3060,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-ashtray-ember-disposal-guide/","care","FIRE-SAFE DISPOSAL","Choose an ashtray","Compare stability, depth, materials, wind, placement, extinguishing, cleaning, waste, and smoke-exposure limits.","alert",None,None),
         ("cannabis-glass-pipe-water-pipe-buying-guide/","compare preparation care","GLASSWARE FIT + COST","Compare a pipe or water pipe","Compare exact identity, material map, complete-system fit, stability, serviceability, unused acceptance, first-year cost, recalls, and retirement.","search",None,None),
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 10, 2026",kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 11, 2026",kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'

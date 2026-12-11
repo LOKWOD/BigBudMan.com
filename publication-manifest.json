@@ -1,101 +1,75 @@
 {
-  "publication_date": "2026-12-10",
-  "page_count": 4,
+  "publication_date": "2026-12-11",
+  "page_count": 3,
   "pages": [
     {
-      "title": "Cannabis Vape Leak, Clog & Damage Guide",
-      "url": "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
-      "department": "guides",
-      "portfolio_label": "Data-led",
-      "search_intent": "route a leaking, clogged, burnt-tasting, cracked, hot or blinking cannabis vape through stop-use, evidence, return, recall, complaint and disposal decisions without risky repair"
-    },
-    {
-      "title": "Homemade Cannabis Edible Storage Checklist",
-      "url": "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
+      "title": "Cannabis, CBD & Organ Transplant Care Guide",
+      "url": "https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "store a lawful homemade cannabis-infused food with food-safety controls, exact batch identity, allergens, cold-chain and outage decisions, locked access and poison-response evidence"
+      "search_intent": "prepare a transplant-program policy and medication-safety handoff for an exact cannabis or CBD product without predicting eligibility or changing treatment"
     },
     {
-      "title": "Home-Grow Noise & Vibration Control Guide",
-      "url": "https://bigbudman.com/gear/home-grow-noise-vibration-measurement-control-buying-guide/",
+      "title": "Home-Grow Camera & Timelapse Privacy Guide",
+      "url": "https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "identify and measure lawful home-grow equipment noise and vibration, compare safe controls and quieter replacements, protect system duties, run a clean return test and calculate first-year burden"
+      "search_intent": "compare a lawful home-grow camera by minimum job, field of view, local/cloud storage, privacy, security, support, return testing and cost"
     },
     {
-      "title": "Federal Hemp Cannabinoid Ban: December 11, 2026",
-      "url": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
-      "department": "legal",
+      "title": "Cannabis on Campus & in Dorms: Policy Guide",
+      "url": "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/",
+      "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "verify effective dates, statutory thresholds, affected cannabinoid categories and federal/state legal distinction"
+      "search_intent": "verify college cannabis rules across conduct, housing, programs, employment, accessibility and discipline without assuming state legality creates permission"
     }
   ],
   "improvements": [
     {
-      "portfolio_label": "Data-led",
-      "name": "Vape lifecycle map, handoff card, 510 system card and product-free return-window test"
-    },
-    {
       "portfolio_label": "Authority-expansion",
-      "name": "Infused-food batch, cold-chain, locked-access, outage, exposure and closeout checklist"
+      "name": "Transplant evaluation, medication-reconciliation and infection-exposure disclosure asset"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Grow noise source/path map, measurement record, control comparison, meter screen and cost model"
+      "name": "Privacy-first grow-camera architecture, acceptance-test and cost decision guide"
+    },
+    {
+      "portfolio_label": "Authority-expansion",
+      "name": "Campus seven-layer policy verifier plus contextual crawl-path expansion"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-10",
     "window": "2026-11-10 through 2026-12-07",
-    "decision": "The vape-disposal page is the clearest supported target-range signal at 29 impressions, one click, 3.45% CTR and average position 13.55; the vapes hub also earned one click from three impressions at position 4.67. The Data-led action preserves and materially expands the established vapes hub, strengthens its 510 battery decision path, and links to the proven disposal asset instead of publishing another disposal URL.",
-    "ignored_as_weak_or_irrelevant": "The 510 page's ten impressions at position 26.7 support cluster reinforcement but not a competing URL. Adult-use cannabis had eight impressions at position 13.75 but belongs to the legal-review system; Blue Dream was around positions 48-60; The Wife and Illinois had tiny samples; home, about and contact were navigational. Those signals were too small, distant, duplicative, legal-review-bound or irrelevant to redirect the rest of the portfolio."
+    "decision": "The only meaningful target-range cluster was vape disposal at 29 impressions, one click and average position 13.55, supported by the vapes hub; that cluster received a full lifecycle, defect and 510 reinforcement on December 10, so it was deliberately not repeated. No December 11 item is primarily analytics-led; the batch fills verified inventory gaps and adds reciprocal crawl paths.",
+    "ignored_as_weak_or_irrelevant": "Homepage/about impressions were navigational; The Wife, Illinois and vapes-hub clicks were single-click samples; adult-use cannabis was only eight impressions and belongs to legal review; 510 was position 26.7 and already reinforced. Those signals were too small, duplicative, legal-review-bound or already acted upon."
   },
   "authority": {
-    "action": "Published a citation-ready infused-food storage asset binding federal food-safety temperature and leftover rules to a separate cannabis batch, access, outage and poisoning record without inventing potency or shelf life. Reciprocal links strengthen storage, shared-kitchen, allergen and poisoning-response paths. The noise guide adds a source-preserving NIOSH/OSHA measurement translator and safety-bounded system screen. No speculative outreach target was logged and no outreach was sent."
+    "action": "Published a citation-ready transplant disclosure record and a seven-layer campus policy verifier backed by HRSA, FDA, CDC, eCFR, Federal Student Aid and Education OCR. Added reciprocal links from established medication, kidney/liver, housing, workplace, travel and grow-equipment pages. No outreach was sent and no speculative opportunity was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The active conversion improvements are a product-neutral 510 battery system and clean return-window test plus a noise-control comparison that can choose maintenance, an existing supported tool, professional diagnosis, a compatible control/replacement, or no purchase. No merchant, model recommendation, live price, stock, discount, rating, fabricated test, product image, generic shopping link or commission-weighted conclusion was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The conversion improvement is a product-neutral camera comparison, privacy-security gate, no-plant return-window test and first-year burden model that can choose an existing sensor, a supported camera, professional setup or no purchase. No merchant, ranking, price, stock, discount, fabricated test, product image or commission-weighted conclusion was added."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. The pages depend on exact records, tables, checklists and existing licensed brand/interface assets. No homemade food, child, vape, battery, fan, pump, meter, isolation product, merchant, affiliate, stock or generated image was introduced."
+    "note": "No new or changed image was needed. Exact records, tables, checklists and established licensed assets carry the pages; no patient, student, dorm, camera, merchant, product or generated image was introduced."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/": "2026-12-10",
-    "https://bigbudman.com/gear/": "2026-12-10",
-    "https://bigbudman.com/guides/vapes/": "2026-12-10",
-    "https://bigbudman.com/gear/510-thread-vape-battery-safety/": "2026-12-10",
-    "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/": "2026-12-10",
-    "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/": "2026-12-10",
-    "https://bigbudman.com/gear/home-grow-noise-vibration-measurement-control-buying-guide/": "2026-12-10",
-    "https://bigbudman.com/guides/storage/": "2026-12-10",
-    "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/": "2026-12-10",
-    "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/": "2026-12-10",
-    "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/": "2026-12-10",
-    "https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/": "2026-12-10",
-    "https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/": "2026-12-10",
-    "https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/": "2026-12-10",
-    "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-10",
-    "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/": "2026-12-10",
-    "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-12-10",
-    "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/": "2026-12-10",
-    "https://bigbudman.com/editorial-policy/": "2026-12-10",
-    "https://bigbudman.com/updates/": "2026-12-10",
-    "https://bigbudman.com/site-index/": "2026-12-10",
-    "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/": "2026-12-10",
-    "https://bigbudman.com/legal/": "2026-12-10",
-    "https://bigbudman.com/": "2026-12-10",
-    "https://bigbudman.com/legal/new-york/": "2026-12-10"
+    "https://bigbudman.com/guides/": "2026-12-11",
+    "https://bigbudman.com/gear/": "2026-12-11",
+    "https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/": "2026-12-11",
+    "https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/": "2026-12-11",
+    "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/": "2026-12-11",
+    "https://bigbudman.com/editorial-policy/": "2026-12-11",
+    "https://bigbudman.com/updates/": "2026-12-11",
+    "https://bigbudman.com/site-index/": "2026-12-11"
   },
   "surfaces": [
-    "vape lifecycle map, handoff, 510 system card, product-free return test, burden and reciprocal disposal/charger paths",
-    "infused-food safety map, batch record, cold-chain and container screen, outage decision, exposure route, printable closeout and federal sources",
-    "noise source/path map, screening record, controls, meter screen, system guardrails, return test, cost model and NIOSH/OSHA/CPSC sources",
-    "homepage, hubs, reciprocal clusters, policy, updates, site index, search, feed, canonical and compatibility sitemaps, robots, inventory, source ledger and discovery status",
-    "Supplemental federal hemp bulletin, all 50 state pages, cannabinoid guides and discovery surfaces"
-  ],
-  "supplemental_legal_bulletin": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
+    "transplant lane map, disclosure record, program questions, medicine/exposure boundaries, script and sources",
+    "camera job map, storage architecture, privacy-security gate, room fit, return test, cost model and sources",
+    "campus policy map, dated packet, federal materials, accessibility lane, incident record, script and sources",
+    "hubs, reciprocal links, policy, updates, site index, search, feed, sitemaps, robots, inventory, source ledger and discovery status"
+  ]
 }
