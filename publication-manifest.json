@@ -1,75 +1,75 @@
 {
-  "publication_date": "2026-12-11",
+  "publication_date": "2026-12-12",
   "page_count": 3,
   "pages": [
     {
-      "title": "Cannabis, CBD & Organ Transplant Care Guide",
-      "url": "https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/",
+      "title": "What Does Adult-Use Cannabis Mean?",
+      "url": "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
       "department": "guides",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "prepare a transplant-program policy and medication-safety handoff for an exact cannabis or CBD product without predicting eligibility or changing treatment"
+      "portfolio_label": "Data-led",
+      "search_intent": "understand adult-use cannabis and verify the exact jurisdiction, person, product, source, place, conduct and date"
     },
     {
-      "title": "Home-Grow Camera & Timelapse Privacy Guide",
-      "url": "https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/",
+      "title": "Cannabis at Ski Resorts: Winter Safety Checklist",
+      "url": "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/",
+      "department": "guides",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "verify ski-area, lodging, vehicle and public-land cannabis rules while planning sober winter activity, transport and emergency response"
+    },
+    {
+      "title": "Home-Grow Heater & Freeze Protection Guide",
+      "url": "https://bigbudman.com/gear/home-grow-heater-thermostat-freeze-protection-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "compare a lawful home-grow camera by minimum job, field of view, local/cloud storage, privacy, security, support, return testing and cost"
-    },
-    {
-      "title": "Cannabis on Campus & in Dorms: Policy Guide",
-      "url": "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/",
-      "department": "guides",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "verify college cannabis rules across conduct, housing, programs, employment, accessibility and discipline without assuming state legality creates permission"
+      "search_intent": "compare lawful home-grow heating and freeze protection by measured need, room safety, electrical fit, controls, return testing and ownership cost"
     }
   ],
   "improvements": [
     {
+      "portfolio_label": "Data-led",
+      "name": "Dedicated adult-use terminology and seven-field legal-source verifier"
+    },
+    {
       "portfolio_label": "Authority-expansion",
-      "name": "Transplant evaluation, medication-reconciliation and infection-exposure disclosure asset"
+      "name": "Seasonal ski-area property, impairment, cold-exposure and transport checklist"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Privacy-first grow-camera architecture, acceptance-test and cost decision guide"
-    },
-    {
-      "portfolio_label": "Authority-expansion",
-      "name": "Campus seven-layer policy verifier plus contextual crawl-path expansion"
+      "name": "Commercial-intent heater and freeze-protection comparison with electrical/fire gates"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-10",
     "window": "2026-11-10 through 2026-12-07",
-    "decision": "The only meaningful target-range cluster was vape disposal at 29 impressions, one click and average position 13.55, supported by the vapes hub; that cluster received a full lifecycle, defect and 510 reinforcement on December 10, so it was deliberately not repeated. No December 11 item is primarily analytics-led; the batch fills verified inventory gaps and adds reciprocal crawl paths.",
-    "ignored_as_weak_or_irrelevant": "Homepage/about impressions were navigational; The Wife, Illinois and vapes-hub clicks were single-click samples; adult-use cannabis was only eight impressions and belongs to legal review; 510 was position 26.7 and already reinforced. Those signals were too small, duplicative, legal-review-bound or already acted upon."
+    "decision": "The query adult use cannabis earned eight impressions at average position 13.8 with no dedicated intent-matched page, so one page now defines the category and routes readers to primary legal sources without duplicating the 50-state library.",
+    "ignored_as_weak_or_irrelevant": "Blue Dream variants had 20 combined impressions but positions 48-60 and an established strain page; vape disposal at 29 impressions and position 13.55 was already reinforced December 10; homepage/about signals were navigational. These were too weak, duplicative or already acted upon."
   },
   "authority": {
-    "action": "Published a citation-ready transplant disclosure record and a seven-layer campus policy verifier backed by HRSA, FDA, CDC, eCFR, Federal Student Aid and Education OCR. Added reciprocal links from established medication, kidney/liver, housing, workplace, travel and grow-equipment pages. No outreach was sent and no speculative opportunity was logged."
+    "action": "Published a citation-ready seven-field adult-use verifier and a winter-trip zone map backed by primary government sources, then added reciprocal links from the legal hub, official-source guide, dispensary, driving, cold-weather, lodging and equipment pages. No outreach was sent or speculative opportunity logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The conversion improvement is a product-neutral camera comparison, privacy-security gate, no-plant return-window test and first-year burden model that can choose an existing sensor, a supported camera, professional setup or no purchase. No merchant, ranking, price, stock, discount, fabricated test, product image or commission-weighted conclusion was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The conversion improvement is a product-neutral heating comparison, electrical/fire gate, empty-room return test and first-year burden model. No merchant, model, price, stock, discount, fabricated test, product image or commission-weighted conclusion was added."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed image was needed. Exact records, tables, checklists and established licensed assets carry the pages; no patient, student, dorm, camera, merchant, product or generated image was introduced."
+    "note": "No new image was needed. Exact source cards, zone maps, tables and checklists are more accurate than an unverified resort, cannabis product, heater or grow-room photo. Existing licensed brand/interface assets remain unchanged."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/": "2026-12-11",
-    "https://bigbudman.com/gear/": "2026-12-11",
-    "https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/": "2026-12-11",
-    "https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/": "2026-12-11",
-    "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/": "2026-12-11",
-    "https://bigbudman.com/editorial-policy/": "2026-12-11",
-    "https://bigbudman.com/updates/": "2026-12-11",
-    "https://bigbudman.com/site-index/": "2026-12-11"
+    "https://bigbudman.com/guides/": "2026-12-12",
+    "https://bigbudman.com/gear/": "2026-12-12",
+    "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/": "2026-12-12",
+    "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/": "2026-12-12",
+    "https://bigbudman.com/gear/home-grow-heater-thermostat-freeze-protection-buying-guide/": "2026-12-12",
+    "https://bigbudman.com/editorial-policy/": "2026-12-12",
+    "https://bigbudman.com/updates/": "2026-12-12",
+    "https://bigbudman.com/site-index/": "2026-12-12"
   },
   "surfaces": [
-    "transplant lane map, disclosure record, program questions, medicine/exposure boundaries, script and sources",
-    "camera job map, storage architecture, privacy-security gate, room fit, return test, cost model and sources",
-    "campus policy map, dated packet, federal materials, accessibility lane, incident record, script and sources",
-    "hubs, reciprocal links, policy, updates, site index, search, feed, sitemaps, robots, inventory, source ledger and discovery status"
+    "adult-use definition matrix, seven-field verifier, permission layers, New York example, source card and primary sources",
+    "winter trip zone map, sober gate, trip card, cold/impairment lanes, closeout and sources",
+    "heater need map, system comparison, electrical/fire gate, acceptance test, cost model and sources",
+    "hubs, reciprocal links, policy, updates, index, search, feed, sitemaps, inventory, source ledger and discovery status"
   ]
 }

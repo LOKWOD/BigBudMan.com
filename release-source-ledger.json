@@ -1,65 +1,61 @@
 {
-  "generated": "2026-12-11",
-  "scope_note": "Official sources materially reviewed for the December 11 release. This cannot certify future program, clinical, campus, legal, camera, cloud or support changes.",
+  "generated": "2026-12-12",
+  "scope_note": "Official sources materially reviewed for the December 12 release. This cannot certify future law, property, weather, land-manager, heater, electrical, fire, support or recall changes.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-11",
+      "page": "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
+      "label": "Data-led",
+      "reviewed": "2026-12-12",
       "official_sources": [
         {
-          "url": "https://www.hrsa.gov/optn/patients/resources/kidney/kidney-transplant-faqs",
-          "role": "Program-specific evaluation and history context"
+          "url": "https://cannabis.ny.gov/what-you-need-know-fact-sheet",
+          "role": "State adult-use framework example"
         },
         {
-          "url": "https://www.hrsa.gov/optn/professionals/resources/ethical-considerations/general-considerations-in-assessment-for-transplant-candidacy",
-          "role": "Informational individualized-candidacy ethics boundary"
+          "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308/section-1308.11",
+          "role": "Current federal schedule text"
         },
         {
-          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050708s055%2C010115s007lbl.pdf",
-          "role": "Tacrolimus-cannabidiol interaction label"
-        },
-        {
-          "url": "https://wwwnc.cdc.gov/eid/article/26/6/19-1570_article",
-          "role": "Observational fungal-infection evidence and limits"
+          "url": "https://www.nhtsa.gov/risky-driving/drug-impaired-driving",
+          "role": "Impaired-driving boundary"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-12",
+      "official_sources": [
+        {
+          "url": "https://www.nhtsa.gov/risky-driving/drug-impaired-driving",
+          "role": "Driving and impairment"
+        },
+        {
+          "url": "https://www.weather.gov/safety/cold",
+          "role": "Cold and wind-chill safety"
+        },
+        {
+          "url": "https://www.nps.gov/deva/learn/management/lawsandpolicies.htm",
+          "role": "Federal-land cannabis example"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/home-grow-heater-thermostat-freeze-protection-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-11",
+      "reviewed": "2026-12-12",
       "official_sources": [
         {
-          "url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
-          "role": "Camera privacy, updates, credentials and 2FA"
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters",
+          "role": "Portable-heater and alarm safety"
         },
         {
-          "url": "https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home",
-          "role": "Connected-device security and access logs"
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+          "role": "Heating fire-safety baseline"
         },
         {
-          "url": "https://www.nist.gov/blogs/taking-measure/7-tips-keep-your-smart-home-safer-and-more-private-nist-cybersecurity",
-          "role": "Smart-home updates, privacy and network separation"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-11",
-      "official_sources": [
-        {
-          "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-86",
-          "role": "Drug-free schools and campuses framework"
-        },
-        {
-          "url": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol2/ch6-consumer-information-and-school-reporting",
-          "role": "Current prevention-material and biennial-review requirements"
-        },
-        {
-          "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/disability-discrimination-key-issues/disability-discrimination-academic-adjustments-postsecondary-students",
-          "role": "Postsecondary adjustment request framework"
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Exact-model recalls and remedies"
         }
       ]
     }

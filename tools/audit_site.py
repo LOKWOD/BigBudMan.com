@@ -1938,6 +1938,32 @@ def main() -> int:
             "home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/",
             "Choose a camera or timelapse system",
         )
+        # December 12 adds one evidence-supported Search Console response,
+        # one seasonal authority asset, and one product-neutral commercial
+        # comparison without repeating the December 10–11 clusters.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-12" if marker == "2026-12-11" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 12, 2026" if marker == "Policy reviewed December 11, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 12 terminology, winter-trip and heating protocol",
+            "jurisdiction-specific regulatory category",
+            "measured room need",
+        )
+        discovery_checks["guides/index.html"] += (
+            "adult-use-cannabis-meaning-law-verification-guide/",
+            "What adult-use cannabis means",
+            "cannabis-ski-resort-winter-sports-safety-policy-checklist/",
+            "Cannabis at ski resorts and winter trips",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-heater-thermostat-freeze-protection-buying-guide/",
+            "Choose grow-room heat and freeze protection",
+        )
         discovery_checks["strains/index.html"] = tuple(
             '"dateModified":"2026-12-07"' if marker == '"dateModified":"2026-12-06"' else marker
             for marker in discovery_checks["strains/index.html"]
