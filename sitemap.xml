@@ -172,7 +172,7 @@
   <url><loc>https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cbd-gummies-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cbd-patches-transdermal-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cbd-products-for-pets-veterinarian-label-guide/</loc><lastmod>2026-12-10</lastmod></url>
@@ -314,6 +314,7 @@
   <url><loc>https://bigbudman.com/strains/dancehall/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/do-si-dos/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/durban-poison/</loc><lastmod>2026-08-26</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/dutch-delight-cbd-hemp/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://bigbudman.com/strains/elektra/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/falkowski-cbd-mix-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/finola-industrial-hemp/</loc><lastmod>2026-12-10</lastmod></url>
@@ -337,7 +338,7 @@
   <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hindu-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/ice-cream-cake/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jack-herer/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jealousy/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/kosher-kush/</loc><lastmod>2026-08-26</lastmod></url>

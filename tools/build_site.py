@@ -101,7 +101,7 @@ from content_dec9 import EDITORIAL_POLICY_APPEND as DEC9_POLICY_APPEND, NEW_GEAR
 from content_dec10 import EDITORIAL_POLICY_APPEND as DEC10_POLICY_APPEND, GEAR_OVERRIDES as DEC10_GEAR_OVERRIDES, GUIDE_OVERRIDES as DEC10_GUIDE_OVERRIDES, NEW_GEAR as DEC10_GEAR, NEW_GUIDES as DEC10_GUIDES, PUBLICATION_MANIFEST as DEC10_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC10_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC10_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC10_REVIEWED_RELATED_PATHS
 from content_dec11 import EDITORIAL_POLICY_APPEND as DEC11_POLICY_APPEND, NEW_GEAR as DEC11_GEAR, NEW_GUIDES as DEC11_GUIDES, PUBLICATION_MANIFEST as DEC11_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC11_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC11_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC11_REVIEWED_RELATED_PATHS
 from content_dec12 import EDITORIAL_POLICY_APPEND as DEC12_POLICY_APPEND, NEW_GEAR as DEC12_GEAR, NEW_GUIDES as DEC12_GUIDES, PUBLICATION_MANIFEST as DEC12_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC12_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC12_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC12_REVIEWED_RELATED_PATHS
-from content_dec13 import EDITORIAL_POLICY_APPEND as DEC13_POLICY_APPEND, NEW_GEAR as DEC13_GEAR, NEW_GUIDES as DEC13_GUIDES, PUBLICATION_MANIFEST as DEC13_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC13_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC13_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC13_REVIEWED_RELATED_PATHS
+from content_dec13 import EDITORIAL_POLICY_APPEND as DEC13_POLICY_APPEND, NEW_GEAR as DEC13_GEAR, NEW_GUIDES as DEC13_GUIDES, NEW_STRAIN_PAGES as DEC13_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC13_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC13_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC13_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC13_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC13_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -335,6 +335,8 @@ GUIDE_PAGES = GUIDE_PAGES + DEC12_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC12_GEAR
 GUIDE_PAGES = GUIDE_PAGES + DEC13_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC13_GEAR
+STRAINS = STRAINS + DEC13_STRAIN_RECORDS
+STRAIN_PAGES = STRAIN_PAGES + DEC13_STRAIN_PAGES
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -2999,7 +3001,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 7, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 13, 2026",kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))

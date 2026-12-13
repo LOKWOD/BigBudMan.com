@@ -3,11 +3,11 @@
   "page_count": 3,
   "pages": [
     {
-      "title": "Sitemap Index and Discovery Diagnostics",
-      "url": "https://bigbudman.com/site-index/",
-      "department": "technical",
-      "portfolio_label": "Data-led",
-      "search_intent": "give readers and crawlers a verified static discovery path while exposing the canonical sitemap, sitemap index, legacy compatibility and release evidence boundaries"
+      "title": "Dutch Delight CBD Hemp Research Field Note",
+      "url": "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
+      "department": "strains",
+      "portfolio_label": "Exploration",
+      "search_intent": "understand what a two-year regional CBD-hemp cultivar result can and cannot establish about maturity, biomass, CBD yield, THC, identity and compliance"
     },
     {
       "title": "Medical Cannabis Telehealth Verification",
@@ -26,8 +26,12 @@
   ],
   "improvements": [
     {
+      "portfolio_label": "Exploration",
+      "name": "Two-year Dutch Delight CBD-hemp research field note with exact-lot evidence chain and claim audit"
+    },
+    {
       "portfolio_label": "Data-led",
-      "name": "Standards-compliant sitemap index, robots discovery declaration and public diagnostic parity"
+      "name": "Standards-compliant sitemap index, robots discovery declaration and public diagnostic parity (authority and discovery improvement, not counted as a new editorial page)"
     },
     {
       "portfolio_label": "Authority-expansion",
@@ -54,11 +58,13 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new image was needed. Exact source cards, verification records, room maps, tables and checklists are more accurate than an unverified clinician, patient, rack, shelf or grow-room photo. Existing licensed brand/interface assets remain unchanged."
+    "note": "No new image was needed. The cultivar page explicitly withholds an unverified Dutch Delight photograph; exact source cards, verification records, room maps, tables and checklists are more accurate than generic clinician, patient, rack, shelf, grow-room or hemp imagery. Existing licensed brand/interface assets remain unchanged."
   },
   "freshness_surfaces": {
+    "https://bigbudman.com/strains/": "2026-12-13",
     "https://bigbudman.com/guides/": "2026-12-13",
     "https://bigbudman.com/gear/": "2026-12-13",
+    "https://bigbudman.com/strains/dutch-delight-cbd-hemp/": "2026-12-13",
     "https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/": "2026-12-13",
     "https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/": "2026-12-13",
     "https://bigbudman.com/editorial-policy/": "2026-12-13",
@@ -66,9 +72,10 @@
     "https://bigbudman.com/site-index/": "2026-12-13"
   },
   "surfaces": [
+    "Dutch Delight two-year Utah field record, evidence chain, claim audit, exact-package reset and official sources",
     "canonical sitemap index, dual robots declarations, canonical/legacy/index hashes and public discovery diagnostic",
     "telehealth workflow, two-source provider verifier, state examples, fee record, privacy gate, red flags, call script and official sources",
     "shelving room/load map, system comparison, rating translator, safety gate, worksheet, acceptance test, cost model and sources",
-    "guide and gear hubs, reciprocal links, policy, updates, index, search, feed, sitemaps, inventory, source ledger and publication gates"
+    "strain, guide and gear hubs, reciprocal links, policy, updates, index, search, feed, sitemaps, inventory, source ledger and publication gates"
   ]
 }

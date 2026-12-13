@@ -1,19 +1,23 @@
 {
   "generated": "2026-12-13",
-  "scope_note": "Official sources materially reviewed for the December 13 release. This cannot change or certify Search Console account state, future program rules, provider authorization, telehealth policy, professional licensing, shelving specifications, building conditions, product support or recalls.",
+  "scope_note": "Official sources materially reviewed for the December 13 release. This cannot change or certify Search Console account state, cultivar identity, future hemp or medical-program rules, crop or product compliance, provider authorization, telehealth policy, professional licensing, shelving specifications, building conditions, product support or recalls.",
   "entries": [
     {
-      "page": "https://bigbudman.com/site-index/",
-      "label": "Data-led",
+      "page": "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
+      "label": "Exploration",
       "reviewed": "2026-12-13",
       "official_sources": [
         {
-          "url": "https://www.sitemaps.org/protocol.html",
-          "role": "Sitemap-index protocol and XML structure"
+          "url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah",
+          "role": "Utah 2020-2022 outdoor floral-hemp trial methods, Dutch Delight two-year ranges, maturity and variability boundaries"
         },
         {
-          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
-          "role": "Search-engine sitemap construction and submission guidance"
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
+          "role": "USDA genetics-approval boundary, licensing, official sampling, total-THC testing and program records"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/state-and-tribal-plan-review",
+          "role": "Current State and Tribal hemp production plans and contacts"
         }
       ]
     },
