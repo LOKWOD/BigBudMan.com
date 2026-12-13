@@ -4,9 +4,65 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Medical Cannabis Telehealth Verification</title>
+    <id>https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/</id>
+    <link href="https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <summary>Verify a medical-cannabis telehealth provider, certification, state registry, fees, privacy and records without confusing a visit with approval.</summary>
+  </entry>
+  <entry>
+    <title>How to Talk to Your Doctor About Cannabis</title>
+    <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
+    <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-10-27T00:00:00Z</published>
+    <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Tent Buying &amp; Room-Fit Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-11-27T00:00:00Z</published>
+    <summary>Compare a lawful home-grow tent by room fit, access, frame and light loads, air and moisture paths, electrical boundaries, cleaning, returns, and system cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Shelving &amp; Rack Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-13T00:00:00Z</published>
+    <summary>Compare home-grow shelves, racks and work surfaces by dimensions, load rating, stability, anchoring, moisture, egress, cleaning and total cost.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Leak Detector &amp; Water Shutoff Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <summary>Compare water alarms, sensor cables, flow monitors, and shutoff systems by leak map, installation, alerts, fail state, testing, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Official Source Directory</title>
+    <id>https://bigbudman.com/guides/cannabis-official-source-directory/</id>
+    <link href="https://bigbudman.com/guides/cannabis-official-source-directory/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-09-30T00:00:00Z</published>
+    <summary>Route cannabis emergencies, evidence, licenses, recalls, product reports, fraud, work, travel, hemp, and legal questions to the official owner.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
+    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
+    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <published>2026-09-20T00:00:00Z</published>
+    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
+  </entry>
   <entry>
     <title>What Does Adult-Use Cannabis Mean?</title>
     <id>https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/</id>
@@ -14,14 +70,6 @@
     <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-12-12T00:00:00Z</published>
     <summary>Understand adult-use cannabis as a jurisdiction-specific regulatory category, then verify age, product, source, place, conduct and current law.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Tent Buying &amp; Room-Fit Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <published>2026-11-27T00:00:00Z</published>
-    <summary>Compare a lawful home-grow tent by room fit, access, frame and light loads, air and moisture paths, electrical boundaries, cleaning, returns, and system cost.</summary>
   </entry>
   <entry>
     <title>Home-Grow Temperature &amp; Humidity Monitor</title>
@@ -80,28 +128,12 @@
     <summary>Verify cannabis rules for ski areas and winter trips, then plan property boundaries, cold exposure, impairment, storage, driving and emergency handoffs.</summary>
   </entry>
   <entry>
-    <title>Cannabis Official Source Directory</title>
-    <id>https://bigbudman.com/guides/cannabis-official-source-directory/</id>
-    <link href="https://bigbudman.com/guides/cannabis-official-source-directory/"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <published>2026-09-30T00:00:00Z</published>
-    <summary>Route cannabis emergencies, evidence, licenses, recalls, product reports, fraud, work, travel, hemp, and legal questions to the official owner.</summary>
-  </entry>
-  <entry>
     <title>Cannabis Hotel &amp; Vacation Rental Checklist</title>
     <id>https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/</id>
     <link href="https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/"/>
     <updated>2026-12-12T00:00:00Z</updated>
     <published>2026-12-08T00:00:00Z</published>
     <summary>Verify cannabis law, lodging policy, smoking rules, storage, guests, fire safety, batteries, transport, and checkout.</summary>
-  </entry>
-  <entry>
-    <title>How to Talk to Your Doctor About Cannabis</title>
-    <id>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</id>
-    <link href="https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <published>2026-10-27T00:00:00Z</published>
-    <summary>Prepare a useful cannabis record for a doctor or pharmacist: exact product, route, timing, medicines, symptoms, questions, and follow-up plan.</summary>
   </entry>
   <entry>
     <title>Home-Grow Timer &amp; Controller Guide</title>
@@ -176,14 +208,6 @@
     <summary>Audit cannabis rental-housing rules by lease, housing program, smoke and vapor policy, storage, guests, complaints, records, and current official sources.</summary>
   </entry>
   <entry>
-    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
-    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
-    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <published>2026-09-20T00:00:00Z</published>
-    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
-  </entry>
-  <entry>
     <title>Wyoming Cannabis Laws (2026)</title>
     <id>https://bigbudman.com/legal/wyoming/</id>
     <link href="https://bigbudman.com/legal/wyoming/"/>
@@ -222,29 +246,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <published>2026-08-17T00:00:00Z</published>
     <summary>Washington cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.</summary>
-  </entry>
-  <entry>
-    <title>Vitality Seedless CBDV Strain Guide</title>
-    <id>https://bigbudman.com/strains/vitality-seedless-cbdv/</id>
-    <link href="https://bigbudman.com/strains/vitality-seedless-cbdv/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <published>2026-11-09T00:00:00Z</published>
-    <summary>Vitality Seedless CBDV hemp field note: breeder identity, independent trial context, claim boundaries, lot-report checks, and legal cautions.</summary>
-  </entry>
-  <entry>
-    <title>Virginia Cannabis Laws (2026)</title>
-    <id>https://bigbudman.com/legal/virginia/</id>
-    <link href="https://bigbudman.com/legal/virginia/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Virginia cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.</summary>
-  </entry>
-  <entry>
-    <title>Vermont Cannabis Laws (2026)</title>
-    <id>https://bigbudman.com/legal/vermont/</id>
-    <link href="https://bigbudman.com/legal/vermont/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Vermont cannabis laws for 2026: adult-use legal, purchase and medical-card rules, possession, home grow, retail access, and official state sources.</summary>
   </entry>
 </feed>

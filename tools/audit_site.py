@@ -687,8 +687,20 @@ def main() -> int:
             failures.append("Legacy Search Console sitemap payload differs from canonical sitemap.xml")
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
         sitemap_directives = re.findall(r"^Sitemap:\s*(\S+)\s*$", robots, re.M | re.I)
-        if sitemap_directives != ["https://bigbudman.com/sitemap.xml"]:
-            failures.append(f"robots.txt must name the canonical HTTPS sitemap exactly once; found {sitemap_directives}")
+        expected_directives = ["https://bigbudman.com/sitemap.xml", "https://bigbudman.com/sitemap-index.xml"]
+        if sitemap_directives != expected_directives:
+            failures.append(f"robots.txt must name the canonical HTTPS sitemap and sitemap index exactly once in order; found {sitemap_directives}")
+        index_tree = ET.parse(ROOT / "sitemap-index.xml")
+        index_ns = {"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
+        index_nodes = index_tree.findall(".//s:sitemap", index_ns)
+        if len(index_nodes) != 1:
+            failures.append(f"Sitemap index must contain exactly one canonical child sitemap; found {len(index_nodes)}")
+        else:
+            index_loc = index_nodes[0].findtext("s:loc", default="", namespaces=index_ns)
+            index_lastmod = index_nodes[0].findtext("s:lastmod", default="", namespaces=index_ns)
+            expected_batch_date = batch_date.strftime("%Y-%m-%d") if batch_date else ""
+            if index_loc != "https://bigbudman.com/sitemap.xml" or index_lastmod != expected_batch_date:
+                failures.append(f"Sitemap index record mismatch: found {index_loc} with {index_lastmod}")
     except Exception as exc:
         failures.append(f"Invalid sitemap.xml: {exc}")
 
@@ -819,10 +831,11 @@ def main() -> int:
     except Exception as exc:
         failures.append(f"Invalid legal hub: {exc}")
 
-    for required in ["CNAME","robots.txt","sitemap.xml","sitemap.xsl","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","release-source-ledger.json","discovery-status.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
+    for required in ["CNAME","robots.txt","sitemap.xml","sitemap-index.xml","sitemap.xsl","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","release-source-ledger.json","discovery-status.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
         if not (ROOT/required).exists(): failures.append(f"Missing required file: {required}")
     try:
         sitemap_bytes = (ROOT / "sitemap.xml").read_bytes()
+        sitemap_index_bytes = (ROOT / "sitemap-index.xml").read_bytes()
         sitemap_text = sitemap_bytes.decode("utf-8")
         discovery_status = json.loads((ROOT / "discovery-status.json").read_text(encoding="utf-8"))
         sitemap_url_count = sitemap_text.count("<url>")
@@ -832,8 +845,10 @@ def main() -> int:
         if (
             discovery_status.get("generated") != expected_release_date
             or discovery_status.get("canonical_sitemap") != "https://bigbudman.com/sitemap.xml"
+            or discovery_status.get("sitemap_index") != "https://bigbudman.com/sitemap-index.xml"
             or discovery_status.get("canonical_url_count") != sitemap_url_count
             or discovery_status.get("sitemap_sha256") != hashlib.sha256(sitemap_bytes).hexdigest()
+            or discovery_status.get("sitemap_index_sha256") != hashlib.sha256(sitemap_index_bytes).hexdigest()
             or discovery_status.get("legacy_sitemap_sha256") != hashlib.sha256((ROOT / "index.php").read_bytes()).hexdigest()
             or discovery_status.get("search_index_url_count") != len(expected_search)
             or discovery_status.get("search_index_sha256") != hashlib.sha256((ROOT / "assets/js/search-index.js").read_bytes()).hexdigest()
@@ -841,7 +856,7 @@ def main() -> int:
             or discovery_status.get("content_inventory_sha256") != hashlib.sha256((ROOT / "content-inventory.json").read_bytes()).hexdigest()
             or discovery_status.get("release_source_ledger") != "https://bigbudman.com/release-source-ledger.json"
             or discovery_status.get("release_source_ledger_sha256") != hashlib.sha256((ROOT / "release-source-ledger.json").read_bytes()).hexdigest()
-            or discovery_status.get("robots_sitemap_declaration") != "Sitemap: https://bigbudman.com/sitemap.xml"
+            or discovery_status.get("robots_sitemap_declarations") != ["Sitemap: https://bigbudman.com/sitemap.xml", "Sitemap: https://bigbudman.com/sitemap-index.xml"]
             or discovery_status.get("legacy_payload_matches_canonical") is not True
         ):
             failures.append("Discovery status does not match the canonical sitemap evidence")
@@ -904,8 +919,11 @@ def main() -> int:
                 continue
             markup = target.read_text(encoding="utf-8")
             published = re.search(r'<meta property="article:published_time" content="(\d{4}-\d{2}-\d{2})">', markup)
-            if not published or published.group(1) != batch.get("publication_date"):
-                failures.append(f"Manifest target article publication date does not match the active release: {rel_path}")
+            if published:
+                if published.group(1) != batch.get("publication_date"):
+                    failures.append(f"Manifest target article publication date does not match the active release: {rel_path}")
+            elif f'"dateModified":"{batch.get("publication_date")}"' not in markup:
+                failures.append(f"Manifest target technical surface review date does not match the active release: {rel_path}")
         if batch.get("monetization", {}).get("affiliate_links_added") != 0:
             failures.append("Publication manifest monetization count is not zero")
         if batch.get("image_qa", {}).get("editorial_placements") != 0 or batch.get("image_qa", {}).get("affiliate_or_product_images") != 0:
@@ -1964,6 +1982,36 @@ def main() -> int:
             "home-grow-heater-thermostat-freeze-protection-buying-guide/",
             "Choose grow-room heat and freeze protection",
         )
+        # December 13 responds to stale Search Console discovery records with
+        # a verifiable sitemap-index surface, then expands into distinct
+        # medical-program verification and storage-system decisions.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-13" if marker == "2026-12-12" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 13, 2026" if marker == "Policy reviewed December 12, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 13 provider-verification, storage-system and sitemap-index protocol",
+            "independently verifies the practitioner's professional license",
+            "standards-compliant sitemap index",
+        )
+        discovery_checks["guides/index.html"] += (
+            "medical-cannabis-telehealth-certification-verification-guide/",
+            "Medical cannabis telehealth and certification verification",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-shelving-rack-storage-buying-guide/",
+            "Choose shelving, racks and work surfaces",
+        )
+        discovery_checks["site-index/index.html"] = (
+            "2026-12-13",
+            "sitemap-index.xml",
+            "standards-compliant sitemap index",
+            "cannot clear, resubmit or certify a sitemap",
+        )
         discovery_checks["strains/index.html"] = tuple(
             '"dateModified":"2026-12-07"' if marker == '"dateModified":"2026-12-06"' else marker
             for marker in discovery_checks["strains/index.html"]
@@ -2258,7 +2306,7 @@ def main() -> int:
         if "Contextual inbound-link floor" not in policy or "Visible citation parity" not in policy or "Heading hierarchy integrity" not in policy or "Print and PDF citation integrity" not in policy or "Forced-color interface integrity" not in policy or "Checked-in source entry-point integrity" not in policy or "Checked-in publication parity" not in policy or "Documented publication-inventory parity" not in policy or "Deployed discovery-response integrity" not in policy or "Search-result review-date parity" not in policy or "Visible publication-history parity" not in policy or "Semantic table-header integrity" not in policy or "Brand-image loading integrity" not in policy or "Mobile-navigation state integrity" not in policy or "Site-search dialog naming integrity" not in policy or "Guide-finder progression integrity" not in policy or "Fresh static discovery path" not in policy or "Nested 404 route integrity" not in policy or "Collection-control outcome relationship" not in policy or "QR destination and product-evidence boundary" not in policy or "Plant-name and chemical-class boundary" not in policy or "Source-review chronology integrity" not in policy or "Named-product research boundary" not in policy or "External-source transport and relationship integrity" not in policy or "Behavior-change content boundary" not in policy or "Dated source-review freshness gate" not in policy or "Machine-readable coverage and link inventory" not in policy or "content-inventory.json" not in policy or "Emergency-readiness and first-visit boundaries" not in policy or "Live legacy-sitemap parity" not in policy or "Water-activity and retail-form boundaries" not in policy or "Canonical-host fallback" not in policy or "Fast-acting edible claim boundaries" not in policy or "Home-grow system comparison boundaries" not in policy or "Tool and calculator boundaries" not in policy or "Kidney-health evidence boundaries" not in policy or "Heated concentrate hardware boundaries" not in policy or "Rental-housing documentation boundaries" not in policy or "Menopause evidence boundaries" not in policy or "Vape end-of-life and conversion boundaries" not in policy or "Daily discovery integration integrity" not in policy or "Mood-disorder evidence and crisis boundaries" not in policy or "Home-grow enclosure and commercial boundaries" not in policy or "Digestive-symptom and prescription-product boundaries" not in policy or "Cold-weather storage and device boundaries" not in policy or "HTTPS transport fallback" not in policy or "Between-cycle cultivation sanitation" not in policy or "Versioned interactive assets" not in policy or "CoA revision, retest and remediation boundaries" not in policy or "Kitchen temperature-measurement boundaries" not in policy or "Public discovery-diagnostic boundary" not in policy or "November 30, 2026" not in policy:
             failures.append("Editorial policy is missing the current link and collection-date integrity standards")
         verify_live_source = (REPOSITORY / "tools/verify_live.py").read_text(encoding="utf-8")
-        for marker in ("index.php?xml_sitemap=params=", "live legacy sitemap endpoint", "live legacy sitemap parity"):
+        for marker in ("index.php?xml_sitemap=params=", "live legacy sitemap endpoint", "live legacy sitemap parity", "sitemap-index.xml", "sitemap index: live payload"):
             if marker not in verify_live_source:
                 failures.append(f"Live deployment gate is missing legacy-sitemap marker: {marker}")
         sample_search = (ROOT / "guides/cannabis-moving-day-relocation-checklist/index.html").read_text(encoding="utf-8")
@@ -2299,7 +2347,7 @@ def main() -> int:
         if '"url":"/site-index/"' not in search_raw:
             failures.append("Search index is missing the complete site index")
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
-        if "https://bigbudman.com/sitemap.xml" not in robots or "https://bigbudman.com/site-index/" not in robots or "https://bigbudman.com/content-inventory.json" not in robots or "https://bigbudman.com/updates/" not in robots:
+        if "https://bigbudman.com/sitemap.xml" not in robots or "https://bigbudman.com/sitemap-index.xml" not in robots or "https://bigbudman.com/site-index/" not in robots or "https://bigbudman.com/content-inventory.json" not in robots or "https://bigbudman.com/updates/" not in robots:
             failures.append("robots.txt does not expose all crawl-discovery surfaces")
         if (ROOT / "index.php").read_text(encoding="utf-8") != (ROOT / "sitemap.xml").read_text(encoding="utf-8"):
             failures.append("Legacy Search Console sitemap endpoint does not mirror the canonical sitemap")

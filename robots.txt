@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bigbudman.com/sitemap.xml
+Sitemap: https://bigbudman.com/sitemap-index.xml
 # Human-readable index: https://bigbudman.com/site-index/
 # Machine-readable coverage: https://bigbudman.com/content-inventory.json
 # Release source ledger: https://bigbudman.com/release-source-ledger.json

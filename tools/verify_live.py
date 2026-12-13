@@ -79,6 +79,22 @@ def verify_once(base_url: str, timeout: int) -> str:
     if live_records != expected_records:
         raise RuntimeError("canonical sitemap: live URL/lastmod records do not match the checked-in release")
 
+    expected_sitemap_index = (ROOT / "sitemap-index.xml").read_bytes()
+    live_sitemap_index, sitemap_index_type = request(urljoin(base_url, "sitemap-index.xml"), timeout)
+    if "xml" not in sitemap_index_type.lower():
+        raise RuntimeError(f"sitemap index: expected XML content type, received {sitemap_index_type!r}")
+    if live_sitemap_index != expected_sitemap_index:
+        raise RuntimeError("sitemap index: live payload does not match the checked-in release")
+    try:
+        sitemap_index_root = ET.fromstring(live_sitemap_index)
+    except ET.ParseError as exc:
+        raise RuntimeError(f"sitemap index: invalid XML: {exc}") from exc
+    sitemap_namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    sitemap_index_nodes = sitemap_index_root.findall("sm:sitemap", sitemap_namespace)
+    expected_release_date = expected_manifest["publication_date"]
+    if len(sitemap_index_nodes) != 1 or sitemap_index_nodes[0].findtext("sm:loc", default="", namespaces=sitemap_namespace) != urljoin(DEFAULT_BASE, "sitemap.xml") or sitemap_index_nodes[0].findtext("sm:lastmod", default="", namespaces=sitemap_namespace) != expected_release_date:
+        raise RuntimeError("sitemap index: canonical child sitemap or release lastmod is inconsistent")
+
     expected_xsl = (ROOT / "sitemap.xsl").read_bytes()
     live_xsl, xsl_type = request(urljoin(base_url, "sitemap.xsl"), timeout)
     if not any(token in xsl_type.lower() for token in ("xml", "text/")):
@@ -96,7 +112,9 @@ def verify_once(base_url: str, timeout: int) -> str:
     if (
         live_discovery.get("canonical_url_count") != len(live_records)
         or live_discovery.get("sitemap_sha256") != hashlib.sha256(live_sitemap).hexdigest()
+        or live_discovery.get("sitemap_index_sha256") != hashlib.sha256(live_sitemap_index).hexdigest()
         or live_discovery.get("canonical_sitemap") != urljoin(DEFAULT_BASE, "sitemap.xml")
+        or live_discovery.get("sitemap_index") != urljoin(DEFAULT_BASE, "sitemap-index.xml")
         or live_discovery.get("legacy_payload_matches_canonical") is not True
     ):
         raise RuntimeError("discovery status: URL count, canonical sitemap, or SHA-256 evidence is inconsistent")
@@ -131,8 +149,9 @@ def verify_once(base_url: str, timeout: int) -> str:
         raise RuntimeError(f"robots.txt: expected text content type, received {robots_type!r}")
     robots = robots_bytes.decode("utf-8")
     canonical_sitemap = f"Sitemap: {urljoin(DEFAULT_BASE, 'sitemap.xml')}"
-    if robots.count(canonical_sitemap) != 1:
-        raise RuntimeError("robots.txt: canonical sitemap declaration is missing or duplicated")
+    sitemap_index = f"Sitemap: {urljoin(DEFAULT_BASE, 'sitemap-index.xml')}"
+    if robots.count(canonical_sitemap) != 1 or robots.count(sitemap_index) != 1:
+        raise RuntimeError("robots.txt: canonical sitemap or sitemap-index declaration is missing or duplicated")
 
     checked = 0
     canonical_bundles: set[str] = set()
@@ -174,7 +193,7 @@ def verify_once(base_url: str, timeout: int) -> str:
             if marker not in bundle:
                 raise RuntimeError(f"{bundle_url}: canonical-host fallback marker {marker!r} is missing")
 
-    return f"manifest, robots, content inventory, discovery-status evidence, sitemap stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
+    return f"manifest, robots, content inventory, discovery-status evidence, sitemap index and stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
 
 
 def main() -> int:

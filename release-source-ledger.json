@@ -1,57 +1,65 @@
 {
-  "generated": "2026-12-12",
-  "scope_note": "Official sources materially reviewed for the December 12 release. This cannot certify future law, property, weather, land-manager, heater, electrical, fire, support or recall changes.",
+  "generated": "2026-12-13",
+  "scope_note": "Official sources materially reviewed for the December 13 release. This cannot change or certify Search Console account state, future program rules, provider authorization, telehealth policy, professional licensing, shelving specifications, building conditions, product support or recalls.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
+      "page": "https://bigbudman.com/site-index/",
       "label": "Data-led",
-      "reviewed": "2026-12-12",
+      "reviewed": "2026-12-13",
       "official_sources": [
         {
-          "url": "https://cannabis.ny.gov/what-you-need-know-fact-sheet",
-          "role": "State adult-use framework example"
+          "url": "https://www.sitemaps.org/protocol.html",
+          "role": "Sitemap-index protocol and XML structure"
         },
         {
-          "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308/section-1308.11",
-          "role": "Current federal schedule text"
-        },
-        {
-          "url": "https://www.nhtsa.gov/risky-driving/drug-impaired-driving",
-          "role": "Impaired-driving boundary"
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+          "role": "Search-engine sitemap construction and submission guidance"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/",
+      "page": "https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-12",
+      "reviewed": "2026-12-13",
       "official_sources": [
         {
-          "url": "https://www.nhtsa.gov/risky-driving/drug-impaired-driving",
-          "role": "Driving and impairment"
+          "url": "https://cannabis.ny.gov/medical-cannabis-program-faqs",
+          "role": "State certification and practitioner example"
         },
         {
-          "url": "https://www.weather.gov/safety/cold",
-          "role": "Cold and wind-chill safety"
+          "url": "https://www.pa.gov/services/health/register-for-the-medical-marijuana-program",
+          "role": "State registration and certification sequence"
         },
         {
-          "url": "https://www.nps.gov/deva/learn/management/lawsandpolicies.htm",
-          "role": "Federal-land cannabis example"
+          "url": "https://knowthefactsmmj.com/physicians/list/",
+          "role": "State qualified-physician search example"
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html",
+          "role": "Telehealth privacy and security precautions"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+          "role": "Scam recognition and independent contact"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-heater-thermostat-freeze-protection-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-12",
+      "reviewed": "2026-12-13",
       "official_sources": [
         {
-          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters",
-          "role": "Portable-heater and alarm safety"
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov",
+          "role": "Furniture tip-over and anchoring guidance"
         },
         {
-          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
-          "role": "Heating fire-safety baseline"
+          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+          "role": "Moisture control and prompt drying"
+        },
+        {
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+          "role": "Fire escape planning and clear routes"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",

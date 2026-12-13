@@ -101,6 +101,7 @@ from content_dec9 import EDITORIAL_POLICY_APPEND as DEC9_POLICY_APPEND, NEW_GEAR
 from content_dec10 import EDITORIAL_POLICY_APPEND as DEC10_POLICY_APPEND, GEAR_OVERRIDES as DEC10_GEAR_OVERRIDES, GUIDE_OVERRIDES as DEC10_GUIDE_OVERRIDES, NEW_GEAR as DEC10_GEAR, NEW_GUIDES as DEC10_GUIDES, PUBLICATION_MANIFEST as DEC10_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC10_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC10_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC10_REVIEWED_RELATED_PATHS
 from content_dec11 import EDITORIAL_POLICY_APPEND as DEC11_POLICY_APPEND, NEW_GEAR as DEC11_GEAR, NEW_GUIDES as DEC11_GUIDES, PUBLICATION_MANIFEST as DEC11_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC11_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC11_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC11_REVIEWED_RELATED_PATHS
 from content_dec12 import EDITORIAL_POLICY_APPEND as DEC12_POLICY_APPEND, NEW_GEAR as DEC12_GEAR, NEW_GUIDES as DEC12_GUIDES, PUBLICATION_MANIFEST as DEC12_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC12_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC12_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC12_REVIEWED_RELATED_PATHS
+from content_dec13 import EDITORIAL_POLICY_APPEND as DEC13_POLICY_APPEND, NEW_GEAR as DEC13_GEAR, NEW_GUIDES as DEC13_GUIDES, PUBLICATION_MANIFEST as DEC13_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC13_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC13_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC13_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -332,6 +333,8 @@ GUIDE_PAGES = GUIDE_PAGES + DEC11_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC11_GEAR
 GUIDE_PAGES = GUIDE_PAGES + DEC12_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC12_GEAR
+GUIDE_PAGES = GUIDE_PAGES + DEC13_GUIDES
+OTHER_ARTICLES = OTHER_ARTICLES + DEC13_GEAR
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -1348,6 +1351,15 @@ for _standard in STANDARD_PAGES:
         )
         _standard["body"] += DEC12_POLICY_APPEND
 
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 13, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 12, 2026</p>',
+            '<p class="update-line">Policy reviewed December 13, 2026</p>',
+        )
+        _standard["body"] += DEC13_POLICY_APPEND
+
 RECIPROCAL_RELATED = {
     "guides/full-spectrum-broad-spectrum-cbd-isolate/index.html": [
         ("guides/cbd-drinks-powders-label-buying-guide/", "CBD DRINKS", "Apply spectrum language to a beverage lot"),
@@ -2229,6 +2241,9 @@ for _source, _links in DEC11_RECIPROCAL_LINKS.items():
 for _source, _links in DEC12_RECIPROCAL_LINKS.items():
     for _link in reversed(_links):
         RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC13_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
 for _source in (
     "guides/read-a-label/index.html",
     "guides/cannabis-terms-label-lab-glossary/index.html",
@@ -2319,6 +2334,9 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES:
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in DEC12_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 12, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES:
+    if _item["path"] in DEC13_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 13, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in RECIPROCAL_RELATED:
         _candidates = RECIPROCAL_RELATED[_item["path"]] + list(_item["related"])
@@ -2475,6 +2493,8 @@ DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC12_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC12_RELEASE_SOURCE_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC13_PUBLICATION_MANIFEST
+DEC10_RELEASE_SOURCE_LEDGER = DEC13_RELEASE_SOURCE_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -2728,9 +2748,10 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 12, 2026",kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 13, 2026",kind="website")
     p="../"
     cards="".join([
+      card("guides/medical-cannabis-telehealth-certification-verification-guide/","MEDICAL PROGRAM + VERIFICATION","Medical cannabis telehealth and certification verification","Verify the state program, practitioner license, cannabis-program role, fee, privacy route, certification record, and renewal path before sharing records or paying.","check",p),
       card("guides/adult-use-cannabis-meaning-law-verification-guide/","LAW + TERMINOLOGY","What adult-use cannabis means","Treat adult-use as a jurisdiction-specific category, then verify the person, product, source, quantity, place, conduct, and date.","scale",p),
       card("guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/","WINTER TRAVEL + SAFETY","Cannabis at ski resorts and winter trips","Verify resort, lodging, vehicle, event, and public-land rules; protect sober activity, cold-exposure decisions, transport, and emergency handoffs.","alert",p),
       card("guides/cannabis-college-campus-dorm-policy-verification-guide/","CAMPUS + POLICY","Cannabis on campus and in dorms","Verify law, conduct, housing, program, employment, accessibility and discipline sources without guessing an exception.","scale",p),
@@ -3021,6 +3042,7 @@ def render_strains_hub() -> tuple[Page,str]:
 
 def render_gear_hub() -> tuple[Page,str]:
     items = [
+        ("home-grow-shelving-rack-storage-buying-guide/","compare storage care","HOME GROW + STORAGE SYSTEM","Choose shelving, racks and work surfaces","Map every load and keep the exit clear; compare dimensions, ratings, stability, anchoring, moisture, cleanup, return testing, and full cost.","gear",None,None),
         ("home-grow-heater-thermostat-freeze-protection-buying-guide/","compare powered care","HOME GROW + WINTER HEAT","Choose grow-room heat and freeze protection","Measure the cold and room loss, then compare systems, electrical load, fire clearance, controls, supervision, failure response, return testing, cost, and no purchase.","spark",None,None),
         ("home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/","compare powered care","HOME GROW + PRIVACY","Choose a camera or timelapse system","Define the minimum monitoring job, then compare field of view, local/cloud storage, security, support, return testing, cost, and no purchase.","search",None,None),
         ("home-grow-noise-vibration-measurement-control-buying-guide/","compare powered care","HOME GROW + NOISE CONTROL","Measure and control grow-room noise","Map the source, mode and structure path, compare measurement and control options, protect system duties, run a return test, and price the complete path.","search",None,None),
@@ -3083,7 +3105,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-ashtray-ember-disposal-guide/","care","FIRE-SAFE DISPOSAL","Choose an ashtray","Compare stability, depth, materials, wind, placement, extinguishing, cleaning, waste, and smoke-exposure limits.","alert",None,None),
         ("cannabis-glass-pipe-water-pipe-buying-guide/","compare preparation care","GLASSWARE FIT + COST","Compare a pipe or water pipe","Compare exact identity, material map, complete-system fit, stability, serviceability, unused acceptance, first-year cost, recalls, and retirement.","search",None,None),
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 12, 2026",kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 13, 2026",kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3237,7 +3259,7 @@ def render_site_index(pages: list[Page]) -> tuple[Page, str]:
             f'<small>(<span data-site-index-group-count>{len(members)}</span>)</small></h2>'
             f'<ul class="site-index-list">{links}</ul></section>'
         )
-    body = f'''<p class="update-line">Generated from the publication source · {latest_label}</p><p>This page is built from the same source catalog as site search, the Atom feed, the content inventory, and the XML sitemap. Every route below is present in the initial HTML; the filter is an optional reading aid and never creates or hides a crawl path from the source.</p><section class="site-index-recent" data-site-index-recent><h2>Reviewed in the last 14 days <small>({len(recent)})</small></h2><p>New and materially reviewed articles from {recent_cutoff.strftime("%B %d, %Y").replace(" 0", " ")} through {latest_label}.</p><ul class="site-index-list">{recent_links}</ul></section><div class="site-index-tools" data-site-index-filter><label for="site-index-search"><span>FILTER THE COMPLETE INDEX</span><input id="site-index-search" type="search" placeholder="Try PTSD, charger, storage, or New York" autocomplete="off" data-site-index-search aria-controls="site-index-results"></label><button type="button" data-site-index-clear>Clear</button><p data-site-index-status role="status" aria-live="polite"><b>{len(visible)}</b> pages shown</p></div><p class="site-index-empty" data-site-index-empty hidden>No matching pages. Clear the filter or try a broader term.</p><div id="site-index-results" data-site-index-results>{"".join(sections)}</div><section><h2>Machine-readable discovery</h2><p>The public diagnostic records the release date, canonical sitemap URL, indexable-page count, sitemap SHA-256 hash, robots declaration, content inventory, Atom feed, release source ledger, and legacy compatibility endpoint. It can expose publication drift, but it cannot clear or resubmit a sitemap inside a search-engine account.</p><p><a class="inline-cta" href="../discovery-status.json">Open the discovery-status record <span>→</span></a></p><p><a class="inline-cta" href="../content-inventory.json">Open the canonical coverage and link inventory <span>→</span></a></p><p><a class="inline-cta" href="../release-source-ledger.json">Open the release source-review ledger <span>→</span></a></p><p><a class="inline-cta" href="../sitemap.xml">Open the human-readable XML sitemap <span>→</span></a></p><p><a class="inline-cta" href="../feed.xml">Open the Atom update feed <span>→</span></a></p></section>'''
+    body = f'''<p class="update-line">Generated from the publication source · {latest_label}</p><p>This page is built from the same source catalog as site search, the Atom feed, the content inventory, and the XML sitemap. Every route below is present in the initial HTML; the filter is an optional reading aid and never creates or hides a crawl path from the source.</p><section class="site-index-recent" data-site-index-recent><h2>Reviewed in the last 14 days <small>({len(recent)})</small></h2><p>New and materially reviewed articles from {recent_cutoff.strftime("%B %d, %Y").replace(" 0", " ")} through {latest_label}.</p><ul class="site-index-list">{recent_links}</ul></section><div class="site-index-tools" data-site-index-filter><label for="site-index-search"><span>FILTER THE COMPLETE INDEX</span><input id="site-index-search" type="search" placeholder="Try PTSD, charger, storage, or New York" autocomplete="off" data-site-index-search aria-controls="site-index-results"></label><button type="button" data-site-index-clear>Clear</button><p data-site-index-status role="status" aria-live="polite"><b>{len(visible)}</b> pages shown</p></div><p class="site-index-empty" data-site-index-empty hidden>No matching pages. Clear the filter or try a broader term.</p><div id="site-index-results" data-site-index-results>{"".join(sections)}</div><section><h2>Machine-readable discovery</h2><p>The public diagnostic records the release date, canonical sitemap URL, standards-compliant sitemap index, indexable-page count, SHA-256 hashes, robots declarations, content inventory, Atom feed, release source ledger, and legacy compatibility endpoint. The sitemap index points to the canonical URL sitemap and both are declared in robots.txt. These files can expose publication drift and create crawl paths; they cannot clear, resubmit or certify a sitemap inside a search-engine account.</p><p><a class="inline-cta" href="../discovery-status.json">Open the discovery-status record <span>→</span></a></p><p><a class="inline-cta" href="../content-inventory.json">Open the canonical coverage and link inventory <span>→</span></a></p><p><a class="inline-cta" href="../release-source-ledger.json">Open the release source-review ledger <span>→</span></a></p><p><a class="inline-cta" href="../sitemap-index.xml">Open the XML sitemap index <span>→</span></a></p><p><a class="inline-cta" href="../sitemap.xml">Open the human-readable canonical URL sitemap <span>→</span></a></p><p><a class="inline-cta" href="../feed.xml">Open the Atom update feed <span>→</span></a></p></section>'''
     main = f'''<main id="main-content"><header class="standard-hero"><div class="container"><p class="eyebrow">SITE INDEX</p><h1>{page.h1}</h1><p>{page.dek}</p></div></header><div class="container standard-shell"><article class="prose prose--standard">{body}</article></div></main>'''
     return page, layout(page, main, [("Site index", None)])
 
@@ -3429,7 +3451,7 @@ def build() -> None:
 
     write_text(OUT,"CNAME","bigbudman.com\n")
     write_text(OUT,".nojekyll","\n")
-    write_text(OUT,"robots.txt",f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n# Human-readable index: {DOMAIN}/site-index/\n# Machine-readable coverage: {DOMAIN}/content-inventory.json\n# Release source ledger: {DOMAIN}/release-source-ledger.json\n# Discovery diagnostic: {DOMAIN}/discovery-status.json\n# Publication updates: {DOMAIN}/updates/\n")
+    write_text(OUT,"robots.txt",f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\nSitemap: {DOMAIN}/sitemap-index.xml\n# Human-readable index: {DOMAIN}/site-index/\n# Machine-readable coverage: {DOMAIN}/content-inventory.json\n# Release source ledger: {DOMAIN}/release-source-ledger.json\n# Discovery diagnostic: {DOMAIN}/discovery-status.json\n# Publication updates: {DOMAIN}/updates/\n")
     manifest={"name":"Big Bud Man","short_name":"Big Bud Man","start_url":"/","display":"standalone","background_color":"#101712","theme_color":"#101712","icons":[{"src":"/assets/images/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
     write_text(OUT,"site.webmanifest",json.dumps(manifest,indent=2)+"\n")
     publication_manifest={
@@ -3496,8 +3518,9 @@ def build() -> None:
     publication_manifest = DEC8_PUBLICATION_MANIFEST
     publication_manifest = DEC9_PUBLICATION_MANIFEST
     publication_manifest = DEC10_PUBLICATION_MANIFEST
+    publication_manifest = DEC13_PUBLICATION_MANIFEST
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC10_RELEASE_SOURCE_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC13_RELEASE_SOURCE_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {
@@ -3521,6 +3544,8 @@ def build() -> None:
     write_text(OUT,"assets/js/search-index.js",search_payload)
     sitemap='''<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'''+"".join(f"  <url><loc>{canonical(p.path)}</loc><lastmod>{datetime.strptime(p.updated, '%B %d, %Y').strftime('%Y-%m-%d')}</lastmod></url>\n" for p in sorted(indexable,key=lambda x:x.path))+"</urlset>\n"
     write_text(OUT,"sitemap.xml",sitemap)
+    sitemap_index=f'''<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>{DOMAIN}/sitemap.xml</loc><lastmod>{DEC13_PUBLICATION_MANIFEST["publication_date"]}</lastmod></sitemap>\n</sitemapindex>\n'''
+    write_text(OUT,"sitemap-index.xml",sitemap_index)
     # Search Console still lists the site's former WordPress sitemap endpoint.
     # GitHub Pages serves this static XML payload at that exact path (the query
     # string does not change the file lookup), so a future recrawl can recover
@@ -3534,17 +3559,19 @@ def build() -> None:
 '''
     write_text(OUT,"sitemap.xsl",sitemap_xsl)
     discovery_status={
-        "generated": DEC10_PUBLICATION_MANIFEST["publication_date"],
+        "generated": DEC13_PUBLICATION_MANIFEST["publication_date"],
         "canonical_sitemap": f"{DOMAIN}/sitemap.xml",
+        "sitemap_index": f"{DOMAIN}/sitemap-index.xml",
         "canonical_url_count": len(indexable),
         "sitemap_sha256": hashlib.sha256(sitemap.encode("utf-8")).hexdigest(),
+        "sitemap_index_sha256": hashlib.sha256(sitemap_index.encode("utf-8")).hexdigest(),
         "legacy_sitemap_sha256": hashlib.sha256(sitemap.encode("utf-8")).hexdigest(),
         "search_index_url_count": len(search_entries),
         "search_index_sha256": hashlib.sha256(search_payload.encode("utf-8")).hexdigest(),
         "content_inventory_url_count": len(indexable),
         "content_inventory_sha256": hashlib.sha256((OUT / "content-inventory.json").read_bytes()).hexdigest(),
         "robots": f"{DOMAIN}/robots.txt",
-        "robots_sitemap_declaration": f"Sitemap: {DOMAIN}/sitemap.xml",
+        "robots_sitemap_declarations": [f"Sitemap: {DOMAIN}/sitemap.xml", f"Sitemap: {DOMAIN}/sitemap-index.xml"],
         "human_index": f"{DOMAIN}/site-index/",
         "content_inventory": f"{DOMAIN}/content-inventory.json",
         "release_source_ledger": f"{DOMAIN}/release-source-ledger.json",
@@ -3552,7 +3579,7 @@ def build() -> None:
         "atom_feed": f"{DOMAIN}/feed.xml",
         "legacy_compatibility_endpoint": f"{DOMAIN}/index.php?xml_sitemap=params=",
         "legacy_payload_matches_canonical": True,
-        "scope_note": "This publication diagnostic verifies generated discovery surfaces and byte-level synchronization across the canonical sitemap, legacy sitemap payload, search index, and content inventory; it cannot report or change a search engine account's submission, crawl, index, or ranking state.",
+        "scope_note": "This publication diagnostic verifies generated discovery surfaces and byte-level synchronization across the canonical sitemap, sitemap index, legacy sitemap payload, search index, and content inventory; it cannot report or change a search engine account's submission, crawl, index, or ranking state.",
         "search_console_state": "Account-level submission, crawl, and error state is deliberately not inferred from repository files. The December 10 analytics export supplies performance data but does not prove current sitemap submission or indexing status; a verified Search Console user must inspect those account surfaces.",
         "legacy_endpoint_note": "The legacy WordPress-style route carries the canonical XML bytes for compatibility. Its live Content-Type is host-controlled and does not replace the canonical /sitemap.xml endpoint declared in robots.txt."
     }
