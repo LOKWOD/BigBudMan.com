@@ -2006,8 +2006,34 @@ def main() -> int:
             "home-grow-shelving-rack-storage-buying-guide/",
             "Choose shelving, racks and work surfaces",
         )
+        # December 14 rejects weak repeat analytics signals and publishes three
+        # distinct decision assets: laboratory scope, certification claims,
+        # and a measured container system.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-14" if marker == "2026-12-13" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 14, 2026" if marker == "Policy reviewed December 13, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 14 laboratory, certification-claim and container-system protocol",
+            "keeps regulator licensing, accreditation certificates, accreditation scopes",
+            "treats the pot, media, irrigation, drainage, capture, wet load",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-testing-laboratory-license-accreditation-verification-guide/",
+            "Verify a cannabis testing laboratory",
+            "organic-cannabis-ocal-clean-grown-claims-verification-guide/",
+            "Verify organic cannabis and OCal claims",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-pots-containers-saucers-buying-guide/",
+            "Choose pots, containers, and saucers",
+        )
         discovery_checks["site-index/index.html"] = (
-            "2026-12-13",
+            "2026-12-14",
             "sitemap-index.xml",
             "standards-compliant sitemap index",
             "cannot clear, resubmit or certify a sitemap",

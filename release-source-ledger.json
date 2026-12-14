@@ -1,73 +1,85 @@
 {
-  "generated": "2026-12-13",
-  "scope_note": "Official sources materially reviewed for the December 13 release. This cannot change or certify Search Console account state, cultivar identity, future hemp or medical-program rules, crop or product compliance, provider authorization, telehealth policy, professional licensing, shelving specifications, building conditions, product support or recalls.",
+  "generated": "2026-12-14",
+  "scope_note": "Official sources materially reviewed for the December 14 release. This ledger cannot certify a laboratory, accreditation scope, sample, product, organic or OCal operation, claim, container, horticultural result, legal status or Search Console account state. Reopen current primary sources for the exact jurisdiction, operation, premises, method, product, date and model.",
   "entries": [
     {
-      "page": "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
-      "label": "Exploration",
-      "reviewed": "2026-12-13",
-      "official_sources": [
-        {
-          "url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah",
-          "role": "Utah 2020-2022 outdoor floral-hemp trial methods, Dutch Delight two-year ranges, maturity and variability boundaries"
-        },
-        {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
-          "role": "USDA genetics-approval boundary, licensing, official sampling, total-THC testing and program records"
-        },
-        {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/state-and-tribal-plan-review",
-          "role": "Current State and Tribal hemp production plans and contacts"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-13",
+      "reviewed": "2026-12-14",
       "official_sources": [
         {
-          "url": "https://cannabis.ny.gov/medical-cannabis-program-faqs",
-          "role": "State certification and practitioner example"
+          "url": "https://testing.cannabis.ca.gov/resources/search-for-licensed-business/",
+          "role": "California cannabis-business license identity, type, status and premises search"
         },
         {
-          "url": "https://www.pa.gov/services/health/register-for-the-medical-marijuana-program",
-          "role": "State registration and certification sequence"
+          "url": "https://testing.cannabis.ca.gov/regulations/",
+          "role": "California testing-laboratory, method, accreditation and interim-license rules"
         },
         {
-          "url": "https://knowthefactsmmj.com/physicians/list/",
-          "role": "State qualified-physician search example"
+          "url": "https://www.nist.gov/nvlap/accreditation-vs-certification",
+          "role": "Accreditation certificate and specific scope distinction"
         },
         {
-          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html",
-          "role": "Telehealth privacy and security precautions"
+          "url": "https://cannabis.ny.gov/system/files/documents/2026/03/ccb-resolution-2026-17.pdf",
+          "role": "New York laboratory permit-renewal example"
         },
         {
-          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
-          "role": "Scam recognition and independent contact"
+          "url": "https://cannabis.ny.gov/node/1901",
+          "role": "New York approved sampling-firm records and program resources"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-pots-containers-saucers-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-13",
+      "reviewed": "2026-12-14",
       "official_sources": [
         {
-          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov",
-          "role": "Furniture tip-over and anchoring guidance"
+          "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
+          "role": "Drainage holes, detachable saucers, double-potting and gravel-layer boundaries"
         },
         {
-          "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
-          "role": "Moisture control and prompt drying"
+          "url": "https://extension.illinois.edu/houseplants/get-started",
+          "role": "Container size, drainage and waterlogged-media boundaries"
         },
         {
-          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
-          "role": "Fire escape planning and clear routes"
+          "url": "https://extension.illinois.edu/news-releases/6-tips-watering-container-gardens",
+          "role": "Media, drainage, reused-container sanitation and plant-size fit"
+        },
+        {
+          "url": "https://extension.psu.edu/debunking-garden-myths",
+          "role": "Coarse material and saucer-emptying guidance"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-model recalls and remedies"
+          "role": "Exact-model recall route for related equipment"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-14",
+      "official_sources": [
+        {
+          "url": "https://www.cdfa.ca.gov/is/ocal.html",
+          "role": "California OCal program, certified operations, certifiers, rules and complaints"
+        },
+        {
+          "url": "https://www.cannabis.ca.gov/licensees/cannaconnect-compliance-hub/labeling/non-manufactured-final-form/",
+          "role": "California organic, OCal, misleading and health-claim label guidance"
+        },
+        {
+          "url": "https://www.ams.usda.gov/sites/default/files/media/NOP%202040%20Hemp%20Instruction.pdf",
+          "role": "USDA organic-certification eligibility boundary for hemp"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
+          "role": "USDA organic label categories, ingredients, percentages and seal rules"
+        },
+        {
+          "url": "https://organic.ams.usda.gov/integrity/",
+          "role": "USDA certified-operation search"
         }
       ]
     }

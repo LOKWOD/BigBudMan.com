@@ -1,81 +1,75 @@
 {
-  "publication_date": "2026-12-13",
+  "publication_date": "2026-12-14",
   "page_count": 3,
   "pages": [
     {
-      "title": "Dutch Delight CBD Hemp Research Field Note",
-      "url": "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
-      "department": "strains",
-      "portfolio_label": "Exploration",
-      "search_intent": "understand what a two-year regional CBD-hemp cultivar result can and cannot establish about maturity, biomass, CBD yield, THC, identity and compliance"
-    },
-    {
-      "title": "Medical Cannabis Telehealth Verification",
-      "url": "https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/",
+      "title": "Verify a Cannabis Testing Laboratory",
+      "url": "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "verify a medical-cannabis telehealth service, practitioner, state-program role, fee, privacy route and certification record"
+      "search_intent": "verify a cannabis laboratory's regulator license, premises, accreditation scope, methods, sampling chain and exact report identity"
     },
     {
-      "title": "Home-Grow Shelving & Rack Buying Guide",
-      "url": "https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/",
+      "title": "Home-Grow Pots, Containers & Saucers Guide",
+      "url": "https://bigbudman.com/gear/home-grow-pots-containers-saucers-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "compare lawful home-grow storage systems by dimensions, load ratings, stability, anchoring, water, egress, return testing and ownership cost"
+      "search_intent": "compare lawful home-grow container systems by measured dimensions, drainage, media, watering, capture, wet load, cleaning and first-year burden"
+    },
+    {
+      "title": "Organic Cannabis & OCal Claims Guide",
+      "url": "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
+      "department": "guides",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "verify organic, OCal, clean-grown and pesticide-related cannabis or hemp claims against the correct program, operation, certificate scope and lot"
     }
   ],
   "improvements": [
     {
-      "portfolio_label": "Exploration",
-      "name": "Two-year Dutch Delight CBD-hemp research field note with exact-lot evidence chain and claim audit"
+      "portfolio_label": "Authority-expansion",
+      "name": "Citation-ready laboratory license, accreditation-scope and report-identity verifier"
     },
     {
-      "portfolio_label": "Data-led",
-      "name": "Standards-compliant sitemap index, robots discovery declaration and public diagnostic parity (authority and discovery improvement, not counted as a new editorial page)"
+      "portfolio_label": "Exploration",
+      "name": "Product-neutral container-system comparison and return-window acceptance test"
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Two-source medical-program telehealth and practitioner verification asset"
-    },
-    {
-      "portfolio_label": "Exploration",
-      "name": "Product-neutral shelving and rack comparison with structure, moisture and egress gates"
+      "name": "USDA-hemp and California OCal claim verifier with exact certificate-chain audit"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-10",
     "window": "2026-11-10 through 2026-12-07",
-    "decision": "Search Console listed stale/erroring sitemap records while the repository's current canonical sitemap and legacy compatibility payload validate, so the focused Data-led action adds a standards-compliant sitemap index, a second robots discovery declaration and explicit diagnostic hashes without pretending to change the account. The adult-use query and vape-disposal page were already acted on in the December 12 and December 10 releases.",
-    "ignored_as_weak_or_irrelevant": "Blue Dream variants had 20 combined impressions at positions 48-60 and the established page was materially reinforced November 17; homepage/about/contact rows were navigational; The Wife, Illinois and other tiny rows were insufficient. These signals were deliberately not turned into duplicate or weak content."
+    "decision": "No sufficiently supported, unaddressed query or page opportunity remained. Adult-use and vape-disposal signals were already acted on December 12 and December 10, while the December 13 discovery work addressed the stale sitemap-report concern. The report therefore constrained this release against another Blue Dream, vape or adult-use sequel and the portfolio expanded into three distinct evergreen decisions instead.",
+    "ignored_as_weak_or_irrelevant": "Blue Dream variants totaled only 20 impressions at positions 48-60 and the page was materially reinforced November 17; the 510 page had 10 impressions at position 26.7 and already has a comprehensive safety scope; The Wife, Illinois, homepage, about and contact rows were tiny, unstable or navigational. None justified a duplicate."
   },
   "authority": {
-    "action": "Published a citation-ready two-source provider verifier, state-example matrix, fee/certification record, privacy gate and neutral verification script using current official program, HHS and FTC sources. Reciprocal links strengthen the medical-program, clinician-conversation and official-source cluster. No outreach was sent or speculative opportunity logged."
+    "action": "Published two citation-ready verification assets: a four-record laboratory verifier with accreditation-scope audit and a claim-to-certificate audit that separates USDA-eligible hemp from California OCal cannabis. Ten reciprocal contextual links strengthen the CoA, contaminant, official-source, label, claim, hemp, media, watering, sanitation and gear-comparison clusters. No outreach was sent and no speculative opportunity was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The conversion improvement is a product-neutral shelving comparison, load-rating translator, exact-model worksheet, structure/moisture/egress gate, return-window test and first-year burden model. No merchant, model, live price, stock, discount, fabricated test, product image or commission-weighted conclusion was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The conversion improvement is the container page's product-family comparison, exact-dimension worksheet, drainage and wet-load gates, return-window acceptance test and first-year burden model. It contains no merchant, model, live price, stock, discount, product image, fabricated test or commission-weighted ranking."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new image was needed. The cultivar page explicitly withholds an unverified Dutch Delight photograph; exact source cards, verification records, room maps, tables and checklists are more accurate than generic clinician, patient, rack, shelf, grow-room or hemp imagery. Existing licensed brand/interface assets remain unchanged."
+    "note": "No new image was needed. Exact records, comparison tables and checklists are more accurate than generic laboratory, seal, container or grow-room imagery; existing licensed brand/interface assets remain unchanged."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/strains/": "2026-12-13",
-    "https://bigbudman.com/guides/": "2026-12-13",
-    "https://bigbudman.com/gear/": "2026-12-13",
-    "https://bigbudman.com/strains/dutch-delight-cbd-hemp/": "2026-12-13",
-    "https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/": "2026-12-13",
-    "https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/": "2026-12-13",
-    "https://bigbudman.com/editorial-policy/": "2026-12-13",
-    "https://bigbudman.com/updates/": "2026-12-13",
-    "https://bigbudman.com/site-index/": "2026-12-13"
+    "https://bigbudman.com/guides/": "2026-12-14",
+    "https://bigbudman.com/gear/": "2026-12-14",
+    "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/": "2026-12-14",
+    "https://bigbudman.com/gear/home-grow-pots-containers-saucers-buying-guide/": "2026-12-14",
+    "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/": "2026-12-14",
+    "https://bigbudman.com/editorial-policy/": "2026-12-14",
+    "https://bigbudman.com/updates/": "2026-12-14",
+    "https://bigbudman.com/site-index/": "2026-12-14"
   },
   "surfaces": [
-    "Dutch Delight two-year Utah field record, evidence chain, claim audit, exact-package reset and official sources",
-    "canonical sitemap index, dual robots declarations, canonical/legacy/index hashes and public discovery diagnostic",
-    "telehealth workflow, two-source provider verifier, state examples, fee record, privacy gate, red flags, call script and official sources",
-    "shelving room/load map, system comparison, rating translator, safety gate, worksheet, acceptance test, cost model and sources",
-    "strain, guide and gear hubs, reciprocal links, policy, updates, index, search, feed, sitemaps, inventory, source ledger and publication gates"
+    "laboratory four-record model, identity card, accreditation-scope audit, report match, stop signs and state examples",
+    "container system map, family comparison, measured-fit translator, drainage protocol, exact-model worksheet, acceptance test and burden model",
+    "organic/OCal claim card, claim-family matrix, OCal and USDA-hemp workflows, certificate-chain audit and verification script",
+    "guide and gear hubs, ten reciprocal links, policy, updates, site index, search, feed, canonical/legacy/index sitemap surfaces, inventory, source ledger and publication gates"
   ]
 }
