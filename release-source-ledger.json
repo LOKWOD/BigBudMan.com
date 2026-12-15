@@ -1,85 +1,81 @@
 {
-  "generated": "2026-12-14",
-  "scope_note": "Official sources materially reviewed for the December 14 release. This ledger cannot certify a laboratory, accreditation scope, sample, product, organic or OCal operation, claim, container, horticultural result, legal status or Search Console account state. Reopen current primary sources for the exact jurisdiction, operation, premises, method, product, date and model.",
+  "generated": "2026-12-15",
+  "scope_note": "Authoritative and official sources materially reviewed for the December 15 release. This ledger cannot clear a dental procedure, anesthetic, medicine, carbon-filter installation, odor claim, outdoor activity, land rule, transport decision or emergency response. Reopen current primary sources and obtain the responsible clinician, property, agency or qualified trade decision for the exact facts.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-dentist-dental-appointment-sedation-safety-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-14",
+      "reviewed": "2026-12-15",
       "official_sources": [
         {
-          "url": "https://testing.cannabis.ca.gov/resources/search-for-licensed-business/",
-          "role": "California cannabis-business license identity, type, status and premises search"
+          "url": "https://www.ada.org/resources/ada-library/oral-health-topics/cannabis-oral-health-effects/",
+          "role": "Dental history, intoxication, consent, anxiety, anesthetic concerns and oral-health associations"
         },
         {
-          "url": "https://testing.cannabis.ca.gov/regulations/",
-          "role": "California testing-laboratory, method, accreditation and interim-license rules"
+          "url": "https://www.ada.org/about/press-releases/half-of-dentists-say-patients-are-high-at-dental-appointments",
+          "role": "Pre-visit cannabis disclosure and avoiding arrival while high"
         },
         {
-          "url": "https://www.nist.gov/nvlap/accreditation-vs-certification",
-          "role": "Accreditation certificate and specific scope distinction"
+          "url": "https://www.nidcr.nih.gov/health-info/dry-mouth",
+          "role": "Dry-mouth causes, oral-health consequences and professional evaluation"
         },
         {
-          "url": "https://cannabis.ny.gov/system/files/documents/2026/03/ccb-resolution-2026-17.pdf",
-          "role": "New York laboratory permit-renewal example"
-        },
-        {
-          "url": "https://cannabis.ny.gov/node/1901",
-          "role": "New York approved sampling-firm records and program resources"
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK578294/",
+          "role": "NIH/NIDCR evidence review of oral health and cannabis"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-pots-containers-saucers-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-carbon-filter-ducting-odor-control-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-14",
+      "reviewed": "2026-12-15",
       "official_sources": [
         {
-          "url": "https://extension.illinois.edu/container-gardens/container-drainage-options",
-          "role": "Drainage holes, detachable saucers, double-potting and gravel-layer boundaries"
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
+          "role": "Source control, gas adsorption, activated-carbon amount, particle/gas boundary and ozone warning"
         },
         {
-          "url": "https://extension.illinois.edu/houseplants/get-started",
-          "role": "Container size, drainage and waterlogged-media boundaries"
+          "url": "https://www.amca.org/assets/resources/public/Standards%20for%20Member%20Download/amca-201-23.pdf",
+          "role": "Fan curves, installed systems and system effect"
         },
         {
-          "url": "https://extension.illinois.edu/news-releases/6-tips-watering-container-gardens",
-          "role": "Media, drainage, reused-container sanitation and plant-size fit"
+          "url": "https://www.amca.org/educate/articles-and-technical-papers/amca-inmotion-articles/mitigating-system-effect-to-optimize-fan-performance-and-efficiency.html",
+          "role": "Inlet/outlet conditions and field-performance loss"
         },
         {
-          "url": "https://extension.psu.edu/debunking-garden-myths",
-          "role": "Coarse material and saucer-emptying guidance"
+          "url": "https://ww2.arb.ca.gov/air-cleaner-information-consumers",
+          "role": "Ozone-generator warning and certified-device scope"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-model recall route for related equipment"
+          "role": "Exact equipment recall search"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-14",
+      "page": "https://bigbudman.com/guides/cannabis-camping-hiking-outdoor-trip-safety-checklist/",
+      "label": "Exploration",
+      "reviewed": "2026-12-15",
       "official_sources": [
         {
-          "url": "https://www.cdfa.ca.gov/is/ocal.html",
-          "role": "California OCal program, certified operations, certifiers, rules and complaints"
+          "url": "https://www.nps.gov/articles/camp-safety-before-the-trip.htm",
+          "role": "Permits, conditions, food storage, fires, pets and backup planning"
         },
         {
-          "url": "https://www.cannabis.ca.gov/licensees/cannaconnect-compliance-hub/labeling/non-manufactured-final-form/",
-          "role": "California organic, OCal, misleading and health-claim label guidance"
+          "url": "https://home.nps.gov/articles/camp-safety-during-your-stay.htm",
+          "role": "Weather, fire, hydration, wildlife and campsite safety"
         },
         {
-          "url": "https://www.ams.usda.gov/sites/default/files/media/NOP%202040%20Hemp%20Instruction.pdf",
-          "role": "USDA organic-certification eligibility boundary for hemp"
+          "url": "https://www.nps.gov/thingstodo/learn-about-hiking-safety.htm",
+          "role": "Trip plan, limits, trail, essentials and changing conditions"
         },
         {
-          "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
-          "role": "USDA organic label categories, ingredients, percentages and seal rules"
+          "url": "https://www.nps.gov/seki/faqs.htm?fullweb=1",
+          "role": "Federal-land marijuana prohibition example"
         },
         {
-          "url": "https://organic.ams.usda.gov/integrity/",
-          "role": "USDA certified-operation search"
+          "url": "https://www.nhtsa.gov/risky-driving/drug-impaired-driving",
+          "role": "Cannabis impairment and sober-driving boundary"
         }
       ]
     }

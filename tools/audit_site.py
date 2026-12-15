@@ -2032,6 +2032,31 @@ def main() -> int:
             "home-grow-pots-containers-saucers-buying-guide/",
             "Choose pots, containers, and saucers",
         )
+        # December 15 expands three unrelated decisions: dental handoff,
+        # installed odor-control air path, and outdoor trip planning.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-15" if marker == "2026-12-14" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 15, 2026" if marker == "Policy reviewed December 14, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 15 dental-handoff, carbon-air-path and outdoor-trip protocol",
+            "separates routine care, urgent care, local anesthetic, nitrous",
+            "binds each decision to the exact land owner, jurisdiction, route",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-dentist-dental-appointment-sedation-safety-guide/",
+            "Cannabis before a dentist appointment",
+            "cannabis-camping-hiking-outdoor-trip-safety-checklist/",
+            "Cannabis camping and hiking safety",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-carbon-filter-ducting-odor-control-buying-guide/",
+            "Choose a carbon-filter and ducting system",
+        )
         discovery_checks["site-index/index.html"] = (
             "2026-12-14",
             "sitemap-index.xml",
