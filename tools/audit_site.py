@@ -393,7 +393,7 @@ def main() -> int:
             review_match = re.search(r'Reviewed\s*<time datetime="([^"]+)">', text)
             if review_match and review_match.group(1) != primary.get("dateModified"):
                 failures.append(f"{rel}: visible review date does not match Article dateModified")
-            source_review_labels = re.findall(r'Sources (?:reviewed|checked)\s+([^.<]+)', text, re.I)
+            source_review_labels = re.findall(r'<p[^>]*>\s*Sources (?:reviewed|checked)\s+([^.<]+)', text, re.I)
             for source_review_label in source_review_labels:
                 try:
                     source_review_date = datetime.strptime(source_review_label.strip(), "%B %d, %Y")
@@ -552,7 +552,7 @@ def main() -> int:
                 failures.append(f"{rel}: current article has only {len(words)} visible words")
             if manifest_item.get("department") in {"guides", "gear", "commercial", "strains"}:
                 expected_source_date = batch_date.strftime("%B %d, %Y").replace(" 0", " ") if batch_date else ""
-                current_source_dates = [value.strip() for value in re.findall(r'Sources (?:reviewed|checked)\s+([^.<]+)', text, re.I)]
+                current_source_dates = [value.strip() for value in re.findall(r'<p[^>]*>\s*Sources (?:reviewed|checked)\s+([^.<]+)', text, re.I)]
                 if expected_source_date not in current_source_dates:
                     failures.append(f"{rel}: active release page does not show a source-review date equal to the publication batch")
             local_anchors = [href for href in parser.anchors if resolve_local(page, href) is not None]
@@ -2056,6 +2056,54 @@ def main() -> int:
         discovery_checks["gear/index.html"] += (
             "home-grow-carbon-filter-ducting-odor-control-buying-guide/",
             "Choose a carbon-filter and ducting system",
+        )
+        # December 16 broadens three distinct authority lanes: destination
+        # medical access, fertilizer-system shopping, and metered formats.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-16" if marker == "2026-12-15" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 16, 2026" if marker == "Policy reviewed December 15, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 16 visitor-access, fertilizer-system and metered-format protocol",
+            "recognition, temporary registration, purchase, eligibility",
+            "reconciles label units but never recommends a dose",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 16, 2026",
+            "As of December 16, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["guides/index.html"] += (
+            "medical-cannabis-visiting-patient-reciprocity-verification-guide/",
+            "Medical cannabis reciprocity for visitors",
+            "cannabis-metered-dose-inhaler-oral-spray-label-guide/",
+            "Cannabis inhalers and oral sprays",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-nutrient-fertilizer-label-mixing-buying-guide/",
+            "Choose a nutrient and fertilizer system",
+        )
+        discovery_checks["guides/medical-cannabis-visiting-patient-reciprocity-verification-guide/index.html"] = (
+            "Break “reciprocity” into eight separate answers",
+            "Build the destination decision card",
+            "Requires Regulations",
+            "Sources reviewed December 16, 2026",
+        )
+        discovery_checks["gear/home-grow-nutrient-fertilizer-label-mixing-buying-guide/index.html"] = (
+            "Build the feed-system card before shopping",
+            "Audit the registered label—not the front panel",
+            "Compare three exact systems before checkout",
+            "No merchant, brand, exact product, live price",
+        )
+        discovery_checks["guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/index.html"] = (
+            "Separate route from device and marketing",
+            "Rebuild the actuation math without selecting a dose",
+            "Cannabis inhalers and oral sprays are not substitutes",
+            "FDA: Route of Administration",
         )
         discovery_checks["site-index/index.html"] = (
             "2026-12-14",

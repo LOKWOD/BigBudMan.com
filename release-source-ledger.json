@@ -1,81 +1,85 @@
 {
-  "generated": "2026-12-15",
-  "scope_note": "Authoritative and official sources materially reviewed for the December 15 release. This ledger cannot clear a dental procedure, anesthetic, medicine, carbon-filter installation, odor claim, outdoor activity, land rule, transport decision or emergency response. Reopen current primary sources and obtain the responsible clinician, property, agency or qualified trade decision for the exact facts.",
+  "generated": "2026-12-16",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 16 release. This ledger cannot determine a person's legal access, authorize travel or cultivation, select or mix a fertilizer, diagnose a plant or person, choose a product/route/dose, replace emergency treatment, or establish that any product is safe or effective. Reopen current destination, label, regulator and clinical sources for the exact facts.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-dentist-dental-appointment-sedation-safety-guide/",
+      "page": "https://bigbudman.com/guides/medical-cannabis-visiting-patient-reciprocity-verification-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-16",
       "official_sources": [
         {
-          "url": "https://www.ada.org/resources/ada-library/oral-health-topics/cannabis-oral-health-effects/",
-          "role": "Dental history, intoxication, consent, anxiety, anesthetic concerns and oral-health associations"
+          "url": "https://abca.dc.gov/page/medical-cannabis-reciprocity",
+          "role": "DC visitor registration and recognized-jurisdiction pathways"
         },
         {
-          "url": "https://www.ada.org/about/press-releases/half-of-dentists-say-patients-are-high-at-dental-appointments",
-          "role": "Pre-visit cannabis disclosure and avoiding arrival while high"
+          "url": "https://health.hawaii.gov/medicalcannabisregistry/travel/",
+          "role": "Hawaii out-of-state patient application and 329 credential"
         },
         {
-          "url": "https://www.nidcr.nih.gov/health-info/dry-mouth",
-          "role": "Dry-mouth causes, oral-health consequences and professional evaluation"
+          "url": "https://www11.maine.gov/dafs/ocp/medical-use/certification-process/visiting-patients",
+          "role": "Maine visitor process and revisable approved-jurisdiction list"
         },
         {
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK578294/",
-          "role": "NIH/NIDCR evidence review of oral health and cannabis"
+          "url": "https://cannabis.ny.gov/medical-cannabis-program-faqs",
+          "role": "Current New York operational answer for out-of-state cards"
+        },
+        {
+          "url": "https://cannabis.ny.gov/summary-amendments-senate-bill-3294#page=3",
+          "role": "New York amendment summary and implementation status"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-carbon-filter-ducting-odor-control-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-nutrient-fertilizer-label-mixing-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-16",
       "official_sources": [
         {
-          "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
-          "role": "Source control, gas adsorption, activated-carbon amount, particle/gas boundary and ozone warning"
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/small-scale-hydroponics",
+          "role": "Nutrient labels, measuring, water and pH records"
         },
         {
-          "url": "https://www.amca.org/assets/resources/public/Standards%20for%20Member%20Download/amca-201-23.pdf",
-          "role": "Fan curves, installed systems and system effect"
+          "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
+          "role": "Water pH, alkalinity, hardness, EC and sampling"
         },
         {
-          "url": "https://www.amca.org/educate/articles-and-technical-papers/amca-inmotion-articles/mitigating-system-effect-to-optimize-fan-performance-and-efficiency.html",
-          "role": "Inlet/outlet conditions and field-performance loss"
+          "url": "https://extension.unh.edu/resource/calculators-mixing-water-soluble-fertilizer",
+          "role": "Label-rate and batch-volume calculation tools"
         },
         {
-          "url": "https://ww2.arb.ca.gov/air-cleaner-information-consumers",
-          "role": "Ozone-generator warning and certified-device scope"
+          "url": "https://agr.wa.gov/departments/pesticides-and-fertilizers/fertilizers/label-requirements",
+          "role": "Fertilizer identity, guaranteed analysis and label requirements"
         },
         {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact equipment recall search"
+          "url": "https://www.epa.gov/nutrientpollution/sources-and-solutions-agriculture",
+          "role": "Environmental boundary for nutrient loss"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-camping-hiking-outdoor-trip-safety-checklist/",
+      "page": "https://bigbudman.com/guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-16",
       "official_sources": [
         {
-          "url": "https://www.nps.gov/articles/camp-safety-before-the-trip.htm",
-          "role": "Permits, conditions, food storage, fires, pets and backup planning"
+          "url": "https://www.fda.gov/drugs/data-standards-manual-monographs/route-administration",
+          "role": "Official route-of-administration terminology"
         },
         {
-          "url": "https://home.nps.gov/articles/camp-safety-during-your-stay.htm",
-          "role": "Weather, fire, hydration, wildlife and campsite safety"
+          "url": "https://com.ohio.gov/divisions-and-programs/cannabis-control/licensee-resources/dispensaries/cannabis-naming-convention-oarrs",
+          "role": "Cannabis inhaler and oromucosal oral-spray naming and serving fields"
         },
         {
-          "url": "https://www.nps.gov/thingstodo/learn-about-hiking-safety.htm",
-          "role": "Trip plan, limits, trail, essentials and changing conditions"
+          "url": "https://com.ohio.gov/divisions-and-programs/cannabis-control/patients-caregivers/product-supply",
+          "role": "Current regulated product forms and methods"
         },
         {
-          "url": "https://www.nps.gov/seki/faqs.htm?fullweb=1",
-          "role": "Federal-land marijuana prohibition example"
+          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
+          "role": "Respiratory evidence boundaries"
         },
         {
-          "url": "https://www.nhtsa.gov/risky-driving/drug-impaired-driving",
-          "role": "Cannabis impairment and sober-driving boundary"
+          "url": "https://www.poison.org/",
+          "role": "U.S. poison exposure help route"
         }
       ]
     }
