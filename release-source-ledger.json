@@ -1,85 +1,89 @@
 {
-  "generated": "2026-12-16",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 16 release. This ledger cannot determine a person's legal access, authorize travel or cultivation, select or mix a fertilizer, diagnose a plant or person, choose a product/route/dose, replace emergency treatment, or establish that any product is safe or effective. Reopen current destination, label, regulator and clinical sources for the exact facts.",
+  "generated": "2026-12-17",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 17 release. This ledger cannot declare an OTC/cannabis combination safe, prescribe a dose, diagnose illness, authorize cultivation, provide an electrical design, guarantee propagation, certify a disposal facility or replace emergency, poison-center, pharmacist, clinician, electrician, regulator or local-waste guidance. Reopen current labels and source-owner pages for the exact facts.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/medical-cannabis-visiting-patient-reciprocity-verification-guide/",
+      "page": "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
+      "label": "Data-led",
+      "reviewed": "2026-12-17",
+      "official_sources": [
+        {
+          "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+          "role": "Lithium-ion trash/recycling prohibition, separate collection and handling"
+        },
+        {
+          "url": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+          "role": "Consumer identification, fire and terminal-protection FAQ"
+        },
+        {
+          "url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
+          "role": "Electronics take-back and certified recycling routes"
+        },
+        {
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Exact-model recall and remedy lookup"
+        },
+        {
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+          "role": "Battery damage, storage and emergency fire safety"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/cannabis-otc-cold-flu-medicine-label-safety-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-16",
+      "reviewed": "2026-12-17",
       "official_sources": [
         {
-          "url": "https://abca.dc.gov/page/medical-cannabis-reciprocity",
-          "role": "DC visitor registration and recognized-jurisdiction pathways"
+          "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label",
+          "role": "Standard OTC Drug Facts fields and formula-change reminder"
         },
         {
-          "url": "https://health.hawaii.gov/medicalcannabisregistry/travel/",
-          "role": "Hawaii out-of-state patient application and 329 credential"
+          "url": "https://www.fda.gov/drugs/resources-drugs/drug-interactions-what-you-should-know",
+          "role": "Duplicate active ingredients and OTC interaction questions"
         },
         {
-          "url": "https://www11.maine.gov/dafs/ocp/medical-use/certification-process/visiting-patients",
-          "role": "Maine visitor process and revisable approved-jurisdiction list"
+          "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+          "role": "Acetaminophen multiple-product warning"
         },
         {
-          "url": "https://cannabis.ny.gov/medical-cannabis-program-faqs",
-          "role": "Current New York operational answer for out-of-state cards"
+          "url": "https://medlineplus.gov/druginfo/meds/a682539.html",
+          "role": "Diphenhydramine drowsiness, driving and alcohol cautions"
         },
         {
-          "url": "https://cannabis.ny.gov/summary-amendments-senate-bill-3294#page=3",
-          "role": "New York amendment summary and implementation status"
+          "url": "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know",
+          "role": "Cannabis/CBD alertness, product and interaction boundaries"
+        },
+        {
+          "url": "https://poisonhelp.hrsa.gov/",
+          "role": "Federal U.S. Poison Help access"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-nutrient-fertilizer-label-mixing-buying-guide/",
+      "page": "https://bigbudman.com/gear/home-grow-seedling-propagation-tray-heat-mat-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-16",
+      "reviewed": "2026-12-17",
       "official_sources": [
         {
-          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/small-scale-hydroponics",
-          "role": "Nutrient labels, measuring, water and pH records"
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+          "role": "Seed-starting space, tray, dome, bottom-heat, light and moisture roles"
         },
         {
-          "url": "https://extension.psu.edu/a-water-quality-toolkit-for-greenhouse-and-nursery-production",
-          "role": "Water pH, alkalinity, hardness, EC and sampling"
+          "url": "https://www.extension.umd.edu/resource/starting-vegetable-seeds-indoors",
+          "role": "Media, drainage, cover, heat-mat and post-emergence context"
         },
         {
-          "url": "https://extension.unh.edu/resource/calculators-mixing-water-soluble-fertilizer",
-          "role": "Label-rate and batch-volume calculation tools"
+          "url": "https://www.cpsc.gov/s3fs-public/pdfs/513.pdf",
+          "role": "Home electrical water, cord, load and GFCI checklist"
         },
         {
-          "url": "https://agr.wa.gov/departments/pesticides-and-fertilizers/fertilizers/label-requirements",
-          "role": "Fertilizer identity, guaranteed analysis and label requirements"
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Exact-model recall and remedy lookup"
         },
         {
-          "url": "https://www.epa.gov/nutrientpollution/sources-and-solutions-agriculture",
-          "role": "Environmental boundary for nutrient loss"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-16",
-      "official_sources": [
-        {
-          "url": "https://www.fda.gov/drugs/data-standards-manual-monographs/route-administration",
-          "role": "Official route-of-administration terminology"
-        },
-        {
-          "url": "https://com.ohio.gov/divisions-and-programs/cannabis-control/licensee-resources/dispensaries/cannabis-naming-convention-oarrs",
-          "role": "Cannabis inhaler and oromucosal oral-spray naming and serving fields"
-        },
-        {
-          "url": "https://com.ohio.gov/divisions-and-programs/cannabis-control/patients-caregivers/product-supply",
-          "role": "Current regulated product forms and methods"
-        },
-        {
-          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
-          "role": "Respiratory evidence boundaries"
-        },
-        {
-          "url": "https://www.poison.org/",
-          "role": "U.S. poison exposure help route"
+          "url": "https://www.osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters",
+          "role": "GFCI function and limitations"
         }
       ]
     }

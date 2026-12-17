@@ -920,8 +920,11 @@ def main() -> int:
             markup = target.read_text(encoding="utf-8")
             published = re.search(r'<meta property="article:published_time" content="(\d{4}-\d{2}-\d{2})">', markup)
             if published:
-                if published.group(1) != batch.get("publication_date"):
-                    failures.append(f"Manifest target article publication date does not match the active release: {rel_path}")
+                if (
+                    published.group(1) != batch.get("publication_date")
+                    and f'"dateModified":"{batch.get("publication_date")}"' not in markup
+                ):
+                    failures.append(f"Manifest target article is neither newly published nor materially updated in the active release: {rel_path}")
             elif f'"dateModified":"{batch.get("publication_date")}"' not in markup:
                 failures.append(f"Manifest target technical surface review date does not match the active release: {rel_path}")
         if batch.get("monetization", {}).get("affiliate_links_added") != 0:
@@ -2104,6 +2107,52 @@ def main() -> int:
             "Rebuild the actuation math without selecting a dose",
             "Cannabis inhalers and oral sprays are not substitutes",
             "FDA: Route of Administration",
+        )
+        # December 17 preserves the one Search Console-tested URL, expands
+        # medication-label authority, and explores a distinct grow-system job.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-17" if marker == "2026-12-16" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 17, 2026" if marker == "Policy reviewed December 16, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 17 active-ingredient, propagation-system and search-performance protocol",
+            "never generates a compatibility verdict or dose",
+            "preserves the established vape-disposal URL",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 17, 2026",
+            "As of December 17, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-otc-cold-flu-medicine-label-safety-guide/",
+            "Cannabis and OTC cold medicine",
+        )
+        discovery_checks["gear/index.html"] += (
+            "home-grow-seedling-propagation-tray-heat-mat-buying-guide/",
+            "Choose a seedling tray and heat-mat system",
+        )
+        discovery_checks["guides/cannabis-otc-cold-flu-medicine-label-safety-guide/index.html"] = (
+            "Build one active-ingredient ledger",
+            "Stop duplicate exposure before doing interaction math",
+            "Ask a question a pharmacist can actually answer",
+            "Sources reviewed December 17, 2026",
+        )
+        discovery_checks["gear/home-grow-seedling-propagation-tray-heat-mat-buying-guide/index.html"] = (
+            "Build the station card before comparing kits",
+            "Measure the entire stack—not one tray",
+            "Run a dry return-window acceptance test",
+            "No product, brand or merchant was tested or ranked",
+        )
+        discovery_checks["gear/cannabis-vape-battery-cartridge-disposal-guide/index.html"] = (
+            "The short answer by item",
+            "Copy the local acceptance record",
+            "Sources reviewed December 17, 2026",
+            "U.S. EPA: Used Lithium-Ion Batteries",
         )
         discovery_checks["site-index/index.html"] = (
             "2026-12-14",
