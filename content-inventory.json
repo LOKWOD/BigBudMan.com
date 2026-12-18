@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 426,
+  "page_count": 429,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -134,7 +134,7 @@
       "core_angle": "Big Bud Man affiliate-link and commercial-disclosure policy, including how gear recommendations remain editorially independent.",
       "department": "affiliate-disclosure",
       "published": "2026-08-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -168,7 +168,7 @@
       "core_angle": "How Big Bud Man researches, writes, reviews, updates, corrects, and monetizes independent legal-cannabis education.",
       "department": "editorial-policy",
       "published": "2026-08-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/site-index/"
@@ -182,10 +182,10 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 66 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 67 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -201,6 +201,7 @@
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
         "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
@@ -309,7 +310,6 @@
         "https://bigbudman.com/gear/home-grow-carbon-filter-ducting-odor-control-buying-guide/",
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
         "https://bigbudman.com/guides/cannabis-smoke-odor-neighbor-shared-air-plan/",
-        "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
         "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -530,6 +530,30 @@
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
+      "slug": "gear/cannabis-filter-tip-crutch-buying-guide",
+      "title": "Cannabis Filter Tips & Crutches Buying Guide",
+      "topic": "Cannabis pre-roll filter-tip, crutch and reusable mouthpiece buying guide",
+      "core_angle": "Compare pre-roll tips by fit, material evidence, draw claims, cleaning, reuse, storage and cost without claiming safer smoke.",
+      "department": "gear",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-rolling-paper-cone-guide/",
+        "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-rolling-paper-cone-guide/",
+        "https://bigbudman.com/gear/cannabis-rolling-tray-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/"
       ]
     },
     {
@@ -987,10 +1011,11 @@
       "core_angle": "Compare manual rolling machines by measured paper and tip fit, usable bed, apron service, materials, return testing, warranty, and annualized cost.",
       "department": "gear",
       "published": "2026-09-15",
-      "updated": "2026-10-31",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rolling-paper-cone-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -998,10 +1023,10 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-rolling-paper-cone-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
-        "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
         "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/"
       ]
     },
@@ -1013,15 +1038,17 @@
       "core_angle": "Compare rolling papers and cones by dimensions, materials, gum, condition, pack price, usable count, delivered cost, waste, storage, and fire safety.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-10-07",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
@@ -1041,6 +1068,7 @@
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -1236,11 +1264,12 @@
       "core_angle": "Choose a digital scale for lawful personal inventory, then compare five readings, mean, spread, maximum deviation, entered tolerance, and ownership cost.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-10-06",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/new-york-home-cannabis-harvest-drying-curing-log/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -1248,6 +1277,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/storage/"
       ]
@@ -2006,7 +2036,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -2086,6 +2116,7 @@
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
         "https://bigbudman.com/guides/cannabis-otc-cold-flu-medicine-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/",
@@ -2094,6 +2125,7 @@
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cannabis-product-dates-condition-decision-guide/",
         "https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
@@ -2222,10 +2254,11 @@
       "core_angle": "A practical Cannabis 101 guide to THC, CBD, formats, labels, product identity, marketing claims, impairment, storage, and first-purchase questions.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-10",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
         "https://bigbudman.com/site-index/",
@@ -2234,10 +2267,10 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
-        "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
@@ -2456,6 +2489,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-caffeine-co-use-energy-drinks-guide/",
         "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cbd-drinks-powders-label-buying-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -2916,7 +2950,6 @@
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
         "https://bigbudman.com/guides/cannabis-caregiving-sober-adult-handoff-plan/",
         "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
-        "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -3072,6 +3105,7 @@
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/site-index/",
@@ -3246,7 +3280,6 @@
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
-        "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -3295,11 +3328,12 @@
       "core_angle": "Preserve a cannabis purchase record, classify the problem, check the retailer policy, and use the right return, recall, complaint, health, or payment route.",
       "department": "guides",
       "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -3307,7 +3341,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
-        "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/"
       ]
     },
@@ -3647,12 +3681,13 @@
       "core_angle": "Compare cannabis gummies, drinks, oils, capsules, lozenges, sprays, and powders by route, label unit, ingredients, storage, evidence, and total cost.",
       "department": "guides",
       "published": "2026-09-30",
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/",
         "https://bigbudman.com/guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cbd-gummies-label-buying-guide/",
         "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/",
         "https://bigbudman.com/site-index/",
@@ -3661,6 +3696,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
@@ -3889,12 +3925,13 @@
       "core_angle": "Compare a cannabis menu, cart, sealed package, lot evidence, and receipt before purchase without treating marketing copy as the product record.",
       "department": "guides",
       "published": "2026-10-07",
-      "updated": "2026-12-01",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
@@ -3905,9 +3942,9 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
-        "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
@@ -3928,6 +3965,7 @@
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -3975,7 +4013,6 @@
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/",
         "https://bigbudman.com/guides/edibles/",
-        "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -4204,6 +4241,32 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
+      "slug": "guides/cannabis-package-net-weight-short-fill-evidence-guide",
+      "title": "Cannabis Package Net Weight & Short-Fill Guide",
+      "topic": "Cannabis package net-weight, short-fill, tare and complaint evidence guide",
+      "core_angle": "Document a suspected underweight cannabis package with the label, receipt, lot, seal, scale checks, tare limits and the correct retailer or regulator route.",
+      "department": "guides",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+        "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
+        "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+        "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
+        "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
       "slug": "guides/cannabis-package-seal-tamper-evidence-checklist",
       "title": "Cannabis Package Seal Checklist",
@@ -4216,7 +4279,6 @@
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
-        "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
         "https://bigbudman.com/guides/cannabis-product-dates-condition-decision-guide/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
@@ -4245,6 +4307,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
         "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/site-index/",
@@ -4299,6 +4362,7 @@
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -4353,6 +4417,7 @@
         "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
@@ -4431,6 +4496,40 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
+      "slug": "guides/cannabis-product-format-route-label-decision-map",
+      "title": "Cannabis Product Formats: Route & Label Guide",
+      "topic": "Cannabis product-format, route, label-unit and decision map",
+      "core_angle": "Compare cannabis product formats by intended route, label unit, ingredients, equipment, storage and safety constraints.",
+      "department": "guides",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-101/",
+        "https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
+        "https://bigbudman.com/guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/",
+        "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
+        "https://bigbudman.com/guides/cannabis-pre-roll-infused-label-buying-guide/",
+        "https://bigbudman.com/guides/cbd-patches-transdermal-label-evidence-guide/",
+        "https://bigbudman.com/guides/edibles/",
+        "https://bigbudman.com/guides/flower/",
+        "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/storage/",
+        "https://bigbudman.com/guides/vapes/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
       "slug": "guides/cannabis-product-price-label-comparison-calculator",
       "title": "Cannabis Price & Label Calculator",
@@ -4448,6 +4547,7 @@
         "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
         "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-product-dates-condition-decision-guide/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
@@ -4773,10 +4873,10 @@
       "core_angle": "Compare cannabis smoke, vapor, dabs, and non-inhaled formats by lung exposure, evidence limits, urgent symptoms, and questions for a clinician.",
       "department": "guides",
       "published": "2026-09-25",
-      "updated": "2026-12-07",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/",
-        "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
@@ -4790,7 +4890,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
-        "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
         "https://bigbudman.com/guides/cannabis-allergy-symptom-exposure-guide/",
         "https://bigbudman.com/guides/cannabis-asthma-copd-respiratory-symptom-guide/",
@@ -5296,6 +5396,7 @@
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -5544,6 +5645,7 @@
         "https://bigbudman.com/guides/cannabis-fast-acting-edibles-claims-guide/",
         "https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -5599,6 +5701,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/",
         "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
         "https://bigbudman.com/guides/terpenes/",
         "https://bigbudman.com/site-index/",
@@ -6079,7 +6182,6 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
-        "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -6098,7 +6200,7 @@
       "core_angle": "Decode a cannabis label by format, reconcile serving and package math, match the lot to the CoA, and preserve a reusable package evidence record.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
@@ -6109,7 +6211,6 @@
         "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabinoid-hyperemesis-syndrome-warning-signs/",
-        "https://bigbudman.com/guides/cannabis-101/",
         "https://bigbudman.com/guides/cannabis-beverages-label-timing-buying-guide/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
@@ -6124,6 +6225,7 @@
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-pre-roll-infused-label-buying-guide/",
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/",
@@ -6262,10 +6364,10 @@
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-edible-label-math-checker/",
         "https://bigbudman.com/guides/cannabis-metered-dose-inhaler-oral-spray-label-guide/",
-        "https://bigbudman.com/guides/cannabis-mints-lozenges-dissolvables-label-guide/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
-        "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
@@ -6311,7 +6413,7 @@
       "core_angle": "Store flower, edibles, drinks, oils, vapes, concentrates, and topicals using original packaging, locked access, condition checks, and a lot record.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-10",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
@@ -6332,6 +6434,7 @@
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/",
         "https://bigbudman.com/guides/cannabis-pregnancy-breastfeeding-guidance/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
         "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
@@ -6353,10 +6456,10 @@
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
-        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
         "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/",
         "https://bigbudman.com/guides/cannabis-product-dates-condition-decision-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/"
@@ -6462,6 +6565,7 @@
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
         "https://bigbudman.com/gear/dry-herb-vaporizer-buying-safety-guide/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/",
         "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
@@ -8155,7 +8259,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -8176,6 +8280,7 @@
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
         "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
@@ -8307,6 +8412,7 @@
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
         "https://bigbudman.com/guides/cannabis-otc-cold-flu-medicine-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/",
@@ -8315,6 +8421,7 @@
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cannabis-product-dates-condition-decision-guide/",
         "https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",
@@ -11860,7 +11967,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -11875,6 +11982,7 @@
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
+        "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
         "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
@@ -12005,6 +12113,7 @@
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
         "https://bigbudman.com/guides/cannabis-otc-cold-flu-medicine-label-safety-guide/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-power-outage-evacuation-safety-plan/",
@@ -12013,6 +12122,7 @@
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/cannabis-product-dates-condition-decision-guide/",
         "https://bigbudman.com/guides/cannabis-product-disposal-decision-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-product-response-experience-log/",

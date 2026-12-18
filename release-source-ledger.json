@@ -1,89 +1,85 @@
 {
-  "generated": "2026-12-17",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 17 release. This ledger cannot declare an OTC/cannabis combination safe, prescribe a dose, diagnose illness, authorize cultivation, provide an electrical design, guarantee propagation, certify a disposal facility or replace emergency, poison-center, pharmacist, clinician, electrician, regulator or local-waste guidance. Reopen current labels and source-owner pages for the exact facts.",
+  "generated": "2026-12-18",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 18 release. This ledger cannot rank a cannabis route, prescribe a dose, convert routes, declare a package compliant or short, perform an official inspection, prove filtration, make smoke safe, certify a material claim, authorize use or replace a regulator, weights-and-measures official, clinician, poison center, manufacturer or current exact-product instruction.",
   "entries": [
     {
-      "page": "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
       "label": "Data-led",
-      "reviewed": "2026-12-17",
+      "reviewed": "2026-12-18",
       "official_sources": [
         {
-          "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
-          "role": "Lithium-ion trash/recycling prohibition, separate collection and handling"
+          "url": "https://cannabis.ny.gov/system/files/documents/2023/05/5.4.23_guide-to-cannabis-consumption.pdf",
+          "role": "State-regulator product-type and route examples"
         },
         {
-          "url": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
-          "role": "Consumer identification, fire and terminal-protection FAQ"
+          "url": "https://cannabis.ny.gov/how-read-cannabis-label-fact-sheet",
+          "role": "New York cannabis label and format examples"
         },
         {
-          "url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
-          "role": "Electronics take-back and certified recycling routes"
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/about.html",
+          "role": "Major cannabis forms, routes and concentration bases"
         },
         {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-model recall and remedy lookup"
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/regulations-support-cannabis-act/consumer-information.html",
+          "role": "Route-dependent timing, impairment and safety boundaries"
         },
         {
-          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
-          "role": "Battery damage, storage and emergency fire safety"
+          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
+          "role": "Edible delay and accidental-exposure boundaries"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-otc-cold-flu-medicine-label-safety-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-17",
+      "reviewed": "2026-12-18",
       "official_sources": [
         {
-          "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label",
-          "role": "Standard OTC Drug Facts fields and formula-change reminder"
+          "url": "https://www.nist.gov/pml/owm/nist-handbook-133-current-edition",
+          "role": "Current official net-contents sampling, tare and test procedures"
         },
         {
-          "url": "https://www.fda.gov/drugs/resources-drugs/drug-interactions-what-you-should-know",
-          "role": "Duplicate active ingredients and OTC interaction questions"
+          "url": "https://www.nist.gov/pml/owm/faqs/net-contents-packaged-goods-faqs",
+          "role": "No blanket tolerance, average requirement and individual-package requirement"
         },
         {
-          "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
-          "role": "Acetaminophen multiple-product warning"
+          "url": "https://cannabis.ny.gov/part-128-guidance",
+          "role": "Cannabis net-quantity definition and label requirement example"
         },
         {
-          "url": "https://medlineplus.gov/druginfo/meds/a682539.html",
-          "role": "Diphenhydramine drowsiness, driving and alcohol cautions"
+          "url": "https://www.health.ny.gov/community/cannabis/safety.htm",
+          "role": "Product mislabeling and incident route"
         },
         {
-          "url": "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know",
-          "role": "Cannabis/CBD alertness, product and interaction boundaries"
+          "url": "https://www.cannabis.ca.gov/resources/file-complaint/",
+          "role": "Complaint facts, documentation and jurisdiction routing"
         },
         {
-          "url": "https://poisonhelp.hrsa.gov/",
-          "role": "Federal U.S. Poison Help access"
+          "url": "https://www.ftc.gov/legal-library/browse/rules/fair-packaging-labeling-act-regulations-under-section-4-fair-packaging-labeling-act",
+          "role": "Federal consumer-commodity net-quantity baseline and boundary"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-seedling-propagation-tray-heat-mat-buying-guide/",
+      "page": "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-17",
+      "reviewed": "2026-12-18",
       "official_sources": [
         {
-          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
-          "role": "Seed-starting space, tray, dome, bottom-heat, light and moisture roles"
+          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
+          "role": "Cannabis-smoke respiratory risk boundary"
         },
         {
-          "url": "https://www.extension.umd.edu/resource/starting-vegetable-seeds-indoors",
-          "role": "Media, drainage, cover, heat-mat and post-emergence context"
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/health-effects/understanding-how-reduce-risk.html",
+          "role": "Current route and smoke-risk context"
         },
         {
-          "url": "https://www.cpsc.gov/s3fs-public/pdfs/513.pdf",
-          "role": "Home electrical water, cord, load and GFCI checklist"
+          "url": "https://www.ftc.gov/business-guidance/resources/environmental-claims-summary-green-guides",
+          "role": "Environmental marketing claim qualification and evidence"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-model recall and remedy lookup"
-        },
-        {
-          "url": "https://www.osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters",
-          "role": "GFCI function and limitations"
+          "role": "Exact-product accessory recall lookup"
         }
       ]
     }

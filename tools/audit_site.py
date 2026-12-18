@@ -2154,6 +2154,58 @@ def main() -> int:
             "Sources reviewed December 17, 2026",
             "U.S. EPA: Used Lithium-Ion Batteries",
         )
+        # December 18 turns the current sitemap-error signal into stronger
+        # crawl paths, adds a primary-source net-quantity reference, and tests
+        # a distinct product-neutral accessory intent without repeating vape,
+        # medicine, or propagation coverage.
+        for _hub in ("gear/index.html", "guides/index.html"):
+            discovery_checks[_hub] = tuple(
+                "2026-12-18" if marker == "2026-12-17" else marker
+                for marker in discovery_checks[_hub]
+            )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 18, 2026" if marker == "Policy reviewed December 17, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 18 format-map, net-quantity and accessory-claim protocol",
+            "keeps form, regulated class, intended route, device, label basis and marketing claim separate",
+            "distinguishes declared net contents, gross weight, actual tare",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 18, 2026",
+            "As of December 18, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["guides/index.html"] += (
+            "cannabis-product-format-route-label-decision-map/",
+            "Cannabis product-format decision map",
+            "cannabis-package-net-weight-short-fill-evidence-guide/",
+            "Cannabis net weight and short-fill guide",
+        )
+        discovery_checks["gear/index.html"] += (
+            "cannabis-filter-tip-crutch-buying-guide/",
+            "Choose a filter tip or crutch",
+        )
+        discovery_checks["guides/cannabis-product-format-route-label-decision-map/index.html"] = (
+            "Use the format map before the menu",
+            "Keep five commonly collapsed fields separate",
+            "Use the smallest guide that owns the next decision",
+            "Sources reviewed December 18, 2026",
+        )
+        discovery_checks["guides/cannabis-package-net-weight-short-fill-evidence-guide/index.html"] = (
+            "Preserve the unopened record before weighing",
+            "Do not confuse gross, tare and net",
+            "Do not invent a universal tolerance",
+            "NIST Handbook 133: Current Edition",
+            "Sources reviewed December 18, 2026",
+        )
+        discovery_checks["gear/cannabis-filter-tip-crutch-buying-guide/index.html"] = (
+            "Name the job before the material",
+            "Do not invent filtration.",
+            "Calculate cost per usable tip—not pack price",
+            "Active affiliate links: none",
+            "Sources reviewed December 18, 2026",
+        )
         discovery_checks["site-index/index.html"] = (
             "2026-12-14",
             "sitemap-index.xml",
