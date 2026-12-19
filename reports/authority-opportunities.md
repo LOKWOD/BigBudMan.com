@@ -1,6 +1,19 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: December 10, 2026
+Last reviewed: December 19, 2026
+
+## December 19, 2026 authority action
+
+- **Authority action:** Published a citation-ready cannabis weight-language reference grounded in NIST's exact avoirdupois conversion, current Handbook 130 packaging framework, and packaging FAQ. The asset keeps exact conversion, rounded menu convention, printed net quantity, potency, price, legal limits, and shortage evidence separate. A companion primary-source digest maps dispensary ID viewing, scanning, retention, consent, delivery, and optional profiles without making one state's rule national.
+- **Clusters strengthened:** Retail-weight language ↔ cost-per-gram math ↔ menu/package/receipt evidence ↔ suspected net-quantity discrepancies; licensed seller verification ↔ age checks ↔ delivery ↔ payments ↔ optional loyalty privacy; responsible hosting ↔ impairment handoffs ↔ pools, hot tubs, docks, and boats. Reciprocal contextual links connect the new assets to established pages.
+- **Trust and conversion action:** The checkout guide distinguishes required age verification from optional data collection and creates a minimum-data purchase path. No active approved affiliate program or tracking ID is configured, so no merchant, scanner, point-of-sale vendor, model, price, discount, rating, stock claim, product image, fabricated test, or paid winner was added.
+
+| Qualified target | Verified contact route | Exact asset match | Honest pitch angle |
+|---|---|---|---|
+| NIST Office of Weights and Measures — <https://www.nist.gov/pml/owm> | Official OWM contact route: <https://www.nist.gov/pml/owm/contact-us> | [Cannabis Weights: Grams, Eighths & Ounces](https://bigbudman.com/guides/cannabis-weights-eighth-quarter-ounce-gram-guide/) | A consumer-facing glossary that applies NIST's exact ounce conversion and package-quantity framework while clearly separating retail shorthand from an official net-quantity test. Invite factual correction or consumer-education consideration; do not imply NIST review, legal interpretation, measurement certification, or endorsement. |
+| New York State Office of Cannabis Management consumer education — <https://cannabis.ny.gov/consumers> | Official contact route: <https://cannabis.ny.gov/contact-us> | [Dispensary ID Checks, Scans & Privacy](https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/) | A New York-identified checkout map that separates visual inspection, transaction scanning, consent, delivery records, optional profiles, and redacted complaint evidence. Invite factual correction or consumer-resource consideration; do not imply OCM review, nationwide scope, privacy advice, legal advice, or endorsement. |
+
+- **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
 
 ## December 10, 2026 authority action
 

@@ -1,85 +1,81 @@
 {
-  "generated": "2026-12-18",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 18 release. This ledger cannot rank a cannabis route, prescribe a dose, convert routes, declare a package compliant or short, perform an official inspection, prove filtration, make smoke safe, certify a material claim, authorize use or replace a regulator, weights-and-measures official, clinician, poison center, manufacturer or current exact-product instruction.",
+  "generated": "2026-12-19",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 19 release. This ledger cannot set a dose, certify sobriety, authorize swimming or vessel operation, interpret every jurisdiction, establish a privacy violation, audit a retailer, prove package contents, decide an official weight test or replace a regulator, emergency service, poison center, clinician, lifeguard, trained rescuer or current facility instruction.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
+      "page": "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
       "label": "Data-led",
-      "reviewed": "2026-12-18",
+      "reviewed": "2026-12-19",
       "official_sources": [
         {
-          "url": "https://cannabis.ny.gov/system/files/documents/2023/05/5.4.23_guide-to-cannabis-consumption.pdf",
-          "role": "State-regulator product-type and route examples"
+          "url": "https://cannabis.ny.gov/revised-adult-use-cannabis-regulations-0",
+          "role": "New York retail inspection, scan, delivery-record and consent requirements"
+        },
+        {
+          "url": "https://cannabis.ny.gov/consumers",
+          "role": "New York consumer identification examples and licensed-market context"
+        },
+        {
+          "url": "https://www.cannabis.ca.gov/licensees/retail/",
+          "role": "California retail age-verification and acceptable-ID summary"
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
+          "role": "General collection, retention, protection and disposal principles"
+        },
+        {
+          "url": "https://www.identitytheft.gov/",
+          "role": "Official identity-misuse recovery route"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/cannabis-weights-eighth-quarter-ounce-gram-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-19",
+      "official_sources": [
+        {
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "role": "Avoirdupois ounce-to-gram reference"
+        },
+        {
+          "url": "https://www.nist.gov/pml/owm/nist-handbook-130-current-edition",
+          "role": "Current 2027 packaging, labeling and price-comparison framework"
+        },
+        {
+          "url": "https://www.nist.gov/pml/owm/faqs/packaging-and-labeling-requirements-faqs",
+          "role": "Identity, responsibility, quantity and jurisdiction boundaries"
         },
         {
           "url": "https://cannabis.ny.gov/how-read-cannabis-label-fact-sheet",
-          "role": "New York cannabis label and format examples"
-        },
-        {
-          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/about.html",
-          "role": "Major cannabis forms, routes and concentration bases"
-        },
-        {
-          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/regulations-support-cannabis-act/consumer-information.html",
-          "role": "Route-dependent timing, impairment and safety boundaries"
-        },
-        {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Edible delay and accidental-exposure boundaries"
+          "role": "Cannabis label field examples"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-18",
-      "official_sources": [
-        {
-          "url": "https://www.nist.gov/pml/owm/nist-handbook-133-current-edition",
-          "role": "Current official net-contents sampling, tare and test procedures"
-        },
-        {
-          "url": "https://www.nist.gov/pml/owm/faqs/net-contents-packaged-goods-faqs",
-          "role": "No blanket tolerance, average requirement and individual-package requirement"
-        },
-        {
-          "url": "https://cannabis.ny.gov/part-128-guidance",
-          "role": "Cannabis net-quantity definition and label requirement example"
-        },
-        {
-          "url": "https://www.health.ny.gov/community/cannabis/safety.htm",
-          "role": "Product mislabeling and incident route"
-        },
-        {
-          "url": "https://www.cannabis.ca.gov/resources/file-complaint/",
-          "role": "Complaint facts, documentation and jurisdiction routing"
-        },
-        {
-          "url": "https://www.ftc.gov/legal-library/browse/rules/fair-packaging-labeling-act-regulations-under-section-4-fair-packaging-labeling-act",
-          "role": "Federal consumer-commodity net-quantity baseline and boundary"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/",
       "label": "Exploration",
-      "reviewed": "2026-12-18",
+      "reviewed": "2026-12-19",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/lung-health.html",
-          "role": "Cannabis-smoke respiratory risk boundary"
+          "url": "https://www.cdc.gov/drowning/prevention/index.html",
+          "role": "Drowning prevention, sober supervision and life-jacket boundaries"
         },
         {
-          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/health-effects/understanding-how-reduce-risk.html",
-          "role": "Current route and smoke-risk context"
+          "url": "https://www.cdc.gov/healthy-swimming/safety/what-you-can-do-to-stay-healthy-in-hot-tubs.html",
+          "role": "Hot-tub temperature, illness, child and alcohol precautions"
         },
         {
-          "url": "https://www.ftc.gov/business-guidance/resources/environmental-claims-summary-green-guides",
-          "role": "Environmental marketing claim qualification and evidence"
+          "url": "https://www.cdc.gov/cannabis/faq/",
+          "role": "Cannabis attention, decision-making, risk-taking and combined-substance impairment"
         },
         {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-product accessory recall lookup"
+          "url": "https://www.uscgboating.org/recreational-boaters/boating-under-the-influence.php",
+          "role": "Federal and state boating-under-the-influence boundary"
+        },
+        {
+          "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html",
+          "role": "Water watcher, life-jacket and reach-or-throw guidance"
         }
       ]
     }

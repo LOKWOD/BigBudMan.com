@@ -2206,6 +2206,49 @@ def main() -> int:
             "Active affiliate links: none",
             "Sources reviewed December 18, 2026",
         )
+        # December 19 adds a licensed-checkout privacy route, a foundational
+        # retail-weight reference, and a distinct sober-role water plan. Only
+        # the guide library changed; the gear library retains its December 18
+        # material-review date.
+        discovery_checks["guides/index.html"] = tuple(
+            "2026-12-19" if marker == "2026-12-18" else marker
+            for marker in discovery_checks["guides/index.html"]
+        ) + (
+            "cannabis-dispensary-id-scan-checkout-privacy-guide/",
+            "Dispensary ID checks, scans, and privacy",
+            "cannabis-weights-eighth-quarter-ounce-gram-guide/",
+            "Cannabis weights: grams, eighths, and ounces",
+            "cannabis-pool-hot-tub-boating-water-safety-plan/",
+            "Cannabis water-safety plan",
+        )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 19, 2026" if marker == "Policy reviewed December 18, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 19 unit-language, ID-data and water-safety protocol",
+            "visual inspection, transaction scanning, copying, customer profiles, delivery records and optional loyalty consent",
+            "rejects elapsed time as clearance",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 19, 2026",
+            "As of December 19, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["guides/cannabis-dispensary-id-scan-checkout-privacy-guide/index.html"] = (
+            "Name the ID action before deciding what it means",
+            "Ask seven questions before an optional profile",
+            "Sources reviewed December 19, 2026",
+        )
+        discovery_checks["guides/cannabis-weights-eighth-quarter-ounce-gram-guide/index.html"] = (
+            "Use the exact reference before the retail shorthand",
+            "Keep six different quantity questions separate",
+            "Sources reviewed December 19, 2026",
+        )
+        discovery_checks["guides/cannabis-pool-hot-tub-boating-water-safety-plan/index.html"] = (
+            "Assign the safety-critical roles before access opens",
+            "Do not turn time into a water-clearance rule",
+            "Sources reviewed December 19, 2026",
+        )
         discovery_checks["site-index/index.html"] = (
             "2026-12-14",
             "sitemap-index.xml",
