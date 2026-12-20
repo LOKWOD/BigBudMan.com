@@ -1,81 +1,89 @@
 {
-  "generated": "2026-12-19",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 19 release. This ledger cannot set a dose, certify sobriety, authorize swimming or vessel operation, interpret every jurisdiction, establish a privacy violation, audit a retailer, prove package contents, decide an official weight test or replace a regulator, emergency service, poison center, clinician, lifeguard, trained rescuer or current facility instruction.",
+  "generated": "2026-12-20",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 20 release. This ledger cannot establish an individualized health outcome, approve a treatment, authenticate a retail mixture or seed lot, forecast a crop, interpret every seed or cannabis law, authorize cultivation, or replace a clinician, pharmacist, regulator, licensed professional, current package or exact study.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
+      "page": "https://bigbudman.com/start-here/",
       "label": "Data-led",
-      "reviewed": "2026-12-19",
+      "reviewed": "2026-12-20",
       "official_sources": [
-        {
-          "url": "https://cannabis.ny.gov/revised-adult-use-cannabis-regulations-0",
-          "role": "New York retail inspection, scan, delivery-record and consent requirements"
-        },
         {
           "url": "https://cannabis.ny.gov/consumers",
-          "role": "New York consumer identification examples and licensed-market context"
+          "role": "New York licensed-market, label, home-cultivation and consumer-resource routes"
         },
         {
-          "url": "https://www.cannabis.ca.gov/licensees/retail/",
-          "role": "California retail age-verification and acceptable-ID summary"
+          "url": "https://cannabis.ny.gov/dispensary-location-verification",
+          "role": "Current New York dispensary verification"
         },
         {
-          "url": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
-          "role": "General collection, retention, protection and disposal principles"
+          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
+          "role": "Delayed effects, accidental exposure and locked-storage context"
         },
         {
-          "url": "https://www.identitytheft.gov/",
-          "role": "Official identity-misuse recovery route"
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process",
+          "role": "Approved-drug and unapproved-treatment-claim boundary"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-weights-eighth-quarter-ounce-gram-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-19",
+      "reviewed": "2026-12-20",
       "official_sources": [
         {
-          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
-          "role": "Avoirdupois ounce-to-gram reference"
+          "url": "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know",
+          "role": "Federal cannabis and cannabinoid health-evidence overview"
         },
         {
-          "url": "https://www.nist.gov/pml/owm/nist-handbook-130-current-edition",
-          "role": "Current 2027 packaging, labeling and price-comparison framework"
+          "url": "https://www.nccih.nih.gov/research/research-results/when-taken-orally-9-tetrahydrocannabinol-with-cannabidiol-can-result-in-stronger-drug-effects-than-9-tetrahydrocannabinol-alone",
+          "role": "Controlled oral THC/CBD interaction study summary"
         },
         {
-          "url": "https://www.nist.gov/pml/owm/faqs/packaging-and-labeling-requirements-faqs",
-          "role": "Identity, responsibility, quantity and jurisdiction boundaries"
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process",
+          "role": "Drug-approval and treatment-claim scope"
         },
         {
-          "url": "https://cannabis.ny.gov/how-read-cannabis-label-fact-sheet",
-          "role": "Cannabis label field examples"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39598452/",
+          "role": "2024 systematic review of terpene entourage claims"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158917/",
+          "role": "2026 systematic review of pharmacological interaction evidence"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42708292/",
+          "role": "2026 critical review of THC interactions with other constituents"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/",
+      "page": "https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-19",
+      "reviewed": "2026-12-20",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/drowning/prevention/index.html",
-          "role": "Drowning prevention, sober supervision and life-jacket boundaries"
+          "url": "https://cannabis.ny.gov/adult-use-information",
+          "role": "Current New York home-cultivation overview and boundaries"
         },
         {
-          "url": "https://www.cdc.gov/healthy-swimming/safety/what-you-can-do-to-stay-healthy-in-hot-tubs.html",
-          "role": "Hot-tub temperature, illness, child and alcohol precautions"
+          "url": "https://cannabis.ny.gov/system/files/documents/2024/07/au-home-cultivation-faq.pdf",
+          "role": "New York seed, plant, testing, disclosure and care-information context"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/faq/",
-          "role": "Cannabis attention, decision-making, risk-taking and combined-substance impairment"
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
+          "role": "USDA genetics-source research and seed-label context"
         },
         {
-          "url": "https://www.uscgboating.org/recreational-boaters/boating-under-the-influence.php",
-          "role": "Federal and state boating-under-the-influence boundary"
+          "url": "https://www.ams.usda.gov/rules-regulations/fsa",
+          "role": "Federal Seed Act truth-in-labeling fields and scope"
         },
         {
-          "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html",
-          "role": "Water watcher, life-jacket and reach-or-throw guidance"
+          "url": "https://ecommons.cornell.edu/entities/publication/2e01f4c6-f0bc-4fe6-a800-568535c523f5",
+          "role": "Hemp flowering-time loci and photoperiod-insensitive germplasm research"
+        },
+        {
+          "url": "https://scholarworks.montana.edu/items/cd1d88c5-6302-48a6-adc7-a819f27ec763",
+          "role": "Photoperiod response variation in cannabis varieties"
         }
       ]
     }

@@ -15,6 +15,19 @@ Last reviewed: December 19, 2026
 
 - **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
 
+## 2026-12-20 — discovery repair, entourage-evidence matrix, and flowering-system comparison
+
+- **Authority action:** Restored the missing Start Here destination as a material first-purchase decision router and published a citation-ready entourage-effect evidence matrix that separates interaction, additivity, synergy, antagonism, route, formulation, human evidence, adverse effects, and retail marketing. The companion seed guide translates autoflower into day-neutral or photoperiod-insensitive flowering behavior while keeping seller claims, packet identity, hemp research, lawful adult-use cultivation, room fit, records, and whole-system cost in separate lanes.
+- **Cluster strengthened:** Start Here ↔ label field guide ↔ health-evidence library ↔ claim fact-checking ↔ terpene and spectrum terminology; New York starter-material verification ↔ seed storage ↔ auto/photo comparison ↔ electrical, environmental-monitoring, and grow-light planners. Six established pages now link contextually into the two new assets.
+- **Trust action:** The broken global navigation destination, sitemap URL, search record, and inventory record now resolve to one canonical page. The entourage guide does not turn a mechanism or observed mixture effect into clinical synergy, and the seed guide does not turn hemp research or a retail nickname into packet identity, crop performance, or legal permission.
+
+| Qualified target | Verified contact route | Exact asset match | Honest pitch angle |
+|---|---|---|---|
+| Society of Cannabis Clinicians — <https://www.cannabisclinicians.org/> | Official contact form: <https://www.cannabisclinicians.org/contact-us/> | [Cannabis Entourage Effect: Evidence Guide](https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/) | A clinician-facing translation of interaction, additivity, synergy, antagonism, route-specific THC/CBD evidence, systematic-review limits, and retail claims. Invite technical correction or resource-library consideration; do not request medical advice, imply SCC review, or present the page as a treatment recommendation. |
+| Gardening at USask, College of Agriculture and Bioresources — <https://gardening.usask.ca/gardening-advice/sorted-by-plant/cannabis.php> | Official contact page: <https://gardening.usask.ca/gardenline/contact-us.php> · `gardening@usask.ca` | [Autoflower vs Photoperiod Cannabis Seed Buying Guide](https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/) | A source-linked consumer comparison that uses day-neutral and photoperiod-sensitive terminology, preserves cultivar and lot uncertainty, and separates system fit from yield or potency promises. Invite horticultural correction or resource consideration; acknowledge the Canadian/Saskatchewan scope and do not imply USask review, U.S. legal guidance, or endorsement. |
+
+- **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
+
 ## December 10, 2026 authority action
 
 - **Authority action:** Published a citation-ready homemade infused-food storage checklist that keeps ordinary food safety, exact batch and ingredient identity, cannabinoid uncertainty, allergens, cold-chain and outage decisions, locked household access, secure discard, and Poison Help evidence in one record. Federal food-safety rules remain attached to the underlying food and are not presented as approval of a cannabis edible.
@@ -449,4 +462,5 @@ This is a research log, not an outreach ledger. No email, form, account, comment
 | Safe Kids Worldwide — <https://www.safekids.org/> | Official general contact page: <https://www.safekids.org/contact-us> | [Cannabis Lockbox Buying Guide](https://bigbudman.com/gear/cannabis-lockbox-buying-guide/) and the caregiving handoff | A child-injury-prevention-focused access-control checklist that preserves original packaging, locked storage, adult handoff, product identity, and Poison Control response without claiming any device is childproof. Invite factual correction or resource consideration; do not imply product testing, certification, Safe Kids review, or endorsement. |
 
 - **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
+
 
