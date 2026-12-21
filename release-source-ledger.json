@@ -1,89 +1,73 @@
 {
-  "generated": "2026-12-20",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 20 release. This ledger cannot establish an individualized health outcome, approve a treatment, authenticate a retail mixture or seed lot, forecast a crop, interpret every seed or cannabis law, authorize cultivation, or replace a clinician, pharmacist, regulator, licensed professional, current package or exact study.",
+  "generated": "2026-12-21",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 21 release. This ledger cannot establish individual compatibility, safety, health response, product legality, plant sex before observable structures, genetic identity, pollen containment, dose, onset or local waste acceptance and does not replace an exact manual, regulated label, clinician, pharmacist, regulator or qualified professional.",
   "entries": [
     {
-      "page": "https://bigbudman.com/start-here/",
+      "page": "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
       "label": "Data-led",
-      "reviewed": "2026-12-20",
+      "reviewed": "2026-12-21",
       "official_sources": [
         {
-          "url": "https://cannabis.ny.gov/consumers",
-          "role": "New York licensed-market, label, home-cultivation and consumer-resource routes"
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2021/CPSC-Issues-Consumer-Safety-Warning-Serious-Injury-or-Death-Can-Occur-if-Lithium-Ion-Battery-Cells-Are-Separated-from-Battery-Packs-and-Used-to-Power-Devices",
+          "role": "Loose-cell, charging and thermal-runaway warning in vape-device context"
         },
         {
-          "url": "https://cannabis.ny.gov/dispensary-location-verification",
-          "role": "Current New York dispensary verification"
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Exact consumer-product recall identity and remedy"
         },
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Delayed effects, accidental exposure and locked-storage context"
+          "url": "https://www.saferproducts.gov/",
+          "role": "Federal consumer-product incident reporting route"
         },
         {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process",
-          "role": "Approved-drug and unapproved-treatment-claim boundary"
+          "url": "https://www.epa.gov/hw/how-safely-dispose-e-cigarettes-information-individuals",
+          "role": "Transferable lithium-ion whole-device and hazardous-waste principles"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-20",
-      "official_sources": [
-        {
-          "url": "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know",
-          "role": "Federal cannabis and cannabinoid health-evidence overview"
-        },
-        {
-          "url": "https://www.nccih.nih.gov/research/research-results/when-taken-orally-9-tetrahydrocannabinol-with-cannabidiol-can-result-in-stronger-drug-effects-than-9-tetrahydrocannabinol-alone",
-          "role": "Controlled oral THC/CBD interaction study summary"
-        },
-        {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process",
-          "role": "Drug-approval and treatment-claim scope"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/39598452/",
-          "role": "2024 systematic review of terpene entourage claims"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43158917/",
-          "role": "2026 systematic review of pharmacological interaction evidence"
-        },
-        {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42708292/",
-          "role": "2026 critical review of THC interactions with other constituents"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-20",
+      "reviewed": "2026-12-21",
       "official_sources": [
         {
           "url": "https://cannabis.ny.gov/adult-use-information",
-          "role": "Current New York home-cultivation overview and boundaries"
+          "role": "Current New York home-cultivation and secure-access boundaries"
         },
         {
-          "url": "https://cannabis.ny.gov/system/files/documents/2024/07/au-home-cultivation-faq.pdf",
-          "role": "New York seed, plant, testing, disclosure and care-information context"
+          "url": "https://extension.usu.edu/crops/research/ten-frequently-asked-questions-about-growing-cannabis",
+          "role": "University extension morphology and pollination context"
         },
         {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
-          "role": "USDA genetics-source research and seed-label context"
+          "url": "https://gardening.usask.ca/articles-and-lists/articles-cannabis/female-vs-male-cannabis.php",
+          "role": "Current university photographic morphology and mixed-sex plant reference"
         },
         {
-          "url": "https://www.ams.usda.gov/rules-regulations/fsa",
-          "role": "Federal Seed Act truth-in-labeling fields and scope"
+          "url": "https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/applicants/directive-94-08/biology-documents/cannabis-sativa",
+          "role": "Government plant-biology and wind-pollination reference"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-21",
+      "official_sources": [
+        {
+          "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cannafyl-611957-03012021",
+          "role": "Specific federal distinction between cited sublingual products and ingestion"
         },
         {
-          "url": "https://ecommons.cornell.edu/entities/publication/2e01f4c6-f0bc-4fe6-a800-568535c523f5",
-          "role": "Hemp flowering-time loci and photoperiod-insensitive germplasm research"
+          "url": "https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis",
+          "role": "CBD route uncertainty, interactions, liver risk, claims and product-quality boundaries"
         },
         {
-          "url": "https://scholarworks.montana.edu/items/cd1d88c5-6302-48a6-adc7-a819f27ec763",
-          "role": "Photoperiod response variation in cannabis varieties"
+          "url": "https://cannabis.ny.gov/node/761",
+          "role": "Current New York medical-cannabis product-format examples"
+        },
+        {
+          "url": "https://www.poison.org/",
+          "role": "U.S. poisoning help route"
         }
       ]
     }

@@ -15,6 +15,19 @@ Last reviewed: December 19, 2026
 
 - **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
 
+## 2026-12-21 — plant-sex morphology, pollen containment, and exact-route labels
+
+- **Authority action:** Published a citation-ready male/female/mixed-flower field guide that turns university and government morphology references into a repeatable node-level observation card, shared-air pollen map, five-step decision, and explicit no-guaranteed-distance boundary. The asset preserves “unclassified” as a valid result and refuses seed-shape folklore, genetic certification, a breeding recipe, or permission to cultivate.
+- **Cluster strengthened:** Autoflower/photoperiod seed claims ↔ seed and clone source verification ↔ seed inventory ↔ plant-sex observation ↔ whole-room lawful grow planning ↔ sanitation/reset. The new sublingual-versus-swallowed guide separately strengthens product-format ↔ CBD oil/tincture ↔ liquid-measuring tools ↔ medication-interaction preparation. The expanded 510 guide connects battery comparison to charger fit, remedy, defect routing and verified disposal.
+- **Trust action:** Route language now belongs to the exact regulated directions rather than bottle shape or the word “tincture”; concentration arithmetic is not converted into a dose or onset timer. Battery shopping treats 510 as a connector fact rather than a compatibility certificate. No new image was used because no clearly reusable local plant photograph with verified rights and subject identity was available, and no exact commercial product was tested or linked.
+
+| Qualified target | Verified contact route | Exact asset match | Honest pitch angle |
+|---|---|---|---|
+| Gardening at USask, College of Agriculture and Bioresources — <https://gardening.usask.ca/> | Official contact page: <https://gardening.usask.ca/gardenline/contact-us.php> · gardening@usask.ca | [Male vs Female Cannabis Plants & Pollen Guide](https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/) | A consumer field record that links directly to USask's current photographic morphology reference and preserves uncertain, female, male and mixed structures without copying its images. Invite factual correction or consideration as a complementary recordkeeping resource; do not imply USask review, image permission, legal advice or endorsement. |
+| Cornell Hemp Extension Team — <https://hemp.cals.cornell.edu/about/extension/> | Individual educator routes are listed on the official extension-team page | [Male vs Female Cannabis Plants & Pollen Guide](https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/) | A New York-oriented observation and pollen-containment worksheet that separates hemp/cannabis biology from current adult-use cultivation law and avoids universal isolation-distance claims. Invite technical correction or educator-resource consideration; do not imply Cornell review, crop advice for a specific grow, legal clearance or endorsement. |
+
+- **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
+
 ## 2026-12-20 — discovery repair, entourage-evidence matrix, and flowering-system comparison
 
 - **Authority action:** Restored the missing Start Here destination as a material first-purchase decision router and published a citation-ready entourage-effect evidence matrix that separates interaction, additivity, synergy, antagonism, route, formulation, human evidence, adverse effects, and retail marketing. The companion seed guide translates autoflower into day-neutral or photoperiod-insensitive flowering behavior while keeping seller claims, packet identity, hemp research, lawful adult-use cultivation, room fit, records, and whole-system cost in separate lanes.
@@ -462,5 +475,6 @@ This is a research log, not an outreach ledger. No email, form, account, comment
 | Safe Kids Worldwide — <https://www.safekids.org/> | Official general contact page: <https://www.safekids.org/contact-us> | [Cannabis Lockbox Buying Guide](https://bigbudman.com/gear/cannabis-lockbox-buying-guide/) and the caregiving handoff | A child-injury-prevention-focused access-control checklist that preserves original packaging, locked storage, adult handoff, product identity, and Poison Control response without claiming any device is childproof. Invite factual correction or resource consideration; do not imply product testing, certification, Safe Kids review, or endorsement. |
 
 - **Outreach status:** Logged only. No email, form, comment, account, call, or submission was sent.
+
 
 

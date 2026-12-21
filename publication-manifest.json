@@ -1,75 +1,76 @@
 {
-  "publication_date": "2026-12-20",
+  "publication_date": "2026-12-21",
   "page_count": 3,
   "pages": [
     {
-      "title": "First Legal Cannabis Purchase Planner",
-      "url": "https://bigbudman.com/start-here/",
-      "department": "guides",
+      "title": "510 Vape Battery Compatibility & Safety Guide",
+      "url": "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
+      "department": "gear",
       "portfolio_label": "Data-led",
-      "search_intent": "route a first legal cannabis purchase through seller, format, label, evidence, cost, storage, transport and no-buy decisions"
+      "search_intent": "compare 510 vape batteries by exact cartridge support, controls, charging, return, recall, ownership cost and verified disposal"
     },
     {
-      "title": "Cannabis Entourage Effect: Evidence Guide",
-      "url": "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/",
+      "title": "Male vs Female Cannabis Plants & Pollen Guide",
+      "url": "https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/",
       "department": "guides",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "understand whether cannabis cannabinoid and terpene interaction or entourage-effect claims are supported by human evidence"
+      "search_intent": "identify male, female and mixed cannabis flowers, keep a node-level record and prevent accidental pollen spread where cultivation is lawful"
     },
     {
-      "title": "Autoflower vs Photoperiod Cannabis Seed Buying Guide",
-      "url": "https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/",
+      "title": "Sublingual vs Swallowed Cannabis Oil Guide",
+      "url": "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "compare autoflower and photoperiod cannabis seed claims by flowering evidence, lawful source, room, schedule and total system cost"
+      "search_intent": "tell sublingual, oromucosal and swallowed cannabis oils apart by exact route, directions, concentration, measuring device and ingredients"
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Data-led",
-      "name": "Restored and materially expanded the missing Start Here route, resolving site-wide broken navigation and reconciling the canonical sitemap, search index and content inventory"
+      "name": "Materially rebuilt the 510 battery guide around four checkout gates, an exact-model comparison record, first-year burden and qualified paths to charger, remedy, defect and disposal tools"
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Published a citation-ready entourage-effect evidence matrix that separates interaction, additivity, synergy, antagonism, human evidence and retail claims"
+      "name": "Published a citation-ready cannabis plant-sex and pollen field guide with a morphology matrix, node-level photo log and shared-air containment decision"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Published a product-neutral autoflower versus photoperiod seed buying system connected to lawful-source, storage, electrical, monitoring and lighting planners"
+      "name": "Published a new-user route and label guide that separates sublingual, oromucosal, swallowed, topical and inhaled dropper products without an invented dose or onset timer"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-16",
     "window": "2026-11-16 through 2026-12-13",
-    "decision": "The fresh export reports 1,030 impressions, four clicks, 0.388% CTR and average position 25.52. The report still flags account-side sitemap errors, while today's local audit proved a real discovery defect: /start-here/ remained in navigation, sitemap, search and inventory but its source page was missing. That supported the Data-led restoration instead of another keyword variant.",
-    "ignored_as_weak_or_irrelevant": "The vape-disposal page's 37 impressions at position 14.95 were already reinforced December 17. Adult-use had ten impressions at position 23; the vapes hub had seven impressions and one click; The Wife had five impressions and one click; 510 battery had 12 impressions at position 23; Illinois and blood-donation rows were single-impression noise. None justified another title rewrite, vape page or near-duplicate."
+    "decision": "The fresh export reports 1,030 impressions, four clicks, 0.388% CTR and average position 25.52. The 510 battery page had 12 impressions, no clicks and average position 23.08, while the vapes hub had seven impressions, one click and average position 6.57. That supported one model-specific compatibility and conversion improvement\u2014not another vape article or a forced exact-query rewrite.",
+    "ignored_as_weak_or_irrelevant": "The Wife had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were mostly navigational; and adult-use had ten impressions at position 23 after the December 19 guide. The vape-disposal page's 37 impressions at position 14.95 were already reinforced December 17. None justified a duplicate page or title chase."
   },
   "authority": {
-    "action": "Published a citation-ready entourage-effect evidence matrix using NCCIH, FDA and current systematic-review records; restored the Start Here trust route; and added reciprocal links from six established pages. Two narrowly matched education opportunities were logged for owner review. No outreach was sent."
+    "action": "Published a citation-ready plant-sex morphology and pollen-containment field guide using current government and university sources; linked it reciprocally from three established cultivation resources; strengthened the oil-route cluster from two established pages; and logged two narrowly matched education opportunities for owner review. No outreach was sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a product-neutral seed comparison that moves qualified readers into the existing New York starter-material verification, seed-record, grow-light, electrical and environmental-monitoring decision paths. No seed seller, breeder, cultivar, equipment brand, live price, discount, rating or paid winner was added."
+    "reason": "No approved affiliate program or tracking ID is configured. The commercial improvement is a product-neutral 510 exact-model comparison that routes qualified readers into charger, warranty/return, defect and disposal tools. No merchant, live price, coupon, rating, image or paid winner was added."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new image was added. Product, seed-packet and cultivation imagery was omitted because no exact item was tested or linked and a generic photo could imply unverifiable genetics or an affiliate relationship. Existing brand assets remain unchanged."
+    "note": "No image was added. Plant-sex photographs were not copied because no clearly reusable, locally retained asset with verified rights and subject identity was available; the guide links directly to the current university photographic reference. No product image appears because no exact item was tested or linked."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/start-here/": "2026-12-20",
-    "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/": "2026-12-20",
-    "https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/": "2026-12-20",
-    "https://bigbudman.com/guides/": "2026-12-20",
-    "https://bigbudman.com/editorial-policy/": "2026-12-20",
-    "https://bigbudman.com/affiliate-disclosure/": "2026-12-20",
-    "https://bigbudman.com/updates/": "2026-12-20",
-    "https://bigbudman.com/site-index/": "2026-12-20"
+    "https://bigbudman.com/gear/510-thread-vape-battery-safety/": "2026-12-21",
+    "https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/": "2026-12-21",
+    "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/": "2026-12-21",
+    "https://bigbudman.com/guides/": "2026-12-21",
+    "https://bigbudman.com/gear/": "2026-12-21",
+    "https://bigbudman.com/editorial-policy/": "2026-12-21",
+    "https://bigbudman.com/affiliate-disclosure/": "2026-12-21",
+    "https://bigbudman.com/updates/": "2026-12-21",
+    "https://bigbudman.com/site-index/": "2026-12-21"
   },
   "surfaces": [
-    "restored Start Here canonical page, six-lane decision router, first-purchase brief, ten checkout gates, sitemap/search/inventory parity and global-navigation recovery",
-    "entourage interaction vocabulary, evidence ladder, exact-study card, oral THC/CBD example, systematic-review matrix, retail claim screen and spectrum-language checkout questions",
-    "auto/photo term map, flowering research boundary, system comparison, seed-packet card, truth-in-labeling context, claim audit, full-cycle commercial path and ten checkout gates",
-    "guide hub, six reciprocal links, affiliate disclosure, editorial policy, updates, site index, feed, search, canonical/legacy/index sitemap surfaces, discovery diagnostic, content inventory, source ledger and publication gates"
+    "510 quick gates, exact-model shortlist, first-year burden, product-neutral commercial paths, metadata and four reciprocal context paths",
+    "plant morphology matrix, node-level observation card, pollen shared-air map, lawful decision flow, cultivation cluster and three reciprocal links",
+    "route classification matrix, bottle record, concentration check, claim screen, checkout gates, measuring-tool conversion path and two reciprocal links",
+    "guide and gear hubs, affiliate disclosure, editorial policy, updates, site index, feed, search, canonical/legacy/index sitemap surfaces, discovery diagnostic, content inventory, source ledger and publication gates"
   ]
 }
