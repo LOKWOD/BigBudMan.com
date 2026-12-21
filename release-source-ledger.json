@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-21",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 21 release. This ledger cannot establish individual compatibility, safety, health response, product legality, plant sex before observable structures, genetic identity, pollen containment, dose, onset or local waste acceptance and does not replace an exact manual, regulated label, clinician, pharmacist, regulator or qualified professional.",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 21 release. This ledger cannot establish individual compatibility, safety, health response, product legality, plant sex before observable structures, genetic or seed-lot identity, pollen containment, crop compliance, finished-product chemistry, dose, onset or local waste acceptance and does not replace an exact manual, regulated label, clinician, pharmacist, regulator or qualified professional.",
   "entries": [
     {
       "page": "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
@@ -68,6 +68,29 @@
         {
           "url": "https://www.poison.org/",
           "role": "U.S. poisoning help route"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/futura-75-industrial-hemp/",
+      "label": "Exploration",
+      "reviewed": "2026-12-21",
+      "official_sources": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/69eb3375d36883a64473b93d/hemp-vcu-procedures-harvest-2027.pdf",
+          "role": "Current UK hemp VCU protocol and control-variety record"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:C/2023/00574",
+          "role": "Official European variety-name and maintainer record"
+        },
+        {
+          "url": "https://eu-cap-network.ec.europa.eu/projects/management-industrial-cannabis-cannabis-sativa-varieties-yield-and-fiber-quality_en",
+          "role": "Current EU field-project design across cultivars, sites, and management levels"
+        },
+        {
+          "url": "https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/applicants/directive-94-08/biology-documents/cannabis-sativa",
+          "role": "Government hemp-use, reproduction, and wind-pollination context"
         }
       ]
     }

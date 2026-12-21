@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-21",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 436,
+  "page_count": 437,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -2948,6 +2948,7 @@
         "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
@@ -5087,7 +5088,7 @@
       "core_angle": "Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.",
       "department": "guides",
       "published": "2026-11-16",
-      "updated": "2026-12-10",
+      "updated": "2026-12-21",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -5104,6 +5105,7 @@
         "https://bigbudman.com/strains/crs-1-grain-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
@@ -5116,7 +5118,7 @@
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/baox-hemp/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
-        "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/"
       ]
@@ -7298,6 +7300,7 @@
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/henola-hemp/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
@@ -8812,6 +8815,7 @@
         "https://bigbudman.com/strains/fire-og/",
         "https://bigbudman.com/strains/forbidden-fruit/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/gary-payton/",
         "https://bigbudman.com/strains/gelato/",
         "https://bigbudman.com/strains/georgia-pie/",
@@ -8940,12 +8944,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "140 Cannabis Strain Field Notes",
+      "title": "141 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 140 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 141 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-13",
+      "updated": "2026-12-21",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -9002,6 +9006,7 @@
         "https://bigbudman.com/strains/fire-og/",
         "https://bigbudman.com/strains/forbidden-fruit/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/gary-payton/",
         "https://bigbudman.com/strains/gelato/",
         "https://bigbudman.com/strains/georgia-pie/",
@@ -9425,13 +9430,14 @@
       "core_angle": "Białobrzeskie hemp field note: compare three university trials without turning one site-year into a seed, yield, compliance, or product promise.",
       "department": "strains",
       "published": "2026-11-23",
-      "updated": "2026-12-10",
+      "updated": "2026-12-21",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-seed-storage-record-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/crs-1-grain-hemp/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -10066,7 +10072,6 @@
       "published": "2026-12-02",
       "updated": "2026-12-10",
       "contextual_inlinks": [
-        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/updates/"
@@ -10087,12 +10092,13 @@
       "core_angle": "Finola hemp field note: verify official variety identity, seed lot, licensed production, total-THC testing, oilseed use, and product claims.",
       "department": "strains",
       "published": "2026-11-27",
-      "updated": "2026-12-10",
+      "updated": "2026-12-21",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/crs-1-grain-hemp/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -10166,6 +10172,29 @@
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/strains/white-cbg/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/strains/futura-75-industrial-hemp/",
+      "slug": "strains/futura-75-industrial-hemp",
+      "title": "Futura 75 Industrial Hemp Cultivar Field Note",
+      "topic": "Futura 75 industrial hemp cultivar official-record field note",
+      "core_angle": "Read Futura 75 through official variety records, field-use evidence, seed-lot checks, crop compliance, and finished CBD-product boundaries.",
+      "department": "strains",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+        "https://bigbudman.com/strains/bialobrzeskie-hemp/",
+        "https://bigbudman.com/strains/finola-industrial-hemp/"
       ]
     },
     {
@@ -12490,6 +12519,7 @@
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/strains/henola-hemp/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",

@@ -176,7 +176,7 @@
   <url><loc>https://bigbudman.com/guides/cannabis-smoke-odor-neighbor-shared-air-plan/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/</loc><lastmod>2026-11-29</lastmod></url>
@@ -308,7 +308,7 @@
   <url><loc>https://bigbudman.com/strains/banana-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/baox-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/berry-blossom-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/bialobrzeskie-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/bialobrzeskie-hemp/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/strains/biscotti/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/black-runtz/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/blue-cheese/</loc><lastmod>2026-08-26</lastmod></url>
@@ -338,10 +338,11 @@
   <url><loc>https://bigbudman.com/strains/dutch-delight-cbd-hemp/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://bigbudman.com/strains/elektra/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/falkowski-cbd-mix-hemp/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/finola-industrial-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/finola-industrial-hemp/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/strains/fire-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/forbidden-fruit/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/forbidden-v-seedless/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/futura-75-industrial-hemp/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/strains/gary-payton/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/gelato/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/georgia-pie/</loc><lastmod>2026-08-26</lastmod></url>
@@ -359,7 +360,7 @@
   <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hindu-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/ice-cream-cake/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jack-herer/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jealousy/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/kosher-kush/</loc><lastmod>2026-08-26</lastmod></url>

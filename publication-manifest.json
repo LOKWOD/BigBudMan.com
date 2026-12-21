@@ -3,13 +3,6 @@
   "page_count": 3,
   "pages": [
     {
-      "title": "510 Vape Battery Compatibility & Safety Guide",
-      "url": "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
-      "department": "gear",
-      "portfolio_label": "Data-led",
-      "search_intent": "compare 510 vape batteries by exact cartridge support, controls, charging, return, recall, ownership cost and verified disposal"
-    },
-    {
       "title": "Male vs Female Cannabis Plants & Pollen Guide",
       "url": "https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/",
       "department": "guides",
@@ -22,6 +15,22 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "tell sublingual, oromucosal and swallowed cannabis oils apart by exact route, directions, concentration, measuring device and ingredients"
+    },
+    {
+      "title": "Futura 75 Industrial Hemp Cultivar Field Note",
+      "url": "https://bigbudman.com/strains/futura-75-industrial-hemp/",
+      "department": "strains",
+      "portfolio_label": "Exploration",
+      "search_intent": "separate Futura 75 official variety identity from seed lot, crop program, field result, official sample and finished CBD product"
+    }
+  ],
+  "improved_pages": [
+    {
+      "title": "510 Vape Battery Compatibility & Safety Guide",
+      "url": "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
+      "department": "gear",
+      "portfolio_label": "Data-led",
+      "search_intent": "compare 510 vape batteries by exact cartridge support, controls, charging, return, recall, ownership cost and verified disposal"
     }
   ],
   "improvements": [
@@ -36,6 +45,10 @@
     {
       "portfolio_label": "Exploration",
       "name": "Published a new-user route and label guide that separates sublingual, oromucosal, swallowed, topical and inhaled dropper products without an invented dose or onset timer"
+    },
+    {
+      "portfolio_label": "Exploration",
+      "name": "Completed the three-new-page release with an image-free Futura 75 hemp field note that distinguishes official variety identity from seed lot, crop, laboratory and finished-product evidence"
     }
   ],
   "search_console": {
@@ -45,7 +58,7 @@
     "ignored_as_weak_or_irrelevant": "The Wife had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were mostly navigational; and adult-use had ten impressions at position 23 after the December 19 guide. The vape-disposal page's 37 impressions at position 14.95 were already reinforced December 17. None justified a duplicate page or title chase."
   },
   "authority": {
-    "action": "Published a citation-ready plant-sex morphology and pollen-containment field guide using current government and university sources; linked it reciprocally from three established cultivation resources; strengthened the oil-route cluster from two established pages; and logged two narrowly matched education opportunities for owner review. No outreach was sent."
+    "action": "Published a citation-ready plant-sex morphology and pollen-containment field guide using current government and university sources; linked it reciprocally from three established cultivation resources; strengthened the oil-route cluster from two established pages; added a source-bounded Futura 75 variety-to-lot field note with three reciprocal hemp-cluster links; and logged two narrowly matched education opportunities for owner review. No outreach was sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -54,14 +67,16 @@
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No image was added. Plant-sex photographs were not copied because no clearly reusable, locally retained asset with verified rights and subject identity was available; the guide links directly to the current university photographic reference. No product image appears because no exact item was tested or linked."
+    "note": "No image was added. Plant-sex photographs were not copied because no clearly reusable, locally retained asset with verified rights and subject identity was available; the guide links directly to the current university photographic reference. The Futura 75 page explicitly withholds a cultivar image because no licensed exact-lot asset was available. No product image appears because no exact item was tested or linked."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/gear/510-thread-vape-battery-safety/": "2026-12-21",
     "https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/": "2026-12-21",
     "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/": "2026-12-21",
+    "https://bigbudman.com/strains/futura-75-industrial-hemp/": "2026-12-21",
     "https://bigbudman.com/guides/": "2026-12-21",
     "https://bigbudman.com/gear/": "2026-12-21",
+    "https://bigbudman.com/strains/": "2026-12-21",
     "https://bigbudman.com/editorial-policy/": "2026-12-21",
     "https://bigbudman.com/affiliate-disclosure/": "2026-12-21",
     "https://bigbudman.com/updates/": "2026-12-21",
@@ -71,6 +86,7 @@
     "510 quick gates, exact-model shortlist, first-year burden, product-neutral commercial paths, metadata and four reciprocal context paths",
     "plant morphology matrix, node-level observation card, pollen shared-air map, lawful decision flow, cultivation cluster and three reciprocal links",
     "route classification matrix, bottle record, concentration check, claim screen, checkout gates, measuring-tool conversion path and two reciprocal links",
+    "Futura 75 official-record profile, control-variety explainer, identity-to-product evidence chain, claim screen, seed/product no-guess gate and three reciprocal hemp-cluster links",
     "guide and gear hubs, affiliate disclosure, editorial policy, updates, site index, feed, search, canonical/legacy/index sitemap surfaces, discovery diagnostic, content inventory, source ledger and publication gates"
   ]
 }
