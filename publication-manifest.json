@@ -6,22 +6,22 @@
       "title": "Cannabis Packaging Recycling & Disposal Guide",
       "url": "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
       "department": "guides",
-      "portfolio_label": "Authority-expansion",
+      "portfolio_label": "Data-led",
       "search_intent": "sort cannabis packaging, residue, labels, batteries and devices into verified local reuse, recycling, hazardous-waste or disposal routes"
     },
     {
-      "title": "Accessible Cannabis Tools Buying Guide",
-      "url": "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
-      "department": "gear",
-      "portfolio_label": "Exploration",
-      "search_intent": "compare accessibility aids by exact package fit, full-cycle usability, return terms and first-year system burden"
+      "title": "Carmagnola Industrial Hemp Cultivar Field Note",
+      "url": "https://bigbudman.com/strains/carmagnola-industrial-hemp/",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "trace Carmagnola across Italian, European, Canadian and U.S. official records without confusing cultivar identity with seed-lot, crop or finished-product proof"
     },
     {
-      "title": "Editorial Policy and Source Integrity",
-      "url": "https://bigbudman.com/editorial-policy/",
-      "department": "trust",
-      "portfolio_label": "Data-led",
-      "search_intent": "document the sitewide confirmed-404 repair and source-integrity method"
+      "title": "Cannabis Carrier Oils & Inactive Ingredients Guide",
+      "url": "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/",
+      "department": "guides",
+      "portfolio_label": "Exploration",
+      "search_intent": "read carrier oils, inactive ingredients, flavors, sweeteners and allergens by exact product category, route, lot and finished formula"
     }
   ],
   "improved_pages": [
@@ -31,19 +31,34 @@
       "department": "gear",
       "portfolio_label": "Exploration",
       "search_intent": "compare accessibility aids by exact package fit, full-cycle usability, return terms and first-year system burden"
+    },
+    {
+      "title": "Editorial Policy and Source Integrity",
+      "url": "https://bigbudman.com/editorial-policy/",
+      "department": "trust",
+      "portfolio_label": "Trust",
+      "search_intent": "document the whole-formula, cross-border cultivar, packaging lifecycle and confirmed-404 repair methods"
     }
   ],
   "improvements": [
     {
+      "portfolio_label": "Data-led",
+      "name": "Published a citation-ready component-by-component cannabis packaging recycling and disposal guide adjacent to the supported device-disposal Search Console signal, with a local acceptance record, environmental-claim matrix and privacy closeout"
+    },
+    {
       "portfolio_label": "Authority-expansion",
-      "name": "Published a citation-ready component-by-component cannabis packaging recycling and disposal guide with a local acceptance record, environmental-claim matrix and privacy closeout"
+      "name": "Published a cross-border Carmagnola evidence map connecting five official Italian, European, Canadian and U.S. records while keeping variety, seed lot, crop sample and finished product separate"
+    },
+    {
+      "portfolio_label": "Exploration",
+      "name": "Published a whole-formula carrier and inactive-ingredient decoder grounded in current FDA, eCFR and New York OCM label sources"
     },
     {
       "portfolio_label": "Exploration",
       "name": "Materially rebuilt the accessibility buying guide around six checkout gates, an empty-package acceptance test, return preservation, first-year cost and qualified internal conversion paths"
     },
     {
-      "portfolio_label": "Data-led",
+      "portfolio_label": "Trust",
       "name": "Repaired confirmed external 404 references across current guides and legal access pages and added the checked destinations to the release source-integrity record"
     }
   ],
@@ -54,25 +69,28 @@
     "ignored_as_weak_or_irrelevant": "The Wife row had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were navigational; the 510 page was rebuilt December 21; and the adult-use page had only ten impressions at position 23 after a recent release. None justified another same-family page."
   },
   "authority": {
-    "action": "Published a citation-ready packaging component and destination matrix grounded in EPA, CPSC and current state primary sources; linked it reciprocally from four established storage, packaging, inventory and device-disposal resources; and strengthened the accessibility cluster from three established comparison, storage and packaging pages. No outreach was sent and no weak outreach target was logged."
+    "action": "Published two citation-ready assets: a packaging component/destination matrix and a Carmagnola cross-border official-record map; added reciprocal contextual links from established packaging, label, cultivar and evidence pages; and strengthened the carrier-ingredient, industrial-hemp and packaging lifecycle clusters. No outreach was sent and no weak outreach target was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The conversion improvement is a product-neutral accessibility workflow that routes qualified readers to exact-model comparison, storage-fit, label and remedy tools after the no-purchase option and six evidence gates."
+    "reason": "No approved affiliate program or tracking ID is configured. The new pages use product-neutral evidence screens and relevant internal paths; they name no merchant, live price, paid winner or controlled-substance transaction."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No image was added. The component matrix and acceptance record communicate the exact decisions without an ambiguous stock package photo; no product was linked, tested or ranked, so no product image was appropriate."
+    "note": "All three new pages are intentionally image-free. The cultivar page explicitly withholds a photograph because a reusable licence and exact-lot chain were not established; matrices and records communicate the other subjects without ambiguous stock art. No product was linked, tested or ranked."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/": "2026-12-22",
+    "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/": "2026-12-22",
+    "https://bigbudman.com/strains/carmagnola-industrial-hemp/": "2026-12-22",
     "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/": "2026-12-22",
     "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/": "2026-12-22",
     "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-12-22",
     "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/": "2026-12-22",
     "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-22",
     "https://bigbudman.com/guides/": "2026-12-22",
+    "https://bigbudman.com/strains/": "2026-12-22",
     "https://bigbudman.com/gear/": "2026-12-22",
     "https://bigbudman.com/editorial-policy/": "2026-12-22",
     "https://bigbudman.com/affiliate-disclosure/": "2026-12-22",
@@ -81,7 +99,9 @@
   },
   "surfaces": [
     "packaging lifecycle matrix, local-acceptance record, claim decoder, privacy closeout, remedy and device-disposal paths and four reciprocal cluster links",
-    "accessibility quick gates, empty-package acceptance test, first-year cost matrix, no-purchase boundary, four conversion paths and three reciprocal cluster links",
-    "confirmed-404 source repair across editorial and state-access pages, source ledger, guide and gear hubs, affiliate disclosure, editorial policy, updates, site index, feed, search and canonical/legacy/index sitemap surfaces"
+    "Carmagnola cross-border record matrix, cultivar-to-product evidence chain and three reciprocal cultivar/identity links",
+    "carrier and inactive-ingredient route matrix, allergen screen, finished-formula record and three reciprocal label/format links",
+    "accessibility quick gates, empty-package acceptance test, first-year cost matrix and established-page source repair",
+    "guide, strain and gear hubs, homepage, affiliate disclosure, editorial policy, updates, site index, feed, search and canonical/legacy/index sitemap surfaces"
   ]
 }

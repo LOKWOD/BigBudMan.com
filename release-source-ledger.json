@@ -1,10 +1,10 @@
 {
   "generated": "2026-12-22",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 22 release. The ledger cannot establish local collection acceptance, product emptiness, residue safety, exact-package compatibility, accessibility for an individual, child resistance after modification, legal compliance, health suitability or a return remedy. Verify the exact item, condition, instructions, jurisdiction and destination.",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 22 release. The ledger cannot authenticate a commercial seed lot, export one jurisdiction's cultivar status, establish universal crop chemistry, clear an ingredient or allergen for an individual, establish local collection acceptance, product emptiness, residue safety, exact-package compatibility, accessibility, child resistance after modification, legal compliance, health suitability or a return remedy. Verify the exact object, lot, route, condition, instructions, jurisdiction and decision owner.",
   "entries": [
     {
       "page": "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
-      "label": "Authority-expansion",
+      "label": "Data-led",
       "reviewed": "2026-12-22",
       "official_sources": [
         {
@@ -72,6 +72,64 @@
         {
           "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
           "role": "Current FDA cannabis-regulation destination verified during the source audit"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-22",
+      "official_sources": [
+        {
+          "url": "https://cannabis.ny.gov/part-128-guidance",
+          "role": "Current state cannabis active/inactive ingredient, predominance-order and allergen-label example"
+        },
+        {
+          "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+          "role": "Federal dietary-ingredient, other-ingredient, dosage-form and label-element boundaries"
+        },
+        {
+          "url": "https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-v-ingredient-labeling",
+          "role": "Federal ingredient-list order, flavor, color, oil and preservative context"
+        },
+        {
+          "url": "https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label",
+          "role": "Major-allergen source, Contains-statement and advisory-wording boundaries"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/section-101.4",
+          "role": "Current federal food ingredient-designation framework"
+        },
+        {
+          "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-approved-drug-products-search-frequently-asked-questions",
+          "role": "Drug-product inactive-ingredient definition, route and dosage-form limits"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/carmagnola-industrial-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-22",
+      "official_sources": [
+        {
+          "url": "https://www.crea.gov.it/documents/20126/0/Determina16871-CI.11-03-2026_Avviso-canapeCREA_F.to.pdf/9c880030-838a-43b8-6544-9fd2a876a01b?download=true&t=1773405619480&version=1.0",
+          "role": "March 2026 Italian government Carmagnola cultivar descriptor"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX:C2023/289/02",
+          "role": "Official European Carmagnola variety-name and maintenance references"
+        },
+        {
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/producing-selling-hemp/commercial-licence/list-approved-cultivars-cannabis-sativa.html",
+          "role": "2026 Canadian approved-cultivar entry, pedigreed-seed and testing requirements"
+        },
+        {
+          "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1508703",
+          "role": "USDA germplasm accession identity and origin record"
+        },
+        {
+          "url": "https://agriculture.ec.europa.eu/farming/crops/hemp_en",
+          "role": "Current EU certified-seed, catalogue and CAP context"
         }
       ]
     }

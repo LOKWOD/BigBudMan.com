@@ -110,7 +110,7 @@ from content_dec18 import EDITORIAL_POLICY_APPEND as DEC18_POLICY_APPEND, NEW_GE
 from content_dec19 import EDITORIAL_POLICY_APPEND as DEC19_POLICY_APPEND, NEW_GEAR as DEC19_GEAR, NEW_GUIDES as DEC19_GUIDES, PUBLICATION_MANIFEST as DEC19_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC19_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC19_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC19_REVIEWED_RELATED_PATHS
 from content_dec20 import EDITORIAL_POLICY_APPEND as DEC20_POLICY_APPEND, NEW_GEAR as DEC20_GEAR, NEW_GUIDES as DEC20_GUIDES, PUBLICATION_MANIFEST as DEC20_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC20_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC20_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC20_REVIEWED_RELATED_PATHS, START_HERE_OVERRIDES as DEC20_START_HERE_OVERRIDES
 from content_dec21 import EDITORIAL_POLICY_APPEND as DEC21_POLICY_APPEND, GEAR_OVERRIDES as DEC21_GEAR_OVERRIDES, NEW_GEAR as DEC21_GEAR, NEW_GUIDES as DEC21_GUIDES, NEW_STRAIN_PAGES as DEC21_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC21_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC21_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC21_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC21_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC21_REVIEWED_RELATED_PATHS
-from content_dec22 import EDITORIAL_POLICY_APPEND as DEC22_POLICY_APPEND, GEAR_OVERRIDES as DEC22_GEAR_OVERRIDES, NEW_GEAR as DEC22_GEAR, NEW_GUIDES as DEC22_GUIDES, PUBLICATION_MANIFEST as DEC22_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC22_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC22_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC22_REVIEWED_RELATED_PATHS
+from content_dec22 import EDITORIAL_POLICY_APPEND as DEC22_POLICY_APPEND, GEAR_OVERRIDES as DEC22_GEAR_OVERRIDES, NEW_GEAR as DEC22_GEAR, NEW_GUIDES as DEC22_GUIDES, NEW_STRAIN_PAGES as DEC22_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC22_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC22_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC22_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC22_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC22_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -371,6 +371,8 @@ STRAIN_PAGES = STRAIN_PAGES + DEC21_STRAIN_PAGES
 GUIDE_PAGES = GUIDE_PAGES + DEC22_GUIDES
 _dec22_gear = {item["path"]: item for item in DEC22_GEAR_OVERRIDES}
 OTHER_ARTICLES = [_dec22_gear.get(item["path"], item) for item in OTHER_ARTICLES] + DEC22_GEAR
+STRAINS = STRAINS + DEC22_STRAIN_RECORDS
+STRAIN_PAGES = STRAIN_PAGES + DEC22_STRAIN_PAGES
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -3003,6 +3005,7 @@ def render_guides_hub() -> tuple[Page,str]:
     page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 22, 2026",kind="website")
     p="../"
     cards="".join([
+      card("guides/cannabis-carrier-oils-inactive-ingredients-label-guide/","CBD + LABELS","Cannabis and CBD carrier oils","Read carrier oils, inactive ingredients, flavors, sweeteners, allergens, route, lot and the complete finished formula without upgrading familiar ingredients into approval or effect claims.","tag",p),
       card("guides/cannabis-packaging-recycling-disposal-guide/","PACKAGING + END OF LIFE","Cannabis packaging recycling and disposal","Separate retained safety evidence, residue, batteries, devices, rigid and flexible materials, privacy, and verified local acceptance.","tag",p),
       card("guides/cannabis-plant-sex-male-female-pollen-field-guide/","HOME GROW + PLANT BIOLOGY","Male vs female cannabis plants and pollen","Identify female, male and mixed flower structures; keep a node-level photo log; and contain pollen decisions without seed-shape folklore or guaranteed distances.","leaf",p),
       card("guides/sublingual-vs-swallowed-cannabis-oil-label-guide/","FORMATS + LABELS","Sublingual vs swallowed cannabis oil","Use the exact route, directions, concentration, measuring device, ingredients and warnings instead of guessing from a dropper bottle.","tag",p),
@@ -3268,7 +3271,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 21, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 22, 2026",kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
