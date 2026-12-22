@@ -1,96 +1,77 @@
 {
-  "generated": "2026-12-21",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 21 release. This ledger cannot establish individual compatibility, safety, health response, product legality, plant sex before observable structures, genetic or seed-lot identity, pollen containment, crop compliance, finished-product chemistry, dose, onset or local waste acceptance and does not replace an exact manual, regulated label, clinician, pharmacist, regulator or qualified professional.",
+  "generated": "2026-12-22",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 22 release. The ledger cannot establish local collection acceptance, product emptiness, residue safety, exact-package compatibility, accessibility for an individual, child resistance after modification, legal compliance, health suitability or a return remedy. Verify the exact item, condition, instructions, jurisdiction and destination.",
   "entries": [
     {
-      "page": "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
-      "label": "Data-led",
-      "reviewed": "2026-12-21",
+      "page": "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-22",
       "official_sources": [
         {
-          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2021/CPSC-Issues-Consumer-Safety-Warning-Serious-Injury-or-Death-Can-Occur-if-Lithium-Ion-Battery-Cells-Are-Separated-from-Battery-Packs-and-Used-to-Power-Devices",
-          "role": "Loose-cell, charging and thermal-runaway warning in vape-device context"
+          "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+          "role": "Local acceptance, resin-mark, flexible-film and battery route boundaries"
+        },
+        {
+          "url": "https://www.epa.gov/recycle/recycling-basics-and-benefits",
+          "role": "Recycled-content, post-consumer-content and recyclable-claim distinctions"
+        },
+        {
+          "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+          "role": "Separate collection and fire-risk controls for lithium-ion batteries"
+        },
+        {
+          "url": "https://www.cannabis.ca.gov/licensees/cannaconnect-compliance-hub/advertising-marketing-packaging-and-labeling/",
+          "role": "Current California hazardous-waste messages for cannabis cartridges and integrated vaporizers"
+        },
+        {
+          "url": "https://cannabis.ny.gov/part-128-guidance",
+          "role": "Current New York lifecycle child-resistance, labeling and sustainability example"
+        },
+        {
+          "url": "https://www.cpsc.gov/Poison-Prevention-Packaging-Act",
+          "role": "Purpose and adult-use boundary of federal special packaging"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-22",
+      "official_sources": [
+        {
+          "url": "https://cannabis.ny.gov/part-128-guidance",
+          "role": "Current state example for child resistance, reclosure and label integrity"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-E/part-1700",
+          "role": "Federal special-packaging definitions and testing procedures"
+        },
+        {
+          "url": "https://www.cpsc.gov/Poison-Prevention-Packaging-Act",
+          "role": "Child-resistant and adult-use packaging purpose"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact consumer-product recall identity and remedy"
-        },
-        {
-          "url": "https://www.saferproducts.gov/",
-          "role": "Federal consumer-product incident reporting route"
-        },
-        {
-          "url": "https://www.epa.gov/hw/how-safely-dispose-e-cigarettes-information-individuals",
-          "role": "Transferable lithium-ion whole-device and hazardous-waste principles"
+          "role": "Exact-model consumer-product recall and remedy lookup"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-21",
+      "page": "https://bigbudman.com/editorial-policy/",
+      "label": "Data-led",
+      "reviewed": "2026-12-22",
       "official_sources": [
         {
-          "url": "https://cannabis.ny.gov/adult-use-information",
-          "role": "Current New York home-cultivation and secure-access boundaries"
+          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
+          "role": "Current CDC replacement verified during the confirmed-404 repair"
         },
         {
-          "url": "https://extension.usu.edu/crops/research/ten-frequently-asked-questions-about-growing-cannabis",
-          "role": "University extension morphology and pollination context"
+          "url": "https://www.nist.gov/programs-projects/nist-tools-cannabis-laboratory-quality-assurance",
+          "role": "Current NIST cannabis laboratory-quality destination verified during the source audit"
         },
         {
-          "url": "https://gardening.usask.ca/articles-and-lists/articles-cannabis/female-vs-male-cannabis.php",
-          "role": "Current university photographic morphology and mixed-sex plant reference"
-        },
-        {
-          "url": "https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/applicants/directive-94-08/biology-documents/cannabis-sativa",
-          "role": "Government plant-biology and wind-pollination reference"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-21",
-      "official_sources": [
-        {
-          "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cannafyl-611957-03012021",
-          "role": "Specific federal distinction between cited sublingual products and ingestion"
-        },
-        {
-          "url": "https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis",
-          "role": "CBD route uncertainty, interactions, liver risk, claims and product-quality boundaries"
-        },
-        {
-          "url": "https://cannabis.ny.gov/node/761",
-          "role": "Current New York medical-cannabis product-format examples"
-        },
-        {
-          "url": "https://www.poison.org/",
-          "role": "U.S. poisoning help route"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/futura-75-industrial-hemp/",
-      "label": "Exploration",
-      "reviewed": "2026-12-21",
-      "official_sources": [
-        {
-          "url": "https://assets.publishing.service.gov.uk/media/69eb3375d36883a64473b93d/hemp-vcu-procedures-harvest-2027.pdf",
-          "role": "Current UK hemp VCU protocol and control-variety record"
-        },
-        {
-          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:C/2023/00574",
-          "role": "Official European variety-name and maintainer record"
-        },
-        {
-          "url": "https://eu-cap-network.ec.europa.eu/projects/management-industrial-cannabis-cannabis-sativa-varieties-yield-and-fiber-quality_en",
-          "role": "Current EU field-project design across cultivars, sites, and management levels"
-        },
-        {
-          "url": "https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/applicants/directive-94-08/biology-documents/cannabis-sativa",
-          "role": "Government hemp-use, reproduction, and wind-pollination context"
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
+          "role": "Current FDA cannabis-regulation destination verified during the source audit"
         }
       ]
     }

@@ -781,7 +781,7 @@ def main() -> int:
 
     try:
         strain_hub = (ROOT / "strains/index.html").read_text(encoding="utf-8")
-        if strain_hub.count("data-strain-card") != 140: failures.append("Strain hub does not contain exactly 140 cards")
+        if strain_hub.count("data-strain-card") != 141: failures.append("Strain hub does not contain exactly 141 cards")
         for marker in ('data-cannabinoid-filter="cbd"', 'data-cannabinoid-filter="cbg"', 'data-cannabinoid-filter="ratio"', 'lance ridgeline lantz'):
             if marker not in strain_hub: failures.append(f"Strain hub is missing expected marker: {marker}")
     except Exception as exc:
@@ -863,6 +863,7 @@ def main() -> int:
         source_ledger = json.loads((ROOT / "release-source-ledger.json").read_text(encoding="utf-8"))
         ledger_entries = source_ledger.get("entries", [])
         manifest_pages = {entry.get("url") for entry in batch.get("pages", [])}
+        manifest_pages.update(entry.get("url") for entry in batch.get("improved_pages", []))
         ledger_pages = {entry.get("page") for entry in ledger_entries}
         if (
             source_ledger.get("generated") != expected_release_date
@@ -1040,7 +1041,7 @@ def main() -> int:
             failures.append("Article script does not synchronize mobile section navigation")
         discovery_checks = {
             "index.html": ("guides/cannabis-next-day-impairment-evidence-guide/", "guides/cbn-products-label-evidence-guide/", "legal/cannabis-federal-property-rules-guide/", "legal/marijuana-rescheduling-status-november-2026/", "guides/cannabis-social-hosting-guest-safety-plan/", "guides/terpenes/", "gear/cannabis-loupe-pocket-microscope-guide/", "guides/cannabis-cbd-chronic-pain-evidence-guide/", "guides/storage/", "gear/cannabis-accessibility-tools-buying-guide/", "guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/", "strains/baox-hemp/", "gear/cannabis-product-photo-documentation-kit-buying-guide/", "guides/cannabis-tools-calculators-checklists-hub/"),
-            "strains/index.html": ("stem-cell-cbg/", "panakeia-beta-hurv19pan/", "cherry-blonde-cbd/", "cherry-blossom-cbd-hemp/", "maverick-cbd-hemp/", "crs-1-grain-hemp/", "falkowski-cbd-mix-hemp/", "tcb-s1-cbd-hemp/", "berry-blossom-cbd-hemp/", "dutch-delight-cbd-hemp/", "abacus-cbd-hemp/", "hash-plant/", "henola-hemp/", "baox-hemp/", "arkryder-hemp/", "tjs-cbd-hemp/", "nbs-cbd-1-hemp/", "santiam-hemp/", "bialobrzeskie-hemp/", "finola-industrial-hemp/", "140 STRAIN FIELD NOTES", "NO VERIFIED CULTIVAR IMAGE", 'data-cannabinoid-filter="hemp"', 'data-cannabinoid-filter="industrial"'),
+            "strains/index.html": ("stem-cell-cbg/", "panakeia-beta-hurv19pan/", "cherry-blonde-cbd/", "cherry-blossom-cbd-hemp/", "maverick-cbd-hemp/", "crs-1-grain-hemp/", "falkowski-cbd-mix-hemp/", "tcb-s1-cbd-hemp/", "berry-blossom-cbd-hemp/", "dutch-delight-cbd-hemp/", "abacus-cbd-hemp/", "hash-plant/", "henola-hemp/", "baox-hemp/", "arkryder-hemp/", "tjs-cbd-hemp/", "nbs-cbd-1-hemp/", "santiam-hemp/", "bialobrzeskie-hemp/", "finola-industrial-hemp/", "futura-75-industrial-hemp/", "141 STRAIN FIELD NOTES", "NO VERIFIED CULTIVAR IMAGE", 'data-cannabinoid-filter="hemp"', 'data-cannabinoid-filter="industrial"'),
             "guides/index.html": ("cannabis-lab-report-detection-quantitation-limits-guide/", "cannabis-memory-attention-cognition-evidence-guide/", "indica-sativa-hybrid-label-evidence-guide/", "cannabis-fertility-preconception-evidence-guide/", "cannabis-product-dates-condition-decision-guide/", "cannabis-shared-kitchen-edible-safety-plan/", "new-york-cannabis-seed-clone-buying-guide/", "cannabis-home-fire-safety-plan/", "cannabis-nicotine-tobacco-co-use-guide/", "cannabis-allergy-symptom-exposure-guide/", "cannabis-next-day-impairment-evidence-guide/", "cannabis-cbd-chronic-pain-evidence-guide/", "cannabis-cbd-cancer-claims-evidence-guide/", "cannabis-menu-package-receipt-match-checklist/", "cannabis-exercise-workout-heat-safety/", "new-york-home-cannabis-pest-mold-ipm-guide/", "new-york-home-cannabis-harvest-drying-curing-log/", "cannabis-cbd-epilepsy-seizure-care-guide/", "cannabis-glaucoma-eye-pressure-vision-guide/", "cbd-patches-transdermal-label-evidence-guide/", "cannabis-package-seal-tamper-evidence-checklist/", "cannabis-dry-mouth-dental-oral-health-guide/", "cannabis-edible-label-math-checker/", "cbg-products-label-evidence-guide/", "cannabis-contaminant-test-results-guide/", "cannabis-child-resistant-packaging-home-storage-guide/", "cannabis-official-source-directory/", "cannabis-gummies-drinks-oils-capsules-comparison/", "cannabis-claim-fact-check-worksheet/", "Store cannabis safely by product type", "Thirty useful paths", "Comparing packaged cannabis flower", 'data-guide-sort', 'data-updated="2026-11-05"', 'data-guide-filter="health"', 'data-guide-filter="workplace"'),
             "gear/index.html": ("home-grow-tent-room-fit-buying-guide/", "cannabis-replacement-parts-compatibility-guide/", "home-grow-plant-support-trellis-buying-guide/", "cbd-oil-dropper-replacement-bottle-fit-guide/", "cannabis-product-photo-documentation-kit-buying-guide/", "cannabis-drying-rack-buying-guide/", "cannabis-liquid-measuring-tool-buying-guide/", "cannabis-label-magnifier-task-light-buying-guide/", "cannabis-harvest-trimming-scissors-buying-guide/", "home-grow-timer-controller-buying-guide/", "cannabis-rolling-machine-buying-guide/", "home-grow-ph-ec-meter-buying-guide/", "home-grow-temperature-humidity-monitor-buying-guide/", "cannabis-home-testing-kit-buying-guide/", "used-cannabis-accessory-buying-safety-guide/", "cannabis-accessibility-tools-buying-guide/", "smell-proof-storage/", "cannabis-rolling-tray-buying-guide/", "cannabis-rolling-paper-cone-guide/", "digital-scale-buying-calibration-guide/", "cannabis-tool-cleaning-kit/", "indoor-cannabis-grow-light-buying-cost-planner/", "cannabis-gear-comparison-worksheet/", "cannabis-accessory-return-warranty-recall-guide/", "dry-herb-vaporizer-dosing-capsule-guide/", "home-grow-soil-coco-hydro-media-comparison/", "Choose a home testing system", "All 50", "2026-11-30"),
             "guides/read-a-label/index.html": ("Build a date chain", "Preserve a label-to-lot evidence card", "cannabis.ny.gov/part-128-guidance", "cannabis-certificate-of-analysis-coa-guide/", "cannabis-product-recall-batch-checker/"),
@@ -2249,6 +2250,99 @@ def main() -> int:
             "Do not turn time into a water-clearance rule",
             "Sources reviewed December 19, 2026",
         )
+        # December 20 restores the missing global Start Here destination and
+        # adds two deliberately separate evidence and cultivation-shopping
+        # lanes. No gear detail page changed materially.
+        discovery_checks["guides/index.html"] = tuple(
+            "2026-12-20" if marker == "2026-12-19" else marker
+            for marker in discovery_checks["guides/index.html"]
+        ) + (
+            "cannabis-entourage-effect-evidence-guide/",
+            "Cannabis entourage effect: evidence guide",
+            "autoflower-vs-photoperiod-cannabis-seed-buying-guide/",
+            "Autoflower vs photoperiod cannabis seeds",
+        )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 20, 2026" if marker == "Policy reviewed December 19, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 20 discovery, interaction-evidence and flowering-system protocol",
+            "observed effects, additivity, synergy, antagonism and benefit",
+            "Six established pages now provide reciprocal contextual paths",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 20, 2026",
+            "As of December 20, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["start-here/index.html"] = (
+            "Route the question before opening a menu",
+            "Build the brief",
+            "Run the ten-gate checkout",
+            "Sources reviewed December 20, 2026",
+        )
+        discovery_checks["guides/cannabis-entourage-effect-evidence-guide/index.html"] = (
+            "Translate the claim into a testable interaction",
+            "Keep each evidence layer in its lane",
+            "Use the THC-plus-CBD oral study as a warning against shortcuts",
+            "Sources reviewed December 20, 2026",
+        )
+        discovery_checks["guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/index.html"] = (
+            "Translate the two shelf terms",
+            "Keep hemp flowering research inside its evidence boundary",
+            "Compare the complete first-cycle system",
+            "Sources reviewed December 20, 2026",
+        )
+        # December 21 uses one supported Search Console signal to improve the
+        # established 510 page, then expands two deliberately separate plant
+        # biology and product-route lanes.
+        discovery_checks["guides/index.html"] = tuple(
+            "2026-12-21" if marker == "2026-12-20" else marker
+            for marker in discovery_checks["guides/index.html"]
+        ) + (
+            "cannabis-plant-sex-male-female-pollen-field-guide/",
+            "Male vs female cannabis plants and pollen",
+            "sublingual-vs-swallowed-cannabis-oil-label-guide/",
+            "Sublingual vs swallowed cannabis oil",
+        )
+        discovery_checks["gear/index.html"] = tuple(
+            "2026-12-21" if marker == "2026-12-18" else marker
+            for marker in discovery_checks["gear/index.html"]
+        ) + (
+            "510-thread-vape-battery-safety/",
+            "Choose a 510-thread battery",
+        )
+        discovery_checks["editorial-policy/index.html"] = tuple(
+            "Policy reviewed December 21, 2026" if marker == "Policy reviewed December 20, 2026" else marker
+            for marker in discovery_checks["editorial-policy/index.html"]
+        ) + (
+            "December 21 compatibility, plant-observation, route-label and cultivar-record protocol",
+            "repeated node-level morphology",
+            "Futura 75's official variety record",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 21, 2026",
+            "As of December 21, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["gear/510-thread-vape-battery-safety/index.html"] = (
+            "Clear four gates before a 510 battery reaches the cart",
+            "Compare two exact models without inventing a winner",
+            "Use the comparison as the conversion path",
+            "Sources reviewed December 21, 2026",
+        )
+        discovery_checks["guides/cannabis-plant-sex-male-female-pollen-field-guide/index.html"] = (
+            "Use a morphology matrix—not plant folklore",
+            "Build a repeatable node-level observation log",
+            "Treat pollen as a shared-air event",
+            "Sources reviewed December 21, 2026",
+        )
+        discovery_checks["guides/sublingual-vs-swallowed-cannabis-oil-label-guide/index.html"] = (
+            "Classify the route from the exact directions",
+            "Check concentration without turning it into a dose recommendation",
+            "Use a no-guess checkout screen",
+            "Sources reviewed December 21, 2026",
+        )
         discovery_checks["site-index/index.html"] = (
             "2026-12-14",
             "sitemap-index.xml",
@@ -2256,13 +2350,57 @@ def main() -> int:
             "cannot clear, resubmit or certify a sitemap",
         )
         discovery_checks["strains/index.html"] = tuple(
-            '"dateModified":"2026-12-13"' if marker.startswith('"dateModified":"2026-12-') else marker
+            '"dateModified":"2026-12-21"' if marker.startswith('"dateModified":"2026-12-') else marker
             for marker in discovery_checks["strains/index.html"]
         ) + (
             "berry-blossom-cbd-hemp/",
             "Berry Blossom CBD Hemp Public-Record Field Note",
             "dutch-delight-cbd-hemp/",
             "Dutch Delight CBD Hemp Research Field Note",
+            "futura-75-industrial-hemp/",
+            "Futura 75 Industrial Hemp Cultivar Field Note",
+        )
+        discovery_checks["strains/futura-75-industrial-hemp/index.html"] = (
+            "The evidence-bounded profile",
+            "Understand what a control variety does",
+            "Build the identity-to-product evidence chain",
+            "Sources reviewed December 21, 2026",
+            "No verified cultivar photograph",
+        )
+        # December 22 adds one distinct packaging lifecycle authority asset,
+        # rebuilds an established accessibility conversion path, and records a
+        # confirmed-404 source repair instead of manufacturing a third article.
+        discovery_checks["guides/index.html"] = (
+            '"dateModified":"2026-12-22"',
+            "cannabis-packaging-recycling-disposal-guide/",
+            "Cannabis packaging recycling and disposal",
+        )
+        discovery_checks["gear/index.html"] = (
+            '"dateModified":"2026-12-22"',
+            "cannabis-accessibility-tools-buying-guide/",
+            "Choose an accessibility aid without defeating package safety",
+        )
+        discovery_checks["editorial-policy/index.html"] = (
+            "Policy reviewed December 22, 2026",
+            "December 22 packaging lifecycle, accessibility-fit and source-integrity protocol",
+            "confirmed 404 destinations",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 22, 2026",
+            "As of December 22, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["guides/cannabis-packaging-recycling-disposal-guide/index.html"] = (
+            "Use a component-by-component route matrix",
+            "Make the local acceptance call answerable",
+            "Read environmental claims without turning them into permission",
+            "Sources reviewed December 22, 2026",
+        )
+        discovery_checks["gear/cannabis-accessibility-tools-buying-guide/index.html"] = (
+            "Clear six gates before checkout",
+            "Use an empty-package acceptance test before the return window closes",
+            "Compare the first-year system—not the gadget price",
+            "Sources reviewed December 22, 2026",
         )
         discovery_checks["guides/cannabis-asthma-copd-respiratory-symptom-guide/index.html"] = (
             "Protect the breath. Preserve the evidence.",
@@ -2414,7 +2552,7 @@ def main() -> int:
         for marker in ('CDC: Cannabis and Poisoning', 'U.S. CPSC: Poison Prevention Packaging Act Guidance', 'New York OCM: Part 128 Packaging and Labeling Guidance', 'Make the package-to-lock record'):
             if marker not in packaging: failures.append(f"Packaging guide is missing authority marker: {marker}")
         battery = (ROOT / "gear/510-thread-vape-battery-safety/index.html").read_text(encoding="utf-8")
-        for marker in ('Build the cartridge–battery–charger record', 'U.S. CPSC: Recalls', 'U.S. EPA: Used Lithium-Ion Batteries', 'Will any 510 cartridge work with any 510 battery?'):
+        for marker in ('Build the cartridge–battery–charger record', 'CPSC: Recalls', 'EPA: Dispose of e-cigarettes safely', 'Will any 510 cartridge work with any 510 battery?', 'Compare two exact models without inventing a winner'):
             if marker not in battery: failures.append(f"Battery guide is missing expanded marker: {marker}")
         stem_cell = (ROOT / "strains/stem-cell-cbg/index.html").read_text(encoding="utf-8")
         for marker in ('IMAGE WITHHELD', 'Oregon CBD: Cultivar Catalog', 'USDA AMS: Hemp Laboratory Testing Guidelines', 'Read CBG and CBGA as separate rows', 'Build the five-layer Stem Cell evidence chain', 'Use a lot record before a reputation', 'Check which evidence layers are actually present', 'data-cbg-evidence', 'data-cbg-progress'):

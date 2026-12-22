@@ -108,6 +108,9 @@ from content_dec16 import EDITORIAL_POLICY_APPEND as DEC16_POLICY_APPEND, NEW_GE
 from content_dec17 import EDITORIAL_POLICY_APPEND as DEC17_POLICY_APPEND, GEAR_OVERRIDES as DEC17_GEAR_OVERRIDES, NEW_GEAR as DEC17_GEAR, NEW_GUIDES as DEC17_GUIDES, PUBLICATION_MANIFEST as DEC17_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC17_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC17_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC17_REVIEWED_RELATED_PATHS
 from content_dec18 import EDITORIAL_POLICY_APPEND as DEC18_POLICY_APPEND, NEW_GEAR as DEC18_GEAR, NEW_GUIDES as DEC18_GUIDES, PUBLICATION_MANIFEST as DEC18_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC18_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC18_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC18_REVIEWED_RELATED_PATHS
 from content_dec19 import EDITORIAL_POLICY_APPEND as DEC19_POLICY_APPEND, NEW_GEAR as DEC19_GEAR, NEW_GUIDES as DEC19_GUIDES, PUBLICATION_MANIFEST as DEC19_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC19_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC19_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC19_REVIEWED_RELATED_PATHS
+from content_dec20 import EDITORIAL_POLICY_APPEND as DEC20_POLICY_APPEND, NEW_GEAR as DEC20_GEAR, NEW_GUIDES as DEC20_GUIDES, PUBLICATION_MANIFEST as DEC20_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC20_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC20_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC20_REVIEWED_RELATED_PATHS, START_HERE_OVERRIDES as DEC20_START_HERE_OVERRIDES
+from content_dec21 import EDITORIAL_POLICY_APPEND as DEC21_POLICY_APPEND, GEAR_OVERRIDES as DEC21_GEAR_OVERRIDES, NEW_GEAR as DEC21_GEAR, NEW_GUIDES as DEC21_GUIDES, NEW_STRAIN_PAGES as DEC21_STRAIN_PAGES, NEW_STRAIN_RECORDS as DEC21_STRAIN_RECORDS, PUBLICATION_MANIFEST as DEC21_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC21_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC21_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC21_REVIEWED_RELATED_PATHS
+from content_dec22 import EDITORIAL_POLICY_APPEND as DEC22_POLICY_APPEND, GEAR_OVERRIDES as DEC22_GEAR_OVERRIDES, NEW_GEAR as DEC22_GEAR, NEW_GUIDES as DEC22_GUIDES, PUBLICATION_MANIFEST as DEC22_PUBLICATION_MANIFEST, RECIPROCAL_LINKS as DEC22_RECIPROCAL_LINKS, RELEASE_SOURCE_LEDGER as DEC22_RELEASE_SOURCE_LEDGER, REVIEWED_RELATED_PATHS as DEC22_REVIEWED_RELATED_PATHS
 from content_state_laws import DEA_SOURCE, NCSL_SOURCE, REVIEW_DATE, STATE_LAWS, STATUS_DESCRIPTIONS, STATUS_LABELS
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -356,6 +359,18 @@ GUIDE_PAGES = GUIDE_PAGES + DEC18_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC18_GEAR
 GUIDE_PAGES = GUIDE_PAGES + DEC19_GUIDES
 OTHER_ARTICLES = OTHER_ARTICLES + DEC19_GEAR
+GUIDE_PAGES = GUIDE_PAGES + DEC20_GUIDES
+OTHER_ARTICLES = OTHER_ARTICLES + DEC20_GEAR
+_dec20_start = {item["path"]: item for item in DEC20_START_HERE_OVERRIDES}
+GUIDE_PAGES = [_dec20_start.get(item["path"], item) for item in GUIDE_PAGES]
+GUIDE_PAGES = GUIDE_PAGES + DEC21_GUIDES
+_dec21_gear = {item["path"]: item for item in DEC21_GEAR_OVERRIDES}
+OTHER_ARTICLES = [_dec21_gear.get(item["path"], item) for item in OTHER_ARTICLES] + DEC21_GEAR
+STRAINS = STRAINS + DEC21_STRAIN_RECORDS
+STRAIN_PAGES = STRAIN_PAGES + DEC21_STRAIN_PAGES
+GUIDE_PAGES = GUIDE_PAGES + DEC22_GUIDES
+_dec22_gear = {item["path"]: item for item in DEC22_GEAR_OVERRIDES}
+OTHER_ARTICLES = [_dec22_gear.get(item["path"], item) for item in OTHER_ARTICLES] + DEC22_GEAR
 
 # November 6 connects both new resources from established, intent-matched
 # pages. These are editorial paths, not generic recent-post links, and the
@@ -1471,6 +1486,60 @@ for _standard in STANDARD_PAGES:
             "As of December 19, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
         )
 
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 20, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 19, 2026</p>',
+            '<p class="update-line">Policy reviewed December 20, 2026</p>',
+        )
+        _standard["body"] += DEC20_POLICY_APPEND
+    elif _standard["path"] == "affiliate-disclosure/index.html":
+        _standard["updated"] = "December 20, 2026"
+        _standard["body"] = _standard["body"].replace(
+            "Commercial status reviewed December 19, 2026",
+            "Commercial status reviewed December 20, 2026",
+        ).replace(
+            "As of December 19, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
+            "As of December 20, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
+        )
+
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 21, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 20, 2026</p>',
+            '<p class="update-line">Policy reviewed December 21, 2026</p>',
+        )
+        _standard["body"] += DEC21_POLICY_APPEND
+    elif _standard["path"] == "affiliate-disclosure/index.html":
+        _standard["updated"] = "December 21, 2026"
+        _standard["body"] = _standard["body"].replace(
+            "Commercial status reviewed December 20, 2026",
+            "Commercial status reviewed December 21, 2026",
+        ).replace(
+            "As of December 20, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
+            "As of December 21, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
+        )
+
+for _standard in STANDARD_PAGES:
+    if _standard["path"] == "editorial-policy/index.html":
+        _standard["updated"] = "December 22, 2026"
+        _standard["body"] = _standard["body"].replace(
+            '<p class="update-line">Policy reviewed December 21, 2026</p>',
+            '<p class="update-line">Policy reviewed December 22, 2026</p>',
+        )
+        _standard["body"] += DEC22_POLICY_APPEND
+    elif _standard["path"] == "affiliate-disclosure/index.html":
+        _standard["updated"] = "December 22, 2026"
+        _standard["body"] = _standard["body"].replace(
+            "Commercial status reviewed December 21, 2026",
+            "Commercial status reviewed December 22, 2026",
+        ).replace(
+            "As of December 21, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
+            "As of December 22, 2026, Big Bud Man has no approved active affiliate program or tracking ID configured",
+        )
+
 RECIPROCAL_RELATED = {
     "guides/full-spectrum-broad-spectrum-cbd-isolate/index.html": [
         ("guides/cbd-drinks-powders-label-buying-guide/", "CBD DRINKS", "Apply spectrum language to a beverage lot"),
@@ -2373,6 +2442,15 @@ for _source, _links in DEC18_RECIPROCAL_LINKS.items():
 for _source, _links in DEC19_RECIPROCAL_LINKS.items():
     for _link in reversed(_links):
         RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC20_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC21_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
+for _source, _links in DEC22_RECIPROCAL_LINKS.items():
+    for _link in reversed(_links):
+        RECIPROCAL_RELATED.setdefault(_source, []).insert(0, _link)
 for _source in (
     "guides/read-a-label/index.html",
     "guides/cannabis-terms-label-lab-glossary/index.html",
@@ -2485,6 +2563,15 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in DEC19_REVIEWED_RELATED_PATHS:
         _item["updated"] = "December 19, 2026"
 for _item in GUIDE_PAGES + OTHER_ARTICLES:
+    if _item["path"] in DEC20_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 20, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES + STRAIN_PAGES:
+    if _item["path"] in DEC21_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 21, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES:
+    if _item["path"] in DEC22_REVIEWED_RELATED_PATHS:
+        _item["updated"] = "December 22, 2026"
+for _item in GUIDE_PAGES + OTHER_ARTICLES:
     if _item["path"] in RECIPROCAL_RELATED:
         _candidates = RECIPROCAL_RELATED[_item["path"]] + list(_item["related"])
         _seen_related: set[str] = set()
@@ -2498,7 +2585,7 @@ for _item in GUIDE_PAGES + OTHER_ARTICLES:
             # water measurement, lighting, controls, post-harvest, and IPM;
             # preserve the whole established safety path.
             if _item["path"] == "guides/new-york-home-cannabis-grow-planner/index.html":
-                _related_limit = 14
+                _related_limit = 15
             elif _item["path"] == "guides/cannabis-cbd-medication-interactions/index.html":
                 _related_limit = 10
             elif _item["path"] == "legal/shop-legal/index.html":
@@ -2654,6 +2741,12 @@ DEC10_PUBLICATION_MANIFEST = DEC18_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC18_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC19_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC19_RELEASE_SOURCE_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC20_PUBLICATION_MANIFEST
+DEC10_RELEASE_SOURCE_LEDGER = DEC20_RELEASE_SOURCE_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
+DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
+DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -2907,9 +3000,14 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 19, 2026",kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated="December 22, 2026",kind="website")
     p="../"
     cards="".join([
+      card("guides/cannabis-packaging-recycling-disposal-guide/","PACKAGING + END OF LIFE","Cannabis packaging recycling and disposal","Separate retained safety evidence, residue, batteries, devices, rigid and flexible materials, privacy, and verified local acceptance.","tag",p),
+      card("guides/cannabis-plant-sex-male-female-pollen-field-guide/","HOME GROW + PLANT BIOLOGY","Male vs female cannabis plants and pollen","Identify female, male and mixed flower structures; keep a node-level photo log; and contain pollen decisions without seed-shape folklore or guaranteed distances.","leaf",p),
+      card("guides/sublingual-vs-swallowed-cannabis-oil-label-guide/","FORMATS + LABELS","Sublingual vs swallowed cannabis oil","Use the exact route, directions, concentration, measuring device, ingredients and warnings instead of guessing from a dropper bottle.","tag",p),
+      card("guides/cannabis-entourage-effect-evidence-guide/","EVIDENCE + CANNABINOIDS","Cannabis entourage effect: evidence guide","Separate interaction, additivity, synergy, antagonism, route, formulation, human evidence, adverse effects, and retail marketing claims.","search",p),
+      card("guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/","HOME GROW + BUYING","Autoflower vs photoperiod cannabis seeds","Compare flowering claims, seller and lot identity, room, schedule, controls, legal fit, records, and complete first-cycle cost.","leaf",p),
       card("guides/cannabis-dispensary-id-scan-checkout-privacy-guide/","BUYING + PRIVACY","Dispensary ID checks, scans, and privacy","Separate visual inspection, transaction scans, required records, consent, account data, delivery verification, and optional loyalty profiles.","search",p),
       card("guides/cannabis-weights-eighth-quarter-ounce-gram-guide/","WEIGHTS + BUYING","Cannabis weights: grams, eighths, and ounces","Translate gram, eighth, quarter, half, and ounce language into exact reference math while keeping weight, potency, price, legal limits, and package contents separate.","scale",p),
       card("guides/cannabis-pool-hot-tub-boating-water-safety-plan/","WATER + RESPONSIBLE USE","Cannabis water-safety plan","Assign sober pool, hot-tub, dock, and boat roles; protect access and storage; and prepare an emergency handoff before anyone enters the water.","shield",p),
@@ -3170,7 +3268,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 13, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 21, 2026",kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3281,7 +3379,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-ashtray-ember-disposal-guide/","care","FIRE-SAFE DISPOSAL","Choose an ashtray","Compare stability, depth, materials, wind, placement, extinguishing, cleaning, waste, and smoke-exposure limits.","alert",None,None),
         ("cannabis-glass-pipe-water-pipe-buying-guide/","compare preparation care","GLASSWARE FIT + COST","Compare a pipe or water pipe","Compare exact identity, material map, complete-system fit, stability, serviceability, unused acceptance, first-year cost, recalls, and retirement.","search",None,None),
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 18, 2026",kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated="December 22, 2026",kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3700,9 +3798,11 @@ def build() -> None:
     publication_manifest = DEC16_PUBLICATION_MANIFEST
     publication_manifest = DEC17_PUBLICATION_MANIFEST
     publication_manifest = DEC18_PUBLICATION_MANIFEST
-    publication_manifest = DEC19_PUBLICATION_MANIFEST
+    publication_manifest = DEC20_PUBLICATION_MANIFEST
+    publication_manifest = DEC21_PUBLICATION_MANIFEST
+    publication_manifest = DEC22_PUBLICATION_MANIFEST
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC19_RELEASE_SOURCE_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC22_RELEASE_SOURCE_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {
@@ -3726,7 +3826,7 @@ def build() -> None:
     write_text(OUT,"assets/js/search-index.js",search_payload)
     sitemap='''<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'''+"".join(f"  <url><loc>{canonical(p.path)}</loc><lastmod>{datetime.strptime(p.updated, '%B %d, %Y').strftime('%Y-%m-%d')}</lastmod></url>\n" for p in sorted(indexable,key=lambda x:x.path))+"</urlset>\n"
     write_text(OUT,"sitemap.xml",sitemap)
-    sitemap_index=f'''<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>{DOMAIN}/sitemap.xml</loc><lastmod>{DEC19_PUBLICATION_MANIFEST["publication_date"]}</lastmod></sitemap>\n</sitemapindex>\n'''
+    sitemap_index=f'''<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>{DOMAIN}/sitemap.xml</loc><lastmod>{DEC22_PUBLICATION_MANIFEST["publication_date"]}</lastmod></sitemap>\n</sitemapindex>\n'''
     write_text(OUT,"sitemap-index.xml",sitemap_index)
     # Search Console still lists the site's former WordPress sitemap endpoint.
     # GitHub Pages serves this static XML payload at that exact path (the query
@@ -3741,7 +3841,7 @@ def build() -> None:
 '''
     write_text(OUT,"sitemap.xsl",sitemap_xsl)
     discovery_status={
-        "generated": DEC19_PUBLICATION_MANIFEST["publication_date"],
+        "generated": DEC22_PUBLICATION_MANIFEST["publication_date"],
         "canonical_sitemap": f"{DOMAIN}/sitemap.xml",
         "sitemap_index": f"{DOMAIN}/sitemap-index.xml",
         "canonical_url_count": len(indexable),

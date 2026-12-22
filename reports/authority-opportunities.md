@@ -1,6 +1,16 @@
 # Big Bud Man authority opportunities
 
-Last reviewed: December 19, 2026
+Last reviewed: December 22, 2026
+
+## December 22, 2026 — packaging lifecycle and accessible-package fit
+
+- **Authority action:** Published a citation-ready packaging end-of-life matrix that separates active product and residue, cartridges, integrated devices, batteries, rigid containers, flexible film, paper, closures, environmental claims, retained remedy evidence, personal data, and locally verified acceptance. The local handoff card records the exact item, condition, program language, preparation rule, exclusions, destination, and verification date instead of turning a resin number into recycling permission.
+- **Clusters strengthened:** Storage and original-package identity ↔ child-resistant packaging ↔ lot and remedy records ↔ component sorting ↔ vape and battery disposal. A separate accessibility path connects exact-package fit ↔ full-cycle opening and reclosure ↔ operable locked storage ↔ return-window preservation ↔ first-year ownership burden. Established pages link contextually into both assets.
+- **Trust and conversion action:** The site now keeps no purchase on the accessibility shortlist and routes readers to exact-model comparison, label, storage, and remedy tools only after six evidence gates. A live source crawl repaired confirmed dead official references without classifying redirects, blocks, or transient server errors as broken. No active approved affiliate program or tracking ID is configured, so no merchant, model, price, rating, coupon, product image, fabricated test, or paid winner was added.
+
+### Qualified opportunity status
+
+No new target was added merely to increase the count. The public agencies cited today are evidence sources rather than assumed promoters, and no external resource page was a sufficiently exact, non-speculative match for a jurisdiction-dependent cannabis-packaging disposal tool. No outreach was sent.
 
 ## December 19, 2026 authority action
 
