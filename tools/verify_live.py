@@ -92,8 +92,24 @@ def verify_once(base_url: str, timeout: int) -> str:
     sitemap_namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     sitemap_index_nodes = sitemap_index_root.findall("sm:sitemap", sitemap_namespace)
     expected_release_date = expected_manifest["publication_date"]
-    if len(sitemap_index_nodes) != 1 or sitemap_index_nodes[0].findtext("sm:loc", default="", namespaces=sitemap_namespace) != urljoin(DEFAULT_BASE, "sitemap.xml") or sitemap_index_nodes[0].findtext("sm:lastmod", default="", namespaces=sitemap_namespace) != expected_release_date:
-        raise RuntimeError("sitemap index: canonical child sitemap or release lastmod is inconsistent")
+    section_names = ("core", "guides", "gear", "legal", "strains")
+    expected_section_urls = [urljoin(DEFAULT_BASE, f"sitemap-{name}.xml") for name in section_names]
+    live_section_urls = [node.findtext("sm:loc", default="", namespaces=sitemap_namespace) for node in sitemap_index_nodes]
+    live_section_dates = [node.findtext("sm:lastmod", default="", namespaces=sitemap_namespace) for node in sitemap_index_nodes]
+    if live_section_urls != expected_section_urls or live_section_dates != [expected_release_date] * len(section_names):
+        raise RuntimeError("sitemap index: section sitemap order, location, or release lastmod is inconsistent")
+    section_records = []
+    for name in section_names:
+        filename = f"sitemap-{name}.xml"
+        expected_section = (ROOT / filename).read_bytes()
+        live_section, section_type = request(urljoin(base_url, filename), timeout)
+        if "xml" not in section_type.lower():
+            raise RuntimeError(f"{filename}: expected XML content type, received {section_type!r}")
+        if live_section != expected_section:
+            raise RuntimeError(f"{filename}: live payload does not match the checked-in release")
+        section_records.extend(sitemap_records(live_section, f"live {filename}"))
+    if len(section_records) != len(set(section_records)) or set(section_records) != set(live_records):
+        raise RuntimeError("section sitemaps: records must be non-overlapping and match the aggregate sitemap")
 
     expected_xsl = (ROOT / "sitemap.xsl").read_bytes()
     live_xsl, xsl_type = request(urljoin(base_url, "sitemap.xsl"), timeout)
@@ -193,7 +209,7 @@ def verify_once(base_url: str, timeout: int) -> str:
             if marker not in bundle:
                 raise RuntimeError(f"{bundle_url}: canonical-host fallback marker {marker!r} is missing")
 
-    return f"manifest, robots, content inventory, discovery-status evidence, sitemap index and stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
+    return f"manifest, robots, content inventory, discovery-status evidence, five section sitemaps plus the aggregate and stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
 
 
 def main() -> int:
