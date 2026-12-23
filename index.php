@@ -48,8 +48,9 @@
   <url><loc>https://bigbudman.com/gear/grinders/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-camera-timelapse-remote-monitor-privacy-buying-guide/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-carbon-filter-ducting-odor-control-buying-guide/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/home-grow-electrical-load-circuit-planner/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-heater-thermostat-freeze-protection-buying-guide/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-humidifier-buying-safety-guide/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-leak-detector-water-shutoff-buying-guide/</loc><lastmod>2026-12-13</lastmod></url>
@@ -63,10 +64,10 @@
   <url><loc>https://bigbudman.com/gear/home-grow-shelving-rack-storage-buying-guide/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-soil-moisture-meter-sensor-buying-guide/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/home-grow-temperature-humidity-monitor-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-tent-room-fit-buying-guide/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-timer-controller-buying-guide/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://bigbudman.com/gear/</loc><lastmod>2026-12-23</lastmod></url>
@@ -178,7 +179,7 @@
   <url><loc>https://bigbudman.com/guides/cannabis-smoke-odor-neighbor-shared-air-plan/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-smoke-vape-lung-health-guide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/</loc><lastmod>2026-11-29</lastmod></url>
@@ -305,6 +306,7 @@
   <url><loc>https://bigbudman.com/strains/alien-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/amnesia-haze/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/animal-cookies/</loc><lastmod>2026-08-26</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/anka-industrial-hemp/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/strains/apple-fritter/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/arkryder-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/auto-cbg/</loc><lastmod>2026-12-10</lastmod></url>
@@ -364,7 +366,7 @@
   <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hindu-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/ice-cream-cake/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jack-herer/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jealousy/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/kosher-kush/</loc><lastmod>2026-08-26</lastmod></url>

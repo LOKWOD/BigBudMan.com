@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-23",
-  "page_count": 1,
+  "page_count": 3,
   "pages": [
     {
       "title": "Synthetic Cannabinoids, K2 & Spice: Safety Guide",
@@ -8,6 +8,20 @@
       "department": "guides",
       "portfolio_label": "Authority-expansion",
       "search_intent": "distinguish plant cannabis, approved cannabinoid medicines, converted cannabinoids and K2/Spice while using a safe emergency and evidence-preservation workflow"
+    },
+    {
+      "title": "Anka Industrial Hemp Cultivar Field Note",
+      "url": "https://bigbudman.com/strains/anka-industrial-hemp/",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "understand what Pennsylvania and Rhode Island program records establish about Anka without treating cultivar, seed lot, crop sample or finished product as interchangeable"
+    },
+    {
+      "title": "Home-Grow Circulation Fan & Airflow Buying Guide",
+      "url": "https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/",
+      "department": "gear",
+      "portfolio_label": "Exploration",
+      "search_intent": "choose a circulation fan by airflow role, guarded and stable fit, documented controls, cleaning burden, recall evidence and return-safe acceptance"
     }
   ],
   "improved_pages": [
@@ -32,6 +46,14 @@
       "name": "Published a citation-ready five-lane synthetic-cannabinoid terminology map, identity record and emergency gate backed by current CDC, DEA, Poison Control and FDA sources"
     },
     {
+      "portfolio_label": "Authority-expansion",
+      "name": "Added an evidence-bounded Anka field note that keeps dated state variety records, seed lot, official crop sample and finished-product authority in separate lanes"
+    },
+    {
+      "portfolio_label": "Exploration",
+      "name": "Added a product-neutral circulation-fan requirements card, claim-comparison table, stable-mount screen, clean acceptance test and maintenance record"
+    },
+    {
       "portfolio_label": "Exploration",
       "name": "Materially expanded the accessory gift guide with a recipient-owned brief, staged acceptance test, evidence handoff and qualified non-affiliate conversion paths"
     },
@@ -47,19 +69,21 @@
     "ignored_as_weak_or_irrelevant": "The Wife row had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were navigational; and the small vape, 510 and adult-use samples were already acted on. They were too weak, irrelevant or recently served to redirect the editorial portfolio."
   },
   "authority": {
-    "action": "Published a citation-ready terminology boundary and emergency handoff asset using current CDC, DEA, Poison Control and FDA records; added five reciprocal contextual links across Delta-8, product-format, poisoning-response, emergency-handoff and health-evidence pages. No outreach was sent and no speculative opportunity was logged."
+    "action": "Published citation-ready terminology and Anka program-record assets using current public-health, federal and state primary sources; added eleven reciprocal contextual links across safety, cultivar-identity and home-grow equipment clusters. No outreach was sent and no speculative opportunity was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The gift guide now routes readers to the exact comparison, return, accessibility or storage decision and preserves no purchase as a valid outcome; it names no merchant, model, price, rating, coupon or paid winner."
+    "reason": "No approved affiliate program or tracking ID is configured. The new gear guide routes readers to exact ventilation, monitoring, electrical-load and remedy decisions and preserves no purchase as a valid outcome; it names no merchant, model, price, rating, coupon or paid winner."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "The new safety guide and changed gift guide are intentionally image-free. Stock imagery could falsely imply that appearance identifies a synthetic product, and no exact product was tested, ranked or linked. Existing shared social imagery remains unchanged."
+    "note": "All three new pages and the changed gift guide are intentionally image-free. A generic plant image would not authenticate Anka, appearance cannot identify a synthetic product, and no exact fan or accessory was tested, ranked or linked. Existing shared social imagery remains unchanged."
   },
   "freshness_surfaces": {
     "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/": "2026-12-23",
+    "https://bigbudman.com/strains/anka-industrial-hemp/": "2026-12-23",
+    "https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/": "2026-12-23",
     "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/": "2026-12-23",
     "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/": "2026-12-23",
     "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/": "2026-12-23",
@@ -69,6 +93,7 @@
     "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-23",
     "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-23",
     "https://bigbudman.com/guides/": "2026-12-23",
+    "https://bigbudman.com/strains/": "2026-12-23",
     "https://bigbudman.com/gear/": "2026-12-23",
     "https://bigbudman.com/editorial-policy/": "2026-12-23",
     "https://bigbudman.com/affiliate-disclosure/": "2026-12-23",
@@ -76,8 +101,10 @@
     "https://bigbudman.com/site-index/": "2026-12-23"
   },
   "surfaces": [
-    "synthetic-cannabinoid terminology matrix, emergency gate, product record and six reciprocal authority links",
+    "synthetic-cannabinoid terminology matrix, emergency gate and product record",
+    "Anka program-record matrix, cultivar-to-product evidence chain and reciprocal cultivar links",
+    "circulation-fan requirements card, fit and claim tables, acceptance test, maintenance record and reciprocal gear links",
     "gift recipient brief, staged acceptance table, evidence handoff and qualified internal conversion paths",
-    "five section sitemaps, sitemap index, aggregate and legacy sitemap parity, robots declarations, discovery diagnostic, policy, hubs, updates, feed, search and content inventory"
+    "five section sitemaps, sitemap index, aggregate and legacy sitemap parity, robots declarations, discovery diagnostic, policy, guides/strains/gear hubs, homepage, updates, feed, search and content inventory"
   ]
 }

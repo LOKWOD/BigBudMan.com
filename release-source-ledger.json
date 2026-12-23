@@ -66,6 +66,52 @@
           "role": "Search-engine documentation for sitemap index and child sitemap structure"
         }
       ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/anka-industrial-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-23",
+      "official_sources": [
+        {
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/plants_land_water/hemp/documents/guidance%20for%20fiber%20and%20grain%20varieties.pdf",
+          "role": "Pennsylvania program criteria and posted Anka test summary"
+        },
+        {
+          "url": "https://dbr.ri.gov/sites/g/files/xkgbur696/files/2025-02/Hemp%20Approved%20Cultivar%20List_022025%20%281%29.pdf",
+          "role": "Rhode Island Anka grain/fiber listing and performance-based sampling context"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/questions-and-answers/performance-based-sampling",
+          "role": "USDA performance-based sampling evidence and confidence boundaries"
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
+          "role": "Current federal licensing, sampling and total-THC framework"
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-23",
+      "official_sources": [
+        {
+          "url": "https://www.cpsc.gov/node/66726",
+          "role": "Current portable-fan placement and cord safety"
+        },
+        {
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Exact-product recall and remedy lookup"
+        },
+        {
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212",
+          "role": "Workplace blade-guarding hazard boundary, explicitly not presented as home certification"
+        },
+        {
+          "url": "https://www.energy.gov/cmei/buildings/articles/ceiling-fan-tp-nopr",
+          "role": "Federal air-circulating fan test and performance-representation context"
+        }
+      ]
     }
   ]
 }
