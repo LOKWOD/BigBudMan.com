@@ -1,135 +1,69 @@
 {
-  "generated": "2026-12-22",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 22 release. The ledger cannot authenticate a commercial seed lot, export one jurisdiction's cultivar status, establish universal crop chemistry, clear an ingredient or allergen for an individual, establish local collection acceptance, product emptiness, residue safety, exact-package compatibility, accessibility, child resistance after modification, legal compliance, health suitability or a return remedy. Verify the exact object, lot, route, condition, instructions, jurisdiction and decision owner.",
+  "generated": "2026-12-23",
+  "scope_note": "Primary and authoritative sources materially reviewed for the December 23 release. The ledger cannot identify an unknown product, diagnose or treat an exposure, establish the law for a compound, certify an accessory's fit or safety, preserve a seller remedy, submit a sitemap in Search Console or prove crawl and index status. Use emergency services and Poison Control for urgent exposure questions; verify exact products, policies and account state with the responsible source.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
-      "label": "Data-led",
-      "reviewed": "2026-12-22",
+      "page": "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-23",
       "official_sources": [
         {
-          "url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
-          "role": "Local acceptance, resin-mark, flexible-film and battery route boundaries"
+          "url": "https://www.cdc.gov/cannabis/faq/",
+          "role": "Current K2/Spice terminology, severe-effect and emergency-response boundaries"
         },
         {
-          "url": "https://www.epa.gov/recycle/recycling-basics-and-benefits",
-          "role": "Recycled-content, post-consumer-content and recyclable-claim distinctions"
+          "url": "https://www.dea.gov/factsheets/spice-k2-synthetic-marijuana",
+          "role": "Current federal fact sheet for names, forms and reported effects"
         },
         {
-          "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
-          "role": "Separate collection and fire-risk controls for lithium-ion batteries"
+          "url": "https://www.poison.org/articles/dangers-of-illegal-spice-and-bath-salts",
+          "role": "National poison-center exposure response and 1-800-222-1222 route"
         },
         {
-          "url": "https://www.cannabis.ca.gov/licensees/cannaconnect-compliance-hub/advertising-marketing-packaging-and-labeling/",
-          "role": "Current California hazardous-waste messages for cannabis cartridges and integrated vaporizers"
-        },
-        {
-          "url": "https://cannabis.ny.gov/part-128-guidance",
-          "role": "Current New York lifecycle child-resistance, labeling and sustainability example"
-        },
-        {
-          "url": "https://www.cpsc.gov/Poison-Prevention-Packaging-Act",
-          "role": "Purpose and adult-use boundary of federal special packaging"
+          "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-blood-establishments-regarding-brodifacoum-contamination-synthetic",
+          "role": "Historical contamination example and explicit date boundary"
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+      "page": "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-22",
+      "reviewed": "2026-12-23",
       "official_sources": [
         {
-          "url": "https://cannabis.ny.gov/part-128-guidance",
-          "role": "Current state example for child resistance, reclosure and label integrity"
+          "url": "https://consumer.ftc.gov/articles/buying-online-marketplace",
+          "role": "Seller identity, refund, payment and marketplace-help checks"
         },
         {
-          "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-E/part-1700",
-          "role": "Federal special-packaging definitions and testing procedures"
-        },
-        {
-          "url": "https://www.cpsc.gov/Poison-Prevention-Packaging-Act",
-          "role": "Child-resistant and adult-use packaging purpose"
+          "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns",
+          "role": "Gift return, receipt, condition and policy boundaries"
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-model consumer-product recall and remedy lookup"
+          "role": "Exact-product recall and remedy lookup"
+        },
+        {
+          "url": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+          "role": "Battery storage, damage and end-of-life boundaries"
         }
       ]
     },
     {
       "page": "https://bigbudman.com/editorial-policy/",
       "label": "Data-led",
-      "reviewed": "2026-12-22",
+      "reviewed": "2026-12-23",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Current CDC replacement verified during the confirmed-404 repair"
+          "url": "https://www.cdc.gov/cannabis/faq/",
+          "role": "Current public-health boundary used for terminology and emergency claims"
         },
         {
-          "url": "https://www.nist.gov/programs-projects/nist-tools-cannabis-laboratory-quality-assurance",
-          "role": "Current NIST cannabis laboratory-quality destination verified during the source audit"
+          "url": "https://www.sitemaps.org/protocol.html",
+          "role": "Sitemap index, URL-set and same-site protocol rules"
         },
         {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
-          "role": "Current FDA cannabis-regulation destination verified during the source audit"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-22",
-      "official_sources": [
-        {
-          "url": "https://cannabis.ny.gov/part-128-guidance",
-          "role": "Current state cannabis active/inactive ingredient, predominance-order and allergen-label example"
-        },
-        {
-          "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
-          "role": "Federal dietary-ingredient, other-ingredient, dosage-form and label-element boundaries"
-        },
-        {
-          "url": "https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-v-ingredient-labeling",
-          "role": "Federal ingredient-list order, flavor, color, oil and preservative context"
-        },
-        {
-          "url": "https://www.fda.gov/consumers/consumer-updates/have-food-allergies-read-label",
-          "role": "Major-allergen source, Contains-statement and advisory-wording boundaries"
-        },
-        {
-          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/section-101.4",
-          "role": "Current federal food ingredient-designation framework"
-        },
-        {
-          "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/inactive-ingredients-approved-drug-products-search-frequently-asked-questions",
-          "role": "Drug-product inactive-ingredient definition, route and dosage-form limits"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/carmagnola-industrial-hemp/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-22",
-      "official_sources": [
-        {
-          "url": "https://www.crea.gov.it/documents/20126/0/Determina16871-CI.11-03-2026_Avviso-canapeCREA_F.to.pdf/9c880030-838a-43b8-6544-9fd2a876a01b?download=true&t=1773405619480&version=1.0",
-          "role": "March 2026 Italian government Carmagnola cultivar descriptor"
-        },
-        {
-          "url": "https://eur-lex.europa.eu/legal-content/IT/ALL/?uri=CELEX:C2023/289/02",
-          "role": "Official European Carmagnola variety-name and maintenance references"
-        },
-        {
-          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/producing-selling-hemp/commercial-licence/list-approved-cultivars-cannabis-sativa.html",
-          "role": "2026 Canadian approved-cultivar entry, pedigreed-seed and testing requirements"
-        },
-        {
-          "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1508703",
-          "role": "USDA germplasm accession identity and origin record"
-        },
-        {
-          "url": "https://agriculture.ec.europa.eu/farming/crops/hemp_en",
-          "role": "Current EU certified-seed, catalogue and CAP context"
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+          "role": "Search-engine documentation for sitemap index and child sitemap structure"
         }
       ]
     }

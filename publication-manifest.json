@@ -1,107 +1,83 @@
 {
-  "publication_date": "2026-12-22",
-  "page_count": 3,
+  "publication_date": "2026-12-23",
+  "page_count": 1,
   "pages": [
     {
-      "title": "Cannabis Packaging Recycling & Disposal Guide",
-      "url": "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
+      "title": "Synthetic Cannabinoids, K2 & Spice: Safety Guide",
+      "url": "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
       "department": "guides",
-      "portfolio_label": "Data-led",
-      "search_intent": "sort cannabis packaging, residue, labels, batteries and devices into verified local reuse, recycling, hazardous-waste or disposal routes"
-    },
-    {
-      "title": "Carmagnola Industrial Hemp Cultivar Field Note",
-      "url": "https://bigbudman.com/strains/carmagnola-industrial-hemp/",
-      "department": "strains",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "trace Carmagnola across Italian, European, Canadian and U.S. official records without confusing cultivar identity with seed-lot, crop or finished-product proof"
-    },
-    {
-      "title": "Cannabis Carrier Oils & Inactive Ingredients Guide",
-      "url": "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/",
-      "department": "guides",
-      "portfolio_label": "Exploration",
-      "search_intent": "read carrier oils, inactive ingredients, flavors, sweeteners and allergens by exact product category, route, lot and finished formula"
+      "search_intent": "distinguish plant cannabis, approved cannabinoid medicines, converted cannabinoids and K2/Spice while using a safe emergency and evidence-preservation workflow"
     }
   ],
   "improved_pages": [
     {
-      "title": "Accessible Cannabis Packaging Tools: Buying Guide",
-      "url": "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+      "title": "Cannabis Accessory Gift-Buying Guide",
+      "url": "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
       "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "compare accessibility aids by exact package fit, full-cycle usability, return terms and first-year system burden"
+      "search_intent": "choose a cannabis accessory gift through recipient consent, exact-system fit, staged acceptance, return evidence and a no-buy option"
     },
     {
       "title": "Editorial Policy and Source Integrity",
       "url": "https://bigbudman.com/editorial-policy/",
       "department": "trust",
-      "portfolio_label": "Trust",
-      "search_intent": "document the whole-formula, cross-border cultivar, packaging lifecycle and confirmed-404 repair methods"
+      "portfolio_label": "Data-led",
+      "search_intent": "document synthetic-cannabinoid source boundaries, gift acceptance methodology and non-overlapping section-sitemap diagnostics"
     }
   ],
   "improvements": [
     {
-      "portfolio_label": "Data-led",
-      "name": "Published a citation-ready component-by-component cannabis packaging recycling and disposal guide adjacent to the supported device-disposal Search Console signal, with a local acceptance record, environmental-claim matrix and privacy closeout"
-    },
-    {
       "portfolio_label": "Authority-expansion",
-      "name": "Published a cross-border Carmagnola evidence map connecting five official Italian, European, Canadian and U.S. records while keeping variety, seed lot, crop sample and finished product separate"
+      "name": "Published a citation-ready five-lane synthetic-cannabinoid terminology map, identity record and emergency gate backed by current CDC, DEA, Poison Control and FDA sources"
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Published a whole-formula carrier and inactive-ingredient decoder grounded in current FDA, eCFR and New York OCM label sources"
+      "name": "Materially expanded the accessory gift guide with a recipient-owned brief, staged acceptance test, evidence handoff and qualified non-affiliate conversion paths"
     },
     {
-      "portfolio_label": "Exploration",
-      "name": "Materially rebuilt the accessibility buying guide around six checkout gates, an empty-package acceptance test, return preservation, first-year cost and qualified internal conversion paths"
-    },
-    {
-      "portfolio_label": "Trust",
-      "name": "Repaired confirmed external 404 references across current guides and legal access pages and added the checked destinations to the release source-integrity record"
+      "portfolio_label": "Data-led",
+      "name": "Replaced the nominal one-child sitemap index with five non-overlapping section sitemaps while retaining the aggregate canonical and legacy-compatible sitemap payloads"
     }
   ],
   "search_console": {
     "report_generated": "2026-12-16",
     "window": "2026-11-16 through 2026-12-13",
-    "decision": "The fresh export reports 1,030 impressions, four clicks, 0.388% CTR and average position 25.52. The vape-disposal page had 37 impressions at position 14.95 and the vapes hub had seven impressions at position 6.57, but both were already materially reinforced in the previous five days. That signal supported one adjacent packaging end-of-life cluster path and a source-integrity crawl\u2014not another vape article or exact-query title rewrite.",
-    "ignored_as_weak_or_irrelevant": "The Wife row had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were navigational; the 510 page was rebuilt December 21; and the adult-use page had only ten impressions at position 23 after a recent release. None justified another same-family page."
+    "decision": "The fresh export reports 1,030 impressions, four clicks, 0.388% CTR and average position 25.52. Its most actionable unresolved signal is discovery: the legacy WordPress-style sitemap shows two errors and a 2025 last download, while the canonical sitemap still shows an error and a pending 2023 state. Today's data-led work adds section-level crawl diagnostics without pretending to change the account. The vape-disposal, 510 and adult-use signals were already materially reinforced in the preceding releases, so none received another same-family page.",
+    "ignored_as_weak_or_irrelevant": "The Wife row had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were navigational; and the small vape, 510 and adult-use samples were already acted on. They were too weak, irrelevant or recently served to redirect the editorial portfolio."
   },
   "authority": {
-    "action": "Published two citation-ready assets: a packaging component/destination matrix and a Carmagnola cross-border official-record map; added reciprocal contextual links from established packaging, label, cultivar and evidence pages; and strengthened the carrier-ingredient, industrial-hemp and packaging lifecycle clusters. No outreach was sent and no weak outreach target was logged."
+    "action": "Published a citation-ready terminology boundary and emergency handoff asset using current CDC, DEA, Poison Control and FDA records; added five reciprocal contextual links across Delta-8, product-format, poisoning-response, emergency-handoff and health-evidence pages. No outreach was sent and no speculative opportunity was logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The new pages use product-neutral evidence screens and relevant internal paths; they name no merchant, live price, paid winner or controlled-substance transaction."
+    "reason": "No approved affiliate program or tracking ID is configured. The gift guide now routes readers to the exact comparison, return, accessibility or storage decision and preserves no purchase as a valid outcome; it names no merchant, model, price, rating, coupon or paid winner."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "All three new pages are intentionally image-free. The cultivar page explicitly withholds a photograph because a reusable licence and exact-lot chain were not established; matrices and records communicate the other subjects without ambiguous stock art. No product was linked, tested or ranked."
+    "note": "The new safety guide and changed gift guide are intentionally image-free. Stock imagery could falsely imply that appearance identifies a synthetic product, and no exact product was tested, ranked or linked. Existing shared social imagery remains unchanged."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/": "2026-12-22",
-    "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/": "2026-12-22",
-    "https://bigbudman.com/strains/carmagnola-industrial-hemp/": "2026-12-22",
-    "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/": "2026-12-22",
-    "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/": "2026-12-22",
-    "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/": "2026-12-22",
-    "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/": "2026-12-22",
-    "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-22",
-    "https://bigbudman.com/guides/": "2026-12-22",
-    "https://bigbudman.com/strains/": "2026-12-22",
-    "https://bigbudman.com/gear/": "2026-12-22",
-    "https://bigbudman.com/editorial-policy/": "2026-12-22",
-    "https://bigbudman.com/affiliate-disclosure/": "2026-12-22",
-    "https://bigbudman.com/updates/": "2026-12-22",
-    "https://bigbudman.com/site-index/": "2026-12-22"
+    "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/": "2026-12-23",
+    "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/": "2026-12-23",
+    "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/": "2026-12-23",
+    "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/": "2026-12-23",
+    "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/": "2026-12-23",
+    "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/": "2026-12-23",
+    "https://bigbudman.com/guides/cannabis-health-evidence-library/": "2026-12-23",
+    "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-23",
+    "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-23",
+    "https://bigbudman.com/guides/": "2026-12-23",
+    "https://bigbudman.com/gear/": "2026-12-23",
+    "https://bigbudman.com/editorial-policy/": "2026-12-23",
+    "https://bigbudman.com/affiliate-disclosure/": "2026-12-23",
+    "https://bigbudman.com/updates/": "2026-12-23",
+    "https://bigbudman.com/site-index/": "2026-12-23"
   },
   "surfaces": [
-    "packaging lifecycle matrix, local-acceptance record, claim decoder, privacy closeout, remedy and device-disposal paths and four reciprocal cluster links",
-    "Carmagnola cross-border record matrix, cultivar-to-product evidence chain and three reciprocal cultivar/identity links",
-    "carrier and inactive-ingredient route matrix, allergen screen, finished-formula record and three reciprocal label/format links",
-    "accessibility quick gates, empty-package acceptance test, first-year cost matrix and established-page source repair",
-    "guide, strain and gear hubs, homepage, affiliate disclosure, editorial policy, updates, site index, feed, search and canonical/legacy/index sitemap surfaces"
+    "synthetic-cannabinoid terminology matrix, emergency gate, product record and six reciprocal authority links",
+    "gift recipient brief, staged acceptance table, evidence handoff and qualified internal conversion paths",
+    "five section sitemaps, sitemap index, aggregate and legacy sitemap parity, robots declarations, discovery diagnostic, policy, hubs, updates, feed, search and content inventory"
   ]
 }

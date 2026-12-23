@@ -693,14 +693,44 @@ def main() -> int:
         index_tree = ET.parse(ROOT / "sitemap-index.xml")
         index_ns = {"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
         index_nodes = index_tree.findall(".//s:sitemap", index_ns)
-        if len(index_nodes) != 1:
-            failures.append(f"Sitemap index must contain exactly one canonical child sitemap; found {len(index_nodes)}")
-        else:
-            index_loc = index_nodes[0].findtext("s:loc", default="", namespaces=index_ns)
-            index_lastmod = index_nodes[0].findtext("s:lastmod", default="", namespaces=index_ns)
-            expected_batch_date = batch_date.strftime("%Y-%m-%d") if batch_date else ""
-            if index_loc != "https://bigbudman.com/sitemap.xml" or index_lastmod != expected_batch_date:
-                failures.append(f"Sitemap index record mismatch: found {index_loc} with {index_lastmod}")
+        expected_child_locs = [f"https://bigbudman.com/sitemap-{name}.xml" for name in ("core", "guides", "gear", "legal", "strains")]
+        index_locs = [node.findtext("s:loc", default="", namespaces=index_ns) for node in index_nodes]
+        index_lastmods = [node.findtext("s:lastmod", default="", namespaces=index_ns) for node in index_nodes]
+        expected_batch_date = batch_date.strftime("%Y-%m-%d") if batch_date else ""
+        if index_locs != expected_child_locs or index_lastmods != [expected_batch_date] * len(expected_child_locs):
+            failures.append(f"Sitemap index must contain the five dated section sitemaps in canonical order; found {list(zip(index_locs, index_lastmods))}")
+        child_sets = {}
+        for child_loc in expected_child_locs:
+            child_name = child_loc.rsplit("/", 1)[-1]
+            child_tree = ET.parse(ROOT / child_name)
+            child_pairs = [
+                (
+                    node.findtext("s:loc", default="", namespaces=ns),
+                    node.findtext("s:lastmod", default="", namespaces=ns),
+                )
+                for node in child_tree.findall(".//s:url", ns)
+            ]
+            child_urls = {loc for loc, _ in child_pairs}
+            if len(child_pairs) != len(child_urls):
+                failures.append(f"{child_name} contains duplicate URL records")
+            child_sets[child_name] = child_urls
+            for loc, lastmod in child_pairs:
+                if sitemap_dates.get(loc) != lastmod:
+                    failures.append(f"{child_name} lastmod differs from the aggregate sitemap for {loc}")
+        child_union = set().union(*child_sets.values())
+        child_total = sum(len(urls) for urls in child_sets.values())
+        if child_union != sitemap_urls or child_total != len(child_union):
+            failures.append("Section sitemaps must be non-overlapping and in exact URL-set parity with the aggregate sitemap")
+        expected_child_sets = {
+            "sitemap-guides.xml": {url for url in sitemap_urls if urlsplit(url).path.startswith("/guides/")},
+            "sitemap-gear.xml": {url for url in sitemap_urls if urlsplit(url).path.startswith("/gear/")},
+            "sitemap-legal.xml": {url for url in sitemap_urls if urlsplit(url).path.startswith("/legal/")},
+            "sitemap-strains.xml": {url for url in sitemap_urls if urlsplit(url).path.startswith("/strains/")},
+        }
+        expected_child_sets["sitemap-core.xml"] = sitemap_urls - set().union(*expected_child_sets.values())
+        for name, expected_urls in expected_child_sets.items():
+            if child_sets.get(name) != expected_urls:
+                failures.append(f"{name} does not match its canonical section URL set")
     except Exception as exc:
         failures.append(f"Invalid sitemap.xml: {exc}")
 
@@ -831,7 +861,7 @@ def main() -> int:
     except Exception as exc:
         failures.append(f"Invalid legal hub: {exc}")
 
-    for required in ["CNAME","robots.txt","sitemap.xml","sitemap-index.xml","sitemap.xsl","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","release-source-ledger.json","discovery-status.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
+    for required in ["CNAME","robots.txt","sitemap.xml","sitemap-index.xml","sitemap-core.xml","sitemap-guides.xml","sitemap-gear.xml","sitemap-legal.xml","sitemap-strains.xml","sitemap.xsl","index.php","feed.xml","site.webmanifest","publication-manifest.json","content-inventory.json","release-source-ledger.json","discovery-status.json","site-index/index.html","updates/index.html","assets/css/styles.css","assets/js/app.js","assets/js/app-20261110.js","assets/js/app-20261111.js","assets/js/app-20261129.js","assets/js/search-index.js","assets/images/og-card.png","assets/images/logo-full.webp","assets/images/logo-mark.svg","assets/images/strain-cbd-flower.webp","assets/images/strain-balanced-cannabinoids.webp"]:
         if not (ROOT/required).exists(): failures.append(f"Missing required file: {required}")
     try:
         sitemap_bytes = (ROOT / "sitemap.xml").read_bytes()
@@ -860,6 +890,17 @@ def main() -> int:
             or discovery_status.get("legacy_payload_matches_canonical") is not True
         ):
             failures.append("Discovery status does not match the canonical sitemap evidence")
+        expected_sections = []
+        for name in ("core", "guides", "gear", "legal", "strains"):
+            path = ROOT / f"sitemap-{name}.xml"
+            expected_sections.append({
+                "name": name,
+                "url": f"https://bigbudman.com/sitemap-{name}.xml",
+                "url_count": path.read_text(encoding="utf-8").count("<url>"),
+                "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            })
+        if discovery_status.get("section_sitemaps") != expected_sections or sum(item["url_count"] for item in expected_sections) != sitemap_url_count:
+            failures.append("Discovery status section-sitemap counts or hashes do not match the generated files")
         source_ledger = json.loads((ROOT / "release-source-ledger.json").read_text(encoding="utf-8"))
         ledger_entries = source_ledger.get("entries", [])
         manifest_pages = {entry.get("url") for entry in batch.get("pages", [])}
@@ -896,11 +937,14 @@ def main() -> int:
     try:
         pages = batch.get("pages", [])
         actual_urls = [item.get("url") for item in pages]
-        # A single supplemental legal bulletin may accompany the unchanged three-page daily release.
+        # Releases normally carry three new pages. December 23 deliberately
+        # uses one new authority page plus two material improvements because
+        # another same-family article would duplicate recently served intent.
         supplemental = batch.get("supplemental_legal_bulletin")
         allowed_count = 4 if supplemental == "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/" and actual_urls.count(supplemental) == 1 and batch.get("publication_date") == "2026-12-10" else 3
-        if batch.get("page_count") != len(pages) or len(pages) != allowed_count:
-            failures.append("Publication manifest must describe the three daily pages and, only for the dated legal supplement, one verified bulletin")
+        dec23_balanced = batch.get("publication_date") == "2026-12-23" and len(pages) == 1 and len(batch.get("improved_pages", [])) == 2 and len(batch.get("improvements", [])) == 3
+        if batch.get("page_count") != len(pages) or (len(pages) != allowed_count and not dec23_balanced):
+            failures.append("Publication manifest must describe three new pages, or the verified December 23 one-new/two-improved balanced release")
         if batch.get("publication_date") == "2026-11-22" and len(pages) != 3:
             failures.append("November 22 publication manifest must describe exactly three new pages")
         if batch.get("publication_date") == "2026-11-23" and len(pages) != 3:
@@ -2480,6 +2524,49 @@ def main() -> int:
             "Compare five honest options",
             "EPA: Consumer Confidence Reports",
             "No product, model, merchant, image, price, rating, or affiliate offer was tested, ranked, or endorsed",
+        )
+        # December 23 publishes one distinct authority guide, materially
+        # expands an established commercial-intent path, and turns the
+        # Search Console sitemap signal into section-level crawl diagnostics.
+        discovery_checks["guides/index.html"] = (
+            '"dateModified":"2026-12-23"',
+            "synthetic-cannabinoids-k2-spice-safety-guide/",
+            "Synthetic cannabinoids, K2 and Spice",
+        )
+        discovery_checks["gear/index.html"] = (
+            '"dateModified":"2026-12-23"',
+            "cannabis-accessory-gift-buying-guide/",
+            "Choose an accessory gift without guessing",
+        )
+        discovery_checks["guides/synthetic-cannabinoids-k2-spice-safety-guide/index.html"] = (
+            "Use the five-lane terminology map",
+            "Use the emergency gate before the terminology lesson",
+            "Rebuild the product record without handling experiments",
+            "CDC: Cannabis Frequently Asked Questions",
+            "Sources reviewed December 23, 2026",
+        )
+        discovery_checks["gear/cannabis-accessory-gift-buying-guide/index.html"] = (
+            "Use a recipient-owned brief before opening a product tab",
+            "Run a three-stage acceptance test inside the return window",
+            "Move one verified problem into one qualified path",
+            "Sources reviewed December 23, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["editorial-policy/index.html"] = (
+            "Policy reviewed December 23, 2026",
+            "December 23 synthetic-cannabinoid terminology, gift acceptance and section-sitemap protocol",
+            "non-overlapping section sitemaps",
+        )
+        discovery_checks["affiliate-disclosure/index.html"] = (
+            "Commercial status reviewed December 23, 2026",
+            "As of December 23, 2026",
+            "Active affiliate links: none",
+        )
+        discovery_checks["site-index/index.html"] = (
+            "December 23, 2026",
+            "five non-overlapping section sitemaps",
+            "sitemap-index.xml",
+            "cannot clear, resubmit or certify a sitemap",
         )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

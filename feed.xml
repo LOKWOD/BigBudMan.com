@@ -4,9 +4,81 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Synthetic Cannabinoids, K2 &amp; Spice Safety</title>
+    <id>https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/</id>
+    <link href="https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-23T00:00:00Z</published>
+    <summary>Separate plant cannabis, cannabinoid medicines, converted cannabinoids and K2/Spice; recognize an emergency and preserve the product record.</summary>
+  </entry>
+  <entry>
+    <title>Delta-8 THC: Label &amp; Safety Guide</title>
+    <id>https://bigbudman.com/guides/delta-8-thc-label-safety-guide/</id>
+    <link href="https://bigbudman.com/guides/delta-8-thc-label-safety-guide/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-09-28T00:00:00Z</published>
+    <summary>Identify delta-8 THC products, separate intoxicating effects from CBD marketing, check exact-lot evidence, and know when to stop, get help, or report a problem.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Product Formats: Route &amp; Label Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/</id>
+    <link href="https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-18T00:00:00Z</published>
+    <summary>Compare cannabis product formats by intended route, label unit, ingredients, equipment, storage and safety constraints.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Overconsumption: What to Do</title>
+    <id>https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/</id>
+    <link href="https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-09-20T00:00:00Z</published>
+    <summary>Too much cannabis or accidental exposure: emergency warning signs, Poison Control, product details to preserve, safer monitoring, and prevention.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Health Evidence Library</title>
+    <id>https://bigbudman.com/guides/cannabis-health-evidence-library/</id>
+    <link href="https://bigbudman.com/guides/cannabis-health-evidence-library/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-11-19T00:00:00Z</published>
+    <summary>Route a cannabis health question to the right evidence lane, official source, safety gate, product record, and clinician conversation.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
+    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
+    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-09-20T00:00:00Z</published>
+    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Emergency Care Handoff Record</title>
+    <id>https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/</id>
+    <link href="https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-06T00:00:00Z</published>
+    <summary>Build a fast cannabis exposure record for Poison Control, 911, urgent care, or the emergency department without delaying emergency help.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Accessory Return &amp; Warranty Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-10-13T00:00:00Z</published>
+    <summary>Compare cannabis accessory return terms, warranty coverage, recall identity, evidence, deadlines, support, and safe exit routes with a date checkpoint tool.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Accessory Gift-Buying Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <summary>Choose a cannabis accessory gift with recipient consent, exact-system fit, an unopened acceptance test, return evidence and a no-buy option.</summary>
+  </entry>
   <entry>
     <title>How to Dispose of Cannabis Vapes &amp; Cartridges</title>
     <id>https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/</id>
@@ -40,14 +112,6 @@
     <summary>Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.</summary>
   </entry>
   <entry>
-    <title>Cannabis Product Formats: Route &amp; Label Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/</id>
-    <link href="https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-12-18T00:00:00Z</published>
-    <summary>Compare cannabis product formats by intended route, label unit, ingredients, equipment, storage and safety constraints.</summary>
-  </entry>
-  <entry>
     <title>Cannabis Packaging Recycling &amp; Disposal Guide</title>
     <id>https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/</id>
     <link href="https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/"/>
@@ -72,14 +136,6 @@
     <summary>Build a printable cannabis inventory and label system that preserves original packaging, lot identity, dates, storage location, receipts, and recall evidence.</summary>
   </entry>
   <entry>
-    <title>Cannabis Gear Comparison &amp; Cost Calculator</title>
-    <id>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</id>
-    <link href="https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-09-20T00:00:00Z</published>
-    <summary>Compare three cannabis accessories by exact model, first-year cost, ownership cost, cost per use, fit, materials, care, support, warranty, and recalls.</summary>
-  </entry>
-  <entry>
     <title>Cannabis Edible Allergen &amp; Ingredient Guide</title>
     <id>https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/</id>
     <link href="https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/"/>
@@ -102,14 +158,6 @@
     <updated>2026-12-22T00:00:00Z</updated>
     <published>2026-12-22T00:00:00Z</published>
     <summary>Read cannabis and CBD carrier oils, inactive ingredients, flavors, sweeteners, allergens and route claims without mistaking formulation for approval or effect.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Accessory Return &amp; Warranty Guide</title>
-    <id>https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/</id>
-    <link href="https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-10-13T00:00:00Z</published>
-    <summary>Compare cannabis accessory return terms, warranty coverage, recall identity, evidence, deadlines, support, and safe exit routes with a date checkpoint tool.</summary>
   </entry>
   <entry>
     <title>Accessible Cannabis Tools Buying Guide</title>
@@ -198,53 +246,5 @@
     <updated>2026-12-21T00:00:00Z</updated>
     <published>2026-11-23T00:00:00Z</published>
     <summary>Białobrzeskie hemp field note: compare three university trials without turning one site-year into a seed, yield, compliance, or product promise.</summary>
-  </entry>
-  <entry>
-    <title>Autoflower vs Photoperiod Cannabis Seeds</title>
-    <id>https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/</id>
-    <link href="https://bigbudman.com/guides/autoflower-vs-photoperiod-cannabis-seed-buying-guide/"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <published>2026-12-20T00:00:00Z</published>
-    <summary>Compare autoflower and photoperiod cannabis seed claims by flowering evidence, seller, lot, space, schedule, controls, records and total system cost.</summary>
-  </entry>
-  <entry>
-    <title>510 Vape Battery Compatibility &amp; Safety Guide</title>
-    <id>https://bigbudman.com/gear/510-thread-vape-battery-safety/</id>
-    <link href="https://bigbudman.com/gear/510-thread-vape-battery-safety/"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Compare 510 vape batteries by cartridge support, controls, charging input, lockout, warranty, recalls, replacement parts and verified disposal.</summary>
-  </entry>
-  <entry>
-    <title>NY Cannabis Seeds &amp; Clones Buying Guide</title>
-    <id>https://bigbudman.com/guides/new-york-cannabis-seed-clone-buying-guide/</id>
-    <link href="https://bigbudman.com/guides/new-york-cannabis-seed-clone-buying-guide/"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <published>2026-10-31T00:00:00Z</published>
-    <summary>Compare New York cannabis seeds and clones by legal seller, source identity, plant-health evidence, care records, plant count, and acceptance checks.</summary>
-  </entry>
-  <entry>
-    <title>How to Read Cannabis Research: Study Checklist</title>
-    <id>https://bigbudman.com/guides/cannabis-research-study-reading-checklist/</id>
-    <link href="https://bigbudman.com/guides/cannabis-research-study-reading-checklist/"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <published>2026-11-21T00:00:00Z</published>
-    <summary>Read a cannabis study without overclaiming it: identify the design, population, product, route, outcome, result, harms, conflicts, and transfer limits.</summary>
-  </entry>
-  <entry>
-    <title>Full-Spectrum vs Broad-Spectrum CBD vs Isolate</title>
-    <id>https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/</id>
-    <link href="https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Compare full-spectrum, broad-spectrum, and CBD isolate labels; verify THC, ingredients, batch reports, units, drug-testing risk, and unsupported health claims.</summary>
-  </entry>
-  <entry>
-    <title>First Legal Cannabis Purchase Planner</title>
-    <id>https://bigbudman.com/start-here/</id>
-    <link href="https://bigbudman.com/start-here/"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Plan a first legal cannabis purchase by purpose, format, label, source, total cost, storage, transportation, and a no-pressure exit.</summary>
   </entry>
 </feed>
