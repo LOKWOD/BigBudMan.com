@@ -943,8 +943,16 @@ def main() -> int:
         supplemental = batch.get("supplemental_legal_bulletin")
         allowed_count = 4 if supplemental == "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/" and actual_urls.count(supplemental) == 1 and batch.get("publication_date") == "2026-12-10" else 3
         dec23_balanced = batch.get("publication_date") == "2026-12-23" and len(pages) == 1 and len(batch.get("improved_pages", [])) == 2 and len(batch.get("improvements", [])) == 3
-        if batch.get("page_count") != len(pages) or (len(pages) != allowed_count and not dec23_balanced):
-            failures.append("Publication manifest must describe three new pages, or the verified December 23 one-new/two-improved balanced release")
+        portfolio = pages + batch.get("improved_pages", [])
+        balanced = (
+            batch.get("release_format") == "three-improvements"
+            and 1 <= len(pages) <= len(portfolio) == 3
+            and len({item.get("url") for item in portfolio}) == 3
+            and len(batch.get("improvements", [])) == 3
+            and {item.get("portfolio_label") for item in portfolio} == {"Data-led", "Authority-expansion", "Exploration"}
+        )
+        if batch.get("page_count") != len(pages) or (len(pages) != allowed_count and not dec23_balanced and not balanced):
+            failures.append("Publication manifest must describe three new pages or a verified three-improvement portfolio")
         if batch.get("publication_date") == "2026-11-22" and len(pages) != 3:
             failures.append("November 22 publication manifest must describe exactly three new pages")
         if batch.get("publication_date") == "2026-11-23" and len(pages) != 3:
@@ -2529,12 +2537,12 @@ def main() -> int:
         # expands an established commercial-intent path, and turns the
         # Search Console sitemap signal into section-level crawl diagnostics.
         discovery_checks["guides/index.html"] = (
-            '"dateModified":"2026-12-23"',
+            '"dateModified":"' + batch.get("publication_date", "") + '"',
             "synthetic-cannabinoids-k2-spice-safety-guide/",
             "Synthetic cannabinoids, K2 and Spice",
         )
         discovery_checks["gear/index.html"] = (
-            '"dateModified":"2026-12-23"',
+            '"dateModified":"' + batch.get("publication_date", "") + '"',
             "cannabis-accessory-gift-buying-guide/",
             "home-grow-circulation-fan-airflow-buying-guide/",
             "Choose an accessory gift without guessing",
@@ -2582,11 +2590,21 @@ def main() -> int:
             "Active affiliate links: none",
         )
         discovery_checks["site-index/index.html"] = (
-            "December 23, 2026",
+            datetime.strptime(batch["publication_date"], "%Y-%m-%d").strftime("%B %d, %Y"),
             "five non-overlapping section sitemaps",
             "sitemap-index.xml",
             "cannot clear, resubmit or certify a sitemap",
         )
+        if batch.get("publication_date") == "2026-12-24":
+            discovery_checks["guides/why-cannabis-flower-turns-purple/index.html"] = (
+                "What two studies actually measured", "Pink Pepper", "2026-12-24",
+            )
+            discovery_checks["legal/cannabis-federal-property-rules-guide/index.html"] += (
+                "The federal-building citation changed", "2026-00927.htm", "section-139.45",
+            )
+            discovery_checks["gear/cannabis-label-magnifier-task-light-buying-guide/index.html"] += (
+                "Try the same label with three setups", "<summary>Check the mock label transcription</summary>",
+            )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")
             for marker in markers:

@@ -1,115 +1,73 @@
 {
-  "generated": "2026-12-23",
-  "scope_note": "Primary and authoritative sources materially reviewed for the December 23 release. The ledger cannot identify an unknown product, diagnose or treat an exposure, establish the law for a compound, certify an accessory's fit or safety, preserve a seller remedy, submit a sitemap in Search Console or prove crawl and index status. Use emergency services and Poison Control for urgent exposure questions; verify exact products, policies and account state with the responsible source.",
+  "generated": "2026-12-24",
+  "scope_note": "Sources reviewed for the December 24 release; exact page and source roles are listed below.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-23",
+      "page": "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+      "label": "Exploration",
+      "reviewed": "2026-12-24",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/cannabis/faq/",
-          "role": "Current K2/Spice terminology, severe-effect and emergency-response boundaries"
+          "url": "https://www.mdpi.com/2076-3921/12/7/1393",
+          "role": "Measured pigments in selected tissue samples and explored expression of candidate genes. It did not test retail label accuracy or consumer effects."
         },
         {
-          "url": "https://www.dea.gov/factsheets/spice-k2-synthetic-marijuana",
-          "role": "Current federal fact sheet for names, forms and reported effects"
-        },
-        {
-          "url": "https://www.poison.org/articles/dangers-of-illegal-spice-and-bath-salts",
-          "role": "National poison-center exposure response and 1-800-222-1222 route"
-        },
-        {
-          "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-blood-establishments-regarding-brodifacoum-contamination-synthetic",
-          "role": "Historical contamination example and explicit date boundary"
+          "url": "https://www.mdpi.com/2223-7747/15/24/4047",
+          "role": "Compared visual scores with chemical measurements within a single breeding population. The authors caution against generalizing those relationships."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-23",
+      "page": "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-24",
       "official_sources": [
         {
-          "url": "https://consumer.ftc.gov/articles/buying-online-marketplace",
-          "role": "Seller identity, refund, payment and marketplace-help checks"
+          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision",
+          "role": "Context for magnification, lighting and vision rehabilitation; not a product ranking."
         },
         {
-          "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns",
-          "role": "Gift return, receipt, condition and policy boundaries"
+          "url": "https://consumer.ftc.gov/articles/warranties",
+          "role": "Keep the written warranty distinct from the seller\u2019s return policy."
         },
         {
           "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-product recall and remedy lookup"
-        },
-        {
-          "url": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
-          "role": "Battery storage, damage and end-of-life boundaries"
+          "role": "Search the exact manufacturer and model."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/editorial-policy/",
+      "page": "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
       "label": "Data-led",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/cannabis/faq/",
-          "role": "Current public-health boundary used for terminology and emergency claims"
+          "url": "https://www.ecfr.gov/current/title-6/chapter-I/part-139/subpart-B/section-139.45",
+          "role": "Read the drug provision itself, including its exact authorization language."
         },
         {
-          "url": "https://www.sitemaps.org/protocol.html",
-          "role": "Sitemap index, URL-set and same-site protocol rules"
+          "url": "https://www.ecfr.gov/current/title-6/chapter-I/part-139",
+          "role": "Read applicability and definitions before applying the section to a site."
         },
         {
-          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
-          "role": "Search-engine documentation for sitemap index and child sitemap structure"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/anka-industrial-hemp/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-23",
-      "official_sources": [
-        {
-          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/plants_land_water/hemp/documents/guidance%20for%20fiber%20and%20grain%20varieties.pdf",
-          "role": "Pennsylvania program criteria and posted Anka test summary"
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-20/html/2026-00927.htm",
+          "role": "Explains why the former federal-property conduct citation is no longer the right starting point."
         },
         {
-          "url": "https://dbr.ri.gov/sites/g/files/xkgbur696/files/2025-02/Hemp%20Approved%20Cultivar%20List_022025%20%281%29.pdf",
-          "role": "Rhode Island Anka grain/fiber listing and performance-based sampling context"
+          "url": "https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.35",
+          "role": "Park-area rules for possession, delivery and intoxication."
         },
         {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/questions-and-answers/performance-based-sampling",
-          "role": "USDA performance-based sampling evidence and confidence boundaries"
+          "url": "https://www.nps.gov/dena/learn/management/lawsandpolicies.htm",
+          "role": "Example of a park's own visitor guidance; check the unit you will actually visit."
         },
         {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/frequently-asked-questions-faq",
-          "role": "Current federal licensing, sampling and total-THC framework"
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-23",
-      "official_sources": [
-        {
-          "url": "https://www.cpsc.gov/node/66726",
-          "role": "Current portable-fan placement and cord safety"
+          "url": "https://www.publichealth.va.gov/marijuana.asp",
+          "role": "Separates eligibility and clinical conversations from possession on VA grounds."
         },
         {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Exact-product recall and remedy lookup"
-        },
-        {
-          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212",
-          "role": "Workplace blade-guarding hazard boundary, explicitly not presented as home certification"
-        },
-        {
-          "url": "https://www.energy.gov/cmei/buildings/articles/ceiling-fan-tp-nopr",
-          "role": "Federal air-circulating fan test and performance-representation context"
+          "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products",
+          "role": "Product-specific scheduling scope; it is not a visitor pass."
         }
       ]
     }

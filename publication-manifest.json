@@ -1,110 +1,81 @@
 {
-  "publication_date": "2026-12-23",
-  "page_count": 3,
+  "publication_date": "2026-12-24",
+  "release_format": "three-improvements",
+  "page_count": 1,
   "pages": [
     {
-      "title": "Synthetic Cannabinoids, K2 & Spice: Safety Guide",
-      "url": "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
+      "url": "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+      "title": "Why Cannabis Flower Turns Purple",
       "department": "guides",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "distinguish plant cannabis, approved cannabinoid medicines, converted cannabinoids and K2/Spice while using a safe emergency and evidence-preservation workflow"
-    },
-    {
-      "title": "Anka Industrial Hemp Cultivar Field Note",
-      "url": "https://bigbudman.com/strains/anka-industrial-hemp/",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "understand what Pennsylvania and Rhode Island program records establish about Anka without treating cultivar, seed lot, crop sample or finished product as interchangeable"
-    },
-    {
-      "title": "Home-Grow Circulation Fan & Airflow Buying Guide",
-      "url": "https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/",
-      "department": "gear",
       "portfolio_label": "Exploration",
-      "search_intent": "choose a circulation fan by airflow role, guarded and stable fit, documented controls, cleaning burden, recall evidence and return-safe acceptance"
+      "search_intent": "Understand pigmentation and what flower color cannot tell you"
     }
   ],
   "improved_pages": [
     {
-      "title": "Cannabis Accessory Gift-Buying Guide",
-      "url": "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
-      "department": "gear",
-      "portfolio_label": "Exploration",
-      "search_intent": "choose a cannabis accessory gift through recipient consent, exact-system fit, staged acceptance, return evidence and a no-buy option"
+      "url": "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+      "title": "Cannabis on Federal Property: 2026 Rules Guide",
+      "department": "legal",
+      "portfolio_label": "Data-led",
+      "search_intent": "Verify the current rule for a specific federal property before arrival"
     },
     {
-      "title": "Editorial Policy and Source Integrity",
-      "url": "https://bigbudman.com/editorial-policy/",
-      "department": "trust",
-      "portfolio_label": "Data-led",
-      "search_intent": "document synthetic-cannabinoid source boundaries, gift acceptance methodology and non-overlapping section-sitemap diagnostics"
+      "url": "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
+      "title": "Cannabis Label Magnifier & Light Guide",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Compare phone zoom, lighting and optical aids with a repeatable reading test before buying"
     }
   ],
   "improvements": [
     {
-      "portfolio_label": "Authority-expansion",
-      "name": "Published a citation-ready five-lane synthetic-cannabinoid terminology map, identity record and emergency gate backed by current CDC, DEA, Poison Control and FDA sources"
-    },
-    {
-      "portfolio_label": "Authority-expansion",
-      "name": "Added an evidence-bounded Anka field note that keeps dated state variety records, seed lot, official crop sample and finished-product authority in separate lanes"
-    },
-    {
-      "portfolio_label": "Exploration",
-      "name": "Added a product-neutral circulation-fan requirements card, claim-comparison table, stable-mount screen, clean acceptance test and maintenance record"
-    },
-    {
-      "portfolio_label": "Exploration",
-      "name": "Materially expanded the accessory gift guide with a recipient-owned brief, staged acceptance test, evidence handoff and qualified non-affiliate conversion paths"
-    },
-    {
       "portfolio_label": "Data-led",
-      "name": "Replaced the nominal one-child sitemap index with five non-overlapping section sitemaps while retaining the aggregate canonical and legacy-compatible sitemap payloads"
+      "name": "Corrected the federal-property conduct citation and added a site-by-site rule and visitor-contact map."
+    },
+    {
+      "portfolio_label": "Authority-expansion",
+      "name": "Added a mock-label transcription drill, no-buy baseline and comparison handoff to the label-reading gear guide."
+    },
+    {
+      "portfolio_label": "Exploration",
+      "name": "Published a primary-research guide to purple cannabis pigments and the limits of visible color."
     }
   ],
   "search_console": {
-    "report_generated": "2026-12-16",
-    "window": "2026-11-16 through 2026-12-13",
-    "decision": "The fresh export reports 1,030 impressions, four clicks, 0.388% CTR and average position 25.52. Its most actionable unresolved signal is discovery: the legacy WordPress-style sitemap shows two errors and a 2025 last download, while the canonical sitemap still shows an error and a pending 2023 state. Today's data-led work adds section-level crawl diagnostics without pretending to change the account. The vape-disposal, 510 and adult-use signals were already materially reinforced in the preceding releases, so none received another same-family page.",
-    "ignored_as_weak_or_irrelevant": "The Wife row had five impressions and one click; Illinois and blood-donation rows were single-impression noise; about/contact/editorial rows were navigational; and the small vape, 510 and adult-use samples were already acted on. They were too weak, irrelevant or recently served to redirect the editorial portfolio."
+    "report_generated": "2026-12-23",
+    "window": "2026-11-23 through 2026-12-20",
+    "decision": "The federal-property guide had 35 impressions and one click at mean position 5.6; related assisted housing had 33 impressions and one click at 9.5. Improve the first URL in place and route housing intent to the existing housing page. This is a modest signal, not evidence of a conversion lift.",
+    "ignored_as_weak_or_irrelevant": "Zkittlez (2 impressions), The Wife (5), and a one-impression 510 comparison query did not justify new coverage. The sitemap report predates the December 23 section split; did not interpret legacy errors as a regression."
   },
   "authority": {
-    "action": "Published citation-ready terminology and Anka program-record assets using current public-health, federal and state primary sources; added eleven reciprocal contextual links across safety, cultivar-identity and home-grow equipment clusters. No outreach was sent and no speculative opportunity was logged."
+    "action": "Compared two primary pigment studies against the decisions a reader can actually make; added reciprocal flower, cultivar and batch-evidence links. No outreach opportunities logged."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved affiliate program or tracking ID is configured. The new gear guide routes readers to exact ventilation, monitoring, electrical-load and remedy decisions and preserves no purchase as a valid outcome; it names no merchant, model, price, rating, coupon or paid winner."
+    "reason": "No approved affiliate IDs. Route successful fit tests into the existing gear comparison and return tools, including no-buy."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "All three new pages and the changed gift guide are intentionally image-free. A generic plant image would not authenticate Anka, appearance cannot identify a synthetic product, and no exact fan or accessory was tested, ranked or linked. Existing shared social imagery remains unchanged."
+    "note": "No image placements changed; photo-free to avoid representing an exact batch or tested product."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/": "2026-12-23",
-    "https://bigbudman.com/strains/anka-industrial-hemp/": "2026-12-23",
-    "https://bigbudman.com/gear/home-grow-circulation-fan-airflow-buying-guide/": "2026-12-23",
-    "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/": "2026-12-23",
-    "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/": "2026-12-23",
-    "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/": "2026-12-23",
-    "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/": "2026-12-23",
-    "https://bigbudman.com/guides/cannabis-emergency-care-handoff-record/": "2026-12-23",
-    "https://bigbudman.com/guides/cannabis-health-evidence-library/": "2026-12-23",
-    "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/": "2026-12-23",
-    "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-23",
-    "https://bigbudman.com/guides/": "2026-12-23",
-    "https://bigbudman.com/strains/": "2026-12-23",
-    "https://bigbudman.com/gear/": "2026-12-23",
-    "https://bigbudman.com/editorial-policy/": "2026-12-23",
-    "https://bigbudman.com/affiliate-disclosure/": "2026-12-23",
-    "https://bigbudman.com/updates/": "2026-12-23",
-    "https://bigbudman.com/site-index/": "2026-12-23"
+    "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/": "2026-12-24",
+    "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/": "2026-12-24",
+    "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/": "2026-12-24",
+    "https://bigbudman.com/guides/": "2026-12-24",
+    "https://bigbudman.com/gear/": "2026-12-24",
+    "https://bigbudman.com/legal/": "2026-12-24",
+    "https://bigbudman.com/updates/": "2026-12-24",
+    "https://bigbudman.com/site-index/": "2026-12-24",
+    "https://bigbudman.com/guides/flower/": "2026-12-24",
+    "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-24",
+    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-24"
   },
   "surfaces": [
-    "synthetic-cannabinoid terminology matrix, emergency gate and product record",
-    "Anka program-record matrix, cultivar-to-product evidence chain and reciprocal cultivar links",
-    "circulation-fan requirements card, fit and claim tables, acceptance test, maintenance record and reciprocal gear links",
-    "gift recipient brief, staged acceptance table, evidence handoff and qualified internal conversion paths",
-    "five section sitemaps, sitemap index, aggregate and legacy sitemap parity, robots declarations, discovery diagnostic, policy, guides/strains/gear hubs, homepage, updates, feed, search and content inventory"
+    "guide, gear and legal hubs",
+    "site index, search index and Atom",
+    "section and aggregate sitemaps",
+    "source ledger and content inventory"
   ]
 }

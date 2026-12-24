@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 443,
+  "page_count": 444,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -185,7 +185,7 @@
       "core_angle": "Search 68 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -400,6 +400,7 @@
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
@@ -586,6 +587,7 @@
         "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/",
+        "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/",
@@ -794,10 +796,10 @@
       "slug": "gear/cannabis-label-magnifier-task-light-buying-guide",
       "title": "Cannabis Label Magnifier & Light Guide",
       "topic": "Cannabis label magnifier and task light buying guide",
-      "core_angle": "Compare a magnifier or task light for cannabis labels, lots, QR codes, controls, and package condition by working distance, field of view, glare, fit, and cost.",
+      "core_angle": "Test a phone, task light or magnifier on a sample label before buying. Compare glare, reading errors, working distance, and hands-free fit.",
       "department": "gear",
       "published": "2026-11-04",
-      "updated": "2026-11-16",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
@@ -809,6 +811,8 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
+        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/guides/read-a-label/"
@@ -2078,7 +2082,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -2244,6 +2248,7 @@
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/responsible-use/",
         "https://bigbudman.com/start-here/"
       ]
@@ -2965,7 +2970,7 @@
       "core_angle": "Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.",
       "department": "guides",
       "published": "2026-09-19",
-      "updated": "2026-12-14",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
@@ -3000,6 +3005,7 @@
         "https://bigbudman.com/guides/terpenes/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
         "https://bigbudman.com/strains/anka-industrial-hemp/",
@@ -3036,6 +3042,7 @@
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
@@ -3806,6 +3813,7 @@
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/terpenes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/updates/"
@@ -4837,6 +4845,7 @@
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/terpenes/",
         "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -5185,13 +5194,14 @@
       "core_angle": "Translate cannabis strain, cultivar, variety, accession, chemotype, chemovar, batch, lot, and product into the evidence each term can and cannot carry.",
       "department": "guides",
       "published": "2026-11-16",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/cbg-dominant-cannabis-chemotype-guide/",
         "https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/anka-industrial-hemp/",
         "https://bigbudman.com/strains/arkryder-hemp/",
@@ -5214,6 +5224,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/anka-industrial-hemp/",
         "https://bigbudman.com/strains/baox-hemp/",
@@ -5975,13 +5986,14 @@
       "core_angle": "Compare cannabis flower by legal source, package and lot match, dates, lab evidence, condition, aroma, storage fit, smoke exposure, and total ownership needs.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-10",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/",
         "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
         "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -5995,6 +6007,7 @@
         "https://bigbudman.com/guides/cannabis-pre-roll-infused-label-buying-guide/",
         "https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/",
         "https://bigbudman.com/guides/terpenes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
@@ -6921,6 +6934,31 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+      "slug": "guides/why-cannabis-flower-turns-purple",
+      "title": "Why Cannabis Flower Turns Purple",
+      "topic": "Flower chemistry and visual evidence",
+      "core_angle": "Learn what anthocyanins can explain about purple cannabis, why tissue and lighting matter, and why flower color cannot verify potency, freshness, or safety.",
+      "department": "guides",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/flower/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
+        "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/flower/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/legal/",
       "slug": "legal",
       "title": "Cannabis Laws in All 50 States (2026)",
@@ -6928,7 +6966,7 @@
       "core_angle": "Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-12-10",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
@@ -7186,10 +7224,10 @@
       "slug": "legal/cannabis-federal-property-rules-guide",
       "title": "Cannabis on Federal Property: 2026 Rules Guide",
       "topic": "Federal-property cannabis jurisdiction guide",
-      "core_angle": "Identify federal property and agency rules before carrying cannabis into a national park, federal building, courthouse, military installation or other site.",
+      "core_angle": "Check cannabis rules before visiting a national park, federal building, courthouse or VA site. Find current DHS rules and the right property contact.",
       "department": "legal",
       "published": "2026-10-11",
-      "updated": "2026-12-16",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-camping-hiking-outdoor-trip-safety-checklist/",
@@ -8601,7 +8639,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -8841,6 +8879,7 @@
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alabama/",
         "https://bigbudman.com/legal/alaska/",
@@ -12403,7 +12442,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -12636,6 +12675,7 @@
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
+        "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/alabama/",
         "https://bigbudman.com/legal/alaska/",
         "https://bigbudman.com/legal/arizona/",
