@@ -2749,15 +2749,18 @@ for _strain_page in STRAIN_PAGES:
         ]
 
 
-from content_dec24 import DATE as DEC24_DATE, LEDGER as DEC24_LEDGER, PUBLICATION as DEC24_PUBLICATION, PURPLE_GUIDE, update_article as dec24_update_article
+from content_dec24 import DATE as DEC24_DATE, PURPLE_GUIDE, update_article as dec24_update_article
+from content_dec24_completion import COMPLETE_LEDGER as DEC24_LEDGER, COMPLETE_PUBLICATION as DEC24_PUBLICATION, GIFT_PAGE, SKY_PAGE, SKY_RECORD, connect as dec24_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
 from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
 GUIDE_PAGES = [amend_hemp(item) for item in GUIDE_PAGES]
 OTHER_ARTICLES = [amend_hemp(item) for item in OTHER_ARTICLES] + [BULLETIN]
 STRAIN_PAGES = [amend_hemp(item) for item in STRAIN_PAGES]
-GUIDE_PAGES = [dec24_update_article(item) for item in GUIDE_PAGES] + [PURPLE_GUIDE]
-OTHER_ARTICLES = [dec24_update_article(item) for item in OTHER_ARTICLES]
+GUIDE_PAGES = [dec24_connect(dec24_update_article(item)) for item in GUIDE_PAGES] + [PURPLE_GUIDE, GIFT_PAGE]
+OTHER_ARTICLES = [dec24_connect(dec24_update_article(item)) for item in OTHER_ARTICLES]
+STRAINS = STRAINS + [SKY_RECORD]
+STRAIN_PAGES = [dec24_connect(item) for item in STRAIN_PAGES] + [SKY_PAGE]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -3041,6 +3044,7 @@ def render_guides_hub() -> tuple[Page,str]:
     page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC24_DATE,kind="website")
     p="../"
     cards="".join([
+      card("guides/dispensary-gift-card-store-credit-guide/","CONSUMER + STORED VALUE","Dispensary gift cards and store credit","Identify the issuer, reconstruct the balance and protect the claim code when a refund or gift balance is unclear.",prefix=p),
       card("guides/synthetic-cannabinoids-k2-spice-safety-guide/","SAFETY + PRODUCT IDENTITY","Synthetic cannabinoids, K2 and Spice","Separate plant cannabis, approved cannabinoid medicines, converted cannabinoids, K2/Spice and unknown products; use the emergency gate before the terminology lesson.","alert",p),
       card("guides/why-cannabis-flower-turns-purple/","FLOWER COLOR + EVIDENCE","Why cannabis flower turns purple","Learn which pigments can color flower, then separate visual clues from potency, freshness and contamination evidence.","leaf",p),
       card("guides/cannabis-carrier-oils-inactive-ingredients-label-guide/","CBD + LABELS","Cannabis and CBD carrier oils","Read carrier oils, inactive ingredients, flavors, sweeteners, allergens, route, lot and the complete finished formula without upgrading familiar ingredients into approval or effect claims.","tag",p),

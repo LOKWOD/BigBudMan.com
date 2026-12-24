@@ -70,6 +70,40 @@
           "role": "Product-specific scheduling scope; it is not a visitor pass."
         }
       ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-24",
+      "official_sources": [
+        {
+          "url": "https://www.uvm.edu/d10-files/documents/2024-08/2022_Hemp_Flower_Variety_Trial.pdf",
+          "role": "Tables 2 and 9 identify the entry and its dry-matter cannabinoid results; the methods and results describe the field design and sample basis."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
+      "label": "Exploration",
+      "reviewed": "2026-12-24",
+      "official_sources": [
+        {
+          "url": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
+          "role": "How to recognize a code demand, contact the issuer and preserve evidence."
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.20",
+          "role": "Definitions, exclusions and federal requirements where the instrument is covered."
+        },
+        {
+          "url": "https://dos.ny.gov/node/65481",
+          "role": "An example of date-dependent state protections, not a ruling about a particular cannabis retailer."
+        },
+        {
+          "url": "https://cannabis.ny.gov/dispensary-location-verification",
+          "role": "An official retailer identity check, not a gift-card approval or guarantee."
+        }
+      ]
     }
   ]
 }

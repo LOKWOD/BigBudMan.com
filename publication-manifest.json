@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-24",
-  "release_format": "three-improvements",
-  "page_count": 1,
+  "release_format": "three-new-pages",
+  "page_count": 3,
   "pages": [
     {
       "url": "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Understand pigmentation and what flower color cannot tell you"
+    },
+    {
+      "url": "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
+      "title": "Sky Temple CBD Hemp Field Note",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Identify Sky Temple CBD hemp and interpret its specific field-trial measurements without applying them to a retail lot."
+    },
+    {
+      "url": "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
+      "title": "Dispensary Gift Cards & Store Credit Guide",
+      "department": "guides",
+      "portfolio_label": "Exploration",
+      "search_intent": "Resolve a stored-value balance, missing credit or gift card concern without exposing a claim code."
     }
   ],
   "improved_pages": [
@@ -48,7 +62,7 @@
     "ignored_as_weak_or_irrelevant": "Zkittlez (2 impressions), The Wife (5), and a one-impression 510 comparison query did not justify new coverage. The sitemap report predates the December 23 section split; did not interpret legacy errors as a regression."
   },
   "authority": {
-    "action": "Compared two primary pigment studies against the decisions a reader can actually make; added reciprocal flower, cultivar and batch-evidence links. No outreach opportunities logged."
+    "action": "Compared two primary pigment studies against the decisions a reader can actually make; added reciprocal flower, cultivar and batch-evidence links. No outreach opportunities logged. Added a citable UVM field-trial interpretation table with linked CBD/CBDA and lot-report evidence, plus a balance-dispute worksheet and reciprocal stored-value references."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -70,12 +84,16 @@
     "https://bigbudman.com/site-index/": "2026-12-24",
     "https://bigbudman.com/guides/flower/": "2026-12-24",
     "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/": "2026-12-24",
-    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-24"
+    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-24",
+    "https://bigbudman.com/strains/sky-temple-cbd-hemp/": "2026-12-24",
+    "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/": "2026-12-24"
   },
   "surfaces": [
     "guide, gear and legal hubs",
     "site index, search index and Atom",
     "section and aggregate sitemaps",
-    "source ledger and content inventory"
+    "source ledger and content inventory",
+    "strain hub and CBD field-note links",
+    "stored-value and receipt contextual links"
   ]
 }

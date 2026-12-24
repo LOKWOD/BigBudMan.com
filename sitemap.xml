@@ -203,6 +203,7 @@
   <url><loc>https://bigbudman.com/guides/cbg-products-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cbn-products-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/delta-8-thc-label-safety-guide/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/edibles/</loc><lastmod>2026-12-10</lastmod></url>
@@ -410,6 +411,7 @@
   <url><loc>https://bigbudman.com/strains/santiam-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/sfv-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/skunk-1/</loc><lastmod>2026-08-26</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/sky-temple-cbd-hemp/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://bigbudman.com/strains/skywalker-og/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/slurricane/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/sour-brulee/</loc><lastmod>2026-12-10</lastmod></url>

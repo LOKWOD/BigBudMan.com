@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-24",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 444,
+  "page_count": 446,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -373,6 +373,7 @@
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -2217,6 +2218,7 @@
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
         "https://bigbudman.com/guides/edibles/",
@@ -3027,6 +3029,7 @@
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/santiam-hemp/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/stem-cell-cbg/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
@@ -3424,6 +3427,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -3432,6 +3436,7 @@
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
     },
@@ -3450,6 +3455,7 @@
         "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/site-index/",
@@ -3460,6 +3466,7 @@
         "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/",
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
         "https://bigbudman.com/legal/shop-legal/"
       ]
@@ -5620,6 +5627,7 @@
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/santiam-hemp/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
@@ -5759,6 +5767,7 @@
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/chemberry/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/updates/"
       ],
@@ -5766,7 +5775,8 @@
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/read-a-label/",
-        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/"
       ]
     },
     {
@@ -5867,6 +5877,29 @@
         "https://bigbudman.com/guides/cannabis-product-complaint-adverse-event-reporting/",
         "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
+      "slug": "guides/dispensary-gift-card-store-credit-guide",
+      "title": "Dispensary Gift Cards & Store Credit Guide",
+      "topic": "Consumer guide to stored value and dispensary refunds",
+      "core_angle": "Already holding a dispensary gift card or return credit? Verify the issuer, protect the PIN and document the balance, limits and lost-card options.",
+      "department": "guides",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
+        "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
+        "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
+        "https://bigbudman.com/legal/new-york/"
       ]
     },
     {
@@ -8109,6 +8142,7 @@
       "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
@@ -8848,6 +8882,7 @@
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
         "https://bigbudman.com/guides/edibles/",
@@ -9052,6 +9087,7 @@
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sfv-og/",
         "https://bigbudman.com/strains/skunk-1/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/skywalker-og/",
         "https://bigbudman.com/strains/slurricane/",
         "https://bigbudman.com/strains/sour-brulee/",
@@ -9121,9 +9157,9 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "143 Cannabis Strain Field Notes",
+      "title": "144 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 143 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 144 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
       "updated": "2026-12-23",
@@ -9245,6 +9281,7 @@
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sfv-og/",
         "https://bigbudman.com/strains/skunk-1/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/skywalker-og/",
         "https://bigbudman.com/strains/slurricane/",
         "https://bigbudman.com/strains/sour-brulee/",
@@ -9835,6 +9872,7 @@
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/updates/"
@@ -9843,6 +9881,7 @@
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/strains/sour-special-sauce/"
       ]
@@ -11699,6 +11738,29 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
+      "slug": "strains/sky-temple-cbd-hemp",
+      "title": "Sky Temple CBD Hemp Field Note",
+      "topic": "CBD cultivar field note",
+      "core_angle": "Find Sky Temple in the 2022 Vermont hemp trial and learn what its dry-matter CBD and THC values establish about the research samples, not retail lots.",
+      "department": "strains",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/cakeberry-brulee/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
+        "https://bigbudman.com/strains/cakeberry-brulee/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/strains/skywalker-og/",
       "slug": "strains/skywalker-og",
       "title": "Skywalker OG Strain Guide",
@@ -12644,6 +12706,7 @@
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
         "https://bigbudman.com/guides/edibles/",
@@ -12763,6 +12826,7 @@
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
         "https://bigbudman.com/strains/santiam-hemp/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/sour-hawaiian-haze/",
