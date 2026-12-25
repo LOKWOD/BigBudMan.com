@@ -91,13 +91,15 @@ def verify_once(base_url: str, timeout: int) -> str:
         raise RuntimeError(f"sitemap index: invalid XML: {exc}") from exc
     sitemap_namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     sitemap_index_nodes = sitemap_index_root.findall("sm:sitemap", sitemap_namespace)
-    expected_release_date = expected_manifest["publication_date"]
     section_names = ("core", "guides", "gear", "legal", "strains")
     expected_section_urls = [urljoin(DEFAULT_BASE, f"sitemap-{name}.xml") for name in section_names]
     live_section_urls = [node.findtext("sm:loc", default="", namespaces=sitemap_namespace) for node in sitemap_index_nodes]
-    live_section_dates = [node.findtext("sm:lastmod", default="", namespaces=sitemap_namespace) for node in sitemap_index_nodes]
-    if live_section_urls != expected_section_urls or live_section_dates != [expected_release_date] * len(section_names):
-        raise RuntimeError("sitemap index: section sitemap order, location, or release lastmod is inconsistent")
+    if live_section_urls != expected_section_urls:
+        raise RuntimeError("sitemap index: section sitemap order or location is inconsistent")
+    if any(node.find("sm:lastmod", sitemap_namespace) is not None for node in sitemap_index_nodes):
+        raise RuntimeError("sitemap index: untracked sitemap-file lastmod was published")
+    if b'<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in live_sitemap_index:
+        raise RuntimeError("sitemap index: stylesheet reference is missing")
     section_records = []
     for name in section_names:
         filename = f"sitemap-{name}.xml"

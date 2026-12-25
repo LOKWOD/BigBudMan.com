@@ -695,10 +695,12 @@ def main() -> int:
         index_nodes = index_tree.findall(".//s:sitemap", index_ns)
         expected_child_locs = [f"https://bigbudman.com/sitemap-{name}.xml" for name in ("core", "guides", "gear", "legal", "strains")]
         index_locs = [node.findtext("s:loc", default="", namespaces=index_ns) for node in index_nodes]
-        index_lastmods = [node.findtext("s:lastmod", default="", namespaces=index_ns) for node in index_nodes]
-        expected_batch_date = batch_date.strftime("%Y-%m-%d") if batch_date else ""
-        if index_locs != expected_child_locs or index_lastmods != [expected_batch_date] * len(expected_child_locs):
-            failures.append(f"Sitemap index must contain the five dated section sitemaps in canonical order; found {list(zip(index_locs, index_lastmods))}")
+        if index_locs != expected_child_locs:
+            failures.append(f"Sitemap index must list the five section sitemap URLs in canonical order; found {index_locs}")
+        if any(node.find("s:lastmod", index_ns) is not None for node in index_nodes):
+            failures.append("Sitemap index must not publish untracked sitemap-file lastmod dates")
+        if '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>' not in (ROOT / "sitemap-index.xml").read_text(encoding="utf-8"):
+            failures.append("Sitemap index is missing its human-readable view")
         child_sets = {}
         for child_loc in expected_child_locs:
             child_name = child_loc.rsplit("/", 1)[-1]
@@ -919,7 +921,8 @@ def main() -> int:
             if entry.get("reviewed") != expected_release_date or not entry.get("official_sources"):
                 failures.append("Release source ledger entry is missing its review date or official sources")
         stylesheet = (ROOT / "sitemap.xsl").read_text(encoding="utf-8")
-        for marker in ("Big Bud Man XML Sitemap", "canonical URLs", "/discovery-status.json", "count(s:urlset/s:url)"):
+        ET.fromstring(stylesheet)
+        for marker in ("Big Bud Man XML Sitemap", "canonical URLs", "/discovery-status.json", "count(s:urlset/s:url)", "s:sitemapindex/s:sitemap", "XML sitemap index"):
             if marker not in stylesheet:
                 failures.append(f"Sitemap stylesheet is missing marker: {marker}")
     except Exception as exc:
@@ -2606,6 +2609,16 @@ def main() -> int:
             )
             discovery_checks["gear/cannabis-label-magnifier-task-light-buying-guide/index.html"] += (
                 "Try the same label with three setups", "<summary>Check the mock label transcription</summary>",
+            )
+        if batch.get("publication_date") == "2026-12-25":
+            discovery_checks["guides/kief-vs-hash-cannabis-label-guide/index.html"] = (
+                "Separate six terms at the shelf", "Match the analyte and units", "Sources reviewed December 25, 2026",
+            )
+            discovery_checks["gear/air-purifier-cannabis-smoke-odor-guide/index.html"] = (
+                "Verify the replacement filter before you buy the purifier", "Replacement-filter references checked December 25, 2026",
+            )
+            discovery_checks["site-index/index.html"] += tuple(
+                f'href="../sitemap-{name}.xml"' for name in ("core","guides","gear","legal","strains")
             )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

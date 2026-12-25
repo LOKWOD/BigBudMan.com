@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://bigbudman.com/sitemap-core.xml</loc><lastmod>2026-12-24</lastmod></sitemap>
-  <sitemap><loc>https://bigbudman.com/sitemap-guides.xml</loc><lastmod>2026-12-24</lastmod></sitemap>
-  <sitemap><loc>https://bigbudman.com/sitemap-gear.xml</loc><lastmod>2026-12-24</lastmod></sitemap>
-  <sitemap><loc>https://bigbudman.com/sitemap-legal.xml</loc><lastmod>2026-12-24</lastmod></sitemap>
-  <sitemap><loc>https://bigbudman.com/sitemap-strains.xml</loc><lastmod>2026-12-24</lastmod></sitemap>
+  <sitemap><loc>https://bigbudman.com/sitemap-core.xml</loc></sitemap>
+  <sitemap><loc>https://bigbudman.com/sitemap-guides.xml</loc></sitemap>
+  <sitemap><loc>https://bigbudman.com/sitemap-gear.xml</loc></sitemap>
+  <sitemap><loc>https://bigbudman.com/sitemap-legal.xml</loc></sitemap>
+  <sitemap><loc>https://bigbudman.com/sitemap-strains.xml</loc></sitemap>
 </sitemapindex>

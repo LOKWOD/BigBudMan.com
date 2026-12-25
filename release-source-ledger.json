@@ -1,107 +1,49 @@
 {
-  "generated": "2026-12-24",
-  "scope_note": "Sources reviewed for the December 24 release; exact page and source roles are listed below.",
+  "generated": "2026-12-25",
+  "scope_note": "Primary sources checked for today's three published improvements.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+      "page": "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-25",
       "official_sources": [
         {
-          "url": "https://www.mdpi.com/2076-3921/12/7/1393",
-          "role": "Measured pigments in selected tissue samples and explored expression of candidate genes. It did not test retail label accuracy or consumer effects."
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/about.html",
+          "role": "Consumer terminology for loose trichomes and pressed resin."
         },
         {
-          "url": "https://www.mdpi.com/2223-7747/15/24/4047",
-          "role": "Compared visual scores with chemical measurements within a single breeding population. The authors caution against generalizing those relationships."
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp/2021-08-10-covid-19.html",
+          "role": "Primary agency clarification of kief, hashish and kief-fortified products."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
+      "page": "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-25",
       "official_sources": [
         {
-          "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision",
-          "role": "Context for magnification, lighting and vision rehabilitation; not a product ranking."
+          "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
+          "role": "Portable air cleaner sizing, use and limits."
         },
         {
-          "url": "https://consumer.ftc.gov/articles/warranties",
-          "role": "Keep the written warranty distinct from the seller\u2019s return policy."
-        },
-        {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Search the exact manufacturer and model."
+          "url": "https://www.energystar.gov/products/air_purifiers_cleaners/key_product_criteria",
+          "role": "Exact filter part and CADR reporting criteria."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+      "page": "https://bigbudman.com/site-index/",
       "label": "Data-led",
-      "reviewed": "2026-12-24",
+      "reviewed": "2026-12-25",
       "official_sources": [
         {
-          "url": "https://www.ecfr.gov/current/title-6/chapter-I/part-139/subpart-B/section-139.45",
-          "role": "Read the drug provision itself, including its exact authorization language."
+          "url": "https://www.sitemaps.org/protocol.html",
+          "role": "A sitemap index lastmod describes the child sitemap file, not its individual URLs; the field is optional."
         },
         {
-          "url": "https://www.ecfr.gov/current/title-6/chapter-I/part-139",
-          "role": "Read applicability and definitions before applying the section to a site."
-        },
-        {
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-20/html/2026-00927.htm",
-          "role": "Explains why the former federal-property conduct citation is no longer the right starting point."
-        },
-        {
-          "url": "https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.35",
-          "role": "Park-area rules for possession, delivery and intoxication."
-        },
-        {
-          "url": "https://www.nps.gov/dena/learn/management/lawsandpolicies.htm",
-          "role": "Example of a park's own visitor guidance; check the unit you will actually visit."
-        },
-        {
-          "url": "https://www.publichealth.va.gov/marijuana.asp",
-          "role": "Separates eligibility and clinical conversations from possession on VA grounds."
-        },
-        {
-          "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products",
-          "role": "Product-specific scheduling scope; it is not a visitor pass."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-24",
-      "official_sources": [
-        {
-          "url": "https://www.uvm.edu/d10-files/documents/2024-08/2022_Hemp_Flower_Variety_Trial.pdf",
-          "role": "Tables 2 and 9 identify the entry and its dry-matter cannabinoid results; the methods and results describe the field design and sample basis."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
-      "label": "Exploration",
-      "reviewed": "2026-12-24",
-      "official_sources": [
-        {
-          "url": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
-          "role": "How to recognize a code demand, contact the issuer and preserve evidence."
-        },
-        {
-          "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.20",
-          "role": "Definitions, exclusions and federal requirements where the instrument is covered."
-        },
-        {
-          "url": "https://dos.ny.gov/node/65481",
-          "role": "An example of date-dependent state protections, not a ruling about a particular cannabis retailer."
-        },
-        {
-          "url": "https://cannabis.ny.gov/dispensary-location-verification",
-          "role": "An official retailer identity check, not a gift-card approval or guarantee."
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+          "role": "Google sitemap index locations and optional index-entry lastmod."
         }
       ]
     }

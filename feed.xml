@@ -4,9 +4,49 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Live Resin vs Live Rosin vs Distillate</title>
+    <id>https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/</id>
+    <link href="https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <summary>Compare live resin, live rosin, and distillate by input, process, label evidence, lot report, and the claims each term cannot prove.</summary>
+  </entry>
+  <entry>
+    <title>Kief vs. Hash: Cannabis Label Guide</title>
+    <id>https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/</id>
+    <link href="https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <published>2026-12-25T00:00:00Z</published>
+    <summary>Kief, hash, shake, and rosin are different things. Compare six shelf terms and use the actual label and batch report to check what the product contains.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Smoke Air Cleaner &amp; CADR Planner</title>
+    <id>https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/</id>
+    <link href="https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Size an air cleaner by smoke CADR and actual room volume, then verify the exact replacement filter, noise, return conditions, and running cost.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Concentrates &amp; Dabs Guide</title>
+    <id>https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <published>2026-09-15T00:00:00Z</published>
+    <summary>Understand cannabis concentrates, dabs, wax, shatter, rosin, resin, potency labels, licensed sourcing, equipment heat, storage, and safer decisions.</summary>
+  </entry>
+  <entry>
+    <title>Buds vs Smalls vs Shake vs Trim</title>
+    <id>https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/</id>
+    <link href="https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <published>2026-11-23T00:00:00Z</published>
+    <summary>Compare buds, smalls, popcorn flower, shake, and trim by package identity, net weight, lot evidence, condition, intended job, and total value.</summary>
+  </entry>
   <entry>
     <title>Why Cannabis Flower Turns Purple</title>
     <id>https://bigbudman.com/guides/why-cannabis-flower-turns-purple/</id>
@@ -206,45 +246,5 @@
     <updated>2026-12-22T00:00:00Z</updated>
     <published>2026-12-22T00:00:00Z</published>
     <summary>Trace Carmagnola across Italian, European, U.S. germplasm and Canadian official records while keeping cultivar, seed lot, crop and finished product separate.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Packaging Recycling &amp; Disposal Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-12-22T00:00:00Z</published>
-    <summary>Sort cannabis packaging, labels, residue, batteries and devices into verified local recycling, hazardous-waste or disposal routes.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Lockbox Fit &amp; Smell-Proof Storage</title>
-    <id>https://bigbudman.com/gear/smell-proof-storage/</id>
-    <link href="https://bigbudman.com/gear/smell-proof-storage/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Compare three cannabis lockboxes by usable interior fit, upright package clearance, delivered cost, volume, lock design, odor claims, materials, and care.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Inventory, Label and Record Kit</title>
-    <id>https://bigbudman.com/gear/cannabis-inventory-label-record-kit/</id>
-    <link href="https://bigbudman.com/gear/cannabis-inventory-label-record-kit/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-09-21T00:00:00Z</published>
-    <summary>Build a printable cannabis inventory and label system that preserves original packaging, lot identity, dates, storage location, receipts, and recall evidence.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Edible Allergen &amp; Ingredient Guide</title>
-    <id>https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-09-28T00:00:00Z</published>
-    <summary>Check cannabis gummies, chocolates, drinks, and capsules for ingredients, major allergens, cross-contact language, label gaps, and exact-lot records.</summary>
-  </entry>
-  <entry>
-    <title>Cannabis Child-Resistant Packaging &amp; Storage</title>
-    <id>https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <published>2026-10-01T00:00:00Z</published>
-    <summary>Audit cannabis child-resistant packaging, reclosure, original labels, locked home storage, visitor routines, and an accidental-exposure response plan.</summary>
   </entry>
 </feed>
