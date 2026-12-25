@@ -18,8 +18,8 @@
     {
       "name": "gear",
       "url": "https://bigbudman.com/sitemap-gear.xml",
-      "url_count": 69,
-      "sha256": "97be02429b8d1d1767e7f1c328f19884e423a39be2992c11cc917bd480adcc8f"
+      "url_count": 70,
+      "sha256": "45fe2fc11a368ddc6d6533560e5754f7de97042e7c56071bf08e313f6f3c8903"
     },
     {
       "name": "legal",
@@ -30,18 +30,18 @@
     {
       "name": "strains",
       "url": "https://bigbudman.com/sitemap-strains.xml",
-      "url_count": 145,
-      "sha256": "33c42c68ad1ee6f5ff935c44672858973cb6ae200015a374d79ea3518e2ef06e"
+      "url_count": 146,
+      "sha256": "e977ee7c7f27a6765af9faba85ecbf7bfb0fcd8c14fa80d813f8acfc7b98187f"
     }
   ],
-  "canonical_url_count": 447,
-  "sitemap_sha256": "42065f5c88afbce3d8b6f09e77dc52929bed0f2eae757890b02f7e4a881a7e66",
+  "canonical_url_count": 449,
+  "sitemap_sha256": "f5b99d94e097c08dbfd9dccac7d0053f32f563625976d1675e4845d82cf84b9d",
   "sitemap_index_sha256": "f6cacc83f8f4e6b7fca1065a904dc09d3f71ad562183a983ee88ce96de3af2be",
-  "legacy_sitemap_sha256": "42065f5c88afbce3d8b6f09e77dc52929bed0f2eae757890b02f7e4a881a7e66",
-  "search_index_url_count": 447,
-  "search_index_sha256": "7b0692589e17378b542d83c6f466cc4df7f29f2e8c93119ff49f3aa05f366117",
-  "content_inventory_url_count": 447,
-  "content_inventory_sha256": "b2155a60e80baa65675dd1b870656dc43f4dfafd0f1a696ef34a788ce1c153d5",
+  "legacy_sitemap_sha256": "f5b99d94e097c08dbfd9dccac7d0053f32f563625976d1675e4845d82cf84b9d",
+  "search_index_url_count": 449,
+  "search_index_sha256": "05281f1ba6670671632f16fc5b0c95e8db6a3b5db15d45cefd0f9dc8ee39453d",
+  "content_inventory_url_count": 449,
+  "content_inventory_sha256": "b0f063b9e1f4313d70ff74d8d553a961eae618e801c584d39020fb6da5513c38",
   "robots": "https://bigbudman.com/robots.txt",
   "robots_sitemap_declarations": [
     "Sitemap: https://bigbudman.com/sitemap.xml",
@@ -50,7 +50,7 @@
   "human_index": "https://bigbudman.com/site-index/",
   "content_inventory": "https://bigbudman.com/content-inventory.json",
   "release_source_ledger": "https://bigbudman.com/release-source-ledger.json",
-  "release_source_ledger_sha256": "99afd2b7fa4582380feb56921fc4cdd882363ac8cb4c7d7c502cc56dd0630128",
+  "release_source_ledger_sha256": "f6b8ba9adc655c040a7531c2216c588387675edadfd83a4a0cdee9934bc5de1d",
   "atom_feed": "https://bigbudman.com/feed.xml",
   "legacy_compatibility_endpoint": "https://bigbudman.com/index.php?xml_sitemap=params=",
   "legacy_payload_matches_canonical": true,

@@ -72,6 +72,7 @@
   <url><loc>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://bigbudman.com/gear/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/gear/smell-proof-storage/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/</loc><lastmod>2026-12-19</lastmod></url>
@@ -315,6 +316,7 @@
   <url><loc>https://bigbudman.com/strains/auto-cbg/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/banana-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/baox-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/bedrolite-cbd-dominant/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/strains/berry-blossom-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/bialobrzeskie-hemp/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/strains/biscotti/</loc><lastmod>2026-08-26</lastmod></url>

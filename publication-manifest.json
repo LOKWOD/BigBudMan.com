@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-25",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Distinguish kief, hash, shake and hash rosin at the shelf and match the finished lot."
+    },
+    {
+      "url": "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
+      "title": "Bedrolite CBD-Dominant Flower Field Note",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Identify Bedrolite and distinguish the government batch record from a clinical trial and current product claims."
+    },
+    {
+      "url": "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
+      "title": "Fridge Lockboxes for Cannabis Edibles",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Compare and acceptance-test secure refrigerator storage for existing products labeled for refrigeration."
     }
   ],
   "improved_pages": [
@@ -48,7 +62,7 @@
     "ignored_as_weak_or_irrelevant": "The one-impression 510 query, two-impression Zkittlez and five-impression The Wife rows are too sparse. Federal property (35 impressions, 5.6 mean position) was already reinforced on Dec 24."
   },
   "authority": {
-    "action": "Connected the six-term product classification matrix to the established concentrates, flower and extraction guide cluster. No outreach logged or sent."
+    "action": "Connected the six-term product classification matrix to the established concentrates, flower and extraction guide cluster. No outreach logged or sent. Added a government-certificate versus clinical-study comparison and a refrigerator fit worksheet. Established pages link back through lab evidence, packaging, lockbox selection and shared kitchens."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -68,11 +82,14 @@
     "https://bigbudman.com/updates/": "2026-12-25",
     "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/": "2026-12-25",
     "https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/": "2026-12-25",
-    "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/": "2026-12-25"
+    "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/": "2026-12-25",
+    "https://bigbudman.com/strains/bedrolite-cbd-dominant/": "2026-12-25",
+    "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/": "2026-12-25"
   },
   "surfaces": [
     "human site index, guides and gear hubs",
     "publication updates, feed, machine search and content inventory",
-    "aggregate and sectioned sitemaps; compatible legacy endpoint"
+    "aggregate and sectioned sitemaps; compatible legacy endpoint",
+    "Strains hub and reciprocal batch-evidence and cold-storage links"
   ]
 }

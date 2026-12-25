@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-25",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 447,
+  "page_count": 449,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -182,7 +182,7 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 68 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 69 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
       "updated": "2026-12-25",
@@ -257,6 +257,7 @@
         "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
         "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
         "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/"
       ]
@@ -886,6 +887,7 @@
       "updated": "2026-12-08",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
@@ -894,6 +896,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
         "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
@@ -2023,6 +2026,30 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
+      "slug": "gear/refrigerator-lockbox-cannabis-edibles-fit-guide",
+      "title": "Fridge Lockboxes for Cannabis Edibles",
+      "topic": "Refrigerator lockbox compatibility and child-safety planning",
+      "core_angle": "Compare fridge lockboxes for products labeled for refrigeration. Check package fit, access, airflow, temperature and cleaning before buying.",
+      "department": "gear",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
+        "https://bigbudman.com/guides/cannabis-shared-kitchen-edible-safety-plan/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/gear/smell-proof-storage/",
       "slug": "gear/smell-proof-storage",
       "title": "Cannabis Lockbox Fit & Smell-Proof Storage",
@@ -2786,6 +2813,7 @@
         "https://bigbudman.com/guides/cannabis-migraine-headache-evidence-guide/",
         "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -3020,6 +3048,7 @@
         "https://bigbudman.com/strains/arkryder-hemp/",
         "https://bigbudman.com/strains/auto-cbg/",
         "https://bigbudman.com/strains/baox-hemp/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/blue-dream/",
         "https://bigbudman.com/strains/carmagnola-industrial-hemp/",
@@ -3054,6 +3083,7 @@
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/shop-legal/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/"
       ]
@@ -3071,6 +3101,7 @@
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-pets-accidental-exposure/",
@@ -3082,6 +3113,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
         "https://bigbudman.com/guides/storage/"
       ]
@@ -4407,6 +4439,7 @@
       "published": "2026-09-20",
       "updated": "2026-12-23",
       "contextual_inlinks": [
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/",
         "https://bigbudman.com/guides/cannabis-diabetes-blood-sugar-dka-safety/",
@@ -5002,13 +5035,15 @@
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/",
         "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/",
-        "https://bigbudman.com/guides/thcv-products-label-evidence-guide/"
+        "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/"
       ]
     },
     {
@@ -5048,6 +5083,7 @@
       "updated": "2026-12-10",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
         "https://bigbudman.com/guides/edibles/",
@@ -5058,6 +5094,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/cannabis-edible-allergen-ingredient-label-guide/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/"
@@ -8788,6 +8825,7 @@
         "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
         "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
         "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/guides/",
@@ -9030,6 +9068,7 @@
         "https://bigbudman.com/strains/auto-cbg/",
         "https://bigbudman.com/strains/banana-kush/",
         "https://bigbudman.com/strains/baox-hemp/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
         "https://bigbudman.com/strains/biscotti/",
@@ -9196,9 +9235,9 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "144 Cannabis Strain Field Notes",
+      "title": "145 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 144 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 145 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
       "updated": "2026-12-23",
@@ -9224,6 +9263,7 @@
         "https://bigbudman.com/strains/auto-cbg/",
         "https://bigbudman.com/strains/banana-kush/",
         "https://bigbudman.com/strains/baox-hemp/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
         "https://bigbudman.com/strains/biscotti/",
@@ -9671,6 +9711,29 @@
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/henola-hemp/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
+      "slug": "strains/bedrolite-cbd-dominant",
+      "title": "Bedrolite CBD-Dominant Flower Field Note",
+      "topic": "CBD-dominant flower and government batch evidence",
+      "core_angle": "Read a named Dutch Bedrolite batch certificate and distinguish its exact assay results, release specifications and separate 2019 clinical study.",
+      "department": "strains",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
+        "https://bigbudman.com/strains/sky-temple-cbd-hemp/"
       ]
     },
     {
@@ -11789,6 +11852,7 @@
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
         "https://bigbudman.com/updates/"
       ],
@@ -12614,6 +12678,7 @@
         "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
         "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
         "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
+        "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
@@ -12842,6 +12907,7 @@
         "https://bigbudman.com/strains/arkryder-hemp/",
         "https://bigbudman.com/strains/auto-cbg/",
         "https://bigbudman.com/strains/baox-hemp/",
+        "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
         "https://bigbudman.com/strains/blue-dream/",
