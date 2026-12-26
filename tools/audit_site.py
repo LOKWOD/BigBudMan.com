@@ -2620,6 +2620,16 @@ def main() -> int:
             discovery_checks["site-index/index.html"] += tuple(
                 f'href="../sitemap-{name}.xml"' for name in ("core","guides","gear","legal","strains")
             )
+        if batch.get("publication_date") == "2026-12-26":
+            discovery_checks["guides/cannabis-cbd-cruise-packing-policy-guide/index.html"] = (
+                "Make one record for the whole itinerary", "Cruise ships", "Sources reviewed December 26, 2026",
+            )
+            discovery_checks["legal/cannabis-federally-assisted-housing-guide/index.html"] = (
+                "Find the right response route from the notice itself", "section-982.554", "section-982.555", "part-966/subpart-B",
+            )
+            discovery_checks["gear/digital-scale-buying-calibration-guide/index.html"] = (
+                "Check gross load and physical fit before choosing a scale", "207 g gross",
+            )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")
             for marker in markers:

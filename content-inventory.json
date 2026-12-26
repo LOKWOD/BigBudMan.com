@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 449,
+  "page_count": 450,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -185,7 +185,7 @@
       "core_angle": "Search 69 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -1287,10 +1287,10 @@
       "slug": "gear/digital-scale-buying-calibration-guide",
       "title": "Digital Scale Repeatability & Buying Guide",
       "topic": "Measurement gear guide",
-      "core_angle": "Choose a digital scale for lawful personal inventory, then compare five readings, mean, spread, maximum deviation, entered tolerance, and ownership cost.",
+      "core_angle": "Compare digital scales by container fit, gross load, tare and reference weights, then use the repeatability worksheet before deciding what to buy.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-18",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/",
@@ -2114,7 +2114,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -2141,6 +2141,7 @@
         "https://bigbudman.com/guides/cannabis-cbd-and-sleep/",
         "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-kidney-health-safety-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
@@ -2823,6 +2824,29 @@
         "https://bigbudman.com/guides/cannabis-older-adults-medication-fall-safety/",
         "https://bigbudman.com/guides/cbd-topicals-label-buying-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
+      "slug": "guides/cannabis-cbd-cruise-packing-policy-guide",
+      "title": "Can You Bring Cannabis or CBD on a Cruise?",
+      "topic": "Cruise packing and operator policy",
+      "core_angle": "Check cruise operator rules, terminals, ports, and medication instructions before packing cannabis or CBD. Includes an itinerary worksheet.",
+      "department": "guides",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-official-source-directory/",
+        "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/",
+        "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-official-source-directory/",
+        "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/",
+        "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/"
       ]
     },
     {
@@ -4349,12 +4373,13 @@
       "core_angle": "Route cannabis emergencies, evidence, licenses, recalls, product reports, fraud, work, travel, hemp, and legal questions to the official owner.",
       "department": "guides",
       "published": "2026-09-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/",
         "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/",
         "https://bigbudman.com/guides/cannabis-moving-day-relocation-checklist/",
@@ -4368,6 +4393,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
         "https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/",
@@ -4577,11 +4603,12 @@
       "core_angle": "Build a sober water-safety plan for cannabis around pools, hot tubs, docks and boats with supervision, life jackets, storage and emergency handoffs.",
       "department": "guides",
       "published": "2026-12-19",
-      "updated": "2026-12-19",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
         "https://bigbudman.com/guides/cannabis-camping-hiking-outdoor-trip-safety-checklist/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
         "https://bigbudman.com/site-index/",
@@ -4589,6 +4616,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-and-alcohol-mixing-risks/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
         "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/"
@@ -7074,7 +7102,7 @@
       "core_angle": "Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
@@ -7362,10 +7390,10 @@
       "slug": "legal/cannabis-federally-assisted-housing-guide",
       "title": "Federally Assisted Housing & Cannabis (2026)",
       "topic": "Federal housing and cannabis law explainer",
-      "core_angle": "Identify the housing program, applicant or tenant status, lease and smoke-free rules, federal marijuana limits, notice process, and qualified-help route.",
+      "core_angle": "Identify your housing program and notice sender. Find official voucher review, participant hearing and public housing grievance rules.",
       "department": "legal",
       "published": "2026-10-24",
-      "updated": "2026-12-10",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
@@ -7636,9 +7664,10 @@
       "core_angle": "A dated guide to TSA cannabis screening, federal status, airport and state rules, CBD uncertainty, vape batteries, connections, and foreign travel.",
       "department": "legal",
       "published": "2026-09-16",
-      "updated": "2026-12-10",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-official-source-directory/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
@@ -7647,6 +7676,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
         "https://bigbudman.com/guides/cbd-gummies-label-buying-guide/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
@@ -8748,7 +8778,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -8850,6 +8880,7 @@
         "https://bigbudman.com/guides/cannabis-cbd-and-sleep/",
         "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-kidney-health-safety-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",
@@ -12607,7 +12638,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -12702,6 +12733,7 @@
         "https://bigbudman.com/guides/cannabis-cbd-and-sleep/",
         "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-chronic-pain-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-epilepsy-seizure-care-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-kidney-health-safety-guide/",
         "https://bigbudman.com/guides/cannabis-cbd-liver-health-safety-guide/",

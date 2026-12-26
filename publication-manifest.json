@@ -1,95 +1,80 @@
 {
-  "publication_date": "2026-12-25",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2026-12-26",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
-      "title": "Kief vs. Hash: Cannabis Label Guide",
+      "url": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
+      "title": "Can You Bring Cannabis or CBD on a Cruise?",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "Distinguish kief, hash, shake and hash rosin at the shelf and match the finished lot."
-    },
-    {
-      "url": "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
-      "title": "Bedrolite CBD-Dominant Flower Field Note",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Identify Bedrolite and distinguish the government batch record from a clinical trial and current product claims."
-    },
-    {
-      "url": "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
-      "title": "Fridge Lockboxes for Cannabis Edibles",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Compare and acceptance-test secure refrigerator storage for existing products labeled for refrigeration."
+      "search_intent": "Check operator rules, itinerary, ports and medication before packing."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
-      "title": "Cannabis Smoke Air Cleaner & CADR Planner",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Verify replacement-filter compatibility and cost before buying or replacing an air purifier."
+      "url": "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+      "title": "Federally Assisted Housing & Cannabis (2026)",
+      "department": "legal",
+      "portfolio_label": "Data-led",
+      "search_intent": "Route a voucher, public housing, or owner notice to its own response and deadline."
     },
     {
-      "url": "https://bigbudman.com/site-index/",
-      "title": "Complete Site Index",
-      "department": "core",
-      "portfolio_label": "Data-led",
-      "search_intent": "Locate sitemap sections and distinguish live crawl surfaces from older account reports."
+      "url": "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
+      "title": "Digital Scale Repeatability & Buying Guide",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Compare container fit and gross load before buying a cannabis inventory scale."
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Exploration",
-      "name": "Published a six-term kief/hash shelf guide and a finished-lot evidence checklist."
+      "name": "Published a cruise-specific packing and itinerary verification checklist using primary operator and government sources."
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Added a replacement-filter and clean-room return-window buying check to the air-cleaner guide."
+      "name": "Added a gross-load and container-fit scale comparison with a safe return-window screen and internal buying decision paths."
     },
     {
       "portfolio_label": "Data-led",
-      "name": "Removed speculative child-sitemap file dates; surfaced section links in a readable index while preserving per-URL dates."
+      "name": "Corrected redirected HUD links and added a source-linked housing notice router for applicants, participants, tenants and owner notices."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "decision": "Legacy and canonical sitemap error rows predate the Dec 23 sectioned release. Verify fresh public payloads and remove blanket child-file dates; do not claim an account-side fix.",
-    "ignored_as_weak_or_irrelevant": "The one-impression 510 query, two-impression Zkittlez and five-impression The Wife rows are too sparse. Federal property (35 impressions, 5.6 mean position) was already reinforced on Dec 24."
+    "decision": "The assisted housing page had 33 impressions and one click at average position 9.5. Strengthened the existing URL with notice routing, without claiming a CTR gain or creating a competing page.",
+    "ignored_as_weak_or_irrelevant": "Two-impression Zkittlez and five-impression The Wife rows were too sparse. Federal property was already improved December 24; the sitemap rows predate the December 25 release and are not proof of a new error."
   },
   "authority": {
-    "action": "Connected the six-term product classification matrix to the established concentrates, flower and extraction guide cluster. No outreach logged or sent. Added a government-certificate versus clinical-study comparison and a refrigerator fit worksheet. Established pages link back through lab evidence, packaging, lockbox selection and shared kitchens."
+    "action": "Created a five-checkpoint cruise packing worksheet and tied it into official-source, air-travel and water-safety guides. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved active IDs; compare verified maintenance parts, keep the existing purifier where practical, and route qualified intent to comparison and returns."
+    "reason": "No configured approved affiliate program. Route readers to the comparison worksheet only after they identify a genuine scale fit or performance gap."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No image added or changed. Do not use appearance as proof of identity."
+    "note": "No new or changed article or product images."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/": "2026-12-25",
-    "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/": "2026-12-25",
-    "https://bigbudman.com/site-index/": "2026-12-25",
-    "https://bigbudman.com/guides/": "2026-12-25",
-    "https://bigbudman.com/gear/": "2026-12-25",
-    "https://bigbudman.com/updates/": "2026-12-25",
-    "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/": "2026-12-25",
-    "https://bigbudman.com/guides/cannabis-flower-buds-smalls-shake-trim-comparison/": "2026-12-25",
-    "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/": "2026-12-25",
-    "https://bigbudman.com/strains/bedrolite-cbd-dominant/": "2026-12-25",
-    "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/": "2026-12-25"
+    "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/": "2026-12-26",
+    "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/": "2026-12-26",
+    "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/": "2026-12-26",
+    "https://bigbudman.com/guides/": "2026-12-26",
+    "https://bigbudman.com/gear/": "2026-12-26",
+    "https://bigbudman.com/legal/": "2026-12-26",
+    "https://bigbudman.com/site-index/": "2026-12-26",
+    "https://bigbudman.com/updates/": "2026-12-26",
+    "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/": "2026-12-26",
+    "https://bigbudman.com/guides/cannabis-official-source-directory/": "2026-12-26",
+    "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/": "2026-12-26"
   },
   "surfaces": [
-    "human site index, guides and gear hubs",
-    "publication updates, feed, machine search and content inventory",
-    "aggregate and sectioned sitemaps; compatible legacy endpoint",
-    "Strains hub and reciprocal batch-evidence and cold-storage links"
+    "section and aggregate sitemaps",
+    "guide, gear, and legal hubs",
+    "site index, search index, content inventory and Atom feed"
   ]
 }

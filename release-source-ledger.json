@@ -1,83 +1,61 @@
 {
-  "generated": "2026-12-25",
-  "scope_note": "Primary sources checked for today's three published improvements.",
+  "generated": "2026-12-26",
+  "scope_note": "Primary travel policy, federal procedure and metrology sources checked for this release.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-26",
       "official_sources": [
         {
-          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/about.html",
-          "role": "Consumer terminology for loose trichomes and pressed resin."
+          "url": "https://www.royalcaribbean.com/faq/questions/prohibited-items-onboard-policy",
+          "role": "The operator\u2019s published list, not the law of the embarkation state."
         },
         {
-          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/industry-licensees-applicants/updates-cannabis-industrial-hemp/2021-08-10-covid-19.html",
-          "role": "Primary agency clarification of kief, hashish and kief-fortified products."
+          "url": "https://www.carnival.com/help?topicid=3829",
+          "role": "Operator examples; use the specific operator and voyage when you book."
+        },
+        {
+          "url": "https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html",
+          "role": "Official itinerary, destination-law and prescription travel guidance."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-25",
-      "official_sources": [
-        {
-          "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
-          "role": "Portable air cleaner sizing, use and limits."
-        },
-        {
-          "url": "https://www.energystar.gov/products/air_purifiers_cleaners/key_product_criteria",
-          "role": "Exact filter part and CADR reporting criteria."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/site-index/",
+      "page": "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
       "label": "Data-led",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-26",
       "official_sources": [
         {
-          "url": "https://www.sitemaps.org/protocol.html",
-          "role": "A sitemap index lastmod describes the child sitemap file, not its individual URLs; the field is optional."
+          "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-guidebook",
+          "role": "Current entry point for the voucher program guidebook."
         },
         {
-          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
-          "role": "Google sitemap index locations and optional index-entry lastmod."
+          "url": "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-L/section-982.554",
+          "role": "Scope and exceptions for applicant decisions under the voucher program."
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-L/section-982.555",
+          "role": "Scope and limits for certain voucher program decisions affecting current participants."
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-966/subpart-B",
+          "role": "Separate public housing grievance rules, including applicability and exceptions."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
+      "page": "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-25",
+      "reviewed": "2026-12-26",
       "official_sources": [
         {
-          "url": "https://www.cannabisbureau.nl/site/binaries/site-content/collections/documents/bedrolite/25/12/25j27fr25k19/25j27fr25k19-30092026-bedrolite.pdf",
-          "role": "Batch 25J27FR25K19: product form, release specifications, assay results, expiry and named testing limits."
+          "url": "https://www.nist.gov/news-events/news/2024/06/considerations-class-ii-scale-applications",
+          "role": "Why platform conditions, usable range and the last displayed digit are separate questions."
         },
         {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30585986/",
-          "role": "Identifies the study material, population, route and endpoints. It does not certify the later batch or establish an individual treatment."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-25",
-      "official_sources": [
-        {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Accidental exposure prevention, locked storage and child-resistant packaging."
-        },
-        {
-          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
-          "role": "Appliance thermometer, 40\u00b0F-or-below benchmark and unobstructed airflow for ordinary refrigerated food."
-        },
-        {
-          "url": "https://www.poison.org/articles/my-child-ate-a-cannabis-edible",
-          "role": "Urgent U.S. poison-center guidance; not a product review or lock specification."
+          "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-d",
+          "role": "Terminology for capacity, gross weight, net weight, and tare; not a consumer certification."
         }
       ]
     }

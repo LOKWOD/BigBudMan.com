@@ -2753,6 +2753,7 @@ from content_dec24 import DATE as DEC24_DATE, PURPLE_GUIDE, update_article as de
 from content_dec24_completion import COMPLETE_LEDGER as DEC24_LEDGER, COMPLETE_PUBLICATION as DEC24_PUBLICATION, GIFT_PAGE, SKY_PAGE, SKY_RECORD, connect as dec24_connect
 from content_dec25 import DATE as DEC25_DATE, KIEF_PAGE, update as dec25_update
 from content_dec25_completion import BED_PAGE, BED_RECORD, BOX_PAGE, COMPLETE_LEDGER as DEC25_LEDGER, COMPLETE_PUBLICATION as DEC25_PUBLICATION, connect as dec25_connect
+from content_dec26 import DATE as DEC26_DATE, CRUISE_PAGE, LEDGER as DEC26_LEDGER, PUBLICATION as DEC26_PUBLICATION, update as dec26_update
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
 from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
@@ -2767,6 +2768,8 @@ GUIDE_PAGES = [dec25_connect(dec25_update(item)) for item in GUIDE_PAGES] + [KIE
 OTHER_ARTICLES = [dec25_connect(dec25_update(item)) for item in OTHER_ARTICLES] + [BOX_PAGE]
 STRAINS = STRAINS + [BED_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [BED_PAGE]
+GUIDE_PAGES = [dec26_update(item) for item in GUIDE_PAGES] + [CRUISE_PAGE]
+OTHER_ARTICLES = [dec26_update(item) for item in OTHER_ARTICLES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -2792,8 +2795,8 @@ DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
-DEC10_PUBLICATION_MANIFEST = DEC25_PUBLICATION
-DEC10_RELEASE_SOURCE_LEDGER = DEC25_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC26_PUBLICATION
+DEC10_RELEASE_SOURCE_LEDGER = DEC26_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -3047,10 +3050,11 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC25_DATE,kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC26_DATE,kind="website")
     p="../"
     cards="".join([
       card("guides/kief-vs-hash-cannabis-label-guide/","CONCENTRATES + LABELS","Kief vs. hash","Tell loose sift, pressed hash, shake and hash rosin apart. Find the report for the finished lot.","leaf",p),
+      card("guides/cannabis-cbd-cruise-packing-policy-guide/","CRUISE PACKING","Check the ship’s policy and each port","Verify the operator, terminal, countries, return route and any prescribed medication before packing.","alert",p),
       card("guides/dispensary-gift-card-store-credit-guide/","CONSUMER + STORED VALUE","Dispensary gift cards and store credit","Identify the issuer, reconstruct the balance and protect the claim code when a refund or gift balance is unclear.",prefix=p),
       card("guides/synthetic-cannabinoids-k2-spice-safety-guide/","SAFETY + PRODUCT IDENTITY","Synthetic cannabinoids, K2 and Spice","Separate plant cannabis, approved cannabinoid medicines, converted cannabinoids, K2/Spice and unknown products; use the emergency gate before the terminology lesson.","alert",p),
       card("guides/why-cannabis-flower-turns-purple/","FLOWER COLOR + EVIDENCE","Why cannabis flower turns purple","Learn which pigments can color flower, then separate visual clues from potency, freshness and contamination evidence.","leaf",p),
@@ -3433,7 +3437,14 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-ashtray-ember-disposal-guide/","care","FIRE-SAFE DISPOSAL","Choose an ashtray","Compare stability, depth, materials, wind, placement, extinguishing, cleaning, waste, and smoke-exposure limits.","alert",None,None),
         ("cannabis-glass-pipe-water-pipe-buying-guide/","compare preparation care","GLASSWARE FIT + COST","Compare a pipe or water pipe","Compare exact identity, material map, complete-system fit, stability, serviceability, unused acceptance, first-year cost, recalls, and retirement.","search",None,None),
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC25_DATE,kind="website")
+    items = [
+        (href, categories, kicker, title,
+         "Check container fit and full platform load first, then test repeatability and compare cost."
+         if href == "digital-scale-buying-calibration-guide/" else description,
+         icon_name, image_src, image_alt)
+        for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
+    ]
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC26_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3451,7 +3462,7 @@ def render_gear_hub() -> tuple[Page,str]:
 
 
 def render_legal_hub() -> tuple[Page,str]:
-    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC24_DATE,kind="website")
+    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC26_DATE,kind="website")
     cards=[]
     for item in STATE_LAWS:
         search_text=(item['name']+' '+item['code']+' '+STATUS_LABELS[item['status']]+' '+item['summary']+' '+item['policy_pulse']['direction']).lower()
@@ -3478,6 +3489,11 @@ def render_legal_hub() -> tuple[Page,str]:
     main = main.replace(
         "Identify the managing agency, exact product, current schedule and property-specific rule.",
         "Find the current DHS, park or VA rule for your exact stop. State permission and property rules are separate.",
+        1,
+    )
+    main = main.replace(
+        "Separate program, admission or tenancy, lease, smoke-free policy, conduct, notice, and review route.",
+        "Identify the notice sender and deadline, then check the voucher, public-housing or lease response route.",
         1,
     )
     html = layout(page, main, [("Legal",None)])
@@ -3870,9 +3886,9 @@ def build() -> None:
     publication_manifest = DEC20_PUBLICATION_MANIFEST
     publication_manifest = DEC21_PUBLICATION_MANIFEST
     publication_manifest = DEC22_PUBLICATION_MANIFEST
-    publication_manifest = DEC25_PUBLICATION
+    publication_manifest = DEC26_PUBLICATION
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC25_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC26_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {
