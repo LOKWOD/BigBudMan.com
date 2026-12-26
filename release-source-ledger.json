@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-26",
-  "scope_note": "Primary travel policy, federal procedure and metrology sources checked for this release.",
+  "scope_note": "Primary travel, housing, metrology, hemp research and waste-handling sources checked for this release.",
   "entries": [
     {
       "page": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
@@ -56,6 +56,48 @@
         {
           "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-d",
           "role": "Terminology for capacity, gross weight, net weight, and tare; not a consumer certification."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-26",
+      "official_sources": [
+        {
+          "url": "https://acsess.onlinelibrary.wiley.com/doi/full/10.1002/agg2.70083",
+          "role": "Sections 3.7\u20133.9 and Figures 6\u20137 identify the study summaries, comparison groups and units."
+        },
+        {
+          "url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah",
+          "role": "Distinguishes the irrigation experiment from a broader cultivar study and summarizes the year-to-year contrast."
+        },
+        {
+          "url": "https://www.ams.usda.gov/rules-regulations/hemp/information-laboratories/lab-testing-guidelines",
+          "role": "Explains what a formal crop-lot result represents. Check the applicable plan and current rules separately."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-26",
+      "official_sources": [
+        {
+          "url": "https://www.health.ny.gov/publications/21797.pdf",
+          "role": "Separates cannabis-contact equipment and residue from empty, clean recyclable containers."
+        },
+        {
+          "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02086",
+          "role": "Local example for a sealed, labeled broken-glass box, not universal permission to put cannabis residue in the trash."
+        },
+        {
+          "url": "https://ocrra.org/how-do-i-get-rid-of/glass-bottles-jars/",
+          "role": "Local example of different instructions for whole and broken packaging glass."
+        },
+        {
+          "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+          "role": "Battery-equipped devices are a separate waste stream, not ordinary glass or household recycling."
         }
       ]
     }

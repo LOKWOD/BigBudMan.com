@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 450,
+  "page_count": 452,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -182,7 +182,7 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 69 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 70 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
       "updated": "2026-12-26",
@@ -193,6 +193,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
         "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
@@ -327,6 +328,30 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
+      "slug": "gear/broken-cannabis-glass-disposal-guide",
+      "title": "Cracked Cannabis Glassware: What to Do",
+      "topic": "Broken glass accessory retirement and disposal",
+      "core_angle": "Make a safe decision after a cannabis glass accessory cracks. Separate warranty evidence, sharp fragments, residue and battery-bearing assemblies.",
+      "department": "gear",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
+        "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
+        "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
+        "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
       "slug": "gear/cannabis-accessibility-tools-buying-guide",
       "title": "Accessible Cannabis Tools Buying Guide",
@@ -401,6 +426,7 @@
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
         "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/",
@@ -637,15 +663,17 @@
       "core_angle": "Compare cannabis glassware by format, materials, complete-system fit, stability, cleaning, first-year cost, returns, recalls, and retirement.",
       "department": "gear",
       "published": "2026-09-13",
-      "updated": "2026-12-05",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
@@ -1011,16 +1039,18 @@
       "core_angle": "Match replacement parts by exact model, revision, interface, material, safety scope, warranty, recalls, total cost, and a dry acceptance test.",
       "department": "gear",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
@@ -1236,6 +1266,7 @@
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/",
         "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
@@ -3094,6 +3125,7 @@
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/strains/vitality-seedless-cbdv/",
         "https://bigbudman.com/updates/"
       ],
@@ -4553,7 +4585,7 @@
       "core_angle": "Sort cannabis packaging, labels, residue, batteries and devices into verified local recycling, hazardous-waste or disposal routes.",
       "department": "guides",
       "published": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
@@ -4564,6 +4596,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
@@ -5708,6 +5741,7 @@
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/strains/vitality-seedless-cbdv/",
         "https://bigbudman.com/updates/"
       ],
@@ -8791,6 +8825,7 @@
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
         "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
@@ -9222,6 +9257,7 @@
         "https://bigbudman.com/strains/thai/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/strains/trainwreck/",
         "https://bigbudman.com/strains/tropicana-cookies/",
         "https://bigbudman.com/strains/vitality-seedless-cbdv/",
@@ -9266,12 +9302,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "145 Cannabis Strain Field Notes",
+      "title": "146 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 145 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 146 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -9417,6 +9453,7 @@
         "https://bigbudman.com/strains/thai/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/strains/trainwreck/",
         "https://bigbudman.com/strains/tropicana-cookies/",
         "https://bigbudman.com/strains/vitality-seedless-cbdv/",
@@ -9435,7 +9472,7 @@
       "core_angle": "Abacus CBD hemp field note: UVM and USU trial identity, name-collision boundaries, study-transfer checks, lot evidence, and current legal cautions.",
       "department": "strains",
       "published": "2026-11-13",
-      "updated": "2026-12-10",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
@@ -9444,6 +9481,7 @@
         "https://bigbudman.com/strains/cherry-blonde-cbd/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -9451,7 +9489,8 @@
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
-        "https://bigbudman.com/strains/cherry-blonde-cbd/"
+        "https://bigbudman.com/strains/cherry-blonde-cbd/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/"
       ]
     },
     {
@@ -12406,10 +12445,11 @@
       "core_angle": "The Wife CBD hemp field note: Utah State University trial identity, 2021 regional evidence, harvest-timing limits, exact-lot checks, and legal cautions.",
       "department": "strains",
       "published": "2026-11-22",
-      "updated": "2026-12-10",
+      "updated": "2026-12-26",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -12417,7 +12457,8 @@
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
-        "https://bigbudman.com/strains/abacus-cbd-hemp/"
+        "https://bigbudman.com/strains/abacus-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/"
       ]
     },
     {
@@ -12441,6 +12482,29 @@
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/baox-hemp/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
+      "slug": "strains/tokyo-plus-cbd-hemp",
+      "title": "Tokyo Plus CBD Hemp: Utah Field Trials",
+      "topic": "CBD hemp field-trial evidence",
+      "core_angle": "Trace Tokyo Plus through a two-year Utah floral hemp trial. Read CBD, CBG and THC on the right basis and keep each result attached to its year.",
+      "department": "strains",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "contextual_inlinks": [
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/abacus-cbd-hemp/",
+        "https://bigbudman.com/strains/the-wife-cbd-hemp/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/strains/abacus-cbd-hemp/",
+        "https://bigbudman.com/strains/the-wife-cbd-hemp/"
       ]
     },
     {
@@ -12645,6 +12709,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/510-thread-vape-battery-safety/",
         "https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/",
+        "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
@@ -12973,6 +13038,7 @@
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
+        "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
         "https://bigbudman.com/strains/vitality-seedless-cbdv/",
         "https://bigbudman.com/strains/white-cbg/"
       ]

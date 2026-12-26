@@ -7,6 +7,7 @@
   <url><loc>https://bigbudman.com/editorial-policy/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/510-thread-vape-battery-safety/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/</loc><lastmod>2026-12-23</lastmod></url>
@@ -17,7 +18,7 @@
   <url><loc>https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-humidity-pack-hygrometer-guide/</loc><lastmod>2026-11-23</lastmod></url>
@@ -32,7 +33,7 @@
   <url><loc>https://bigbudman.com/gear/cannabis-parchment-silicone-nonstick-surface-buying-guide/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-pre-roll-tube-case-buying-guide/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-rolling-paper-cone-guide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-rolling-tray-buying-guide/</loc><lastmod>2026-10-09</lastmod></url>
@@ -156,7 +157,7 @@
   <url><loc>https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-package-net-weight-short-fill-evidence-guide/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-package-seal-tamper-evidence-checklist/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-plant-sex-male-female-pollen-field-guide/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/</loc><lastmod>2026-12-10</lastmod></url>
@@ -303,7 +304,7 @@
   <url><loc>https://bigbudman.com/responsible-use/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://bigbudman.com/site-index/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/start-here/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/abacus-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/abacus-cbd-hemp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/acapulco-gold/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/acdc/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/afghani/</loc><lastmod>2026-08-26</lastmod></url>
@@ -372,7 +373,7 @@
   <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hindu-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/ice-cream-cake/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jack-herer/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jealousy/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/kosher-kush/</loc><lastmod>2026-08-26</lastmod></url>
@@ -439,8 +440,9 @@
   <url><loc>https://bigbudman.com/strains/tangie/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/tcb-s1-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/thai/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/the-wife-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/the-wife-cbd-hemp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/tjs-cbd-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/tokyo-plus-cbd-hemp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/trainwreck/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/tropicana-cookies/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/vitality-seedless-cbdv/</loc><lastmod>2026-12-10</lastmod></url>

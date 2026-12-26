@@ -2754,6 +2754,7 @@ from content_dec24_completion import COMPLETE_LEDGER as DEC24_LEDGER, COMPLETE_P
 from content_dec25 import DATE as DEC25_DATE, KIEF_PAGE, update as dec25_update
 from content_dec25_completion import BED_PAGE, BED_RECORD, BOX_PAGE, COMPLETE_LEDGER as DEC25_LEDGER, COMPLETE_PUBLICATION as DEC25_PUBLICATION, connect as dec25_connect
 from content_dec26 import DATE as DEC26_DATE, CRUISE_PAGE, LEDGER as DEC26_LEDGER, PUBLICATION as DEC26_PUBLICATION, update as dec26_update
+from content_dec26_completion import COMPLETE_LEDGER as DEC26_LEDGER, COMPLETE_PUBLICATION as DEC26_PUBLICATION, TOKYO_PAGE, TOKYO_RECORD, GLASS_PAGE, connect as dec26_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
 from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
@@ -2768,8 +2769,10 @@ GUIDE_PAGES = [dec25_connect(dec25_update(item)) for item in GUIDE_PAGES] + [KIE
 OTHER_ARTICLES = [dec25_connect(dec25_update(item)) for item in OTHER_ARTICLES] + [BOX_PAGE]
 STRAINS = STRAINS + [BED_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [BED_PAGE]
-GUIDE_PAGES = [dec26_update(item) for item in GUIDE_PAGES] + [CRUISE_PAGE]
-OTHER_ARTICLES = [dec26_update(item) for item in OTHER_ARTICLES]
+GUIDE_PAGES = [dec26_connect(dec26_update(item)) for item in GUIDE_PAGES] + [CRUISE_PAGE]
+OTHER_ARTICLES = [dec26_connect(dec26_update(item)) for item in OTHER_ARTICLES] + [GLASS_PAGE]
+STRAINS = STRAINS + [TOKYO_RECORD]
+STRAIN_PAGES = [dec26_connect(item) for item in STRAIN_PAGES] + [TOKYO_PAGE]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -3324,7 +3327,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated="December 23, 2026",kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC26_DATE,kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3368,6 +3371,7 @@ def render_strains_hub() -> tuple[Page,str]:
 def render_gear_hub() -> tuple[Page,str]:
     items = [
         ("refrigerator-lockbox-cannabis-edibles-fit-guide/","compare storage care","REFRIGERATOR FIT + ACCESS","Check a fridge lockbox","Measure the original package, shelf and lid clearance, then check temperature and repeatable locked access.","gear",None,None),
+        ("broken-cannabis-glass-disposal-guide/","compare care","GLASS DAMAGE + DISPOSAL","Retire or replace cracked glass","Stop using damaged glass, check exact replacement fit, and confirm where shards, residue and powered parts belong.","alert",None,None),
         ("home-grow-circulation-fan-airflow-buying-guide/","compare powered care","HOME GROW + INTERNAL AIRFLOW","Choose a circulation fan system","Separate circulation from ventilation; compare the guard, stable mount, documented airflow, controls, cleaning, recalls, acceptance test, and cost.","spark",None,None),
         ("cannabis-filter-tip-crutch-buying-guide/","compare preparation care","PRE-ROLL TIP + CLAIMS","Choose a filter tip or crutch","Compare paper, card, glass and ceramic tips by measured fit, material evidence, filtration and environmental claims, cleaning, reuse, storage and cost.","leaf",None,None),
         ("home-grow-seedling-propagation-tray-heat-mat-buying-guide/","compare powered preparation care","HOME GROW + PROPAGATION","Choose a seedling tray and heat-mat system","Measure the tray stack, dome, heat mat, controller, root-zone check, light, water/electrical boundaries, sanitation, replacements, and full cost.","leaf",None,None),

@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-26",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Check operator rules, itinerary, ports and medication before packing."
+    },
+    {
+      "url": "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
+      "title": "Tokyo Plus CBD Hemp: Utah Field Trials",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Identify Tokyo Plus and interpret two separate Utah field seasons without transferring their measurements to a product."
+    },
+    {
+      "url": "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
+      "title": "Cracked Cannabis Glassware: What to Do",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Decide whether to document, replace or retire cracked cannabis glass and find the correct waste route."
     }
   ],
   "improved_pages": [
@@ -48,7 +62,7 @@
     "ignored_as_weak_or_irrelevant": "Two-impression Zkittlez and five-impression The Wife rows were too sparse. Federal property was already improved December 24; the sitemap rows predate the December 25 release and are not proof of a new error."
   },
   "authority": {
-    "action": "Created a five-checkpoint cruise packing worksheet and tied it into official-source, air-travel and water-safety guides. No outreach logged or sent."
+    "action": "Created a five-checkpoint cruise packing worksheet and tied it into official-source, air-travel and water-safety guides. No outreach logged or sent. Added a figure-by-figure Utah trial comparison and a reusable broken-glass handoff card, linked from five established pages."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -70,11 +84,20 @@
     "https://bigbudman.com/updates/": "2026-12-26",
     "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/": "2026-12-26",
     "https://bigbudman.com/guides/cannabis-official-source-directory/": "2026-12-26",
-    "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/": "2026-12-26"
+    "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/": "2026-12-26",
+    "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/": "2026-12-26",
+    "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/": "2026-12-26",
+    "https://bigbudman.com/strains/abacus-cbd-hemp/": "2026-12-26",
+    "https://bigbudman.com/strains/the-wife-cbd-hemp/": "2026-12-26",
+    "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/": "2026-12-26",
+    "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/": "2026-12-26",
+    "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/": "2026-12-26",
+    "https://bigbudman.com/strains/": "2026-12-26"
   },
   "surfaces": [
     "section and aggregate sitemaps",
     "guide, gear, and legal hubs",
-    "site index, search index, content inventory and Atom feed"
+    "site index, search index, content inventory and Atom feed",
+    "Strain hub and contextual links from trial profiles, glassware, replacement parts and waste coverage"
   ]
 }

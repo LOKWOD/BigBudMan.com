@@ -966,6 +966,8 @@ def main() -> int:
             failures.append("November 27 publication manifest must describe exactly three improvements")
         if batch.get("publication_date") == "2026-11-29" and len(pages) != 3:
             failures.append("November 29 publication manifest must describe exactly three genuinely new pages")
+        if batch.get("publication_date") == "2026-12-26" and len(pages) != 3:
+            failures.append("December 26 publication manifest must describe exactly three genuinely new pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):
@@ -2552,8 +2554,9 @@ def main() -> int:
             "home-grow-circulation-fan-airflow-buying-guide/",
             "Choose an accessory gift without guessing",
         )
+        strain_review = batch.get("freshness_surfaces", {}).get("https://bigbudman.com/strains/", "2026-12-23")
         discovery_checks["strains/index.html"] = tuple(
-            '"dateModified":"2026-12-23"' if marker.startswith('"dateModified":"2026-12-') else marker
+            f'"dateModified":"{strain_review}"' if marker.startswith('"dateModified":"2026-12-') else marker
             for marker in discovery_checks["strains/index.html"]
         ) + ("anka-industrial-hemp/", "Anka Industrial Hemp Cultivar Field Note")
         discovery_checks["guides/synthetic-cannabinoids-k2-spice-safety-guide/index.html"] = (
@@ -2621,6 +2624,8 @@ def main() -> int:
                 f'href="../sitemap-{name}.xml"' for name in ("core","guides","gear","legal","strains")
             )
         if batch.get("publication_date") == "2026-12-26":
+            discovery_checks["strains/index.html"] += ("tokyo-plus-cbd-hemp/",)
+            discovery_checks["gear/index.html"] += ("broken-cannabis-glass-disposal-guide/",)
             discovery_checks["guides/cannabis-cbd-cruise-packing-policy-guide/index.html"] = (
                 "Make one record for the whole itinerary", "Cruise ships", "Sources reviewed December 26, 2026",
             )
