@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-27",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Evaluate agricultural and environmental comparisons without confusing irrigation, ET, yield and finished output."
+    },
+    {
+      "url": "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
+      "title": "Sour Lifter vs. Sour Lifter Seedless",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Distinguish Sour Lifter and Sour Lifter Seedless and avoid attaching the wrong trial row to a flower label."
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
+      "title": "Cannabis Cabinet Door Alerts: Buying Guide",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Decide whether a secondary cabinet alert fits an existing locked storage system, and test its failure modes."
     }
   ],
   "improved_pages": [
@@ -48,7 +62,7 @@
     "ignored_as_weak_or_irrelevant": "Vapes (13 impressions, one click), The Wife (five impressions, one click) and Zkittlez (two impressions, one click) did not justify new targeting. Stronger federal-property and housing pages were already improved December 24 and 26."
   },
   "authority": {
-    "action": "Compared two original field studies, published a worked unit and output example, and connected the checklist to the environmental claims and water-quality guides. No outreach logged or sent."
+    "action": "Compared two original field studies, published a worked unit and output example, and connected the checklist to the environmental claims and water-quality guides. No outreach logged or sent. Added a paired-cultivar evidence worksheet and an empty-cabinet alert acceptance check with four reciprocal links."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -65,16 +79,23 @@
     "https://bigbudman.com/site-index/": "2026-12-27",
     "https://bigbudman.com/guides/": "2026-12-27",
     "https://bigbudman.com/gear/": "2026-12-27",
-    "https://bigbudman.com/updates/": "2026-12-27"
+    "https://bigbudman.com/updates/": "2026-12-27",
+    "https://bigbudman.com/strains/sour-lifter-cbd-hemp/": "2026-12-27",
+    "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/": "2026-12-27",
+    "https://bigbudman.com/strains/lifter/": "2026-12-27",
+    "https://bigbudman.com/strains/sour-special-sauce/": "2026-12-27",
+    "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/": "2026-12-27",
+    "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/": "2026-12-27",
+    "https://bigbudman.com/strains/": "2026-12-27"
   },
   "supporting_surfaces": {
     "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/": "2026-12-14",
-    "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/": "2026-12-16",
-    "https://bigbudman.com/strains/": "2026-12-26"
+    "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/": "2026-12-16"
   },
   "surfaces": [
     "aggregate and section sitemaps",
     "guide and gear hubs",
-    "site index, search index, content inventory and Atom feed"
+    "site index, search index, content inventory and Atom feed",
+    "Strains hub and four reciprocal paths from cultivar, lockbox and packaging resources"
   ]
 }

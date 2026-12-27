@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 453,
+  "page_count": 455,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -182,7 +182,7 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 70 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 71 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
       "updated": "2026-12-27",
@@ -226,6 +226,7 @@
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-smoke-air-quality-monitor-buying-guide/",
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
@@ -628,6 +629,7 @@
         "https://bigbudman.com/gear/cannabis-rolling-machine-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rolling-tray-buying-guide/",
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
         "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
         "https://bigbudman.com/gear/dry-herb-vaporizer-buying-safety-guide/",
@@ -912,9 +914,10 @@
       "core_angle": "Compare a cannabis lockbox by users, contents, lock behavior, access, portability, mounting, evidence, recalls, return terms, and first-year cost.",
       "department": "gear",
       "published": "2026-11-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
@@ -924,6 +927,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/cannabis-cold-weather-storage-transport-checklist/",
@@ -1211,6 +1215,29 @@
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/storage/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
+      "slug": "gear/cannabis-storage-cabinet-door-alert-guide",
+      "title": "Cannabis Cabinet Door Alerts: Buying Guide",
+      "topic": "Storage monitoring and accessory fit",
+      "core_angle": "Compare a local chime and a connected cabinet sensor for locked cannabis storage. Test mounting, missed alerts, batteries and privacy before buying.",
+      "department": "gear",
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
+        "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/guides/cannabis-overconsumption-poisoning-response/"
       ]
     },
     {
@@ -3124,6 +3151,7 @@
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/strains/stem-cell-cbg/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
@@ -3155,11 +3183,12 @@
       "core_angle": "Audit cannabis child-resistant packaging, reclosure, original labels, locked home storage, visitor routines, and an accidental-exposure response plan.",
       "department": "guides",
       "published": "2026-10-01",
-      "updated": "2026-12-22",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/gear/smell-proof-storage/",
         "https://bigbudman.com/guides/",
@@ -3172,6 +3201,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
         "https://bigbudman.com/guides/storage/"
@@ -4500,6 +4530,7 @@
       "published": "2026-09-20",
       "updated": "2026-12-23",
       "contextual_inlinks": [
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-anxiety-paranoia-psychosis-warning-signs/",
@@ -5741,6 +5772,7 @@
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",
         "https://bigbudman.com/strains/the-wife-cbd-hemp/",
         "https://bigbudman.com/strains/tjs-cbd-hemp/",
@@ -8884,6 +8916,7 @@
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-smoke-air-quality-monitor-buying-guide/",
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
@@ -9265,6 +9298,7 @@
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/sour-diesel/",
         "https://bigbudman.com/strains/sour-hawaiian-haze/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/strains/sour-space-candy/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/strains/sour-tsunami/",
@@ -9329,12 +9363,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "146 Cannabis Strain Field Notes",
+      "title": "147 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 146 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 147 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -9461,6 +9495,7 @@
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/sour-diesel/",
         "https://bigbudman.com/strains/sour-hawaiian-haze/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/strains/sour-space-candy/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/strains/sour-tsunami/",
@@ -11226,16 +11261,19 @@
       "core_angle": "Explore Lifter strain history, common aroma and effect folklore, potency cautions, label checks, batch variation, and responsible-use context.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-08-26",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/elektra/",
-        "https://bigbudman.com/strains/suver-haze/"
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
+        "https://bigbudman.com/strains/suver-haze/",
+        "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/strains/elektra/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/strains/suver-haze/"
       ]
     },
@@ -12097,6 +12135,29 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
+      "slug": "strains/sour-lifter-cbd-hemp",
+      "title": "Sour Lifter vs. Sour Lifter Seedless",
+      "topic": "CBD hemp cultivar identity and name comparison",
+      "core_angle": "Distinguish Sour Lifter from Sour Lifter Seedless in Vermont’s 2023 CBD hemp trial, and keep source, name, measurement and lot evidence separate.",
+      "department": "strains",
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "contextual_inlinks": [
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/lifter/",
+        "https://bigbudman.com/strains/sour-special-sauce/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/strains/lifter/",
+        "https://bigbudman.com/strains/sour-special-sauce/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/strains/sour-space-candy/",
       "slug": "strains/sour-space-candy",
       "title": "Sour Space Candy Strain Guide",
@@ -12125,12 +12186,13 @@
       "core_angle": "Sour Special Sauce CBD hemp field note: breeder-listed lineage and aroma context, terpene-claim limits, batch CoA matching, and legal cautions.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-10",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -12138,7 +12200,8 @@
         "https://bigbudman.com/guides/terpenes/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/cakeberry-brulee/",
-        "https://bigbudman.com/strains/forbidden-v-seedless/"
+        "https://bigbudman.com/strains/forbidden-v-seedless/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/"
       ]
     },
     {
@@ -12769,6 +12832,7 @@
         "https://bigbudman.com/gear/cannabis-rosin-press-buying-safety-guide/",
         "https://bigbudman.com/gear/cannabis-smoke-air-quality-monitor-buying-guide/",
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
         "https://bigbudman.com/gear/cannabis-vape-battery-cartridge-disposal-guide/",
         "https://bigbudman.com/gear/cbd-oil-dropper-replacement-bottle-fit-guide/",
@@ -13050,6 +13114,7 @@
         "https://bigbudman.com/strains/futura-75-industrial-hemp/",
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/strains/henola-hemp/",
+        "https://bigbudman.com/strains/lifter/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
@@ -13061,6 +13126,7 @@
         "https://bigbudman.com/strains/sour-brulee/",
         "https://bigbudman.com/strains/sour-chem-cbd/",
         "https://bigbudman.com/strains/sour-hawaiian-haze/",
+        "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
         "https://bigbudman.com/strains/sour-special-sauce/",
         "https://bigbudman.com/strains/stem-cell-cbg/",
         "https://bigbudman.com/strains/tcb-s1-cbd-hemp/",

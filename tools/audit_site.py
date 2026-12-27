@@ -968,6 +968,8 @@ def main() -> int:
             failures.append("November 29 publication manifest must describe exactly three genuinely new pages")
         if batch.get("publication_date") == "2026-12-26" and len(pages) != 3:
             failures.append("December 26 publication manifest must describe exactly three genuinely new pages")
+        if batch.get("publication_date") == "2026-12-27" and len(pages) != 3:
+            failures.append("December 27 publication manifest must describe exactly three genuinely new pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):
