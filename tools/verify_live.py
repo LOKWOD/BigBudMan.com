@@ -24,6 +24,34 @@ CANONICAL_RE = re.compile(
 )
 
 
+def release_pages(manifest: dict, sitemap_dates: dict[str, str]) -> dict[str, tuple[str, Path, str]]:
+    """Require every declared new/updated URL to be covered, and resolve safe local HTML paths."""
+    freshness = manifest["freshness_surfaces"]
+    articles = [row["url"] for key in ("pages", "improved_pages") for row in manifest.get(key, [])]
+    if any(url not in freshness for url in articles):
+        raise RuntimeError("publication manifest: a new or improved page is missing from the live release check")
+    expected_origin = urlsplit(DEFAULT_BASE)
+    paths = {}
+    for url, date in (manifest.get("supporting_surfaces", {}) | freshness).items():
+        parsed = urlsplit(url)
+        if ((parsed.scheme, parsed.netloc) != (expected_origin.scheme, expected_origin.netloc)
+                or parsed.query or parsed.fragment or not parsed.path.endswith("/")
+                or not re.fullmatch(r"/(?:[a-z0-9-]+/)*", parsed.path)):
+            raise RuntimeError(f"{url}: expected a canonical directory URL")
+        if sitemap_dates.get(url) != date:
+            raise RuntimeError(f"{url}: manifest freshness date {date} does not match the live sitemap")
+        paths[url] = (parsed.path, ROOT / parsed.path.lstrip("/") / "index.html", date)
+    return paths
+
+
+def verify_page_body(body: bytes, local_file: Path, url: str) -> str:
+    if not local_file.is_file():
+        raise RuntimeError(f"{url}: audited HTML file is missing in the checked-in release")
+    if body != local_file.read_bytes():
+        raise RuntimeError(f"{url}: live HTML differs from the audited release")
+    return body.decode("utf-8")
+
+
 def request(url: str, timeout: int) -> tuple[bytes, str]:
     req = urllib.request.Request(
         url,
@@ -173,15 +201,14 @@ def verify_once(base_url: str, timeout: int) -> str:
 
     checked = 0
     canonical_bundles: set[str] = set()
-    for url, expected_date in expected_manifest["freshness_surfaces"].items():
-        parsed = urlsplit(url)
-        path_url = urljoin(base_url, parsed.path.lstrip("/"))
+    for url, (path, local_file, expected_date) in release_pages(expected_manifest, dict(live_records)).items():
+        path_url = urljoin(base_url, path.lstrip("/"))
         body, content_type = request(path_url, timeout)
         if "html" not in content_type.lower():
             raise RuntimeError(f"{url}: expected HTML content type, received {content_type!r}")
-        html = body.decode("utf-8")
+        html = verify_page_body(body, local_file, url)
         canonical_match = CANONICAL_RE.search(html)
-        expected_canonical = urljoin(DEFAULT_BASE, parsed.path.lstrip("/"))
+        expected_canonical = urljoin(DEFAULT_BASE, path.lstrip("/"))
         if not canonical_match or canonical_match.group(1) != expected_canonical:
             actual = canonical_match.group(1) if canonical_match else "missing"
             raise RuntimeError(f"{url}: canonical mismatch ({actual!r})")
@@ -211,7 +238,7 @@ def verify_once(base_url: str, timeout: int) -> str:
             if marker not in bundle:
                 raise RuntimeError(f"{bundle_url}: canonical-host fallback marker {marker!r} is missing")
 
-    return f"manifest, robots, content inventory, discovery-status evidence, five section sitemaps plus the aggregate and stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and {checked} freshness surfaces"
+    return f"manifest, robots, content inventory, discovery-status evidence, five section sitemaps plus the aggregate and stylesheet, {len(live_records)} canonical sitemap URLs, live legacy sitemap parity, canonical-host fallbacks, and exact HTML/sitemap freshness for {checked} release pages"
 
 
 def main() -> int:

@@ -6,7 +6,7 @@ Big Bud Man is a fast, zero-dependency editorial publication for adults 21+. It 
 
 ## Included
 
-- 452 indexable pages, including 146 strain field notes, 50 state-law guides, 165 practical guide-library entries, 70 gear guides, a chronological updates page, a dated searchable site index, and machine-readable coverage, source-review, link, and discovery-status inventories, plus custom thank-you and 404 pages
+- 453 indexable pages, including 146 strain field notes, 50 state-law guides, 166 practical guide-library entries, 70 gear guides, a chronological updates page, a dated searchable site index, and machine-readable coverage, source-review, link, and discovery-status inventories, plus custom thank-you and 404 pages
 - 21+ age gate stored only in browser local storage
 - Responsive editorial design with original studio imagery, custom graphics, and operating-system forced-color support
 - Client-side site search with an on-device saved-reading manager and copyable reading list, searchable topic-filtered guide and gear libraries, strain filters, a searchable status-filtered 50-state law library, semantic current-page navigation, and a keyboard- and screen-reader-aware three-step guide finder
@@ -34,7 +34,7 @@ Then open `http://localhost:8000`.
 
 ## Publishing
 
-A push to `main` verifies the deployable source archive against its committed SHA-256 checksum, tests the archive, restores the generator, builds the full publication, checks every deployable file against its checked-in root copy, audits all pages, and deploys `_site` through GitHub Pages. After deployment, a retrying live gate compares the public manifest, canonical XML sitemap, sitemap index, robots declarations, canonical links, and dated freshness surfaces with the audited release. A checksum, archive, parity, audit, or live-response failure stops or flags the release workflow.
+A push to `main` verifies the deployable source archive against its committed SHA-256 checksum, tests the archive, restores the generator, builds the full publication, checks every deployable file against its checked-in root copy, audits all pages, and deploys `_site` through GitHub Pages. After deployment, a retrying live gate compares the public manifest, sitemaps, robots declarations, and exact HTML of new, materially updated and declared supporting pages with the audited release. It verifies each page’s canonical and sitemap freshness date, but does not attest to search-engine indexing. A checksum, archive, parity, audit, or live-response failure stops or flags the release workflow.
 
 ## One-time launch items
 

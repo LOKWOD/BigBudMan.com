@@ -1,103 +1,80 @@
 {
-  "publication_date": "2026-12-26",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2026-12-27",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
-      "title": "Can You Bring Cannabis or CBD on a Cruise?",
+      "url": "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+      "title": "How to Read Hemp Water-Use Claims",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "Check operator rules, itinerary, ports and medication before packing."
-    },
-    {
-      "url": "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
-      "title": "Tokyo Plus CBD Hemp: Utah Field Trials",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Identify Tokyo Plus and interpret two separate Utah field seasons without transferring their measurements to a product."
-    },
-    {
-      "url": "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
-      "title": "Cracked Cannabis Glassware: What to Do",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Decide whether to document, replace or retire cracked cannabis glass and find the correct waste route."
+      "search_intent": "Evaluate agricultural and environmental comparisons without confusing irrigation, ET, yield and finished output."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
-      "title": "Federally Assisted Housing & Cannabis (2026)",
-      "department": "legal",
-      "portfolio_label": "Data-led",
-      "search_intent": "Route a voucher, public housing, or owner notice to its own response and deadline."
-    },
-    {
-      "url": "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
-      "title": "Digital Scale Repeatability & Buying Guide",
+      "url": "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
+      "title": "Cannabis Home Testing Kit Buying Guide",
       "department": "gear",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "Compare container fit and gross load before buying a cannabis inventory scale."
+      "search_intent": "Decide whether a home test system can supply useful results before paying."
+    },
+    {
+      "url": "https://bigbudman.com/site-index/",
+      "title": "Complete Site Index",
+      "department": "site-index",
+      "portfolio_label": "Data-led",
+      "search_intent": "Distinguish exact live publication and sitemap verification from search-engine indexing."
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Exploration",
-      "name": "Published a cruise-specific packing and itinerary verification checklist using primary operator and government sources."
+      "name": "Published a primary-source hemp water-claim guide, original worked comparison and reusable evidence checklist."
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Added a gross-load and container-fit scale comparison with a safe return-window screen and internal buying decision paths."
+      "name": "Added usable test capacity and refill screening to the home-kit buying guide and corrected its NIST moisture citation."
     },
     {
       "portfolio_label": "Data-led",
-      "name": "Corrected redirected HUD links and added a source-linked housing notice router for applicants, participants, tenants and owner notices."
+      "name": "Hardened live discovery checks to compare exact HTML for new, updated and supporting pages and match their sitemap dates; explained the boundary in the site index."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "decision": "The assisted housing page had 33 impressions and one click at average position 9.5. Strengthened the existing URL with notice routing, without claiming a CTR gain or creating a competing page.",
-    "ignored_as_weak_or_irrelevant": "Two-impression Zkittlez and five-impression The Wife rows were too sparse. Federal property was already improved December 24; the sitemap rows predate the December 25 release and are not proof of a new error."
+    "decision": "Legacy sitemap errors prompted a post-fix check, not a claim of a current error. The live sitemap was working, but the release gate accepted changed HTML if it contained the right date and canonical. Added exact page parity and checked release dates against the live sitemap.",
+    "ignored_as_weak_or_irrelevant": "Vapes (13 impressions, one click), The Wife (five impressions, one click) and Zkittlez (two impressions, one click) did not justify new targeting. Stronger federal-property and housing pages were already improved December 24 and 26."
   },
   "authority": {
-    "action": "Created a five-checkpoint cruise packing worksheet and tied it into official-source, air-travel and water-safety guides. No outreach logged or sent. Added a figure-by-figure Utah trial comparison and a reusable broken-glass handoff card, linked from five established pages."
+    "action": "Compared two original field studies, published a worked unit and output example, and connected the checklist to the environmental claims and water-quality guides. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No configured approved affiliate program. Route readers to the comparison worksheet only after they identify a genuine scale fit or performance gap."
+    "reason": "No approved active affiliate program. Added a relevant cost-comparison path and a purchase/no-purchase decision to an existing buying guide."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed article or product images."
+    "note": "No new or changed images."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/": "2026-12-26",
-    "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/": "2026-12-26",
-    "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/": "2026-12-26",
-    "https://bigbudman.com/guides/": "2026-12-26",
-    "https://bigbudman.com/gear/": "2026-12-26",
-    "https://bigbudman.com/legal/": "2026-12-26",
-    "https://bigbudman.com/site-index/": "2026-12-26",
-    "https://bigbudman.com/updates/": "2026-12-26",
-    "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/": "2026-12-26",
-    "https://bigbudman.com/guides/cannabis-official-source-directory/": "2026-12-26",
-    "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/": "2026-12-26",
-    "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/": "2026-12-26",
-    "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/": "2026-12-26",
-    "https://bigbudman.com/strains/abacus-cbd-hemp/": "2026-12-26",
-    "https://bigbudman.com/strains/the-wife-cbd-hemp/": "2026-12-26",
-    "https://bigbudman.com/gear/cannabis-glass-pipe-water-pipe-buying-guide/": "2026-12-26",
-    "https://bigbudman.com/gear/cannabis-replacement-parts-compatibility-guide/": "2026-12-26",
-    "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/": "2026-12-26",
+    "https://bigbudman.com/guides/hemp-water-use-claims-guide/": "2026-12-27",
+    "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/": "2026-12-27",
+    "https://bigbudman.com/site-index/": "2026-12-27",
+    "https://bigbudman.com/guides/": "2026-12-27",
+    "https://bigbudman.com/gear/": "2026-12-27",
+    "https://bigbudman.com/updates/": "2026-12-27"
+  },
+  "supporting_surfaces": {
+    "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/": "2026-12-14",
+    "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/": "2026-12-16",
     "https://bigbudman.com/strains/": "2026-12-26"
   },
   "surfaces": [
-    "section and aggregate sitemaps",
-    "guide, gear, and legal hubs",
-    "site index, search index, content inventory and Atom feed",
-    "Strain hub and contextual links from trial profiles, glassware, replacement parts and waste coverage"
+    "aggregate and section sitemaps",
+    "guide and gear hubs",
+    "site index, search index, content inventory and Atom feed"
   ]
 }

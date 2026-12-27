@@ -1,103 +1,65 @@
 {
-  "generated": "2026-12-26",
-  "scope_note": "Primary travel, housing, metrology, hemp research and waste-handling sources checked for this release.",
+  "generated": "2026-12-27",
+  "scope_note": "Field measurements, laboratory reference scope, and sitemap documentation checked for this release.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/",
+      "page": "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "official_sources": [
         {
-          "url": "https://www.royalcaribbean.com/faq/questions/prohibited-items-onboard-policy",
-          "role": "The operator\u2019s published list, not the law of the embarkation state."
+          "url": "https://acsess.onlinelibrary.wiley.com/doi/10.1002/agj2.70331",
+          "role": "Four Kansas locations from 2019 to 2022; read water use and biomass as defined in the study."
         },
         {
-          "url": "https://www.carnival.com/help?topicid=3829",
-          "role": "Operator examples; use the specific operator and voyage when you book."
+          "url": "https://water-ca.org/article/water-consumption-of-industrial-hemp",
+          "role": "One field season; combines sap-flow data and modeling and reports a stem yield."
         },
         {
-          "url": "https://travel.state.gov/en/international-travel/planning/safety-tips/cruise-ships.html",
-          "role": "Official itinerary, destination-law and prescription travel guidance."
+          "url": "https://extension.oregonstate.edu/catalog/em-9612-irrigation-water-how-its-delivered-how-its-measured",
+          "role": "Converts an acre-inch to approximately 27,154 U.S. gallons."
+        },
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+          "role": "Defines the combined transfer of water through evaporation and plant transpiration."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
+      "page": "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-27",
+      "official_sources": [
+        {
+          "url": "https://www.nist.gov/programs-projects/nist-tools-cannabis-laboratory-quality-assurance",
+          "role": "Explains fit-for-purpose methods, reference materials and interlaboratory comparison; not a household product endorsement."
+        },
+        {
+          "url": "https://www.nist.gov/publications/cannabis-laboratory-quality-assurance-program-exercise-3-moisture-final-report",
+          "role": "This report covers moisture measurement and does not substantiate a consumer cannabinoid test."
+        },
+        {
+          "url": "https://www.nist.gov/publications/cannabis-laboratory-quality-assurance-program-exercise-2-cannabinoid-final-report",
+          "role": "Separate cannabinoid exercise in plant material; shows why the measured substance, sample type and methods must match."
+        },
+        {
+          "url": "https://cannabis.ny.gov/node/1901",
+          "role": "Links the sampling standard and explains the regulated sampling program in New York."
+        },
+        {
+          "url": "https://cannabis.ny.gov/system/files/documents/2026/02/sampling-firm-and-lab-testing_q-and-a-2-9-26.pdf",
+          "role": "New York examples of regulated laboratory reporting and sample handling."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/site-index/",
       "label": "Data-led",
-      "reviewed": "2026-12-26",
+      "reviewed": "2026-12-27",
       "official_sources": [
         {
-          "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-guidebook",
-          "role": "Current entry point for the voucher program guidebook."
-        },
-        {
-          "url": "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-L/section-982.554",
-          "role": "Scope and exceptions for applicant decisions under the voucher program."
-        },
-        {
-          "url": "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-L/section-982.555",
-          "role": "Scope and limits for certain voucher program decisions affecting current participants."
-        },
-        {
-          "url": "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-966/subpart-B",
-          "role": "Separate public housing grievance rules, including applicability and exceptions."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-26",
-      "official_sources": [
-        {
-          "url": "https://www.nist.gov/news-events/news/2024/06/considerations-class-ii-scale-applications",
-          "role": "Why platform conditions, usable range and the last displayed digit are separate questions."
-        },
-        {
-          "url": "https://www.nist.gov/document/2026-nist-handbook-44-appendix-d",
-          "role": "Terminology for capacity, gross weight, net weight, and tare; not a consumer certification."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/tokyo-plus-cbd-hemp/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-26",
-      "official_sources": [
-        {
-          "url": "https://acsess.onlinelibrary.wiley.com/doi/full/10.1002/agg2.70083",
-          "role": "Sections 3.7\u20133.9 and Figures 6\u20137 identify the study summaries, comparison groups and units."
-        },
-        {
-          "url": "https://extension.usu.edu/crops/research/outdoor-floral-hemp-research-in-utah",
-          "role": "Distinguishes the irrigation experiment from a broader cultivar study and summarizes the year-to-year contrast."
-        },
-        {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/information-laboratories/lab-testing-guidelines",
-          "role": "Explains what a formal crop-lot result represents. Check the applicable plan and current rules separately."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-26",
-      "official_sources": [
-        {
-          "url": "https://www.health.ny.gov/publications/21797.pdf",
-          "role": "Separates cannabis-contact equipment and residue from empty, clean recyclable containers."
-        },
-        {
-          "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02086",
-          "role": "Local example for a sealed, labeled broken-glass box, not universal permission to put cannabis residue in the trash."
-        },
-        {
-          "url": "https://ocrra.org/how-do-i-get-rid-of/glass-bottles-jars/",
-          "role": "Local example of different instructions for whole and broken packaging glass."
-        },
-        {
-          "url": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
-          "role": "Battery-equipped devices are a separate waste stream, not ordinary glass or household recycling."
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+          "role": "Describes lastmod and the difference between a discovery hint and a crawl or indexing guarantee."
         }
       ]
     }

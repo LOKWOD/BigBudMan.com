@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 452,
+  "page_count": 453,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -185,7 +185,7 @@
       "core_angle": "Search 70 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -706,10 +706,10 @@
       "slug": "gear/cannabis-home-testing-kit-buying-guide",
       "title": "Cannabis Home Testing Kit Buying Guide",
       "topic": "Cannabis home testing system buying guide",
-      "core_angle": "Compare cannabis home testing tools by question, sampling, controls, total cost, records, and the point where a licensed lab is needed.",
+      "core_angle": "Compare cannabis home test kits by compatible controls, usable tests, consumable life and total cost. Know when a qualified lab is the better next step.",
       "department": "gear",
       "published": "2026-10-24",
-      "updated": "2026-10-24",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
@@ -1991,6 +1991,7 @@
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
         "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -1998,7 +1999,8 @@
         "https://bigbudman.com/gear/home-grow-nutrient-fertilizer-label-mixing-buying-guide/",
         "https://bigbudman.com/gear/home-grow-ph-ec-meter-buying-guide/",
         "https://bigbudman.com/gear/home-grow-soil-coco-hydro-media-comparison/",
-        "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/"
+        "https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/"
       ]
     },
     {
@@ -2145,7 +2147,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/"
@@ -2289,6 +2291,7 @@
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
@@ -6219,6 +6222,27 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+      "slug": "guides/hemp-water-use-claims-guide",
+      "title": "How to Read Hemp Water-Use Claims",
+      "topic": "Industrial hemp and environmental evidence",
+      "core_angle": "Compare hemp water claims without mixing irrigation, rainfall and crop water use. Use two field studies, worked unit math and a reusable evidence checklist.",
+      "department": "guides",
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
+        "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
       "slug": "guides/home-grow-between-cycle-sanitation-reset-checklist",
       "title": "Home-Grow Sanitation & Reset Checklist",
@@ -6649,6 +6673,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -6656,6 +6681,7 @@
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
         "https://bigbudman.com/guides/read-a-label/"
       ]
     },
@@ -8812,7 +8838,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
@@ -9032,6 +9058,7 @@
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
@@ -12702,7 +12729,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -12915,6 +12942,7 @@
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",

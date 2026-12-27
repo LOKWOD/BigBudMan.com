@@ -4,9 +4,25 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>How to Read Hemp Water-Use Claims</title>
+    <id>https://bigbudman.com/guides/hemp-water-use-claims-guide/</id>
+    <link href="https://bigbudman.com/guides/hemp-water-use-claims-guide/"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <published>2026-12-27T00:00:00Z</published>
+    <summary>Compare hemp water claims without mixing irrigation, rainfall and crop water use. Use two field studies, worked unit math and a reusable evidence checklist.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Home Testing Kit Buying Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <published>2026-10-24T00:00:00Z</published>
+    <summary>Compare cannabis home test kits by compatible controls, usable tests, consumable life and total cost. Know when a qualified lab is the better next step.</summary>
+  </entry>
   <entry>
     <title>Tokyo Plus CBD Hemp: Utah Field Trials</title>
     <id>https://bigbudman.com/strains/tokyo-plus-cbd-hemp/</id>
@@ -230,21 +246,5 @@
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-09-19T00:00:00Z</published>
     <summary>Match a cannabis package to its certificate of analysis and read potency, units, reporting limits, contaminant panels, status, and report dates.</summary>
-  </entry>
-  <entry>
-    <title>Synthetic Cannabinoids, K2 &amp; Spice Safety</title>
-    <id>https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/</id>
-    <link href="https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <published>2026-12-23T00:00:00Z</published>
-    <summary>Separate plant cannabis, cannabinoid medicines, converted cannabinoids and K2/Spice; recognize an emergency and preserve the product record.</summary>
-  </entry>
-  <entry>
-    <title>Home-Grow Ventilation Fan Buying Guide</title>
-    <id>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</id>
-    <link href="https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <published>2026-11-07T00:00:00Z</published>
-    <summary>Compare a home-grow fan by air job, airflow evidence, pressure, controls, environment, cleaning, noise, electrical safety, recalls, and cost.</summary>
   </entry>
 </feed>

@@ -2554,7 +2554,8 @@ def main() -> int:
             "home-grow-circulation-fan-airflow-buying-guide/",
             "Choose an accessory gift without guessing",
         )
-        strain_review = batch.get("freshness_surfaces", {}).get("https://bigbudman.com/strains/", "2026-12-23")
+        checked_surfaces = batch.get("supporting_surfaces", {}) | batch.get("freshness_surfaces", {})
+        strain_review = checked_surfaces.get("https://bigbudman.com/strains/", "2026-12-23")
         discovery_checks["strains/index.html"] = tuple(
             f'"dateModified":"{strain_review}"' if marker.startswith('"dateModified":"2026-12-') else marker
             for marker in discovery_checks["strains/index.html"]
