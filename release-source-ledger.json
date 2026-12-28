@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-28",
-  "scope_note": "New York court resources, federal consumer guidance and fire-service sources checked for this release.",
+  "scope_note": "New York court resources, federal consumer guidance and fire-service sources checked for this release. Reviewed the AVI-1 patent and study records separately, and checked fire-service, manufacturer and recall sources for smoke-alarm replacement.",
   "entries": [
     {
       "page": "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
@@ -60,6 +60,44 @@
         {
           "url": "https://www.cpsc.gov/Recalls",
           "role": "Check the exact equipment model before considering paid service or replacement."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/avidekel-avi-1/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-28",
+      "official_sources": [
+        {
+          "url": "https://patents.google.com/patent/USPP34051P3/en",
+          "role": "Issued patent text identifies the plant denomination, alias, described selection and reported flower chemistry."
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT03328676",
+          "role": "Registration identifies the protocol and the named investigational oil, not a current retail product."
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2022.951889/full",
+          "role": "Original publication describes the study oil, the participants, and design and safety limitations."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-28",
+      "official_sources": [
+        {
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "role": "Interconnection, placement, replacement, monthly testing, hearing access and qualified installation."
+        },
+        {
+          "url": "https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity",
+          "role": "Manufacturer example of exact-model restrictions, permitted adapters and power-outage behavior."
+        },
+        {
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Check exact model and production identifiers against a safety notice and its remedy."
         }
       ]
     }

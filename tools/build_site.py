@@ -2757,7 +2757,8 @@ from content_dec26 import DATE as DEC26_DATE, CRUISE_PAGE, LEDGER as DEC26_LEDGE
 from content_dec26_completion import COMPLETE_LEDGER as DEC26_LEDGER, COMPLETE_PUBLICATION as DEC26_PUBLICATION, TOKYO_PAGE, TOKYO_RECORD, GLASS_PAGE, connect as dec26_connect
 from content_dec27 import DATE as DEC27_DATE, GOOGLE as SITEMAP_GUIDANCE, WATER_PAGE, update as dec27_update
 from content_dec27_completion import COMPLETE_LEDGER as DEC27_LEDGER, COMPLETE_PUBLICATION as DEC27_PUBLICATION, SOUR_PAGE, SOUR_RECORD, ALERT_PAGE, connect as dec27_connect
-from content_dec28 import DATE as DEC28_DATE, EXP_PAGE, LEDGER as DEC28_LEDGER, PUBLICATION as DEC28_PUBLICATION, update as dec28_update
+from content_dec28 import DATE as DEC28_DATE, EXP_PAGE, update as dec28_update
+from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_LEDGER as DEC28_LEDGER, COMPLETE_PUBLICATION as DEC28_PUBLICATION, connect as dec28_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
 from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
@@ -2780,8 +2781,10 @@ GUIDE_PAGES = [dec27_connect(dec27_update(item)) for item in GUIDE_PAGES] + [WAT
 OTHER_ARTICLES = [dec27_connect(dec27_update(item)) for item in OTHER_ARTICLES] + [ALERT_PAGE]
 STRAINS = STRAINS + [SOUR_RECORD]
 STRAIN_PAGES = [dec27_connect(item) for item in STRAIN_PAGES] + [SOUR_PAGE]
-GUIDE_PAGES = [dec28_update(item) for item in GUIDE_PAGES]
-OTHER_ARTICLES = [dec28_update(item) for item in OTHER_ARTICLES] + [EXP_PAGE]
+GUIDE_PAGES = [dec28_connect(dec28_update(item)) for item in GUIDE_PAGES]
+OTHER_ARTICLES = [dec28_connect(dec28_update(item)) for item in OTHER_ARTICLES] + [EXP_PAGE, ALARM_PAGE]
+STRAINS = STRAINS + [AVI_RECORD]
+STRAIN_PAGES = STRAIN_PAGES + [AVI_PAGE]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -3337,7 +3340,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC27_DATE,kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC28_DATE,kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3430,6 +3433,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-accessibility-tools-buying-guide/","compare storage preparation care","ACCESSIBILITY + FIT","Choose an accessibility aid without defeating package safety","Compare the exact task, package fit, full use cycle, reclosure, locked storage, cleaning, support, returns, and delivered cost.","check",None,None),
         ("dry-herb-vaporizer-dosing-capsule-guide/","compare preparation powered care","COMPATIBILITY + COST","Choose a dosing capsule system","Verify exact-device fit, adapter, loading, single-use or reuse instructions, cleaning, storage, recalls, and total cost.","check",None,None),
         ("cannabis-accessory-return-warranty-recall-guide/","compare care","RETURNS + WARRANTY + RECALLS","Plan the after-sale exit","Capture exact-model return terms, warranty coverage, recall identity, evidence, support, and early date checkpoints.","check",None,None),
+        ("interconnected-smoke-alarm-replacement-guide/","compare powered care","FIRE ALARMS + COMPATIBILITY","Replace an interconnected smoke alarm","Check exact-model compatibility, smoke and CO coverage, recalls, accessibility, and the installer’s network test.","alert",None,None),
         ("cannabis-gear-comparison-worksheet/","compare","COMPARISON + CHECKOUT","Compare gear honestly","Put three exact models through the same fit, materials, safety, care, support, recall, and first-year-cost screen.","check",None,None),
         ("indoor-cannabis-grow-light-buying-cost-planner/","compare powered","HOME GROW + ENERGY","Compare a grow light and its cost","Compare warranty service, authorized repair, replacement, and light-only electricity costs.","spark",None,None),
         ("cannabis-inventory-label-record-kit/","storage care","INVENTORY + LABELS","Build an inventory and record kit","Preserve original packaging, lot identity, dates, reports, receipts, photos, and a private locked-location code.","tag",None,None),

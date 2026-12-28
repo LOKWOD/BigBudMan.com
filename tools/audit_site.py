@@ -970,6 +970,14 @@ def main() -> int:
             failures.append("December 26 publication manifest must describe exactly three genuinely new pages")
         if batch.get("publication_date") == "2026-12-27" and len(pages) != 3:
             failures.append("December 27 publication manifest must describe exactly three genuinely new pages")
+        if batch.get("publication_date") == "2026-12-28":
+            expected = {
+                "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
+                "https://bigbudman.com/strains/avidekel-avi-1/",
+                "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/",
+            }
+            if len(pages) != 3 or set(actual_urls) != expected:
+                failures.append("December 28 publication must include the exact legal, cultivar and gear pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):
@@ -2637,6 +2645,15 @@ def main() -> int:
             )
             discovery_checks["gear/digital-scale-buying-calibration-guide/index.html"] = (
                 "Check gross load and physical fit before choosing a scale", "207 g gross",
+            )
+        if batch.get("publication_date") == "2026-12-28":
+            discovery_checks["strains/index.html"] += ("avidekel-avi-1/",)
+            discovery_checks["gear/index.html"] += ("interconnected-smoke-alarm-replacement-guide/",)
+            discovery_checks["strains/avidekel-avi-1/index.html"] = (
+                "PP34,051", "NCT03328676", "IMAGE WITHHELD", "Sources reviewed December 28, 2026",
+            )
+            discovery_checks["gear/interconnected-smoke-alarm-replacement-guide/index.html"] = (
+                "Confirm the network test", "qualified electrician", "Sources reviewed December 28, 2026",
             )
         for discovery_page, markers in discovery_checks.items():
             discovery_text = (ROOT / discovery_page).read_text(encoding="utf-8")

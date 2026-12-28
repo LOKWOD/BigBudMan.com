@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-28",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
@@ -9,6 +9,20 @@
       "department": "legal",
       "portfolio_label": "Exploration",
       "search_intent": "Verify the status of an old New York conviction with court records."
+    },
+    {
+      "url": "https://bigbudman.com/strains/avidekel-avi-1/",
+      "title": "Avidekel (AVI-1) CBD Cultivar Profile",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Identify Avidekel and separate patent flower chemistry, study oil and current package evidence."
+    },
+    {
+      "url": "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/",
+      "title": "Replace an Interconnected Smoke Alarm",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Choose and verify a compatible smoke alarm replacement without losing in-home warning coverage."
     }
   ],
   "improved_pages": [
@@ -48,7 +62,7 @@
     "ignored_as_weak_or_irrelevant": "The one-impression 510 cartridge vs disposable query and two-impression Zkittlez page did not justify coverage. Federal property and housing had already received focused updates, and legacy sitemap errors were not treated as new."
   },
   "authority": {
-    "action": "Built a primary-source New York court-record router, with a private verification checklist and a plain-language clerk request; connected it to the state guide and legal hub. No outreach logged or sent."
+    "action": "Built a primary-source New York court-record router, with a private verification checklist and a plain-language clerk request; connected it to the state guide and legal hub. No outreach logged or sent. Added a three-record evidence table and an alarm commissioning checklist with reciprocal links into the CBD-evidence and household fire-safety clusters."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -67,15 +81,22 @@
     "https://bigbudman.com/gear/": "2026-12-28",
     "https://bigbudman.com/legal/": "2026-12-28",
     "https://bigbudman.com/site-index/": "2026-12-28",
-    "https://bigbudman.com/updates/": "2026-12-28"
+    "https://bigbudman.com/updates/": "2026-12-28",
+    "https://bigbudman.com/strains/avidekel-avi-1/": "2026-12-28",
+    "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/": "2026-12-28",
+    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-28",
+    "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/": "2026-12-28",
+    "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-28",
+    "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-28",
+    "https://bigbudman.com/strains/": "2026-12-28"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/strains/": "2026-12-27",
     "https://bigbudman.com/legal/new-york/": "2026-12-10"
   },
   "surfaces": [
     "legal, guide, and gear hubs",
     "aggregate and section sitemaps",
-    "site index, search index, content inventory, and Atom feed"
+    "site index, search index, content inventory, and Atom feed",
+    "Strain and gear cards plus reciprocal links from the COA, CBD oil, home fire and warranty guides"
   ]
 }
