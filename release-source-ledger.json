@@ -1,107 +1,65 @@
 {
-  "generated": "2026-12-27",
-  "scope_note": "Field measurements, laboratory reference scope, and sitemap documentation checked for this release. Also reviewed hemp entry identity, storage guidance and first-party door alert documentation.",
+  "generated": "2026-12-28",
+  "scope_note": "New York court resources, federal consumer guidance and fire-service sources checked for this release.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+      "page": "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-27",
+      "reviewed": "2026-12-28",
       "official_sources": [
         {
-          "url": "https://acsess.onlinelibrary.wiley.com/doi/10.1002/agj2.70331",
-          "role": "Four Kansas locations from 2019 to 2022; read water use and biomass as defined in the study."
+          "url": "https://www.nycourts.gov/help/criminal/cannabis-marihuana-and-expungement-under-new-york-state-law",
+          "role": "Court help page for the automatic categories, conditions and notice process."
         },
         {
-          "url": "https://water-ca.org/article/water-consumption-of-industrial-hemp",
-          "role": "One field season; combines sap-flow data and modeling and reports a stem yield."
+          "url": "https://www.nysenate.gov/legislation/laws/CPL/160.50",
+          "role": "Statutory text; subdivision 5 addresses listed convictions and related records."
         },
         {
-          "url": "https://extension.oregonstate.edu/catalog/em-9612-irrigation-water-how-its-delivered-how-its-measured",
-          "role": "Converts an acre-inch to approximately 27,154 U.S. gallons."
+          "url": "https://www.nysenate.gov/legislation/laws/CPL/440.46-A",
+          "role": "Separate statute for court motions involving certain former marijuana offenses."
         },
         {
-          "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
-          "role": "Defines the combined transfer of water through evaporation and plant transpiration."
+          "url": "https://www.nycourts.gov/help/criminal/certificate-disposition",
+          "role": "What the document shows and what the deciding court may ask for."
+        },
+        {
+          "url": "https://www.nycourts.gov/form-instructions-application-destroy-expunged-marihuana-conviction-record",
+          "role": "Separate, optional process for eligible expunged records with lasting consequences."
+        },
+        {
+          "url": "https://criminaljustice.ny.gov/request-your-new-york-state-criminal-history",
+          "role": "Request and review your own New York criminal-history record; distinct from a court disposition."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-27",
-      "official_sources": [
-        {
-          "url": "https://www.nist.gov/programs-projects/nist-tools-cannabis-laboratory-quality-assurance",
-          "role": "Explains fit-for-purpose methods, reference materials and interlaboratory comparison; not a household product endorsement."
-        },
-        {
-          "url": "https://www.nist.gov/publications/cannabis-laboratory-quality-assurance-program-exercise-3-moisture-final-report",
-          "role": "This report covers moisture measurement and does not substantiate a consumer cannabinoid test."
-        },
-        {
-          "url": "https://www.nist.gov/publications/cannabis-laboratory-quality-assurance-program-exercise-2-cannabinoid-final-report",
-          "role": "Separate cannabinoid exercise in plant material; shows why the measured substance, sample type and methods must match."
-        },
-        {
-          "url": "https://cannabis.ny.gov/node/1901",
-          "role": "Links the sampling standard and explains the regulated sampling program in New York."
-        },
-        {
-          "url": "https://cannabis.ny.gov/system/files/documents/2026/02/sampling-firm-and-lab-testing_q-and-a-2-9-26.pdf",
-          "role": "New York examples of regulated laboratory reporting and sample handling."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/site-index/",
+      "page": "https://bigbudman.com/guides/vapes/",
       "label": "Data-led",
-      "reviewed": "2026-12-27",
+      "reviewed": "2026-12-28",
       "official_sources": [
         {
-          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
-          "role": "Describes lastmod and the difference between a discovery hint and a crawl or indexing guarantee."
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+          "role": "Stop-use warning signs and the priority of getting out quickly."
+        },
+        {
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf#page=64",
+          "role": "Stop-use signs and leaving before calling 911 from a safe location."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
+      "page": "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-27",
+      "reviewed": "2026-12-28",
       "official_sources": [
         {
-          "url": "https://www.uvm.edu/d10-files/documents/2024-08/2023_Hemp_Flower_Variety_Trial_Final.pdf",
-          "role": "Tables 2, 3 and 8 distinguish seed sources, harvest groups and dry-matter cannabinoid results for the named trial entries."
+          "url": "https://consumer.ftc.gov/articles/warranties",
+          "role": "Check what is covered, who performs service and who pays labor, shipping or other charges."
         },
         {
-          "url": "https://www.ams.usda.gov/rules-regulations/hemp/information-laboratories/lab-testing-guidelines",
-          "role": "Explains how formal crop sampling and results are scoped to a crop lot, not a cultivar name."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-27",
-      "official_sources": [
-        {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Locked storage out of sight and reach and what to do if exposure is suspected."
-        },
-        {
-          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
-          "role": "What to look for in battery compartment closures and how to protect against exposure to loose batteries."
-        },
-        {
-          "url": "https://byjasco.com/collections/alarms/products/ge-branded-door-alarm-kit",
-          "role": "First-party example of a battery-powered device offering local chime or alarm modes."
-        },
-        {
-          "url": "https://www.aqara.com/en/product/door-and-window-sensor/specs/",
-          "role": "First-party example of a named Zigbee contact sensor, measurement limit, and battery type."
-        },
-        {
-          "url": "https://www.aqara.com/wp-content/uploads/2023/06/Door-and-Window-Sensor_Manuals_EU.pdf",
-          "role": "Documents alignment, attachment and the maximum closed gap for the illustrated model."
+          "url": "https://www.cpsc.gov/Recalls",
+          "role": "Check the exact equipment model before considering paid service or replacement."
         }
       ]
     }

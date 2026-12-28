@@ -72,8 +72,8 @@
   <url><loc>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/gear/smell-proof-storage/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/</loc><lastmod>2026-11-19</lastmod></url>
@@ -220,7 +220,7 @@
   <url><loc>https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/</loc><lastmod>2026-12-25</lastmod></url>
@@ -241,7 +241,7 @@
   <url><loc>https://bigbudman.com/guides/terpenes/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/thcv-products-label-evidence-guide/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/vapes/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/vapes/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/guides/why-cannabis-flower-turns-purple/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://bigbudman.com/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/alabama/</loc><lastmod>2026-12-10</lastmod></url>
@@ -261,7 +261,7 @@
   <url><loc>https://bigbudman.com/legal/hawaii/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/idaho/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/illinois/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://bigbudman.com/legal/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/legal/indiana/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/iowa/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/kansas/</loc><lastmod>2026-12-10</lastmod></url>
@@ -282,6 +282,7 @@
   <url><loc>https://bigbudman.com/legal/new-hampshire/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/new-jersey/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/new-mexico/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/legal/new-york/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/north-carolina/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/legal/north-dakota/</loc><lastmod>2026-12-10</lastmod></url>
@@ -304,7 +305,7 @@
   <url><loc>https://bigbudman.com/legal/wyoming/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/privacy/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://bigbudman.com/responsible-use/</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://bigbudman.com/site-index/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bigbudman.com/site-index/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/start-here/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://bigbudman.com/strains/abacus-cbd-hemp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/acapulco-gold/</loc><lastmod>2026-08-26</lastmod></url>
@@ -455,5 +456,5 @@
   <url><loc>https://bigbudman.com/strains/zkittlez/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/zoap/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/terms/</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://bigbudman.com/updates/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bigbudman.com/updates/</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "canonical_sitemap": "https://bigbudman.com/sitemap.xml",
   "sitemap_index": "https://bigbudman.com/sitemap-index.xml",
   "section_sitemaps": [
@@ -7,25 +7,25 @@
       "name": "core",
       "url": "https://bigbudman.com/sitemap-core.xml",
       "url_count": 11,
-      "sha256": "8fca59c68cee486d9ef004d9642bf4c6bb2f608b0315f03c7b560214cd304446"
+      "sha256": "5360ff09b111682cb1ca1f4f8754e12af71a9aa46f57b268ca005a2fab9c2d49"
     },
     {
       "name": "guides",
       "url": "https://bigbudman.com/sitemap-guides.xml",
       "url_count": 166,
-      "sha256": "321390b70f3d75a9e309470f8178c57589cd5ff976114da2cedebd1d33008885"
+      "sha256": "3385636fd01435fb168f588dd9996e6665ebf4566efabc1580174e47b37e07f9"
     },
     {
       "name": "gear",
       "url": "https://bigbudman.com/sitemap-gear.xml",
       "url_count": 72,
-      "sha256": "f427d686b7db2c05871199e529ee6aae46a199d17680bddb4b4de2d35c2818a3"
+      "sha256": "be2115f3aa7efda3531b006afafc1e198bfb3bb3467023dc0bd3e866803beb37"
     },
     {
       "name": "legal",
       "url": "https://bigbudman.com/sitemap-legal.xml",
-      "url_count": 58,
-      "sha256": "e8428c7845608d53ea0d05a3657adcf757bf9b3a9e7c0f4f7ed4c5e4d7af8348"
+      "url_count": 59,
+      "sha256": "86b7cc4669109788fdb6b59075b6f21d38a7374a46cc6ed50f6e7df3b5273072"
     },
     {
       "name": "strains",
@@ -34,14 +34,14 @@
       "sha256": "58d69e2d74ebb3a126988cb31022fbf141671412b7fd4235a1486fde90f468cf"
     }
   ],
-  "canonical_url_count": 455,
-  "sitemap_sha256": "67eb7c44089c687037b085d2a40b1df11a7ce250ce5c378493775adb7afda667",
+  "canonical_url_count": 456,
+  "sitemap_sha256": "949e2d4789f97623bb73b957f50fb02cc9743aa07ab1c5846f2f2ea1e601cfa4",
   "sitemap_index_sha256": "f6cacc83f8f4e6b7fca1065a904dc09d3f71ad562183a983ee88ce96de3af2be",
-  "legacy_sitemap_sha256": "67eb7c44089c687037b085d2a40b1df11a7ce250ce5c378493775adb7afda667",
-  "search_index_url_count": 455,
-  "search_index_sha256": "302103ee7d9db80046a72bd1a71e814c449e06dfb6c0f40a8399decb41d65b60",
-  "content_inventory_url_count": 455,
-  "content_inventory_sha256": "07d683a0adcea2b896cdc1a83928e2543fe42e91ea7b2c18ff67c9e732bbacf3",
+  "legacy_sitemap_sha256": "949e2d4789f97623bb73b957f50fb02cc9743aa07ab1c5846f2f2ea1e601cfa4",
+  "search_index_url_count": 456,
+  "search_index_sha256": "3cdc4876d38c81c12b5acd4101a329a429adb42e8b74e2d6b2b5795146dcd00a",
+  "content_inventory_url_count": 456,
+  "content_inventory_sha256": "296122acbcca44045776d813bd873a3f604acfead694b2f109a16e9603f68ded",
   "robots": "https://bigbudman.com/robots.txt",
   "robots_sitemap_declarations": [
     "Sitemap: https://bigbudman.com/sitemap.xml",
@@ -50,7 +50,7 @@
   "human_index": "https://bigbudman.com/site-index/",
   "content_inventory": "https://bigbudman.com/content-inventory.json",
   "release_source_ledger": "https://bigbudman.com/release-source-ledger.json",
-  "release_source_ledger_sha256": "95db8ce95dec3ea3626d8e91df9b115c5b5d5f37e8a4da4d89f7aee79e6750e4",
+  "release_source_ledger_sha256": "e87a653c216ea61684a825f0d3fa5195b499f3bb78750892f73a44c0e7a305f4",
   "atom_feed": "https://bigbudman.com/feed.xml",
   "legacy_compatibility_endpoint": "https://bigbudman.com/index.php?xml_sitemap=params=",
   "legacy_payload_matches_canonical": true,

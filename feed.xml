@@ -4,9 +4,33 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Check a New York Cannabis Expungement</title>
+    <id>https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/</id>
+    <link href="https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <published>2026-12-28T00:00:00Z</published>
+    <summary>Check an old New York marijuana conviction: identify the exact count, request a Certificate of Disposition and distinguish expungement from destruction.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Vape Guide: Labels, Hardware &amp; Exit</title>
+    <id>https://bigbudman.com/guides/vapes/</id>
+    <link href="https://bigbudman.com/guides/vapes/"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <published>2026-08-17T00:00:00Z</published>
+    <summary>Respond to a smoking or overheating cannabis vape, then verify the exact oil, lot, charger and hardware. Includes return and disposal paths.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Grow-Light Comparison &amp; Cost Planner</title>
+    <id>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</id>
+    <link href="https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <published>2026-09-23T00:00:00Z</published>
+    <summary>Compare grow-light ownership costs, actual watts and coverage. Screen warranty, authorized service and replacement before buying.</summary>
+  </entry>
   <entry>
     <title>Sour Special Sauce Strain Guide</title>
     <id>https://bigbudman.com/strains/sour-special-sauce/</id>
@@ -222,29 +246,5 @@
     <updated>2026-12-25T00:00:00Z</updated>
     <published>2026-11-23T00:00:00Z</published>
     <summary>Compare buds, smalls, popcorn flower, shake, and trim by package identity, net weight, lot evidence, condition, intended job, and total value.</summary>
-  </entry>
-  <entry>
-    <title>Bedrolite CBD-Dominant Flower Field Note</title>
-    <id>https://bigbudman.com/strains/bedrolite-cbd-dominant/</id>
-    <link href="https://bigbudman.com/strains/bedrolite-cbd-dominant/"/>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <published>2026-12-25T00:00:00Z</published>
-    <summary>Read a named Dutch Bedrolite batch certificate and distinguish its exact assay results, release specifications and separate 2019 clinical study.</summary>
-  </entry>
-  <entry>
-    <title>Why Cannabis Flower Turns Purple</title>
-    <id>https://bigbudman.com/guides/why-cannabis-flower-turns-purple/</id>
-    <link href="https://bigbudman.com/guides/why-cannabis-flower-turns-purple/"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <published>2026-12-24T00:00:00Z</published>
-    <summary>Learn what anthocyanins can explain about purple cannabis, why tissue and lighting matter, and why flower color cannot verify potency, freshness, or safety.</summary>
-  </entry>
-  <entry>
-    <title>Sky Temple CBD Hemp Field Note</title>
-    <id>https://bigbudman.com/strains/sky-temple-cbd-hemp/</id>
-    <link href="https://bigbudman.com/strains/sky-temple-cbd-hemp/"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <published>2026-12-24T00:00:00Z</published>
-    <summary>Find Sky Temple in the 2022 Vermont hemp trial and learn what its dry-matter CBD and THC values establish about the research samples, not retail lots.</summary>
   </entry>
 </feed>

@@ -1,101 +1,81 @@
 {
-  "publication_date": "2026-12-27",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2026-12-28",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
-      "title": "How to Read Hemp Water-Use Claims",
-      "department": "guides",
+      "url": "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
+      "title": "Check a New York Cannabis Expungement",
+      "department": "legal",
       "portfolio_label": "Exploration",
-      "search_intent": "Evaluate agricultural and environmental comparisons without confusing irrigation, ET, yield and finished output."
-    },
-    {
-      "url": "https://bigbudman.com/strains/sour-lifter-cbd-hemp/",
-      "title": "Sour Lifter vs. Sour Lifter Seedless",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Distinguish Sour Lifter and Sour Lifter Seedless and avoid attaching the wrong trial row to a flower label."
-    },
-    {
-      "url": "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
-      "title": "Cannabis Cabinet Door Alerts: Buying Guide",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Decide whether a secondary cabinet alert fits an existing locked storage system, and test its failure modes."
+      "search_intent": "Verify the status of an old New York conviction with court records."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
-      "title": "Cannabis Home Testing Kit Buying Guide",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Decide whether a home test system can supply useful results before paying."
+      "url": "https://bigbudman.com/guides/vapes/",
+      "title": "Cannabis Vape Guide: Labels, Hardware & Exit",
+      "department": "guides",
+      "portfolio_label": "Data-led",
+      "search_intent": "Distinguish an active battery emergency from routine stop-use or disposal."
     },
     {
-      "url": "https://bigbudman.com/site-index/",
-      "title": "Complete Site Index",
-      "department": "site-index",
-      "portfolio_label": "Data-led",
-      "search_intent": "Distinguish exact live publication and sitemap verification from search-engine indexing."
+      "url": "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
+      "title": "Cannabis Grow-Light Comparison & Cost Planner",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Compare a written warranty, authorized service and equivalent replacement."
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Exploration",
-      "name": "Published a primary-source hemp water-claim guide, original worked comparison and reusable evidence checklist."
-    },
-    {
-      "portfolio_label": "Authority-expansion",
-      "name": "Added usable test capacity and refill screening to the home-kit buying guide and corrected its NIST moisture citation."
+      "name": "Published a New York expungement verification guide with a court-clerk request script and a four-way record decision table."
     },
     {
       "portfolio_label": "Data-led",
-      "name": "Hardened live discovery checks to compare exact HTML for new, updated and supporting pages and match their sitemap dates; explained the boundary in the site index."
+      "name": "Corrected ambiguous smoking-battery language, putting evacuation before device handling."
+    },
+    {
+      "portfolio_label": "Authority-expansion",
+      "name": "Added a repair-versus-replacement grow-light decision and a worked cost comparison, and contained calculator overflow within its keyboard-focusable region."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "decision": "Legacy sitemap errors prompted a post-fix check, not a claim of a current error. The live sitemap was working, but the release gate accepted changed HTML if it contained the right date and canonical. Added exact page parity and checked release dates against the live sitemap.",
-    "ignored_as_weak_or_irrelevant": "Vapes (13 impressions, one click), The Wife (five impressions, one click) and Zkittlez (two impressions, one click) did not justify new targeting. Stronger federal-property and housing pages were already improved December 24 and 26."
+    "decision": "The vape guide earned 13 impressions and one click at average position 8. Used that small signal only to prioritize inspecting the existing URL, then fixed the documented safety issue. No ranking forecast or new vape page.",
+    "ignored_as_weak_or_irrelevant": "The one-impression 510 cartridge vs disposable query and two-impression Zkittlez page did not justify coverage. Federal property and housing had already received focused updates, and legacy sitemap errors were not treated as new."
   },
   "authority": {
-    "action": "Compared two original field studies, published a worked unit and output example, and connected the checklist to the environmental claims and water-quality guides. No outreach logged or sent. Added a paired-cultivar evidence worksheet and an empty-cabinet alert acceptance check with four reciprocal links."
+    "action": "Built a primary-source New York court-record router, with a private verification checklist and a plain-language clerk request; connected it to the state guide and legal hub. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved active affiliate program. Added a relevant cost-comparison path and a purchase/no-purchase decision to an existing buying guide."
+    "reason": "No active approved affiliate program; added a purchase/service decision and linked the existing comparison calculator."
   },
   "image_qa": {
     "editorial_placements": 0,
     "affiliate_or_product_images": 0,
-    "note": "No new or changed images."
+    "note": "No images added or changed."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/hemp-water-use-claims-guide/": "2026-12-27",
-    "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/": "2026-12-27",
-    "https://bigbudman.com/site-index/": "2026-12-27",
-    "https://bigbudman.com/guides/": "2026-12-27",
-    "https://bigbudman.com/gear/": "2026-12-27",
-    "https://bigbudman.com/updates/": "2026-12-27",
-    "https://bigbudman.com/strains/sour-lifter-cbd-hemp/": "2026-12-27",
-    "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/": "2026-12-27",
-    "https://bigbudman.com/strains/lifter/": "2026-12-27",
-    "https://bigbudman.com/strains/sour-special-sauce/": "2026-12-27",
-    "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/": "2026-12-27",
-    "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/": "2026-12-27",
-    "https://bigbudman.com/strains/": "2026-12-27"
+    "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/": "2026-12-28",
+    "https://bigbudman.com/guides/vapes/": "2026-12-28",
+    "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/": "2026-12-28",
+    "https://bigbudman.com/guides/": "2026-12-28",
+    "https://bigbudman.com/gear/": "2026-12-28",
+    "https://bigbudman.com/legal/": "2026-12-28",
+    "https://bigbudman.com/site-index/": "2026-12-28",
+    "https://bigbudman.com/updates/": "2026-12-28"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/": "2026-12-14",
-    "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/": "2026-12-16"
+    "https://bigbudman.com/strains/": "2026-12-27",
+    "https://bigbudman.com/legal/new-york/": "2026-12-10"
   },
   "surfaces": [
+    "legal, guide, and gear hubs",
     "aggregate and section sitemaps",
-    "guide and gear hubs",
-    "site index, search index, content inventory and Atom feed",
-    "Strains hub and four reciprocal paths from cultivar, lockbox and packaging resources"
+    "site index, search index, content inventory, and Atom feed"
   ]
 }
