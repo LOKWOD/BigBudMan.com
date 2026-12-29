@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-29",
-  "scope_note": "Trial methods, dehumidifier rating criteria and accessible dialog behavior checked for this release.",
+  "scope_note": "Trial methods, dehumidifier rating criteria and accessible dialog behavior checked for this release. Also checked grain-hemp identity and trial tables plus official label-access and storage references.",
   "entries": [
     {
       "page": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
@@ -48,6 +48,44 @@
         {
           "url": "https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA22",
           "role": "Announce a short status message without moving focus."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-29",
+      "official_sources": [
+        {
+          "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/hem/app00011254e.shtml",
+          "role": "Exact denomination, breeder and Canadian plant breeders\u2019 rights application status."
+        },
+        {
+          "url": "https://hemp.ucdavis.edu/news/2025-multi-state-hemp-variety-trial-preliminary-report-northern-california-performance-fiber",
+          "role": "Tables 1\u20133 supply the end use, flowering and grain observations, four-plot averages and spread."
+        },
+        {
+          "url": "https://www.uvm.edu/d10-files/documents/2024-08/2023_Grain_hemp_VT_report_final.pdf",
+          "role": "Table 2 uses the spelling Earlina 08FC and lists the supplied seed under that spelling."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-29",
+      "official_sources": [
+        {
+          "url": "https://www.access-board.gov/rx.html",
+          "role": "Design reference for audible, Braille and large-print formats and accuracy checks. This guidance is about prescription labels, not cannabis rules."
+        },
+        {
+          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
+          "role": "Keep cannabis locked and out of sight and reach; Poison Control and emergency contacts."
+        },
+        {
+          "url": "https://cdph.ca.gov/chc/sapb/cannabis/cannabis-safety-measures/",
+          "role": "Keep products in their original child-resistant packaging."
         }
       ]
     }

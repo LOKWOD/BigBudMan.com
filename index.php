@@ -12,6 +12,7 @@
   <url><loc>https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/</loc><lastmod>2026-09-12</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/cannabis-audio-braille-label-guide/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-concentrate-container-buying-guide/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/</loc><lastmod>2026-11-14</lastmod></url>
@@ -25,7 +26,7 @@
   <url><loc>https://bigbudman.com/gear/cannabis-infusion-appliance-buying-guide/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-infusion-kitchen-thermometer-buying-guide/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-inventory-label-record-kit/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-lighter-flame-safety-guide/</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-liquid-measuring-tool-buying-guide/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-lockbox-buying-guide/</loc><lastmod>2026-12-27</lastmod></url>
@@ -106,7 +107,7 @@
   <url><loc>https://bigbudman.com/guides/cannabis-cbd-medication-interactions/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-cbd-organ-transplant-care-safety-guide/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/</loc><lastmod>2026-11-30</lastmod></url>
@@ -350,11 +351,12 @@
   <url><loc>https://bigbudman.com/strains/cherry-pie/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/cherry-wine/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://bigbudman.com/strains/colombian-gold/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/crs-1-grain-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/crs-1-grain-hemp/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/strains/dancehall/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/do-si-dos/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/durban-poison/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/dutch-delight-cbd-hemp/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/earlina-8-fc-grain-hemp/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/strains/elektra/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/falkowski-cbd-mix-hemp/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/strains/finola-industrial-hemp/</loc><lastmod>2026-12-21</lastmod></url>
@@ -376,10 +378,10 @@
   <url><loc>https://bigbudman.com/strains/hash-plant/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hawaiian-haze-cbd/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/headband/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/henola-hemp/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/strains/hindu-kush/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/ice-cream-cake/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://bigbudman.com/strains/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jack-herer/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/jealousy/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/kosher-kush/</loc><lastmod>2026-08-26</lastmod></url>

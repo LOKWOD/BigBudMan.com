@@ -978,6 +978,14 @@ def main() -> int:
             }
             if len(pages) != 3 or set(actual_urls) != expected:
                 failures.append("December 28 publication must include the exact legal, cultivar and gear pages")
+        if batch.get("publication_date") == "2026-12-29":
+            expected = {
+                "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
+                "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
+                "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
+            }
+            if len(pages) != 3 or set(actual_urls) != expected:
+                failures.append("December 29 publication must include the exact trials, cultivar and accessible-label pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):

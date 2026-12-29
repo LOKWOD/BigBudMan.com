@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 459,
+  "page_count": 461,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -184,7 +184,7 @@
       "slug": "gear",
       "title": "Cannabis Gear Guides",
       "topic": "Gear library",
-      "core_angle": "Search 72 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
+      "core_angle": "Search 73 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
       "updated": "2026-12-29",
@@ -200,6 +200,7 @@
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-concentrate-container-buying-guide/",
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
@@ -482,6 +483,29 @@
         "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/",
         "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
         "https://bigbudman.com/legal/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
+      "slug": "gear/cannabis-audio-braille-label-guide",
+      "title": "Read Cannabis Labels With Audio or Braille",
+      "topic": "Nonvisual label access and original-package verification",
+      "core_angle": "Keep the original package intact, make a verified accessible label copy, distinguish look-alike lots, and stop when a critical field is uncertain.",
+      "department": "gear",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
+        "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/"
       ]
     },
     {
@@ -814,6 +838,7 @@
       "updated": "2026-12-22",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/digital-scale-buying-calibration-guide/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-packaging-recycling-disposal-guide/",
@@ -840,10 +865,11 @@
       "core_angle": "Test a phone, task light or magnifier on a sample label before buying. Compare glare, reading errors, working distance, and hands-free fit.",
       "department": "gear",
       "published": "2026-11-04",
-      "updated": "2026-12-24",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
@@ -853,6 +879,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
         "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/",
@@ -3123,6 +3150,7 @@
       "updated": "2026-12-28",
       "contextual_inlinks": [
         "https://bigbudman.com/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-home-testing-kit-buying-guide/",
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
@@ -3215,9 +3243,10 @@
       "core_angle": "Audit cannabis child-resistant packaging, reclosure, original labels, locked home storage, visitor routines, and an accidental-exposure response plan.",
       "department": "guides",
       "published": "2026-10-01",
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-stash-jar-buying-guide/",
         "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
@@ -3232,6 +3261,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-accessibility-tools-buying-guide/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/gear/cannabis-storage-cabinet-door-alert-guide/",
         "https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/",
@@ -3687,6 +3717,7 @@
         "https://bigbudman.com/guides/cannabis-pool-hot-tub-boating-water-safety-plan/",
         "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/",
         "https://bigbudman.com/guides/cannabis-social-hosting-guest-safety-plan/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
         "https://bigbudman.com/guides/new-york-cannabis-showcase-event-verification-guide/",
         "https://bigbudman.com/site-index/",
@@ -5595,6 +5626,7 @@
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
+        "https://bigbudman.com/guides/cannabis-driving-impairment-sober-timer/",
         "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/"
       ]
     },
@@ -6301,6 +6333,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
         "https://bigbudman.com/updates/"
       ],
@@ -8975,6 +9008,7 @@
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-concentrate-container-buying-guide/",
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
@@ -9316,6 +9350,7 @@
         "https://bigbudman.com/strains/do-si-dos/",
         "https://bigbudman.com/strains/durban-poison/",
         "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/elektra/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
@@ -9454,12 +9489,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "148 Cannabis Strain Field Notes",
+      "title": "149 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 148 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 149 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -9514,6 +9549,7 @@
         "https://bigbudman.com/strains/do-si-dos/",
         "https://bigbudman.com/strains/durban-poison/",
         "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/elektra/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
@@ -10553,13 +10589,14 @@
       "core_angle": "CRS-1 hemp field note: separate its Canadian approved-list status and Michigan grain trial from seed, yield, chemistry, and product claims.",
       "department": "strains",
       "published": "2026-11-30",
-      "updated": "2026-12-10",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/anka-industrial-hemp/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -10567,6 +10604,7 @@
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/"
       ]
     },
@@ -10655,6 +10693,28 @@
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/berry-blossom-cbd-hemp/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
+      "slug": "strains/earlina-8-fc-grain-hemp",
+      "title": "Earlina 8 FC Grain Hemp: Early vs. High Yield",
+      "topic": "Grain hemp variety identity and field-trial interpretation",
+      "core_angle": "Trace Earlina 8 FC across a Canadian variety record and two U.S. trials. Compare grain timing with cleaned yield and note what the sources did not measure.",
+      "department": "strains",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "contextual_inlinks": [
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/strains/crs-1-grain-hemp/",
+        "https://bigbudman.com/strains/henola-hemp/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/strains/crs-1-grain-hemp/",
+        "https://bigbudman.com/strains/henola-hemp/"
       ]
     },
     {
@@ -11120,12 +11180,13 @@
       "core_angle": "Henola hemp field note: USDA cultivar identity, grain and oilseed purpose, trial evidence, seed provenance, testing, and legal boundaries.",
       "department": "strains",
       "published": "2026-11-15",
-      "updated": "2026-12-10",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/baox-hemp/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
         "https://bigbudman.com/updates/"
@@ -11135,6 +11196,7 @@
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/"
       ]
     },
@@ -12920,6 +12982,7 @@
         "https://bigbudman.com/gear/cannabis-accessory-gift-buying-guide/",
         "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
         "https://bigbudman.com/gear/cannabis-concentrate-container-buying-guide/",
         "https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
@@ -13228,6 +13291,7 @@
         "https://bigbudman.com/strains/cherry-wine/",
         "https://bigbudman.com/strains/crs-1-grain-hemp/",
         "https://bigbudman.com/strains/dutch-delight-cbd-hemp/",
+        "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/falkowski-cbd-mix-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
         "https://bigbudman.com/strains/forbidden-v-seedless/",

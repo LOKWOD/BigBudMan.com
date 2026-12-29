@@ -2759,7 +2759,8 @@ from content_dec27 import DATE as DEC27_DATE, GOOGLE as SITEMAP_GUIDANCE, WATER_
 from content_dec27_completion import COMPLETE_LEDGER as DEC27_LEDGER, COMPLETE_PUBLICATION as DEC27_PUBLICATION, SOUR_PAGE, SOUR_RECORD, ALERT_PAGE, connect as dec27_connect
 from content_dec28 import DATE as DEC28_DATE, EXP_PAGE, update as dec28_update
 from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_LEDGER as DEC28_LEDGER, COMPLETE_PUBLICATION as DEC28_PUBLICATION, connect as dec28_connect
-from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, LEDGER as DEC29_LEDGER, PUBLICATION as DEC29_PUBLICATION, update as dec29_update, about as dec29_about
+from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, update as dec29_update, about as dec29_about
+from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
 from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
@@ -2786,8 +2787,10 @@ GUIDE_PAGES = [dec28_connect(dec28_update(item)) for item in GUIDE_PAGES]
 OTHER_ARTICLES = [dec28_connect(dec28_update(item)) for item in OTHER_ARTICLES] + [EXP_PAGE, ALARM_PAGE]
 STRAINS = STRAINS + [AVI_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [AVI_PAGE]
-GUIDE_PAGES = [dec29_update(item) for item in GUIDE_PAGES] + [TRIAL_PAGE]
-OTHER_ARTICLES = [dec29_update(item) for item in OTHER_ARTICLES]
+GUIDE_PAGES = [dec29_connect(dec29_update(item)) for item in GUIDE_PAGES] + [dec29_connect(TRIAL_PAGE)]
+OTHER_ARTICLES = [dec29_connect(dec29_update(item)) for item in OTHER_ARTICLES] + [ACCESS_PAGE]
+STRAINS = STRAINS + [EARL_RECORD]
+STRAIN_PAGES = [dec29_connect(item) for item in STRAIN_PAGES] + [EARL_PAGE]
 STANDARD_PAGES = [dec29_about(item) for item in STANDARD_PAGES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
@@ -3345,7 +3348,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC28_DATE,kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC29_DATE,kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3429,6 +3432,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-smoke-air-quality-monitor-buying-guide/","compare powered care","INDOOR AIR + MEASUREMENT","Choose an indoor-air monitor","Match PM, VOC, CO2, CO, temperature, or humidity to the question; compare evidence, placement, data, privacy, upkeep, and cost.","spark",None,None),
         ("cannabis-liquid-measuring-tool-buying-guide/","compare preparation care","MEASUREMENT + LABELS","Choose a liquid measuring tool","Compare the instructed mL task, device type, graduations, capacity, package fit, accessibility, care, return test, and first-year cost.","scale",None,None),
         ("cannabis-label-magnifier-task-light-buying-guide/","compare preparation care","ACCESSIBILITY + LABELS","Choose a label magnifier and task light","Try a mock label with your current setup first. Compare transcription errors, glare, working distance, and hands-free fit before spending.","search",None,None),
+        ("cannabis-audio-braille-label-guide/","compare storage care","AUDIO + BRAILLE LABELS","Verify a cannabis label without small print","Compare accessible formats, verify the exact lot, and test for a swapped note without modifying the package.","check",None,None),
         ("cannabis-harvest-trimming-scissors-buying-guide/","compare preparation care","HARVEST + HAND TOOLS","Choose harvest and trimming scissors","Match the cutting job, hand fit, blade, spring, lock, cleaning, return test, inspection, and ownership cost.","leaf",None,None),
         ("home-grow-timer-controller-buying-guide/","compare powered care","HOME GROW + CONTROL","Choose a timer or controller system","Match exact loads, ratings, control methods, environment, outage and fault states, recalls, support, return test, and ownership cost.","clock",None,None),
         ("home-grow-ph-ec-meter-buying-guide/","compare powered care","HOME GROW + WATER MEASUREMENT","Choose a pH and EC meter system","Separate pH, conductivity, alkalinity, temperature, standards, probe care, acceptance checks, records, and first-year cost.","search",None,None),

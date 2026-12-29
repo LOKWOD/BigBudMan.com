@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-29",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Assess a cannabis trial where participants might guess treatment assignment."
+    },
+    {
+      "url": "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
+      "title": "Earlina 8 FC Grain Hemp: Early vs. High Yield",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Distinguish Earlina\u2019s crop record and field timing from a universal yield, oil-content or CBD claim."
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
+      "title": "Read Cannabis Labels With Audio or Braille",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Choose and test a nonvisual label workflow that preserves the original package and verifies the exact lot."
     }
   ],
   "improved_pages": [
@@ -48,7 +62,7 @@
     "ignored_as_weak_or_irrelevant": "The one-impression 510 query and two-impression Zkittlez row were too small. The strongest existing legal pages and the vape guide were recently addressed."
   },
   "authority": {
-    "action": "Published a reusable five-line masking audit with a real published study and reciprocal research-literacy links. No outreach logged or sent."
+    "action": "Published a reusable five-line masking audit with a real published study and reciprocal research-literacy links. No outreach logged or sent. Added a grain-trial evidence card and a two-label mismatch drill, with reciprocal links into the grain-hemp and accessible-storage clusters."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -66,10 +80,16 @@
     "https://bigbudman.com/guides/": "2026-12-29",
     "https://bigbudman.com/gear/": "2026-12-29",
     "https://bigbudman.com/site-index/": "2026-12-29",
-    "https://bigbudman.com/updates/": "2026-12-29"
+    "https://bigbudman.com/updates/": "2026-12-29",
+    "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/": "2026-12-29",
+    "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/": "2026-12-29",
+    "https://bigbudman.com/strains/henola-hemp/": "2026-12-29",
+    "https://bigbudman.com/strains/crs-1-grain-hemp/": "2026-12-29",
+    "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/": "2026-12-29",
+    "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/": "2026-12-29",
+    "https://bigbudman.com/strains/": "2026-12-29"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/strains/": "2026-12-28",
     "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/": "2026-12-20",
     "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/": "2026-12-02"
   },
@@ -77,6 +97,7 @@
     "guide and gear hubs",
     "aggregate and section sitemaps",
     "site index, search index, content inventory, and Atom feed",
-    "sitewide keyboard search"
+    "sitewide keyboard search",
+    "Strain and gear cards plus four reciprocal links from existing grain-hemp, package-reading and safe-storage pages"
   ]
 }
