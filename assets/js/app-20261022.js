@@ -144,7 +144,13 @@
   const searchDialog = $('[data-search-dialog]');
   const searchInput = $('[data-search-input]');
   const searchResults = $('[data-search-results]');
+  const searchStatus = document.createElement('p');
+  searchStatus.className = 'sr-only';
+  searchStatus.setAttribute('role', 'status');
+  searchResults?.removeAttribute('aria-live');
+  searchResults?.before(searchStatus);
   let indexLoading = null;
+  let searchGeneration = 0;
 
   const loadSearchIndex = () => {
     if (window.BBM_SEARCH_INDEX) return Promise.resolve(window.BBM_SEARCH_INDEX);
@@ -152,8 +158,13 @@
     indexLoading = new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.src = `${prefix}assets/js/search-index.js`;
-      script.onload = () => resolve(window.BBM_SEARCH_INDEX || []);
-      script.onerror = reject;
+      const fail = () => {
+        script.remove();
+        indexLoading = null;
+        reject(new Error('Search index unavailable'));
+      };
+      script.onload = () => Array.isArray(window.BBM_SEARCH_INDEX) ? resolve(window.BBM_SEARCH_INDEX) : fail();
+      script.onerror = fail;
       document.head.appendChild(script);
     });
     return indexLoading;
@@ -242,10 +253,11 @@
   };
 
   const renderSearch = (items, query) => {
-    if (!searchResults) return;
+    if (!searchResults || !searchDialog?.open) return;
     const normalized = query.trim().toLowerCase();
     if (savedReading) savedReading.hidden = Boolean(normalized);
     if (!normalized) {
+      searchStatus.textContent = '';
       searchResults.innerHTML = '<p class="search-empty">Start typing to search the complete Big Bud Man library.</p>';
       renderSaved(items);
       return;
@@ -279,9 +291,11 @@
     }).filter(({score}) => score > 0).sort((a, b) => b.score - a.score).slice(0, 9);
 
     if (!scored.length) {
+      searchStatus.textContent = 'No matching pages.';
       searchResults.innerHTML = `<p class="search-empty">No guide matched “${escapeHtml(query)}.” Try a broader word such as “label,” “flower,” or “legal.”</p>`;
       return;
     }
+    searchStatus.textContent = `Showing ${scored.length} matching ${scored.length === 1 ? 'page' : 'pages'}.`;
     searchResults.innerHTML = scored.map(({item}) => `
       <a class="search-result" href="${localHref(item.url)}">
         ${resultMeta(item)}
@@ -289,17 +303,24 @@
       </a>`).join('');
   };
 
-  const openSearch = async () => {
-    if (!searchDialog) return;
+  const updateSearch = async () => {
+    const requestId = ++searchGeneration;
+    if (!window.BBM_SEARCH_INDEX) searchStatus.textContent = 'Loading search.';
     try {
-      if (!searchDialog.open) searchDialog.showModal();
-      body.classList.add('modal-open');
       const items = await loadSearchIndex();
-      searchInput?.focus();
-      renderSearch(items, searchInput?.value || '');
+      if (searchDialog?.open && requestId === searchGeneration) renderSearch(items, searchInput?.value || '');
     } catch (_) {
-      if (searchResults) searchResults.innerHTML = '<p class="search-empty">Search could not load. Browse the Guides or Strains library instead.</p>';
+      if (!searchDialog?.open || requestId !== searchGeneration || !searchResults) return;
+      searchStatus.textContent = 'Search could not load.';
+      searchResults.innerHTML = `<p class="search-empty">Search could not load. <a href="${localHref('/guides/')}">Browse the guides</a> or <button class="share-button" type="button" data-search-retry>Retry search</button>.</p>`;
     }
+  };
+  const openSearch = () => {
+    if (!searchDialog || searchDialog.open) return;
+    searchDialog.showModal();
+    body.classList.add('modal-open');
+    searchInput?.focus();
+    updateSearch();
   };
   const closeSearch = () => {
     if (searchDialog?.open) searchDialog.close();
@@ -308,8 +329,15 @@
   $$('[data-search-open]').forEach((button) => button.addEventListener('click', openSearch));
   $('[data-search-close]')?.addEventListener('click', closeSearch);
   searchDialog?.addEventListener('click', (event) => { if (event.target === searchDialog) closeSearch(); });
-  searchDialog?.addEventListener('close', () => body.classList.remove('modal-open'));
-  searchInput?.addEventListener('input', async (event) => renderSearch(await loadSearchIndex(), event.target.value));
+  searchDialog?.addEventListener('close', () => {
+    if (!searchDialog.open) body.classList.remove('modal-open');
+  });
+  searchInput?.addEventListener('input', updateSearch);
+  searchResults?.addEventListener('click', (event) => {
+    if (!event.target.closest('[data-search-retry]')) return;
+    searchInput?.focus();
+    updateSearch();
+  });
   saveButton?.addEventListener('click', async () => {
     const saved = getSaved();
     const exists = saved.includes(pagePath);

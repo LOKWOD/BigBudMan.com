@@ -1,103 +1,53 @@
 {
-  "generated": "2026-12-28",
-  "scope_note": "New York court resources, federal consumer guidance and fire-service sources checked for this release. Reviewed the AVI-1 patent and study records separately, and checked fire-service, manufacturer and recall sources for smoke-alarm replacement.",
+  "generated": "2026-12-29",
+  "scope_note": "Trial methods, dehumidifier rating criteria and accessible dialog behavior checked for this release.",
   "entries": [
     {
-      "page": "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
+      "page": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-28",
+      "reviewed": "2026-12-29",
       "official_sources": [
         {
-          "url": "https://www.nycourts.gov/help/criminal/cannabis-marihuana-and-expungement-under-new-york-state-law",
-          "role": "Court help page for the automatic categories, conditions and notice process."
+          "url": "https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/minimizing-bias",
+          "role": "Why knowing treatment can influence impressions of improvement."
         },
         {
-          "url": "https://www.nysenate.gov/legislation/laws/CPL/160.50",
-          "role": "Statutory text; subdivision 5 addresses listed convictions and related records."
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8792796/",
+          "role": "The Methods and Results report both the planned double-blind design and participants\u2019 correct assignment guesses."
         },
         {
-          "url": "https://www.nysenate.gov/legislation/laws/CPL/440.46-A",
-          "role": "Separate statute for court motions involving certain former marijuana offenses."
-        },
-        {
-          "url": "https://www.nycourts.gov/help/criminal/certificate-disposition",
-          "role": "What the document shows and what the deciding court may ask for."
-        },
-        {
-          "url": "https://www.nycourts.gov/form-instructions-application-destroy-expunged-marihuana-conviction-record",
-          "role": "Separate, optional process for eligible expunged records with lasting consequences."
-        },
-        {
-          "url": "https://criminaljustice.ny.gov/request-your-new-york-state-criminal-history",
-          "role": "Request and review your own New York criminal-history record; distinct from a court disposition."
+          "url": "https://clinicaltrials.gov/study-basics/glossary",
+          "role": "Definitions for masking, allocation, intervention groups and outcomes."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/guides/vapes/",
+      "page": "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-29",
+      "official_sources": [
+        {
+          "url": "https://www.energystar.gov/products/dehumidifier_testing_and_capacity",
+          "role": "Explains the change in portable test temperature and provides rough historical comparisons."
+        },
+        {
+          "url": "https://www.energystar.gov/products/dehumidifiers/key_efficiency_criteria",
+          "role": "Distinguishes portable and whole-home categories and explains the efficiency metric."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/about/",
       "label": "Data-led",
-      "reviewed": "2026-12-28",
+      "reviewed": "2026-12-29",
       "official_sources": [
         {
-          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
-          "role": "Stop-use warning signs and the priority of getting out quickly."
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+          "role": "Keyboard focus goes into the dialog on open and ordinarily returns to the opener on close."
         },
         {
-          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf#page=64",
-          "role": "Stop-use signs and leaving before calling 911 from a safe location."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-28",
-      "official_sources": [
-        {
-          "url": "https://consumer.ftc.gov/articles/warranties",
-          "role": "Check what is covered, who performs service and who pays labor, shipping or other charges."
-        },
-        {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Check the exact equipment model before considering paid service or replacement."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/avidekel-avi-1/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-28",
-      "official_sources": [
-        {
-          "url": "https://patents.google.com/patent/USPP34051P3/en",
-          "role": "Issued patent text identifies the plant denomination, alias, described selection and reported flower chemistry."
-        },
-        {
-          "url": "https://clinicaltrials.gov/study/NCT03328676",
-          "role": "Registration identifies the protocol and the named investigational oil, not a current retail product."
-        },
-        {
-          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2022.951889/full",
-          "role": "Original publication describes the study oil, the participants, and design and safety limitations."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-28",
-      "official_sources": [
-        {
-          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
-          "role": "Interconnection, placement, replacement, monthly testing, hearing access and qualified installation."
-        },
-        {
-          "url": "https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity",
-          "role": "Manufacturer example of exact-model restrictions, permitted adapters and power-outage behavior."
-        },
-        {
-          "url": "https://www.cpsc.gov/Recalls",
-          "role": "Check exact model and production identifiers against a safety notice and its remedy."
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA22",
+          "role": "Announce a short status message without moving focus."
         }
       ]
     }

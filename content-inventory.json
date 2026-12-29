@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 458,
+  "page_count": 459,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -117,13 +117,15 @@
       "core_angle": "How Big Bud Man researches, sources, reviews, corrects, tests, updates, and separates independent cannabis education from commercial influence.",
       "department": "about",
       "published": "2026-08-17",
-      "updated": "2026-10-24",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/contact/",
-        "https://bigbudman.com/editorial-policy/"
+        "https://bigbudman.com/editorial-policy/",
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/site-index/"
       ]
     },
     {
@@ -185,7 +187,7 @@
       "core_angle": "Search 72 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -1516,10 +1518,10 @@
       "slug": "gear/home-grow-dehumidifier-buying-guide",
       "title": "Home-Grow Dehumidifier Buying Guide",
       "topic": "Home-grow dehumidifier buying guide",
-      "core_angle": "Choose a lawful home-grow dehumidifier by measured moisture load, capacity conditions, efficiency, drainage, heat, electrical fit, recalls, and cost.",
+      "core_angle": "Compare old and current dehumidifier ratings before buying. Check capacity, efficiency, drainage, and complete ownership cost for a lawful grow space.",
       "department": "gear",
       "published": "2026-11-12",
-      "updated": "2026-12-02",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
@@ -2199,9 +2201,10 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/",
+        "https://bigbudman.com/about/",
         "https://bigbudman.com/site-index/"
       ],
       "contextual_outlinks": [
@@ -2317,6 +2320,7 @@
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
@@ -3280,6 +3284,7 @@
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -3287,6 +3292,7 @@
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/",
         "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/"
       ]
     },
@@ -5160,6 +5166,7 @@
         "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/",
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/bedrolite-cbd-dominant/",
         "https://bigbudman.com/updates/"
@@ -5168,6 +5175,7 @@
         "https://bigbudman.com/guides/cannabis-adhd-evidence-medication-safety-guide/",
         "https://bigbudman.com/guides/cannabis-autism-evidence-caregiver-safety-guide/",
         "https://bigbudman.com/guides/cannabis-entourage-effect-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/strains/bedrolite-cbd-dominant/"
       ]
@@ -5567,6 +5575,27 @@
         "https://bigbudman.com/guides/read-a-label/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/legal/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
+      "slug": "guides/cannabis-trial-placebo-blinding-guide",
+      "title": "Placebos and Blinding in Cannabis Trials",
+      "topic": "Cannabis research methods",
+      "core_angle": "What if participants can tell they received THC? Read who was blinded, how the placebo matched, what people guessed, and which results need caution.",
+      "department": "guides",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
+        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/",
+        "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/"
       ]
     },
     {
@@ -8927,8 +8956,9 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
+        "https://bigbudman.com/about/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
       ],
       "contextual_outlinks": [
@@ -9123,6 +9153,7 @@
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
@@ -12877,7 +12908,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -13066,6 +13097,7 @@
         "https://bigbudman.com/guides/cannabis-tinnitus-hearing-evidence-safety-guide/",
         "https://bigbudman.com/guides/cannabis-tolerance-dependence-withdrawal/",
         "https://bigbudman.com/guides/cannabis-tools-calculators-checklists-hub/",
+        "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
         "https://bigbudman.com/guides/cannabis-vape-leak-clog-burnt-taste-return-decision-guide/",
         "https://bigbudman.com/guides/cannabis-warning-symbol-package-icon-guide/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",

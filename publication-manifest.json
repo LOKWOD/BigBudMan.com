@@ -1,72 +1,58 @@
 {
-  "publication_date": "2026-12-28",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2026-12-29",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/",
-      "title": "Check a New York Cannabis Expungement",
-      "department": "legal",
+      "url": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
+      "title": "Placebos and Blinding in Cannabis Trials",
+      "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "Verify the status of an old New York conviction with court records."
-    },
-    {
-      "url": "https://bigbudman.com/strains/avidekel-avi-1/",
-      "title": "Avidekel (AVI-1) CBD Cultivar Profile",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Identify Avidekel and separate patent flower chemistry, study oil and current package evidence."
-    },
-    {
-      "url": "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/",
-      "title": "Replace an Interconnected Smoke Alarm",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Choose and verify a compatible smoke alarm replacement without losing in-home warning coverage."
+      "search_intent": "Assess a cannabis trial where participants might guess treatment assignment."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/guides/vapes/",
-      "title": "Cannabis Vape Guide: Labels, Hardware & Exit",
-      "department": "guides",
-      "portfolio_label": "Data-led",
-      "search_intent": "Distinguish an active battery emergency from routine stop-use or disposal."
-    },
-    {
-      "url": "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
-      "title": "Cannabis Grow-Light Comparison & Cost Planner",
+      "url": "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
+      "title": "Home-Grow Dehumidifier Buying Guide",
       "department": "gear",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "Compare a written warranty, authorized service and equivalent replacement."
+      "search_intent": "Compare legacy and current capacity labels before replacing a portable dehumidifier."
+    },
+    {
+      "url": "https://bigbudman.com/about/",
+      "title": "About Big Bud Man",
+      "department": "about",
+      "portfolio_label": "Data-led",
+      "search_intent": "Understand the public library search, keyboard behavior, and what happens if the index is unavailable."
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Exploration",
-      "name": "Published a New York expungement verification guide with a court-clerk request script and a four-way record decision table."
-    },
-    {
-      "portfolio_label": "Data-led",
-      "name": "Corrected ambiguous smoking-battery language, putting evacuation before device handling."
+      "name": "Published a masking audit and a sourced example that separates planned blinding from observed treatment guesses."
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Added a repair-versus-replacement grow-light decision and a worked cost comparison, and contained calculator overflow within its keyboard-focusable region."
+      "name": "Added a dehumidifier rating-year comparison and a path to the existing cost worksheet."
+    },
+    {
+      "portfolio_label": "Data-led",
+      "name": "Fixed site-search focus and recovery on slow or failed loads, added concise status announcements, and documented the behavior on About."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "decision": "The vape guide earned 13 impressions and one click at average position 8. Used that small signal only to prioritize inspecting the existing URL, then fixed the documented safety issue. No ranking forecast or new vape page.",
-    "ignored_as_weak_or_irrelevant": "The one-impression 510 cartridge vs disposable query and two-impression Zkittlez page did not justify coverage. Federal property and housing had already received focused updates, and legacy sitemap errors were not treated as new."
+    "decision": "About had 11 impressions at position 3.4 and no clicks; this was a cue to inspect a discovery path, not to retitle it. Site search showed a focus race and an unrecoverable load error. No strong enough unused query signal to drive another page.",
+    "ignored_as_weak_or_irrelevant": "The one-impression 510 query and two-impression Zkittlez row were too small. The strongest existing legal pages and the vape guide were recently addressed."
   },
   "authority": {
-    "action": "Built a primary-source New York court-record router, with a private verification checklist and a plain-language clerk request; connected it to the state guide and legal hub. No outreach logged or sent. Added a three-record evidence table and an alarm commissioning checklist with reciprocal links into the CBD-evidence and household fire-safety clusters."
+    "action": "Published a reusable five-line masking audit with a real published study and reciprocal research-literacy links. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No active approved affiliate program; added a purchase/service decision and linked the existing comparison calculator."
+    "reason": "No active approved affiliate program. Improved like-for-like equipment comparison before a purchase and routed interested readers to the existing cost worksheet."
   },
   "image_qa": {
     "editorial_placements": 0,
@@ -74,29 +60,23 @@
     "note": "No images added or changed."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/legal/new-york-cannabis-expungement-records-guide/": "2026-12-28",
-    "https://bigbudman.com/guides/vapes/": "2026-12-28",
-    "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/": "2026-12-28",
-    "https://bigbudman.com/guides/": "2026-12-28",
-    "https://bigbudman.com/gear/": "2026-12-28",
-    "https://bigbudman.com/legal/": "2026-12-28",
-    "https://bigbudman.com/site-index/": "2026-12-28",
-    "https://bigbudman.com/updates/": "2026-12-28",
-    "https://bigbudman.com/strains/avidekel-avi-1/": "2026-12-28",
-    "https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/": "2026-12-28",
-    "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/": "2026-12-28",
-    "https://bigbudman.com/guides/cbd-oil-tincture-label-buying-guide/": "2026-12-28",
-    "https://bigbudman.com/guides/cannabis-home-fire-safety-plan/": "2026-12-28",
-    "https://bigbudman.com/gear/cannabis-accessory-return-warranty-recall-guide/": "2026-12-28",
-    "https://bigbudman.com/strains/": "2026-12-28"
+    "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/": "2026-12-29",
+    "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/": "2026-12-29",
+    "https://bigbudman.com/about/": "2026-12-29",
+    "https://bigbudman.com/guides/": "2026-12-29",
+    "https://bigbudman.com/gear/": "2026-12-29",
+    "https://bigbudman.com/site-index/": "2026-12-29",
+    "https://bigbudman.com/updates/": "2026-12-29"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/legal/new-york/": "2026-12-10"
+    "https://bigbudman.com/strains/": "2026-12-28",
+    "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/": "2026-12-20",
+    "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/": "2026-12-02"
   },
   "surfaces": [
-    "legal, guide, and gear hubs",
+    "guide and gear hubs",
     "aggregate and section sitemaps",
     "site index, search index, content inventory, and Atom feed",
-    "Strain and gear cards plus reciprocal links from the COA, CBD oil, home fire and warranty guides"
+    "sitewide keyboard search"
   ]
 }

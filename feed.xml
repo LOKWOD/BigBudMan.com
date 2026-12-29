@@ -4,9 +4,25 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Placebos and Blinding in Cannabis Trials</title>
+    <id>https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/</id>
+    <link href="https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <published>2026-12-29T00:00:00Z</published>
+    <summary>What if participants can tell they received THC? Read who was blinded, how the placebo matched, what people guessed, and which results need caution.</summary>
+  </entry>
+  <entry>
+    <title>Home-Grow Dehumidifier Buying Guide</title>
+    <id>https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <published>2026-11-12T00:00:00Z</published>
+    <summary>Compare old and current dehumidifier ratings before buying. Check capacity, efficiency, drainage, and complete ownership cost for a lawful grow space.</summary>
+  </entry>
   <entry>
     <title>Replace an Interconnected Smoke Alarm</title>
     <id>https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/</id>
@@ -230,21 +246,5 @@
     <updated>2026-12-26T00:00:00Z</updated>
     <published>2026-11-19T00:00:00Z</published>
     <summary>Match replacement parts by exact model, revision, interface, material, safety scope, warranty, recalls, total cost, and a dry acceptance test.</summary>
-  </entry>
-  <entry>
-    <title>Can You Bring Cannabis or CBD on a Cruise?</title>
-    <id>https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/</id>
-    <link href="https://bigbudman.com/guides/cannabis-cbd-cruise-packing-policy-guide/"/>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <published>2026-12-26T00:00:00Z</published>
-    <summary>Check cruise operator rules, terminals, ports, and medication instructions before packing cannabis or CBD. Includes an itinerary worksheet.</summary>
-  </entry>
-  <entry>
-    <title>Abacus CBD Hemp Cultivar Field Note</title>
-    <id>https://bigbudman.com/strains/abacus-cbd-hemp/</id>
-    <link href="https://bigbudman.com/strains/abacus-cbd-hemp/"/>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <published>2026-11-13T00:00:00Z</published>
-    <summary>Abacus CBD hemp field note: UVM and USU trial identity, name-collision boundaries, study-transfer checks, lot evidence, and current legal cautions.</summary>
   </entry>
 </feed>

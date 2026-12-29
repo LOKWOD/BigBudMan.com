@@ -2759,6 +2759,7 @@ from content_dec27 import DATE as DEC27_DATE, GOOGLE as SITEMAP_GUIDANCE, WATER_
 from content_dec27_completion import COMPLETE_LEDGER as DEC27_LEDGER, COMPLETE_PUBLICATION as DEC27_PUBLICATION, SOUR_PAGE, SOUR_RECORD, ALERT_PAGE, connect as dec27_connect
 from content_dec28 import DATE as DEC28_DATE, EXP_PAGE, update as dec28_update
 from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_LEDGER as DEC28_LEDGER, COMPLETE_PUBLICATION as DEC28_PUBLICATION, connect as dec28_connect
+from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, LEDGER as DEC29_LEDGER, PUBLICATION as DEC29_PUBLICATION, update as dec29_update, about as dec29_about
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
 from content_hemp_bulletin import BULLETIN, amend as amend_hemp, section as hemp_section, release as hemp_release, DATE as HEMP_DATE, ROUTE as HEMP_ROUTE
@@ -2785,6 +2786,9 @@ GUIDE_PAGES = [dec28_connect(dec28_update(item)) for item in GUIDE_PAGES]
 OTHER_ARTICLES = [dec28_connect(dec28_update(item)) for item in OTHER_ARTICLES] + [EXP_PAGE, ALARM_PAGE]
 STRAINS = STRAINS + [AVI_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [AVI_PAGE]
+GUIDE_PAGES = [dec29_update(item) for item in GUIDE_PAGES] + [TRIAL_PAGE]
+OTHER_ARTICLES = [dec29_update(item) for item in OTHER_ARTICLES]
+STANDARD_PAGES = [dec29_about(item) for item in STANDARD_PAGES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -2810,8 +2814,8 @@ DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
-DEC10_PUBLICATION_MANIFEST = DEC28_PUBLICATION
-DEC10_RELEASE_SOURCE_LEDGER = DEC28_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC29_PUBLICATION
+DEC10_RELEASE_SOURCE_LEDGER = DEC29_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -3065,7 +3069,7 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC28_DATE,kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC29_DATE,kind="website")
     p="../"
     cards="".join([
       card("guides/kief-vs-hash-cannabis-label-guide/","CONCENTRATES + LABELS","Kief vs. hash","Tell loose sift, pressed hash, shake and hash rosin apart. Find the report for the finished lot.","leaf",p),
@@ -3123,6 +3127,7 @@ def render_guides_hub() -> tuple[Page,str]:
       card("guides/first-cannabis-dispensary-visit-checklist/","BUYING + FIRST VISIT","First cannabis dispensary visit","Verify the store, prepare a short shopping brief, inspect the package, reconcile the receipt, and plan lawful transport and locked storage.","search",p),
       card("guides/cannabis-power-outage-evacuation-safety-plan/","EMERGENCY + HOUSEHOLD","Cannabis power-outage and evacuation plan","Pre-decide life safety, storage, battery, medical, pet, transport, damage-quarantine, and return-home gates.","alert",p),
       card("guides/cannabis-research-study-reading-checklist/","RESEARCH LITERACY + EVIDENCE","How to read cannabis research","Identify design, population, product, route, outcome, result, harms, conflicts, uncertainty, and transfer limits.","book",p),
+      card("guides/cannabis-trial-placebo-blinding-guide/","RESEARCH METHODS","What if people guess they received THC?","Compare planned masking with observed guesses, then identify which outcomes may be affected.","book",p),
       card("guides/cannabis-product-response-experience-log/","RESPONSIBLE USE + RECORDS","Cannabis product response log","Record exact product and lot identity, route, clock, context, observations, function, urgent help, and the clinical handoff.","shield",p),
       card("guides/cannabis-dispensary-payment-receipt-guide/","SHOPPING + PAYMENT","Dispensary payment and receipt guide","Identify the transaction, total fees, receipt fields, statement descriptor, privacy trail, error record, and stop-payment red flags.","tag",p),
       card("guides/cannabis-smoke-odor-neighbor-shared-air-plan/","RESPONSIBLE USE + SHARED AIR","Cannabis smoke and odor shared-air plan","Triage danger, document the episode and pathway, request source control, limit cleaner claims, and use the correct property route.","shield",p),
@@ -3414,7 +3419,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-product-photo-documentation-kit-buying-guide/","compare preparation care","PACKAGE PHOTOS + RECORDS","Choose a product-photo documentation kit","Compare the no-buy setup, phone and stand geometry, lighting, glare, backdrop, scale reference, file privacy, return test, and delivered cost.","search",None,None),
         ("cannabis-drying-rack-buying-guide/","compare preparation care","HOME GROW + DRYING SUPPORT","Choose a drying rack system","Compare support format, usable area, room fit, spacing, air-path boundaries, materials, cleaning, access, return testing, and first-year cost.","leaf",None,None),
         ("cannabis-infusion-appliance-buying-guide/","compare preparation powered care","KITCHEN + INFUSION APPLIANCE","Choose an infusion appliance","Compare the exact kitchen job, capacity, food-contact path, heat, cleaning, cross-contact, recalls, returns, service, and first-year cost.","gear",None,None),
-        ("home-grow-dehumidifier-buying-guide/","compare powered care","HOME GROW + MOISTURE","Choose a dehumidifier system","Compare measured moisture load, capacity conditions, efficiency, drainage, heat, electrical fit, recalls, return testing, and first-year cost.","clock",None,None),
+        ("home-grow-dehumidifier-buying-guide/","compare powered care","HOME GROW + MOISTURE","Choose a dehumidifier system","Compare legacy and current capacity labels, then check efficiency, drainage, heat and total cost.","clock",None,None),
         ("cannabis-device-charger-cable-buying-guide/","compare powered care","POWER + COMPATIBILITY","Choose a charger and cable system","Match the exact device, battery, input, port, cable, power source, condition, recall status, attended setup, disposal route, returns, and total cost.","spark",None,None),
         ("cannabis-concentrate-container-buying-guide/","compare storage care","CONCENTRATES + STORAGE","Choose a concentrate container","Preserve the original package, then compare contact materials, usable fit, closure claims, label identity, cleaning, locked storage, returns, and cost.","lock",None,None),
         ("home-grow-watering-tools-buying-guide/","compare powered care","HOME GROW + WATER PATH","Choose a watering tool system","Compare source-to-plant fit, filled handling, measured delivery, vessels, pumps, tubing, runoff, wet safety, cleaning, recalls, and first-year cost.","scale",None,None),
@@ -3463,7 +3468,7 @@ def render_gear_hub() -> tuple[Page,str]:
          icon_name, image_src, image_alt)
         for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC28_DATE,kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC29_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3914,9 +3919,9 @@ def build() -> None:
     publication_manifest = DEC20_PUBLICATION_MANIFEST
     publication_manifest = DEC21_PUBLICATION_MANIFEST
     publication_manifest = DEC22_PUBLICATION_MANIFEST
-    publication_manifest = DEC28_PUBLICATION
+    publication_manifest = DEC29_PUBLICATION
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC28_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC29_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {
