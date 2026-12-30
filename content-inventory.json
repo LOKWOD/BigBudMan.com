@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-30",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 462,
+  "page_count": 464,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -3181,6 +3181,7 @@
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
         "https://bigbudman.com/guides/flower/",
+        "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
         "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
         "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
         "https://bigbudman.com/guides/read-a-label/",
@@ -3209,6 +3210,7 @@
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/strains/maverick-cbd-hemp/",
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/santiam-hemp/",
         "https://bigbudman.com/strains/sky-temple-cbd-hemp/",
@@ -4185,7 +4187,7 @@
       "core_angle": "Verify cannabis law, lodging policy, smoking rules, storage, guests, fire safety, batteries, transport, and checkout.",
       "department": "guides",
       "published": "2026-12-08",
-      "updated": "2026-12-16",
+      "updated": "2026-12-30",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/cannabis-lockbox-buying-guide/",
         "https://bigbudman.com/guides/",
@@ -4196,6 +4198,7 @@
         "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/",
         "https://bigbudman.com/guides/medical-cannabis-visiting-patient-reciprocity-verification-guide/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -4203,7 +4206,8 @@
         "https://bigbudman.com/guides/cannabis-camping-hiking-outdoor-trip-safety-checklist/",
         "https://bigbudman.com/guides/cannabis-college-campus-dorm-policy-verification-guide/",
         "https://bigbudman.com/guides/cannabis-ski-resort-winter-sports-safety-policy-checklist/",
-        "https://bigbudman.com/guides/medical-cannabis-visiting-patient-reciprocity-verification-guide/"
+        "https://bigbudman.com/guides/medical-cannabis-visiting-patient-reciprocity-verification-guide/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/"
       ]
     },
     {
@@ -4239,7 +4243,7 @@
       "core_angle": "Read ND, LOD, LOQ, reporting limits, estimated results, units, pass/fail decisions, and measurement uncertainty on a cannabis certificate of analysis.",
       "department": "guides",
       "published": "2026-11-14",
-      "updated": "2026-11-30",
+      "updated": "2026-12-30",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
@@ -4247,13 +4251,15 @@
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
-        "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/"
+        "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/"
       ]
     },
     {
@@ -6535,6 +6541,7 @@
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/",
         "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/"
       ]
@@ -7230,7 +7237,7 @@
       "core_angle": "Read THCV product labels and claims without confusing compound identity, test results, human evidence, THC exposure, legality, or marketing.",
       "department": "guides",
       "published": "2026-12-09",
-      "updated": "2026-12-10",
+      "updated": "2026-12-30",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
@@ -7239,6 +7246,7 @@
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -7246,7 +7254,8 @@
         "https://bigbudman.com/guides/cannabis-claim-fact-check-worksheet/",
         "https://bigbudman.com/guides/cannabis-terms-label-lab-glossary/",
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
-        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
+        "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/"
       ]
     },
     {
@@ -7318,7 +7327,7 @@
       "core_angle": "Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
@@ -7423,6 +7432,7 @@
         "https://bigbudman.com/legal/maine/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
         "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/legal/massachusetts/",
         "https://bigbudman.com/legal/michigan/",
         "https://bigbudman.com/legal/minnesota/",
@@ -7589,6 +7599,7 @@
         "https://bigbudman.com/legal/cannabis-federally-assisted-housing-guide/",
         "https://bigbudman.com/legal/flying-with-cannabis-cbd-tsa-rules/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -8202,6 +8213,28 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
+      "slug": "legal/massachusetts-cannabis-social-consumption-guide",
+      "title": "Massachusetts Cannabis Lounges: License Check",
+      "topic": "Massachusetts cannabis social consumption licensing and visitor checks",
+      "core_angle": "Check Massachusetts cannabis lounge status, what local opt-in means, and how to verify a venue, event, or active social consumption license.",
+      "department": "legal",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
+        "https://bigbudman.com/legal/",
+        "https://bigbudman.com/legal/massachusetts/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/",
+        "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/",
+        "https://bigbudman.com/legal/massachusetts/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/legal/massachusetts/",
       "slug": "legal/massachusetts",
       "title": "Massachusetts Cannabis Laws (2026)",
@@ -8213,6 +8246,7 @@
       "contextual_inlinks": [
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/legal/michigan/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -8221,6 +8255,7 @@
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/legal/michigan/"
       ]
     },
@@ -9297,6 +9332,7 @@
         "https://bigbudman.com/legal/maine/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
         "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/legal/massachusetts/",
         "https://bigbudman.com/legal/michigan/",
         "https://bigbudman.com/legal/minnesota/",
@@ -9433,6 +9469,7 @@
         "https://bigbudman.com/strains/pine-walker-seedless/",
         "https://bigbudman.com/strains/pineapple-express/",
         "https://bigbudman.com/strains/platinum-og/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/purple-haze/",
         "https://bigbudman.com/strains/purple-urkle/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
@@ -9518,12 +9555,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "149 Cannabis Strain Field Notes",
+      "title": "150 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 149 THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 150 THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -9632,6 +9669,7 @@
         "https://bigbudman.com/strains/pine-walker-seedless/",
         "https://bigbudman.com/strains/pineapple-express/",
         "https://bigbudman.com/strains/platinum-og/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/purple-haze/",
         "https://bigbudman.com/strains/purple-urkle/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
@@ -11899,6 +11937,28 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/strains/ptc8510v-thcv/",
+      "slug": "strains/ptc8510v-thcv",
+      "title": "PTC8510V: What the 5:1 THCV Ratio Means",
+      "topic": "Patent-documented cannabis cultivar and cannabinoid ratio interpretation",
+      "core_angle": "Read the PTC8510V patent’s approximate 5:1 THCV-to-THC ratio, then check why two matching ratios can hide different amounts.",
+      "department": "strains",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
+        "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
+        "https://bigbudman.com/guides/thcv-products-label-evidence-guide/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/strains/purple-haze/",
       "slug": "strains/purple-haze",
       "title": "Purple Haze Strain Guide",
@@ -13270,6 +13330,7 @@
         "https://bigbudman.com/legal/maine/",
         "https://bigbudman.com/legal/marijuana-rescheduling-status-november-2026/",
         "https://bigbudman.com/legal/maryland/",
+        "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
         "https://bigbudman.com/legal/massachusetts/",
         "https://bigbudman.com/legal/michigan/",
         "https://bigbudman.com/legal/minnesota/",
@@ -13333,6 +13394,7 @@
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
+        "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
         "https://bigbudman.com/strains/santiam-hemp/",

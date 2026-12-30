@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-30",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Understand what irradiation means on flower and verify the exact lot evidence."
+    },
+    {
+      "url": "https://bigbudman.com/strains/ptc8510v-thcv/",
+      "title": "PTC8510V: What the 5:1 THCV Ratio Means",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Use the cultivar patent and paired measurements to distinguish a THCV-to-THC ratio from absolute content."
+    },
+    {
+      "url": "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
+      "title": "Massachusetts Cannabis Lounges: License Check",
+      "department": "legal",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Verify Massachusetts social consumption program, municipal, site and event permissions before relying on an advertisement."
     }
   ],
   "improved_pages": [
@@ -44,11 +58,11 @@
   "search_console": {
     "report_generated": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "decision": "Contact showed four impressions and no clicks at position 3.5; inspected it as a secondary entry point, not as a CTR target. Corrected a real trust and recovery gap without retitling Contact for search.",
+    "decision": "Contact showed four impressions and no clicks at position 3.5; inspected it as a secondary entry point, not as a CTR target. Corrected a real trust and recovery gap without retitling Contact for search. No supported query pattern warranted driving a new page; the three new entries address distinct evergreen or dated verification needs.",
     "ignored_as_weak_or_irrelevant": "The one-impression 510 and CBD-drink queries did not justify articles; federal property and housing have fresh coverage."
   },
   "authority": {
-    "action": "Built an evidence comparison and reusable verification checklist for irradiated flower, connected to the report-history and flower-freshness guides. No outreach logged or sent."
+    "action": "Built an evidence comparison and reusable verification checklist for irradiated flower, connected to the report-history and flower-freshness guides. No outreach logged or sent. Added a reusable paired-measurement note and a dated venue-license verification sheet, with reciprocal links into the THCV/lab-report and Massachusetts/visitor-rule clusters."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -66,17 +80,25 @@
     "https://bigbudman.com/guides/": "2026-12-30",
     "https://bigbudman.com/gear/": "2026-12-30",
     "https://bigbudman.com/site-index/": "2026-12-30",
-    "https://bigbudman.com/updates/": "2026-12-30"
+    "https://bigbudman.com/updates/": "2026-12-30",
+    "https://bigbudman.com/strains/ptc8510v-thcv/": "2026-12-30",
+    "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/": "2026-12-30",
+    "https://bigbudman.com/guides/thcv-products-label-evidence-guide/": "2026-12-30",
+    "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/": "2026-12-30",
+    "https://bigbudman.com/guides/cannabis-hotel-vacation-rental-safety-checklist/": "2026-12-30",
+    "https://bigbudman.com/strains/": "2026-12-30",
+    "https://bigbudman.com/legal/": "2026-12-30"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/strains/": "2026-12-29",
     "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/": "2026-11-30",
-    "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/": "2026-11-23"
+    "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/": "2026-11-23",
+    "https://bigbudman.com/legal/massachusetts/": "2026-12-10"
   },
   "surfaces": [
     "guide and gear hubs",
     "aggregate and section sitemaps",
     "site index, search index, content inventory and Atom feed",
-    "contact form and noindex return page"
+    "contact form and noindex return page",
+    "THCV filter and strain card, dated legal hub card, and reciprocal links from four established label and legal pages"
   ]
 }

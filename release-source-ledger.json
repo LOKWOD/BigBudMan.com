@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-30",
-  "scope_note": "Processing research, consumer shopping guidance and form-provider documentation checked for this release.",
+  "scope_note": "Processing research, consumer shopping guidance and form-provider documentation checked for this release. Includes an issued U.S. plant patent and current Massachusetts Cannabis Control Commission implementation sources.",
   "entries": [
     {
       "page": "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
@@ -52,6 +52,40 @@
         {
           "url": "https://formsubmit.co/help",
           "role": "Documents recipient-side confirmation and email forwarding."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/ptc8510v-thcv/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-30",
+      "official_sources": [
+        {
+          "url": "https://patents.google.com/patent/USPP36958P2/en",
+          "role": "Issued September 16, 2025. Primary record for the exact name and the description\u2019s cannabinoid figures."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-30",
+      "official_sources": [
+        {
+          "url": "https://masscannabiscontrol.com/socialconsumption/",
+          "role": "Check here first for implementation status, planned license classes and consumer rules."
+        },
+        {
+          "url": "https://masscannabiscontrol.com/wp-content/uploads/2026/12/Municipal-Guidance-on-Social-Consumption.pdf",
+          "role": "Explains how local opt-in, local permissions and an establishment\u2019s license differ."
+        },
+        {
+          "url": "https://masscannabiscontrol.com/municipal-zoning-tracker/",
+          "role": "Starting point for municipal status, not proof that a venue can operate."
+        },
+        {
+          "url": "https://masscannabiscontrol.com/licensing-process/",
+          "role": "Distinguishes application, licensing and authorization to commence operations."
         }
       ]
     }

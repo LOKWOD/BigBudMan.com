@@ -2760,7 +2760,8 @@ from content_dec27_completion import COMPLETE_LEDGER as DEC27_LEDGER, COMPLETE_P
 from content_dec28 import DATE as DEC28_DATE, EXP_PAGE, update as dec28_update
 from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_LEDGER as DEC28_LEDGER, COMPLETE_PUBLICATION as DEC28_PUBLICATION, connect as dec28_connect
 from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, update as dec29_update, about as dec29_about
-from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, LEDGER as DEC30_LEDGER, PUBLICATION as DEC30_PUBLICATION, update as dec30_update
+from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, update as dec30_update
+from content_dec30_completion import COMPLETE_LEDGER as DEC30_LEDGER, COMPLETE_PUBLICATION as DEC30_PUBLICATION, LOUNGE_PAGE, MA_LINK, PTC_PAGE, PTC_RECORD, connect as dec30_connect
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2793,8 +2794,11 @@ OTHER_ARTICLES = [dec29_connect(dec29_update(item)) for item in OTHER_ARTICLES] 
 STRAINS = STRAINS + [EARL_RECORD]
 STRAIN_PAGES = [dec29_connect(item) for item in STRAIN_PAGES] + [EARL_PAGE]
 STANDARD_PAGES = [dec29_about(item) for item in STANDARD_PAGES]
-GUIDE_PAGES = [dec30_update(item) for item in GUIDE_PAGES] + [IRR_PAGE]
-OTHER_ARTICLES = [dec30_update(item) for item in OTHER_ARTICLES]
+CANNABINOID_LABELS["thcv"] = "THCV-focused cultivar"
+GUIDE_PAGES = [dec30_connect(dec30_update(item)) for item in GUIDE_PAGES] + [dec30_connect(IRR_PAGE)]
+OTHER_ARTICLES = [dec30_connect(dec30_update(item)) for item in OTHER_ARTICLES] + [LOUNGE_PAGE]
+STRAINS = STRAINS + [PTC_RECORD]
+STRAIN_PAGES = STRAIN_PAGES + [PTC_PAGE]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -3352,7 +3356,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC29_DATE,kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC30_DATE,kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3377,7 +3381,7 @@ def render_strains_hub() -> tuple[Page,str]:
     main=f'''<main id="main-content"><section class="hub-hero strain-hub-hero"><div class="container"><p class="eyebrow">{len(STRAINS)} STRAIN FIELD NOTES</p><h1>FAMOUS NAMES.<br><em>HONEST CAVEATS.</em></h1><p>History, aroma language, reputation, cannabinoid context, batch questions, and the warning every strain page should carry.</p><div class="strain-disclaimer">{icon('alert')}<span>No strain name guarantees an effect, potency, cannabinoid ratio, lineage, or medical outcome. Products vary by producer, batch, format, storage, and person.</span></div></div></section><section class="container strain-library"><div class="cbd-library-note"><div><span>HEMP IS IN THE LIBRARY</span><h2>CBD-rich, CBDV-focused, CBG-dominant, and mixed-ratio flower belongs in the same honest conversation.</h2></div><p>Use the cannabinoid filter to find CBD-forward, CBDV-focused, CBG-dominant, and THC:CBD ratio names. Then verify the current certificate of analysis: the cultivar name cannot prove cannabinoid content, legality, or a medical outcome.</p></div><div class="strain-tools" data-strain-filter><label class="strain-search"><span>SEARCH THE LIBRARY</span><input type="search" data-strain-search placeholder="Try Lantz, CBDV, citrus, Kush…" autocomplete="off"></label><div class="filter-bar"><div class="strain-filter-groups"><div class="filter-group"><span>RETAIL SHORTHAND</span><button class="is-active" data-filter="all">All effects</button><button data-filter="balanced">Balanced</button><button data-filter="bright">Bright</button><button data-filter="heavy">Heavy</button></div><div class="filter-group"><span>CANNABINOID PROFILE</span><button class="is-active" data-cannabinoid-filter="all">All profiles</button><button data-cannabinoid-filter="thc">THC-dominant</button><button data-cannabinoid-filter="cbd">CBD-rich</button><button data-cannabinoid-filter="cbdv">CBDV-focused</button><button data-cannabinoid-filter="cbg">CBG-dominant</button><button data-cannabinoid-filter="ratio">THC:CBD ratio</button></div></div><p aria-live="polite"><span data-strain-count>{len(STRAINS)}</span> field notes</p></div></div><p class="strain-empty" data-strain-empty hidden>No field note matched that combination. Clear a filter or try a family, aroma word, or alternate spelling.</p><div class="strain-grid">{''.join(items)}</div></section><section class="container strain-method"><div class="section-head"><p class="eyebrow">THE METHOD</p><h2>How to use a strain page</h2></div><div class="method-grid"><div><span>01</span><h3>Read the story</h3><p>Learn why the name matters culturally.</p></div><div><span>02</span><h3>Check the caveat</h3><p>See where standardization ends.</p></div><div><span>03</span><h3>Inspect the batch</h3><p>Producer, format, potency, date, aroma.</p></div><div><span>04</span><h3>Write your note</h3><p>Record what actually happened in context.</p></div></div></section>{newsletter('../')}</main>'''
     main = main.replace(
         '<button data-cannabinoid-filter="ratio">THC:CBD ratio</button>',
-        '<button data-cannabinoid-filter="ratio">THC:CBD ratio</button><button data-cannabinoid-filter="hemp">Documented hemp</button><button data-cannabinoid-filter="industrial">Grain / fiber hemp</button>',
+        '<button data-cannabinoid-filter="ratio">THC:CBD ratio</button><button data-cannabinoid-filter="thcv">THCV-focused</button><button data-cannabinoid-filter="hemp">Documented hemp</button><button data-cannabinoid-filter="industrial">Grain / fiber hemp</button>',
         1,
     )
     main = main.replace('data-strain-search placeholder=', 'data-strain-search aria-controls="strain-results" placeholder=')
@@ -3494,7 +3498,7 @@ def render_gear_hub() -> tuple[Page,str]:
 
 
 def render_legal_hub() -> tuple[Page,str]:
-    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC28_DATE,kind="website")
+    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC30_DATE,kind="website")
     cards=[]
     for item in STATE_LAWS:
         search_text=(item['name']+' '+item['code']+' '+STATUS_LABELS[item['status']]+' '+item['summary']+' '+item['policy_pulse']['direction']).lower()
@@ -3520,6 +3524,7 @@ def render_legal_hub() -> tuple[Page,str]:
     main = main.replace('<div class="state-grid">', '<div class="state-grid" id="state-results">')
     main = main.replace(
         '<a class="legal-card" href="cannabis-federal-property-rules-guide/">',
+        '<a class="legal-card" href="massachusetts-cannabis-social-consumption-guide/"><div class="legal-card__icon">'+icon('scale')+'</div><span>MASSACHUSETTS · SOCIAL CONSUMPTION</span><h2>Is that venue licensed?</h2><p>Check the state rollout, local opt-in, and the exact address or event before relying on a lounge claim.</p><b>Verify authorization →</b></a>'
         '<a class="legal-card" href="new-york-cannabis-expungement-records-guide/"><div class="legal-card__icon">'+icon('scale')+'</div><span>NEW YORK · COURT RECORDS</span><h2>Was a conviction expunged?</h2><p>Verify the exact count and court disposition, then distinguish expungement from record destruction.</p><b>Check the record →</b></a>'
         '<a class="legal-card" href="cannabis-federal-property-rules-guide/">',
         1,
@@ -3575,6 +3580,8 @@ def render_state_page(item: dict) -> tuple[Page,str]:
         (f"legal/{following['slug']}/", "SAME STATUS", f"{following['name']} cannabis laws"),
         ("legal/", "ALL 50 STATES", "Return to the law library"),
     ]
+    if item["code"] == "MA":
+        related.insert(0, MA_LINK)
     notice=f'''<span class="live-dot"></span> State-program review {review_date}; federal hemp update {HEMP_DATE}. Educational overview, not legal advice. Verify current rules with <a href="{item['source_url']}" rel="noopener">{escape(item['source_label'])}</a>.'''
     html=render_article(page,[item["summary"],item["possession"],item["home_grow"]],sections,related,[("Legal","legal/"),(item["name"],None)],notice)
     return page,html

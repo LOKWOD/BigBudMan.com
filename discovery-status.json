@@ -13,7 +13,7 @@
       "name": "guides",
       "url": "https://bigbudman.com/sitemap-guides.xml",
       "url_count": 168,
-      "sha256": "d38f12d0b36be07aefa031a3f34a9434a2d6aa73406990048f992d81ed63b3b1"
+      "sha256": "469daa2de319897ca5ff8f138435fb32aa19195233913dda725fbb329e82ecf2"
     },
     {
       "name": "gear",
@@ -24,24 +24,24 @@
     {
       "name": "legal",
       "url": "https://bigbudman.com/sitemap-legal.xml",
-      "url_count": 59,
-      "sha256": "86b7cc4669109788fdb6b59075b6f21d38a7374a46cc6ed50f6e7df3b5273072"
+      "url_count": 60,
+      "sha256": "80f0cb5c1a7801d7bf4eda8a592137f830f58ab7e88c30a12491f89aa2a3ba6f"
     },
     {
       "name": "strains",
       "url": "https://bigbudman.com/sitemap-strains.xml",
-      "url_count": 150,
-      "sha256": "dcabdd6dacc471012732f2d7c798519f899b08db9df6a828c58f87a6b8122691"
+      "url_count": 151,
+      "sha256": "03f8848c69ac25afa1d43d7defea9ce5ebdbe93a1a702f7879e16159d0853138"
     }
   ],
-  "canonical_url_count": 462,
-  "sitemap_sha256": "03fc819671f91775bd696e9c987f9cfb74a622c77751428e1cd39b676b4de649",
+  "canonical_url_count": 464,
+  "sitemap_sha256": "b17df9d4f23598456ce72c8d2ff780de3850b401e230229d95aa2047c71d7bc4",
   "sitemap_index_sha256": "f6cacc83f8f4e6b7fca1065a904dc09d3f71ad562183a983ee88ce96de3af2be",
-  "legacy_sitemap_sha256": "03fc819671f91775bd696e9c987f9cfb74a622c77751428e1cd39b676b4de649",
-  "search_index_url_count": 462,
-  "search_index_sha256": "eb1fbed501c49f2b9a2b97168d84fc21663527db4e883160a15f2445af51c65e",
-  "content_inventory_url_count": 462,
-  "content_inventory_sha256": "2fcc84b50281ee4c93eff4c6acbe762d95a675e16c957dc801c20595a1eb67b1",
+  "legacy_sitemap_sha256": "b17df9d4f23598456ce72c8d2ff780de3850b401e230229d95aa2047c71d7bc4",
+  "search_index_url_count": 464,
+  "search_index_sha256": "86be740fa9e71902eb0c4f950bd7f16a9c944322fd3fe85a1ed78394af94b0fe",
+  "content_inventory_url_count": 464,
+  "content_inventory_sha256": "8be90207cfbd81cbd1fce8c29a1064c692a50a93d068144de6560b1d483b6324",
   "robots": "https://bigbudman.com/robots.txt",
   "robots_sitemap_declarations": [
     "Sitemap: https://bigbudman.com/sitemap.xml",
@@ -50,7 +50,7 @@
   "human_index": "https://bigbudman.com/site-index/",
   "content_inventory": "https://bigbudman.com/content-inventory.json",
   "release_source_ledger": "https://bigbudman.com/release-source-ledger.json",
-  "release_source_ledger_sha256": "9e4de2863709f395959336c4b95e5c4ee1c51c0365c5fc4c04dfb4f134e33662",
+  "release_source_ledger_sha256": "c7971242d71fd2e97cf372d6276a928c1a10aa1b842eb75abfd4894f704743f4",
   "atom_feed": "https://bigbudman.com/feed.xml",
   "legacy_compatibility_endpoint": "https://bigbudman.com/index.php?xml_sitemap=params=",
   "legacy_payload_matches_canonical": true,
