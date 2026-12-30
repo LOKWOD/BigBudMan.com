@@ -4,9 +4,25 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>Irradiated Cannabis Flower: What It Means</title>
+    <id>https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/</id>
+    <link href="https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <published>2026-12-30T00:00:00Z</published>
+    <summary>Learn what irradiated cannabis flower means, what two primary studies measured, and how to verify treatment and testing on the exact lot.</summary>
+  </entry>
+  <entry>
+    <title>Cannabis Drying Rack Buying Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <published>2026-11-14T00:00:00Z</published>
+    <summary>Compare drying racks by reachable area, tray removal, usable tiers, load evidence and total cost for a lawful home grow.</summary>
+  </entry>
   <entry>
     <title>Read Cannabis Labels With Audio or Braille</title>
     <id>https://bigbudman.com/gear/cannabis-audio-braille-label-guide/</id>
@@ -230,21 +246,5 @@
     <updated>2026-12-26T00:00:00Z</updated>
     <published>2026-10-24T00:00:00Z</published>
     <summary>Identify your housing program and notice sender. Find official voucher review, participant hearing and public housing grievance rules.</summary>
-  </entry>
-  <entry>
-    <title>Digital Scale Repeatability &amp; Buying Guide</title>
-    <id>https://bigbudman.com/gear/digital-scale-buying-calibration-guide/</id>
-    <link href="https://bigbudman.com/gear/digital-scale-buying-calibration-guide/"/>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <published>2026-08-17T00:00:00Z</published>
-    <summary>Compare digital scales by container fit, gross load, tare and reference weights, then use the repeatability worksheet before deciding what to buy.</summary>
-  </entry>
-  <entry>
-    <title>Cracked Cannabis Glassware: What to Do</title>
-    <id>https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/</id>
-    <link href="https://bigbudman.com/gear/broken-cannabis-glass-disposal-guide/"/>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <published>2026-12-26T00:00:00Z</published>
-    <summary>Make a safe decision after a cannabis glass accessory cracks. Separate warranty evidence, sharp fragments, residue and battery-bearing assemblies.</summary>
   </entry>
 </feed>

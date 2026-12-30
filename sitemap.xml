@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bigbudman.com/about/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/affiliate-disclosure/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://bigbudman.com/contact/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://bigbudman.com/contact/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://bigbudman.com/editorial-policy/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/510-thread-vape-battery-safety/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://bigbudman.com/gear/air-purifier-cannabis-smoke-odor-guide/</loc><lastmod>2026-12-25</lastmod></url>
@@ -15,7 +15,7 @@
   <url><loc>https://bigbudman.com/gear/cannabis-audio-braille-label-guide/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-concentrate-container-buying-guide/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-device-charger-cable-buying-guide/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-erig-enail-buying-safety-guide/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-filter-tip-crutch-buying-guide/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/</loc><lastmod>2026-12-23</lastmod></url>
@@ -73,7 +73,7 @@
   <url><loc>https://bigbudman.com/gear/home-grow-ventilation-fan-buying-guide/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bigbudman.com/gear/home-grow-watering-tools-buying-guide/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://bigbudman.com/gear/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bigbudman.com/gear/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/gear/interconnected-smoke-alarm-replacement-guide/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://bigbudman.com/gear/refrigerator-lockbox-cannabis-edibles-fit-guide/</loc><lastmod>2026-12-25</lastmod></url>
@@ -223,8 +223,9 @@
   <url><loc>https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/guides/how-to-talk-to-doctor-about-cannabis/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://bigbudman.com/guides/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://bigbudman.com/guides/medical-cannabis-telehealth-certification-verification-guide/</loc><lastmod>2026-12-16</lastmod></url>
@@ -308,7 +309,7 @@
   <url><loc>https://bigbudman.com/legal/wyoming/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://bigbudman.com/privacy/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://bigbudman.com/responsible-use/</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://bigbudman.com/site-index/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bigbudman.com/site-index/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://bigbudman.com/start-here/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://bigbudman.com/strains/abacus-cbd-hemp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/acapulco-gold/</loc><lastmod>2026-08-26</lastmod></url>
@@ -461,5 +462,5 @@
   <url><loc>https://bigbudman.com/strains/zkittlez/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/strains/zoap/</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://bigbudman.com/terms/</loc><lastmod>2026-08-17</lastmod></url>
-  <url><loc>https://bigbudman.com/updates/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bigbudman.com/updates/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

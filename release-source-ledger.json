@@ -1,91 +1,57 @@
 {
-  "generated": "2026-12-29",
-  "scope_note": "Trial methods, dehumidifier rating criteria and accessible dialog behavior checked for this release. Also checked grain-hemp identity and trial tables plus official label-access and storage references.",
+  "generated": "2026-12-30",
+  "scope_note": "Processing research, consumer shopping guidance and form-provider documentation checked for this release.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
+      "page": "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-29",
+      "reviewed": "2026-12-30",
       "official_sources": [
         {
-          "url": "https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/minimizing-bias",
-          "role": "Why knowing treatment can influence impressions of improvement."
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-irradiation-what-you-need-know",
+          "role": "Explains the physical methods and why this type of treatment does not make the treated food radioactive. This is not a cannabis approval."
         },
         {
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8792796/",
-          "role": "The Methods and Results report both the planned double-blind design and participants\u2019 correct assignment guesses."
+          "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2016.00108/full",
+          "role": "Measures cannabinoids and terpenes before and after treatment in four varieties; results apply to those samples."
         },
         {
-          "url": "https://clinicaltrials.gov/study-basics/glossary",
-          "role": "Definitions for masking, allocation, intervention groups and outcomes."
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0277649",
+          "role": "Laboratory experiment on four targeted Aspergillus species and selected chemistry; not a test of every hazard."
+        },
+        {
+          "url": "https://cannabis.ny.gov/system/files/documents/2026/02/sampling-firm-and-lab-testing_q-and-a-2-9-26.pdf#page=11",
+          "role": "State-specific example of how a remediated lot is identified on a revised report in that program."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
+      "page": "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-29",
+      "reviewed": "2026-12-30",
       "official_sources": [
         {
-          "url": "https://www.energystar.gov/products/dehumidifier_testing_and_capacity",
-          "role": "Explains the change in portable test temperature and provides rough historical comparisons."
+          "url": "https://consumer.ftc.gov/articles/online-shopping",
+          "role": "Compare complete costs and confirm delivery and return terms before ordering."
         },
         {
-          "url": "https://www.energystar.gov/products/dehumidifiers/key_efficiency_criteria",
-          "role": "Distinguishes portable and whole-home categories and explains the efficiency metric."
+          "url": "https://cannabis.ny.gov/system/files/documents/2022/10/medical-home-cultivation-guide-.pdf",
+          "role": "Context for hanging and rack-based drying in lawful medical home cultivation, not product ratings or selection."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/about/",
+      "page": "https://bigbudman.com/contact/",
       "label": "Data-led",
-      "reviewed": "2026-12-29",
+      "reviewed": "2026-12-30",
       "official_sources": [
         {
-          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
-          "role": "Keyboard focus goes into the dialog on open and ordinarily returns to the opener on close."
+          "url": "https://formsubmit.co/documentation",
+          "role": "Describes the return page, which is a redirect rather than an inbox delivery receipt."
         },
         {
-          "url": "https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA22",
-          "role": "Announce a short status message without moving focus."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-29",
-      "official_sources": [
-        {
-          "url": "https://active.inspection.gc.ca/english/plaveg/pbrpov/cropreport/hem/app00011254e.shtml",
-          "role": "Exact denomination, breeder and Canadian plant breeders\u2019 rights application status."
-        },
-        {
-          "url": "https://hemp.ucdavis.edu/news/2025-multi-state-hemp-variety-trial-preliminary-report-northern-california-performance-fiber",
-          "role": "Tables 1\u20133 supply the end use, flowering and grain observations, four-plot averages and spread."
-        },
-        {
-          "url": "https://www.uvm.edu/d10-files/documents/2024-08/2023_Grain_hemp_VT_report_final.pdf",
-          "role": "Table 2 uses the spelling Earlina 08FC and lists the supplied seed under that spelling."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-29",
-      "official_sources": [
-        {
-          "url": "https://www.access-board.gov/rx.html",
-          "role": "Design reference for audible, Braille and large-print formats and accuracy checks. This guidance is about prescription labels, not cannabis rules."
-        },
-        {
-          "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html",
-          "role": "Keep cannabis locked and out of sight and reach; Poison Control and emergency contacts."
-        },
-        {
-          "url": "https://cdph.ca.gov/chc/sapb/cannabis/cannabis-safety-measures/",
-          "role": "Keep products in their original child-resistant packaging."
+          "url": "https://formsubmit.co/help",
+          "role": "Documents recipient-side confirmation and email forwarding."
         }
       ]
     }

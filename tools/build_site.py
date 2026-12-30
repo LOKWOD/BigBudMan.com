@@ -2760,6 +2760,7 @@ from content_dec27_completion import COMPLETE_LEDGER as DEC27_LEDGER, COMPLETE_P
 from content_dec28 import DATE as DEC28_DATE, EXP_PAGE, update as dec28_update
 from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_LEDGER as DEC28_LEDGER, COMPLETE_PUBLICATION as DEC28_PUBLICATION, connect as dec28_connect
 from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, update as dec29_update, about as dec29_about
+from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, LEDGER as DEC30_LEDGER, PUBLICATION as DEC30_PUBLICATION, update as dec30_update
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2792,6 +2793,8 @@ OTHER_ARTICLES = [dec29_connect(dec29_update(item)) for item in OTHER_ARTICLES] 
 STRAINS = STRAINS + [EARL_RECORD]
 STRAIN_PAGES = [dec29_connect(item) for item in STRAIN_PAGES] + [EARL_PAGE]
 STANDARD_PAGES = [dec29_about(item) for item in STANDARD_PAGES]
+GUIDE_PAGES = [dec30_update(item) for item in GUIDE_PAGES] + [IRR_PAGE]
+OTHER_ARTICLES = [dec30_update(item) for item in OTHER_ARTICLES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -2817,8 +2820,8 @@ DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
-DEC10_PUBLICATION_MANIFEST = DEC29_PUBLICATION
-DEC10_RELEASE_SOURCE_LEDGER = DEC29_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC30_PUBLICATION
+DEC10_RELEASE_SOURCE_LEDGER = DEC30_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -3072,7 +3075,7 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC29_DATE,kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC30_DATE,kind="website")
     p="../"
     cards="".join([
       card("guides/kief-vs-hash-cannabis-label-guide/","CONCENTRATES + LABELS","Kief vs. hash","Tell loose sift, pressed hash, shake and hash rosin apart. Find the report for the finished lot.","leaf",p),
@@ -3131,6 +3134,7 @@ def render_guides_hub() -> tuple[Page,str]:
       card("guides/cannabis-power-outage-evacuation-safety-plan/","EMERGENCY + HOUSEHOLD","Cannabis power-outage and evacuation plan","Pre-decide life safety, storage, battery, medical, pet, transport, damage-quarantine, and return-home gates.","alert",p),
       card("guides/cannabis-research-study-reading-checklist/","RESEARCH LITERACY + EVIDENCE","How to read cannabis research","Identify design, population, product, route, outcome, result, harms, conflicts, uncertainty, and transfer limits.","book",p),
       card("guides/cannabis-trial-placebo-blinding-guide/","RESEARCH METHODS","What if people guess they received THC?","Compare planned masking with observed guesses, then identify which outcomes may be affected.","book",p),
+      card("guides/irradiated-cannabis-flower-label-guide/","FLOWER + PROCESSING","What does irradiated cannabis flower mean?","Separate processing claims, test results, lot history and quality claims.","leaf",p),
       card("guides/cannabis-product-response-experience-log/","RESPONSIBLE USE + RECORDS","Cannabis product response log","Record exact product and lot identity, route, clock, context, observations, function, urgent help, and the clinical handoff.","shield",p),
       card("guides/cannabis-dispensary-payment-receipt-guide/","SHOPPING + PAYMENT","Dispensary payment and receipt guide","Identify the transaction, total fees, receipt fields, statement descriptor, privacy trail, error record, and stop-payment red flags.","tag",p),
       card("guides/cannabis-smoke-odor-neighbor-shared-air-plan/","RESPONSIBLE USE + SHARED AIR","Cannabis smoke and odor shared-air plan","Triage danger, document the episode and pathway, request source control, limit cleaner claims, and use the correct property route.","shield",p),
@@ -3420,7 +3424,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("home-grow-plant-support-trellis-buying-guide/","compare preparation care","HOME GROW + PLANT SUPPORT","Choose a plant-support system","Compare stakes, ties, cages, mesh, frames, and clips by room access, load path, materials, cleaning, safe release, harvest exit, returns, and first-cycle cost.","leaf",None,None),
         ("cbd-oil-dropper-replacement-bottle-fit-guide/","compare preparation care","CBD OIL + REPLACEMENT HARDWARE","Replace a CBD oil dropper","Match the bottle neck finish, closure function, pipette geometry, materials, markings, access control, care, prescription boundary, and return path.","scale",None,None),
         ("cannabis-product-photo-documentation-kit-buying-guide/","compare preparation care","PACKAGE PHOTOS + RECORDS","Choose a product-photo documentation kit","Compare the no-buy setup, phone and stand geometry, lighting, glare, backdrop, scale reference, file privacy, return test, and delivered cost.","search",None,None),
-        ("cannabis-drying-rack-buying-guide/","compare preparation care","HOME GROW + DRYING SUPPORT","Choose a drying rack system","Compare support format, usable area, room fit, spacing, air-path boundaries, materials, cleaning, access, return testing, and first-year cost.","leaf",None,None),
+        ("cannabis-drying-rack-buying-guide/","compare preparation care","HOME GROW + DRYING SUPPORT","Choose a drying rack system","Compare reachable tray area, operating clearance, supported load and delivered costs.","leaf",None,None),
         ("cannabis-infusion-appliance-buying-guide/","compare preparation powered care","KITCHEN + INFUSION APPLIANCE","Choose an infusion appliance","Compare the exact kitchen job, capacity, food-contact path, heat, cleaning, cross-contact, recalls, returns, service, and first-year cost.","gear",None,None),
         ("home-grow-dehumidifier-buying-guide/","compare powered care","HOME GROW + MOISTURE","Choose a dehumidifier system","Compare legacy and current capacity labels, then check efficiency, drainage, heat and total cost.","clock",None,None),
         ("cannabis-device-charger-cable-buying-guide/","compare powered care","POWER + COMPATIBILITY","Choose a charger and cable system","Match the exact device, battery, input, port, cable, power source, condition, recall status, attended setup, disposal route, returns, and total cost.","spark",None,None),
@@ -3472,7 +3476,7 @@ def render_gear_hub() -> tuple[Page,str]:
          icon_name, image_src, image_alt)
         for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC29_DATE,kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC30_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3577,9 +3581,9 @@ def render_state_page(item: dict) -> tuple[Page,str]:
 
 
 def render_contact() -> tuple[Page,str]:
-    page=Page("contact/index.html","Contact Big Bud Man","Contact Big Bud Man with a correction, legal update, guide suggestion, gear question, partnership inquiry, or general message.","Contact","Say the useful thing.","Corrections, guide ideas, gear questions, partnerships, and legal updates are welcome. Cannabis sales requests are not.","",updated="October 16, 2026",kind="website")
+    page=Page("contact/index.html","Contact Big Bud Man","Contact Big Bud Man with a correction, legal update, guide suggestion, gear question, partnership inquiry, or general message.","Contact","Say the useful thing.","Corrections, guide ideas, gear questions, partnerships, and legal updates are welcome. Cannabis sales requests are not.","",updated=DEC30_DATE,kind="website")
     p="../"
-    main=f'''<main id="main-content"><section class="contact-hero"><div class="container contact-grid"><div><p class="eyebrow">CONTACT BIG BUD MAN</p><h1>SAY THE<br>USEFUL THING.</h1><p>Include the page URL, the exact statement, and the best source you have when submitting a correction.</p><div class="contact-direct"><span>DIRECT EMAIL</span><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><p>Do not send medical records, ID, payment details, confidential legal information, or requests to buy cannabis.</p></div></div><form class="contact-form" action="https://formsubmit.co/{CONTACT_EMAIL}" method="post"><input type="hidden" name="_subject" value="Big Bud Man contact form"><input type="hidden" name="_next" value="{DOMAIN}/thank-you/"><input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Topic<select name="topic" required><option value="">Choose one</option><option>Correction</option><option>Legal update</option><option>Guide idea</option><option>Gear question</option><option>Partnership</option><option>General message</option></select></label><label>Message<textarea name="message" rows="7" required></textarea></label><label class="consent-check"><input type="checkbox" required><span>I understand this form is not for buying or selling cannabis and does not create a medical, legal, or professional relationship.</span></label><button class="button button--primary" type="submit">Send message</button><p class="micro">FormSubmit requires a one-time activation email before messages deliver.</p></form></div></section></main>'''
+    main=f'''<main id="main-content"><section class="contact-hero"><div class="container contact-grid"><div><p class="eyebrow">CONTACT BIG BUD MAN</p><h1>SAY THE<br>USEFUL THING.</h1><p>For a correction, include the page URL, the statement in question, and a source or a brief explanation.</p><p><a class="inline-cta" href="mailto:{CONTACT_EMAIL}?subject=Big%20Bud%20Man%20correction&amp;body=Page%20URL%3A%0D%0AStatement%20in%20question%3A%0D%0ASource%20or%20explanation%3A">Open a correction email draft <span aria-hidden="true">→</span></a></p><div class="contact-direct"><span>DIRECT EMAIL</span><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><p>Do not send medical records, ID, payment details, confidential legal information, or requests to buy cannabis.</p></div></div><form class="contact-form" action="https://formsubmit.co/{CONTACT_EMAIL}" method="post"><input type="hidden" name="_subject" value="Big Bud Man contact form"><input type="hidden" name="_next" value="{DOMAIN}/thank-you/"><input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Topic<select name="topic" required><option value="">Choose one</option><option>Correction</option><option>Legal update</option><option>Guide idea</option><option>Gear question</option><option>Partnership</option><option>General message</option></select></label><label>Message<textarea name="message" rows="7" required></textarea></label><label class="consent-check"><input type="checkbox" required><span>I understand this form is not for buying or selling cannabis and does not create a medical, legal, or professional relationship.</span></label><p id="contact-delivery">Submitting sends these fields to <a href="https://formsubmit.co/documentation" rel="noopener">FormSubmit</a>, our form provider. A return page does not confirm inbox delivery. If the form fails or your correction is time-sensitive, use direct email.</p><button class="button button--primary" type="submit" aria-describedby="contact-delivery">Send via FormSubmit</button></form></div></section></main>'''
     return page, layout(page, main, [("Contact",None)])
 
 
@@ -3696,9 +3700,9 @@ def render_updates(pages: list[Page]) -> tuple[Page, str]:
 
 
 def render_thanks() -> tuple[Page,str]:
-    page=Page("thank-you/index.html","Message Received | Big Bud Man","Your Big Bud Man contact or newsletter form has been submitted. Return to the guide library or continue reading practical cannabis education.","Thank you","Message received.","Your submission left this site through the configured form service.","",kind="website")
+    page=Page("thank-you/index.html","Form Follow-up | Big Bud Man","Find direct contact options after using the Big Bud Man contact or newsletter form.","Thank you","Check delivery.","A form redirect is not confirmation that email reached the inbox.","",updated=DEC30_DATE,kind="website")
     p="../"
-    main=f'''<main id="main-content" class="thanks-page"><div class="container"><div class="thanks-mark">{icon('check')}</div><p class="eyebrow">FORM SUBMITTED</p><h1>MESSAGE RECEIVED.</h1><p>If this is the first submission after launch, the recipient inbox may need to approve FormSubmit’s activation email before delivery begins.</p><div class="hero-actions"><a class="button button--primary" href="{p}guides/">Browse guides</a><a class="button button--outline" href="{p}">Return home</a></div></div></main>'''
+    main=f'''<main id="main-content" class="thanks-page"><div class="container"><div class="thanks-mark">{icon('mail')}</div><p class="eyebrow">FORM FOLLOW-UP</p><h1>CHECK DELIVERY.</h1><p>If you arrived here from a form, this page is a redirect, not a delivery receipt. If you need to follow up with the editorial team, use the direct email listed on the contact page.</p><div class="hero-actions"><a class="button button--primary" href="{p}guides/">Browse guides</a><a class="button button--outline" href="{p}contact/">Contact options</a></div></div></main>'''
     return page, layout(page, main)
 
 
@@ -3923,9 +3927,9 @@ def build() -> None:
     publication_manifest = DEC20_PUBLICATION_MANIFEST
     publication_manifest = DEC21_PUBLICATION_MANIFEST
     publication_manifest = DEC22_PUBLICATION_MANIFEST
-    publication_manifest = DEC29_PUBLICATION
+    publication_manifest = DEC30_PUBLICATION
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC29_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC30_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {

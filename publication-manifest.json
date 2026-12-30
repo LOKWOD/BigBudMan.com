@@ -1,72 +1,58 @@
 {
-  "publication_date": "2026-12-29",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2026-12-30",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/",
-      "title": "Placebos and Blinding in Cannabis Trials",
+      "url": "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
+      "title": "Irradiated Cannabis Flower: What It Means",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "Assess a cannabis trial where participants might guess treatment assignment."
-    },
-    {
-      "url": "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
-      "title": "Earlina 8 FC Grain Hemp: Early vs. High Yield",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Distinguish Earlina\u2019s crop record and field timing from a universal yield, oil-content or CBD claim."
-    },
-    {
-      "url": "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
-      "title": "Read Cannabis Labels With Audio or Braille",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Choose and test a nonvisual label workflow that preserves the original package and verifies the exact lot."
+      "search_intent": "Understand what irradiation means on flower and verify the exact lot evidence."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/",
-      "title": "Home-Grow Dehumidifier Buying Guide",
+      "url": "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
+      "title": "Cannabis Drying Rack Buying Guide",
       "department": "gear",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "Compare legacy and current capacity labels before replacing a portable dehumidifier."
+      "search_intent": "Compare racks on reachable usable area and support before paying."
     },
     {
-      "url": "https://bigbudman.com/about/",
-      "title": "About Big Bud Man",
-      "department": "about",
+      "url": "https://bigbudman.com/contact/",
+      "title": "Contact Big Bud Man",
+      "department": "contact",
       "portfolio_label": "Data-led",
-      "search_intent": "Understand the public library search, keyboard behavior, and what happens if the index is unavailable."
+      "search_intent": "Get a correction to the right place without mistaking a form redirect for a receipt."
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Exploration",
-      "name": "Published a masking audit and a sourced example that separates planned blinding from observed treatment guesses."
+      "name": "Published a treatment-versus-test evidence guide with two primary studies and a four-step lot checklist."
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Added a dehumidifier rating-year comparison and a path to the existing cost worksheet."
+      "name": "Added a worked reachable-area and tray-access comparison with the existing gear worksheet."
     },
     {
       "portfolio_label": "Data-led",
-      "name": "Fixed site-search focus and recovery on slow or failed loads, added concise status announcements, and documented the behavior on About."
+      "name": "Clarified external form handling and direct correction email on Contact; removed the unsupported \u2018message received\u2019 claim on the shared return page."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-23",
     "window": "2026-11-23 through 2026-12-20",
-    "decision": "About had 11 impressions at position 3.4 and no clicks; this was a cue to inspect a discovery path, not to retitle it. Site search showed a focus race and an unrecoverable load error. No strong enough unused query signal to drive another page.",
-    "ignored_as_weak_or_irrelevant": "The one-impression 510 query and two-impression Zkittlez row were too small. The strongest existing legal pages and the vape guide were recently addressed."
+    "decision": "Contact showed four impressions and no clicks at position 3.5; inspected it as a secondary entry point, not as a CTR target. Corrected a real trust and recovery gap without retitling Contact for search.",
+    "ignored_as_weak_or_irrelevant": "The one-impression 510 and CBD-drink queries did not justify articles; federal property and housing have fresh coverage."
   },
   "authority": {
-    "action": "Published a reusable five-line masking audit with a real published study and reciprocal research-literacy links. No outreach logged or sent. Added a grain-trial evidence card and a two-label mismatch drill, with reciprocal links into the grain-hemp and accessible-storage clusters."
+    "action": "Built an evidence comparison and reusable verification checklist for irradiated flower, connected to the report-history and flower-freshness guides. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No active approved affiliate program. Improved like-for-like equipment comparison before a purchase and routed interested readers to the existing cost worksheet."
+    "reason": "No active approved program. Improved the rack selection and all-in cost path without promoting a model or merchant."
   },
   "image_qa": {
     "editorial_placements": 0,
@@ -74,30 +60,23 @@
     "note": "No images added or changed."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/cannabis-trial-placebo-blinding-guide/": "2026-12-29",
-    "https://bigbudman.com/gear/home-grow-dehumidifier-buying-guide/": "2026-12-29",
-    "https://bigbudman.com/about/": "2026-12-29",
-    "https://bigbudman.com/guides/": "2026-12-29",
-    "https://bigbudman.com/gear/": "2026-12-29",
-    "https://bigbudman.com/site-index/": "2026-12-29",
-    "https://bigbudman.com/updates/": "2026-12-29",
-    "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/": "2026-12-29",
-    "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/": "2026-12-29",
-    "https://bigbudman.com/strains/henola-hemp/": "2026-12-29",
-    "https://bigbudman.com/strains/crs-1-grain-hemp/": "2026-12-29",
-    "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/": "2026-12-29",
-    "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/": "2026-12-29",
-    "https://bigbudman.com/strains/": "2026-12-29"
+    "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/": "2026-12-30",
+    "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/": "2026-12-30",
+    "https://bigbudman.com/contact/": "2026-12-30",
+    "https://bigbudman.com/guides/": "2026-12-30",
+    "https://bigbudman.com/gear/": "2026-12-30",
+    "https://bigbudman.com/site-index/": "2026-12-30",
+    "https://bigbudman.com/updates/": "2026-12-30"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/guides/cannabis-research-study-reading-checklist/": "2026-12-20",
-    "https://bigbudman.com/guides/cannabis-clinical-trial-finder-record-reading-guide/": "2026-12-02"
+    "https://bigbudman.com/strains/": "2026-12-29",
+    "https://bigbudman.com/guides/cannabis-coa-retest-amended-report-comparison/": "2026-11-30",
+    "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/": "2026-11-23"
   },
   "surfaces": [
     "guide and gear hubs",
     "aggregate and section sitemaps",
-    "site index, search index, content inventory, and Atom feed",
-    "sitewide keyboard search",
-    "Strain and gear cards plus four reciprocal links from existing grain-hemp, package-reading and safe-storage pages"
+    "site index, search index, content inventory and Atom feed",
+    "contact form and noindex return page"
   ]
 }
