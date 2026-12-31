@@ -2762,7 +2762,8 @@ from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_
 from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, update as dec29_update, about as dec29_about
 from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, update as dec30_update
 from content_dec30_completion import COMPLETE_LEDGER as DEC30_LEDGER, COMPLETE_PUBLICATION as DEC30_PUBLICATION, LOUNGE_PAGE, MA_LINK, PTC_PAGE, PTC_RECORD, connect as dec30_connect
-from content_dec31 import DATE as DEC31_DATE, RSO_PAGE, LEDGER as DEC31_LEDGER, PUBLICATION as DEC31_PUBLICATION, update as dec31_update
+from content_dec31 import DATE as DEC31_DATE, RSO_PAGE, update as dec31_update
+from content_dec31_completion import COMPLETE_LEDGER as DEC31_LEDGER, COMPLETE_PUBLICATION as DEC31_PUBLICATION, PAPER_PAGE, SIS_PAGE, SIS_RECORD, connect as dec31_connect
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2800,8 +2801,10 @@ GUIDE_PAGES = [dec30_connect(dec30_update(item)) for item in GUIDE_PAGES] + [dec
 OTHER_ARTICLES = [dec30_connect(dec30_update(item)) for item in OTHER_ARTICLES] + [LOUNGE_PAGE]
 STRAINS = STRAINS + [PTC_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [PTC_PAGE]
-GUIDE_PAGES = [dec31_update(item) for item in GUIDE_PAGES] + [RSO_PAGE]
-OTHER_ARTICLES = [dec31_update(item) for item in OTHER_ARTICLES]
+GUIDE_PAGES = [dec31_connect(dec31_update(item)) for item in GUIDE_PAGES] + [dec31_connect(RSO_PAGE)]
+OTHER_ARTICLES = [dec31_connect(dec31_update(item)) for item in OTHER_ARTICLES] + [PAPER_PAGE]
+STRAINS = STRAINS + [SIS_RECORD]
+STRAIN_PAGES = [dec31_connect(item) for item in STRAIN_PAGES] + [SIS_PAGE]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -3360,7 +3363,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC30_DATE,kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC31_DATE,kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))
@@ -3484,6 +3487,7 @@ def render_gear_hub() -> tuple[Page,str]:
          icon_name, image_src, image_alt)
         for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
     ]
+    items.insert(0, ("cannabis-thermal-receipt-preservation-guide/", "compare care", "RECEIPTS + PRIVATE RECORDS", "Save a fading dispensary receipt", "Compare an offline phone capture, flatbed scan and digital receipt. Test legibility and record fit before buying anything.", "check", None, None))
     page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC31_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:

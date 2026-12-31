@@ -1,7 +1,7 @@
 {
   "publication_date": "2026-12-31",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Identify a concentrate and verify the route, units and lot before relying on its label."
+    },
+    {
+      "url": "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/",
+      "title": "Siskiyou Gold #4: Read the Field Trial",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Identify the exact CBD hemp trial entry and distinguish the two leaf-disease measures from each other and from retail evidence."
+    },
+    {
+      "url": "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/",
+      "title": "Save a Fading Dispensary Receipt",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Save a fading thermal dispensary receipt and compare copy methods by legibility, paper fit, privacy, and cost."
     }
   ],
   "improved_pages": [
@@ -44,11 +58,11 @@
   "search_console": {
     "report_generated": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "decision": "Federal property drew 37 impressions, one click and average position 5.7. Followed its federal-hemp citation and corrected the dated destination alongside the property page rather than writing another version.",
+    "decision": "Federal property drew 37 impressions, one click and average position 5.7. Followed its federal-hemp citation and corrected the dated destination alongside the property page rather than writing another version. The two new companion pages instead serve evergreen reader needs and add crawl paths from five established resources. The report's old sitemap submissions are not evidence of the present live sitemap responses.",
     "ignored_as_weak_or_irrelevant": "A one-impression accessibility guide and two-impression Zkittlez row were too small; Sour Brulee was not targeted from one click."
   },
   "authority": {
-    "action": "Created a named-format route, unit and exact-lot reference, connected to broader concentrates and route guides; separately refreshed federal sources. No outreach logged or sent."
+    "action": "Created a named-format route, unit and exact-lot reference, connected to broader concentrates and route guides; separately refreshed federal sources. No outreach logged or sent. Added a four-field crop-evidence card and a five-field thermal-receipt acceptance test with reciprocal links into the plant-evidence and consumer-documentation clusters."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -68,16 +82,24 @@
     "https://bigbudman.com/gear/": "2026-12-31",
     "https://bigbudman.com/legal/": "2026-12-31",
     "https://bigbudman.com/site-index/": "2026-12-31",
-    "https://bigbudman.com/updates/": "2026-12-31"
+    "https://bigbudman.com/updates/": "2026-12-31",
+    "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/": "2026-12-31",
+    "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/": "2026-12-31",
+    "https://bigbudman.com/strains/the-wife-cbd-hemp/": "2026-12-31",
+    "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/": "2026-12-31",
+    "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/": "2026-12-31",
+    "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/": "2026-12-31",
+    "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/": "2026-12-31",
+    "https://bigbudman.com/strains/": "2026-12-31"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/strains/": "2026-12-30",
     "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/": "2026-12-25",
     "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/": "2026-12-23"
   },
   "surfaces": [
     "guide, gear and legal hubs",
     "aggregate and section sitemaps",
-    "site index, search index, content inventory and Atom feed"
+    "site index, search index, content inventory and Atom feed",
+    "Strain hub and clean text-only gear card, plus five reciprocal strain, testing and consumer-record links"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-31",
-  "scope_note": "Federal statutes, clinical-health references and technical screening specifications checked for this release.",
+  "scope_note": "Federal statutes, clinical-health references and technical screening specifications checked for this release. Also includes a university field trial, original record-preservation guidance and thermal paper handling instructions.",
   "entries": [
     {
       "page": "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
@@ -56,6 +56,40 @@
         {
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6420.htm",
           "role": "Policy proposals, not enacted exceptions or new effective dates."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-31",
+      "official_sources": [
+        {
+          "url": "https://hemp.ucdavis.edu/sites/g/files/dgvnsk12601/files/media/documents/HEMP%20VARIETY%20TRIALS%20IN%20TENNESSEE%202020.pdf",
+          "role": "Procedures and Tables 1, 2 and 4 document the numbered entries, chemistry scope, leaf-spot and powdery-mildew measurements. Hosted by UC Davis."
+        },
+        {
+          "url": "https://specialtycrops.tennessee.edu/",
+          "role": "Extension publication directory for W 1016 and other hemp research; not a list of retail products or approved lots."
+        }
+      ]
+    },
+    {
+      "page": "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/",
+      "label": "Authority-expansion",
+      "reviewed": "2026-12-31",
+      "official_sources": [
+        {
+          "url": "https://www.archives.gov/preservation/holdings-maintenance/paper",
+          "role": "Discusses fading or darkening of some thermal papers and why imaging or copying can preserve a record."
+        },
+        {
+          "url": "https://ftp.epson.com/latin/drivers/Impresoras/oposuser/t80usr_man_en.pdf#page=31",
+          "role": "A manufacturer example that identifies the effects of prolonged direct light, heat and some materials. It does not establish the stock of an individual receipt."
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/online-shopping",
+          "role": "General advice on keeping order and payment records. This is not a cannabis refund or record-retention rule."
         }
       ]
     }

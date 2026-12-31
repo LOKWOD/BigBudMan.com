@@ -994,6 +994,14 @@ def main() -> int:
             }
             if len(pages) != 3 or set(actual_urls) != expected:
                 failures.append("December 30 publication must include the exact irradiation, THCV and licensing pages")
+        if batch.get("publication_date") == "2026-12-31":
+            expected = {
+                "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
+                "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/",
+                "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/",
+            }
+            if len(pages) != 3 or set(actual_urls) != expected:
+                failures.append("December 31 publication must include the exact oil-label, CBD field-trial and receipt pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):
