@@ -2762,6 +2762,7 @@ from content_dec28_completion import ALARM_PAGE, AVI_PAGE, AVI_RECORD, COMPLETE_
 from content_dec29 import DATE as DEC29_DATE, TRIAL_PAGE, update as dec29_update, about as dec29_about
 from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, update as dec30_update
 from content_dec30_completion import COMPLETE_LEDGER as DEC30_LEDGER, COMPLETE_PUBLICATION as DEC30_PUBLICATION, LOUNGE_PAGE, MA_LINK, PTC_PAGE, PTC_RECORD, connect as dec30_connect
+from content_dec31 import DATE as DEC31_DATE, RSO_PAGE, LEDGER as DEC31_LEDGER, PUBLICATION as DEC31_PUBLICATION, update as dec31_update
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2799,6 +2800,8 @@ GUIDE_PAGES = [dec30_connect(dec30_update(item)) for item in GUIDE_PAGES] + [dec
 OTHER_ARTICLES = [dec30_connect(dec30_update(item)) for item in OTHER_ARTICLES] + [LOUNGE_PAGE]
 STRAINS = STRAINS + [PTC_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [PTC_PAGE]
+GUIDE_PAGES = [dec31_update(item) for item in GUIDE_PAGES] + [RSO_PAGE]
+OTHER_ARTICLES = [dec31_update(item) for item in OTHER_ARTICLES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -2824,8 +2827,8 @@ DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
-DEC10_PUBLICATION_MANIFEST = DEC30_PUBLICATION
-DEC10_RELEASE_SOURCE_LEDGER = DEC30_LEDGER
+DEC10_PUBLICATION_MANIFEST = DEC31_PUBLICATION
+DEC10_RELEASE_SOURCE_LEDGER = DEC31_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -3079,7 +3082,7 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC30_DATE,kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC31_DATE,kind="website")
     p="../"
     cards="".join([
       card("guides/kief-vs-hash-cannabis-label-guide/","CONCENTRATES + LABELS","Kief vs. hash","Tell loose sift, pressed hash, shake and hash rosin apart. Find the report for the finished lot.","leaf",p),
@@ -3223,6 +3226,7 @@ def render_guides_hub() -> tuple[Page,str]:
       card("guides/flower/","FORMAT + BUYING","Cannabis flower buying checklist","Verify the seller, package, lot report, dates, condition, storage fit, route, exit plan, and complete ownership needs.","leaf",p),
       card("guides/vapes/","FORMAT + SAFETY","Vape red flags","Know when to leave and call for help, then check oil, licensing, hardware, and disposal.","alert",p),
       card("guides/cannabis-concentrates-dabs-label-safety-guide/","FORMAT + BUYING","Concentrates and dabs","Decode wax, shatter, rosin, resin, potency, batch evidence, equipment heat, and storage.","alert",p),
+      card("guides/rso-feco-cannabis-oil-label-guide/","OIL LABELS","RSO and FECO: read the label first","Verify the intended route, units, dispenser and exact lot before relying on a concentrate name.","tag",p),
       card("responsible-use/","SAFETY","Responsible use","The checklist for driving, pacing, storage, emergencies, and honest patterns.","shield",p),
       card("guides/cannabis-cbd-medication-interactions/","SAFETY","Cannabis and medications","A better pharmacist conversation about CBD, THC, labels, sedation, and interaction risk.","heart",p),
       card("guides/cannabis-tolerance-dependence-withdrawal/","RESPONSIBLE USE","Tolerance, dependence, and withdrawal","Separate the terms, audit the real-life pattern, and know when professional help is efficient.","shield",p),
@@ -3458,7 +3462,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-stash-jar-buying-guide/","storage","SECONDARY STORAGE","Choose a stash jar","Compare usable volume, opening, materials, closure claims, light control, cleaning, labeling, and child safety.","lock",None,None),
         ("cannabis-pre-roll-tube-case-buying-guide/","storage","PORTABLE STORAGE","Choose a pre-roll tube or case","Check interior fit, crush protection, closure claims, materials, cleaning, labeling, locked storage, and travel limits.","lock",None,None),
         ("cannabis-humidity-pack-hygrometer-guide/","compare storage care","HUMIDITY SYSTEM + COST","Compare a hygrometer and humidity-pack system","Compare three exact systems by pack use, package rounding, instruments, service, ownership cost, specifications, and safety limits.","clock",None,None),
-        ("grinders/","compare preparation care","PREPARATION + OWNERSHIP","Choose a grinder","Compare grip, chambers, contact surfaces, teeth, threads, screens, cleaning, warranty, recalls, total cost, and maintenance time.","gear","../assets/images/grinder-v2.webp","Open four-piece metal grinder photographed in a dark studio"),
+        ("grinders/","compare preparation care","PREPARATION + OWNERSHIP","Choose a grinder","Compare grip, chambers, screen openings and replacement fit alongside cleaning and ownership cost.","gear","../assets/images/grinder-v2.webp","Open four-piece metal grinder photographed in a dark studio"),
         ("cannabis-rolling-tray-buying-guide/","compare preparation storage","PREPARATION FIT + COST","Compare rolling tray fit","Compare three trays by task clearance, locked-storage fit, usable area, delivered cost, materials, cleaning, and safety limits.","gear",None,None),
         ("cannabis-rolling-paper-cone-guide/","compare preparation","CONSUMABLE + COST","Compare rolling papers and cones","Compare dimensions, material and gum disclosure, delivered price, usable count, storage, smoke limits, and the fire-safety gate.","leaf",None,None),
         ("cannabis-rolling-machine-buying-guide/","preparation","PREPARATION FIT","Choose a rolling machine","Match bed length, paper dimensions, roller diameter, apron tension, cleaning, replacement parts, and storage.","gear",None,None),
@@ -3480,7 +3484,7 @@ def render_gear_hub() -> tuple[Page,str]:
          icon_name, image_src, image_alt)
         for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
     ]
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC30_DATE,kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC31_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3498,7 +3502,7 @@ def render_gear_hub() -> tuple[Page,str]:
 
 
 def render_legal_hub() -> tuple[Page,str]:
-    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC30_DATE,kind="website")
+    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC31_DATE,kind="website")
     cards=[]
     for item in STATE_LAWS:
         search_text=(item['name']+' '+item['code']+' '+STATUS_LABELS[item['status']]+' '+item['summary']+' '+item['policy_pulse']['direction']).lower()
@@ -3522,6 +3526,12 @@ def render_legal_hub() -> tuple[Page,str]:
     main = main.replace('<button data-state-filter="', '<button type="button" aria-pressed="false" aria-controls="state-results" data-state-filter="')
     main = main.replace('<p aria-live="polite"><span data-state-count>', '<p id="state-result-status" aria-live="polite"><span data-state-count>')
     main = main.replace('<div class="state-grid">', '<div class="state-grid" id="state-results">')
+    main = main.replace(
+        '<a class="legal-card" href="cannabis-federal-property-rules-guide/">',
+        '<a class="legal-card" href="federal-hemp-cannabinoid-ban-december-2026/"><div class="legal-card__icon">'+icon('scale')+'</div><span>FEDERAL HEMP · DECEMBER UPDATE</span><h2>What took effect December 11?</h2><p>Check the enacted definition and distinguish later proposals from the law.</p><b>Read the federal hemp update →</b></a>'
+        '<a class="legal-card" href="cannabis-federal-property-rules-guide/">',
+        1,
+    )
     main = main.replace(
         '<a class="legal-card" href="cannabis-federal-property-rules-guide/">',
         '<a class="legal-card" href="massachusetts-cannabis-social-consumption-guide/"><div class="legal-card__icon">'+icon('scale')+'</div><span>MASSACHUSETTS · SOCIAL CONSUMPTION</span><h2>Is that venue licensed?</h2><p>Check the state rollout, local opt-in, and the exact address or event before relying on a lounge claim.</p><b>Verify authorization →</b></a>'
@@ -3934,9 +3944,9 @@ def build() -> None:
     publication_manifest = DEC20_PUBLICATION_MANIFEST
     publication_manifest = DEC21_PUBLICATION_MANIFEST
     publication_manifest = DEC22_PUBLICATION_MANIFEST
-    publication_manifest = DEC30_PUBLICATION
+    publication_manifest = DEC31_PUBLICATION
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC30_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(DEC31_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {

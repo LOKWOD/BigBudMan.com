@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 464,
+  "page_count": 465,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -187,7 +187,7 @@
       "core_angle": "Search 73 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -1452,10 +1452,10 @@
       "slug": "gear/grinders",
       "title": "Cannabis Grinder Buying Guide",
       "topic": "Gear guide",
-      "core_angle": "Compare cannabis grinders by hand fit, workflow, contact surfaces, cleanability, parts, warranty, recalls, and ownership cost with an exact-model checkout card.",
+      "core_angle": "Compare cannabis grinders by hand fit, screen aperture and replacement fit, cleaning, parts, warranty and total ownership cost.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-11-23",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
@@ -2230,7 +2230,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/about/",
@@ -2395,6 +2395,7 @@
         "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/",
         "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
@@ -2907,6 +2908,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-before-surgery-anesthesia/",
         "https://bigbudman.com/guides/cannabis-cbd-medication-interactions/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -3426,6 +3428,7 @@
         "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
         "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -3440,6 +3443,7 @@
         "https://bigbudman.com/guides/kief-vs-hash-cannabis-label-guide/",
         "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/guides/thca-vs-thc-cannabis-labels/",
         "https://bigbudman.com/legal/shop-legal/"
@@ -4986,6 +4990,7 @@
         "https://bigbudman.com/guides/cannabis-carrier-oils-inactive-ingredients-label-guide/",
         "https://bigbudman.com/guides/cannabis-gummies-drinks-oils-capsules-comparison/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
@@ -5005,6 +5010,7 @@
         "https://bigbudman.com/guides/edibles/",
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/synthetic-cannabinoids-k2-spice-safety-guide/",
         "https://bigbudman.com/guides/vapes/"
@@ -7028,6 +7034,28 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
+      "slug": "guides/rso-feco-cannabis-oil-label-guide",
+      "title": "RSO vs FECO: Read the Cannabis Oil Label",
+      "topic": "Cannabis oil formats and route labels",
+      "core_angle": "Understand RSO and FECO labels. Verify the intended route, ingredients, total cannabinoid units and exact lot before making a decision.",
+      "department": "guides",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-cbd-cancer-claims-evidence-guide/",
+        "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/",
+        "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
       "slug": "guides/secondhand-cannabis-smoke-indoor-air",
       "title": "Secondhand Cannabis Smoke & Indoor Air",
@@ -7327,7 +7355,7 @@
       "core_angle": "Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
@@ -7590,7 +7618,7 @@
       "core_angle": "Check cannabis rules before visiting a national park, federal building, courthouse or VA site. Find current DHS rules and the right property contact.",
       "department": "legal",
       "published": "2026-10-11",
-      "updated": "2026-12-24",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cannabis-camping-hiking-outdoor-trip-safety-checklist/",
@@ -7715,7 +7743,7 @@
       "core_angle": "December 11 federal hemp restrictions: THC gummies, drinks, THCA, delta-8, CBD, industrial hemp, state law and primary sources.",
       "department": "legal",
       "published": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
@@ -9052,7 +9080,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
@@ -9296,6 +9324,7 @@
         "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/",
         "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",
@@ -13059,7 +13088,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -13295,6 +13324,7 @@
         "https://bigbudman.com/guides/new-york-home-cannabis-pest-mold-ipm-guide/",
         "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
         "https://bigbudman.com/guides/read-a-label/",
+        "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
         "https://bigbudman.com/guides/secondhand-cannabis-smoke-indoor-air/",
         "https://bigbudman.com/guides/storage/",
         "https://bigbudman.com/guides/sublingual-vs-swallowed-cannabis-oil-label-guide/",

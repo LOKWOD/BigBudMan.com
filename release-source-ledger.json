@@ -1,91 +1,61 @@
 {
-  "generated": "2026-12-30",
-  "scope_note": "Processing research, consumer shopping guidance and form-provider documentation checked for this release. Includes an issued U.S. plant patent and current Massachusetts Cannabis Control Commission implementation sources.",
+  "generated": "2026-12-31",
+  "scope_note": "Federal statutes, clinical-health references and technical screening specifications checked for this release.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
+      "page": "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
       "label": "Exploration",
-      "reviewed": "2026-12-30",
+      "reviewed": "2026-12-31",
       "official_sources": [
         {
-          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-irradiation-what-you-need-know",
-          "role": "Explains the physical methods and why this type of treatment does not make the treated food radioactive. This is not a cannabis approval."
+          "url": "https://health.mo.gov/business-professionals/cannabis-regulation/licensee-compliance-guidance/testing-requirements-ingestible-concentrates",
+          "role": "A regulator's concrete example of categorizing RSO and FECO as concentrates; not a nationwide route or label rule."
         },
         {
-          "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2016.00108/full",
-          "role": "Measures cannabinoids and terpenes before and after treatment in four varieties; results apply to those samples."
+          "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq",
+          "role": "Separates evidence about symptom management from claims about treating cancer itself."
         },
         {
-          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0277649",
-          "role": "Laboratory experiment on four targeted Aspergillus species and selected chemistry; not a test of every hazard."
-        },
-        {
-          "url": "https://cannabis.ny.gov/system/files/documents/2026/02/sampling-firm-and-lab-testing_q-and-a-2-9-26.pdf#page=11",
-          "role": "State-specific example of how a remediated lot is identified on a revised report in that program."
+          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
+          "role": "Distinguishes FDA-approved medicines from products marketed with unsupported health claims."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/cannabis-drying-rack-buying-guide/",
+      "page": "https://bigbudman.com/gear/grinders/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-30",
+      "reviewed": "2026-12-31",
       "official_sources": [
         {
-          "url": "https://consumer.ftc.gov/articles/online-shopping",
-          "role": "Compare complete costs and confirm delivery and return terms before ordering."
+          "url": "https://store.astm.org/standards/e11",
+          "role": "A formal example of specifying opening size and tolerances; not a grinder certification or a required retail standard."
         },
         {
-          "url": "https://cannabis.ny.gov/system/files/documents/2022/10/medical-home-cultivation-guide-.pdf",
-          "role": "Context for hanging and rack-based drying in lawful medical home cultivation, not product ratings or selection."
+          "url": "https://consumer.ftc.gov/articles/warranties",
+          "role": "Check exact coverage and replacement or service costs before paying for another part."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/contact/",
+      "page": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
       "label": "Data-led",
-      "reviewed": "2026-12-30",
+      "reviewed": "2026-12-31",
       "official_sources": [
         {
-          "url": "https://formsubmit.co/documentation",
-          "role": "Describes the return page, which is a redirect rather than an inbox delivery receipt."
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm",
+          "role": "Enacted definitions and exclusions."
         },
         {
-          "url": "https://formsubmit.co/help",
-          "role": "Documents recipient-side confirmation and email forwarding."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/ptc8510v-thcv/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-30",
-      "official_sources": [
-        {
-          "url": "https://patents.google.com/patent/USPP36958P2/en",
-          "role": "Issued September 16, 2025. Primary record for the exact name and the description\u2019s cannabinoid figures."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/legal/massachusetts-cannabis-social-consumption-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-30",
-      "official_sources": [
-        {
-          "url": "https://masscannabiscontrol.com/socialconsumption/",
-          "role": "Check here first for implementation status, planned license classes and consumer rules."
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
+          "role": "Temporary limit on which amendments applied until December 11, 2026."
         },
         {
-          "url": "https://masscannabiscontrol.com/wp-content/uploads/2026/12/Municipal-Guidance-on-Social-Consumption.pdf",
-          "role": "Explains how local opt-in, local permissions and an establishment\u2019s license differ."
+          "url": "https://www.govinfo.gov/content/pkg/COMPS-18460/pdf/COMPS-18460.pdf#page=23",
+          "role": "The updated compilation retains December 11 as the transition date."
         },
         {
-          "url": "https://masscannabiscontrol.com/municipal-zoning-tracker/",
-          "role": "Starting point for municipal status, not proof that a venue can operate."
-        },
-        {
-          "url": "https://masscannabiscontrol.com/licensing-process/",
-          "role": "Distinguishes application, licensing and authorization to commence operations."
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6420.htm",
+          "role": "Policy proposals, not enacted exceptions or new effective dates."
         }
       ]
     }
