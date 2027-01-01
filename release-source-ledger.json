@@ -1,95 +1,53 @@
 {
-  "generated": "2026-12-31",
-  "scope_note": "Federal statutes, clinical-health references and technical screening specifications checked for this release. Also includes a university field trial, original record-preservation guidance and thermal paper handling instructions.",
+  "generated": "2027-01-01",
+  "scope_note": "Primary aroma experiments, NIOSH product identification guidance and the federal statutory transition; not a fresh 50-state review.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
+      "page": "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
       "label": "Exploration",
-      "reviewed": "2026-12-31",
+      "reviewed": "2027-01-01",
       "official_sources": [
         {
-          "url": "https://health.mo.gov/business-professionals/cannabis-regulation/licensee-compliance-guidance/testing-requirements-ingestible-concentrates",
-          "role": "A regulator's concrete example of categorizing RSO and FECO as concentrates; not a nationwide route or label rule."
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34869990/",
+          "role": "Primary study of the skunk-like odor across 13 cultivars; includes the research team's patent disclosure."
         },
         {
-          "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq",
-          "role": "Separates evidence about symptom management from claims about treating cancer itself."
-        },
-        {
-          "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd",
-          "role": "Distinguishes FDA-approved medicines from products marketed with unsupported health claims."
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37901519/",
+          "role": "Follow-up using rosin extracts and sensory observations; it is not a retail flower survey or independent replication."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/grinders/",
+      "page": "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2026-12-31",
+      "reviewed": "2027-01-01",
       "official_sources": [
         {
-          "url": "https://store.astm.org/standards/e11",
-          "role": "A formal example of specifying opening size and tolerances; not a grinder certification or a required retail standard."
+          "url": "https://www.cdc.gov/niosh/ppe/niosh-approved-respirators/index.html",
+          "role": "Required markings and the difference between a device marking and a listing's sales claim."
         },
         {
-          "url": "https://consumer.ftc.gov/articles/warranties",
-          "role": "Check exact coverage and replacement or service costs before paying for another part."
+          "url": "https://wwwn.cdc.gov/niosh-cel/",
+          "role": "Official search by testing and certification number."
+        },
+        {
+          "url": "https://www.cdc.gov/niosh/ppe/counterfeit_respirators/index.html",
+          "role": "Why a genuine number can be misused, what evidence to compare, and where to report a suspect product."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
+      "page": "https://bigbudman.com/legal/",
       "label": "Data-led",
-      "reviewed": "2026-12-31",
+      "reviewed": "2027-01-01",
       "official_sources": [
-        {
-          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm",
-          "role": "Enacted definitions and exclusions."
-        },
         {
           "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
-          "role": "Temporary limit on which amendments applied until December 11, 2026."
+          "role": "Primary enacted text specifying the end of the temporary limit on application of the hemp amendments."
         },
         {
           "url": "https://www.govinfo.gov/content/pkg/COMPS-18460/pdf/COMPS-18460.pdf#page=23",
-          "role": "The updated compilation retains December 11 as the transition date."
-        },
-        {
-          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6420.htm",
-          "role": "Policy proposals, not enacted exceptions or new effective dates."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-31",
-      "official_sources": [
-        {
-          "url": "https://hemp.ucdavis.edu/sites/g/files/dgvnsk12601/files/media/documents/HEMP%20VARIETY%20TRIALS%20IN%20TENNESSEE%202020.pdf",
-          "role": "Procedures and Tables 1, 2 and 4 document the numbered entries, chemistry scope, leaf-spot and powdery-mildew measurements. Hosted by UC Davis."
-        },
-        {
-          "url": "https://specialtycrops.tennessee.edu/",
-          "role": "Extension publication directory for W 1016 and other hemp research; not a list of retail products or approved lots."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/",
-      "label": "Authority-expansion",
-      "reviewed": "2026-12-31",
-      "official_sources": [
-        {
-          "url": "https://www.archives.gov/preservation/holdings-maintenance/paper",
-          "role": "Discusses fading or darkening of some thermal papers and why imaging or copying can preserve a record."
-        },
-        {
-          "url": "https://ftp.epson.com/latin/drivers/Impresoras/oposuser/t80usr_man_en.pdf#page=31",
-          "role": "A manufacturer example that identifies the effects of prolonged direct light, heat and some materials. It does not establish the stock of an individual receipt."
-        },
-        {
-          "url": "https://consumer.ftc.gov/articles/online-shopping",
-          "role": "General advice on keeping order and payment records. This is not a cannabis refund or record-retention rule."
+          "role": "Cross-checks the December 11, 2026 transition in section 2019; does not resolve an individual product or a later court order."
         }
       ]
     }

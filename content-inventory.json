@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 467,
+  "page_count": 468,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -187,7 +187,7 @@
       "core_angle": "Search 74 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -1825,10 +1825,10 @@
       "slug": "gear/home-grow-ppe-eye-hand-respiratory-protection-guide",
       "title": "Home-Grow PPE Guide",
       "topic": "Home-grow eye, hand, and respiratory protection buying guide",
-      "core_angle": "Choose home-grow eye, hand, and respiratory protection from the exact task, hazard, label, fit, compatibility, care, and replacement plan.",
+      "core_angle": "Choose home-grow eye, hand and respiratory protection. Compare hazards, fit and cost, and check an N95 listing against the official NIOSH record.",
       "department": "gear",
       "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/indoor-cannabis-grow-light-buying-cost-planner/",
@@ -2257,7 +2257,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/about/",
@@ -2432,6 +2432,7 @@
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/responsible-use/",
         "https://bigbudman.com/start-here/"
       ]
@@ -3219,6 +3220,7 @@
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/abacus-cbd-hemp/",
         "https://bigbudman.com/strains/anka-industrial-hemp/",
@@ -4288,6 +4290,7 @@
         "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
         "https://bigbudman.com/guides/cannabis-potency-units-percent-mg-g-ml-serving-guide/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/updates/"
@@ -6321,6 +6324,7 @@
         "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/",
         "https://bigbudman.com/guides/cbda-on-cannabis-hemp-labels/",
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -6335,6 +6339,7 @@
         "https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/",
         "https://bigbudman.com/guides/terpenes/",
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/"
       ]
     },
@@ -7251,6 +7256,7 @@
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/",
         "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/hash-plant/",
         "https://bigbudman.com/strains/sour-special-sauce/",
@@ -7262,7 +7268,8 @@
         "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/indica-sativa-hybrid-label-evidence-guide/",
-        "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/"
+        "https://bigbudman.com/guides/live-resin-live-rosin-distillate-comparison/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/"
       ]
     },
     {
@@ -7385,14 +7392,37 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
+      "slug": "guides/why-cannabis-smells-skunky",
+      "title": "Why Does Cannabis Smell Skunky?",
+      "topic": "Cannabis aroma chemistry and terpene-panel limits",
+      "core_angle": "Trace cannabis’s skunky smell to volatile sulfur compounds. See why a terpene panel, strain name, or strong smell cannot tell you THC potency or batch safety.",
+      "department": "guides",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/flower/",
+        "https://bigbudman.com/guides/terpenes/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/guides/cannabis-lab-report-detection-quantitation-limits-guide/",
+        "https://bigbudman.com/guides/flower/",
+        "https://bigbudman.com/guides/terpenes/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/legal/",
       "slug": "legal",
-      "title": "Cannabis Laws in All 50 States (2026)",
+      "title": "Cannabis Laws by State: Official Sources",
       "topic": "50-state legal library",
-      "core_angle": "Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.",
+      "core_angle": "Find dated cannabis law summaries and official links for all 50 states. Check local rules, federal property, and housing requirements separately.",
       "department": "legal",
       "published": "2026-08-17",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/cannabis-ashtray-ember-disposal-guide/",
@@ -9117,7 +9147,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
@@ -9372,6 +9402,7 @@
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/alabama/",
         "https://bigbudman.com/legal/alaska/",
@@ -13152,7 +13183,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -13399,6 +13430,7 @@
         "https://bigbudman.com/guides/thcv-products-label-evidence-guide/",
         "https://bigbudman.com/guides/vapes/",
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
+        "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
         "https://bigbudman.com/legal/alabama/",
         "https://bigbudman.com/legal/alaska/",
         "https://bigbudman.com/legal/arizona/",

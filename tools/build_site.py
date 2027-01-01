@@ -2764,6 +2764,7 @@ from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, update as dec30_update
 from content_dec30_completion import COMPLETE_LEDGER as DEC30_LEDGER, COMPLETE_PUBLICATION as DEC30_PUBLICATION, LOUNGE_PAGE, MA_LINK, PTC_PAGE, PTC_RECORD, connect as dec30_connect
 from content_dec31 import DATE as DEC31_DATE, RSO_PAGE, update as dec31_update
 from content_dec31_completion import COMPLETE_LEDGER as DEC31_LEDGER, COMPLETE_PUBLICATION as DEC31_PUBLICATION, PAPER_PAGE, SIS_PAGE, SIS_RECORD, connect as dec31_connect
+from content_jan1 import AROMA_PAGE, DATE as JAN1_DATE, LEDGER as JAN1_LEDGER, PUBLICATION as JAN1_PUBLICATION, update as jan1_update
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2805,6 +2806,8 @@ GUIDE_PAGES = [dec31_connect(dec31_update(item)) for item in GUIDE_PAGES] + [dec
 OTHER_ARTICLES = [dec31_connect(dec31_update(item)) for item in OTHER_ARTICLES] + [PAPER_PAGE]
 STRAINS = STRAINS + [SIS_RECORD]
 STRAIN_PAGES = [dec31_connect(item) for item in STRAIN_PAGES] + [SIS_PAGE]
+GUIDE_PAGES = [jan1_update(item) for item in GUIDE_PAGES] + [AROMA_PAGE]
+OTHER_ARTICLES = [jan1_update(item) for item in OTHER_ARTICLES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -2830,8 +2833,8 @@ DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
-DEC10_PUBLICATION_MANIFEST = DEC31_PUBLICATION
-DEC10_RELEASE_SOURCE_LEDGER = DEC31_LEDGER
+DEC10_PUBLICATION_MANIFEST = JAN1_PUBLICATION
+DEC10_RELEASE_SOURCE_LEDGER = JAN1_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -3085,7 +3088,7 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=DEC31_DATE,kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=JAN1_DATE,kind="website")
     p="../"
     cards="".join([
       card("guides/kief-vs-hash-cannabis-label-guide/","CONCENTRATES + LABELS","Kief vs. hash","Tell loose sift, pressed hash, shake and hash rosin apart. Find the report for the finished lot.","leaf",p),
@@ -3094,6 +3097,7 @@ def render_guides_hub() -> tuple[Page,str]:
       card("guides/dispensary-gift-card-store-credit-guide/","CONSUMER + STORED VALUE","Dispensary gift cards and store credit","Identify the issuer, reconstruct the balance and protect the claim code when a refund or gift balance is unclear.",prefix=p),
       card("guides/synthetic-cannabinoids-k2-spice-safety-guide/","SAFETY + PRODUCT IDENTITY","Synthetic cannabinoids, K2 and Spice","Separate plant cannabis, approved cannabinoid medicines, converted cannabinoids, K2/Spice and unknown products; use the emergency gate before the terminology lesson.","alert",p),
       card("guides/why-cannabis-flower-turns-purple/","FLOWER COLOR + EVIDENCE","Why cannabis flower turns purple","Learn which pigments can color flower, then separate visual clues from potency, freshness and contamination evidence.","leaf",p),
+      card("guides/why-cannabis-smells-skunky/","AROMA CHEMISTRY","Why cannabis smells skunky","Trace the scent to sulfur compounds and learn what a terpene panel or a pungent smell cannot prove.","leaf",p),
       card("guides/cannabis-carrier-oils-inactive-ingredients-label-guide/","CBD + LABELS","Cannabis and CBD carrier oils","Read carrier oils, inactive ingredients, flavors, sweeteners, allergens, route, lot and the complete finished formula without upgrading familiar ingredients into approval or effect claims.","tag",p),
       card("guides/cannabis-packaging-recycling-disposal-guide/","PACKAGING + END OF LIFE","Cannabis packaging recycling and disposal","Separate retained safety evidence, residue, batteries, devices, rigid and flexible materials, privacy, and verified local acceptance.","tag",p),
       card("guides/cannabis-plant-sex-male-female-pollen-field-guide/","HOME GROW + PLANT BIOLOGY","Male vs female cannabis plants and pollen","Identify female, male and mixed flower structures; keep a node-level photo log; and contain pollen decisions without seed-shape folklore or guaranteed distances.","leaf",p),
@@ -3425,7 +3429,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-accessory-gift-buying-guide/","compare storage preparation powered care","GIFT FIT + EXIT","Choose an accessory gift without guessing","Start with lawful-adult consent and the exact job, then compare compatibility, privacy, safety, care, recalls, returns, ownership cost, and no purchase.","check",None,None),
         ("home-grow-electrical-load-circuit-planner/","compare powered care","HOME GROW + ELECTRICAL","Plan a home-grow electrical system","Inventory every load, map simultaneous use, compare monitoring, keep energy math separate from safety, and prepare an electrician handoff.","spark",None,None),
         ("home-grow-humidifier-buying-safety-guide/","compare powered care","HOME GROW + HUMIDITY","Choose a humidifier system","Verify the measurement and building moisture limit, then compare type, water, cleaning, controls, leaks, electrical fit, recalls, return testing, and cost.","clock",None,None),
-        ("home-grow-ppe-eye-hand-respiratory-protection-guide/","compare powered care","HOME GROW + PPE SELECTION","Choose eye, hand, and respiratory protection","Control the source, map the exact task and hazard, then compare fit, compatibility, standards, care, recalls, clean acceptance testing, and cost.","shield",None,None),
+        ("home-grow-ppe-eye-hand-respiratory-protection-guide/","compare powered care","HOME GROW + PPE SELECTION","Choose eye, hand, and respiratory protection","Match PPE to the hazard, check N95 listings against the official NIOSH record, and compare fit, care and total cost.","shield",None,None),
         ("cannabis-infusion-kitchen-thermometer-buying-guide/","compare preparation care","MEASUREMENT + KITCHEN","Choose an infusion kitchen thermometer","Match the exact measurement point, sensor, range, accuracy, probe, verification, cleaning, recall check, return test, and first-year cost.","clock",None,None),
         ("home-grow-tent-room-fit-buying-guide/","compare powered care","HOME GROW + ROOM FIT","Choose a home-grow tent system","Compare the service envelope, frame loads, air, moisture, power, access, cleaning, support, returns, and first-year system cost.","leaf",None,None),
         ("cannabis-erig-enail-buying-safety-guide/","compare powered care","CONCENTRATES + HEATED HARDWARE","Choose an e-rig or e-nail system","Compare the exact heater, sensor, controller, power, battery, glass, temperature claims, care, recalls, returns, service, and ownership cost.","spark",None,None),
@@ -3488,7 +3492,7 @@ def render_gear_hub() -> tuple[Page,str]:
         for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
     ]
     items.insert(0, ("cannabis-thermal-receipt-preservation-guide/", "compare care", "RECEIPTS + PRIVATE RECORDS", "Save a fading dispensary receipt", "Compare an offline phone capture, flatbed scan and digital receipt. Test legibility and record fit before buying anything.", "check", None, None))
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=DEC31_DATE,kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=JAN1_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3506,14 +3510,17 @@ def render_gear_hub() -> tuple[Page,str]:
 
 
 def render_legal_hub() -> tuple[Page,str]:
-    page=Page("legal/index.html","Cannabis Laws in All 50 States (2026) | Big Bud Man","Search reviewed cannabis laws for all 50 states plus current federal rescheduling, federal property, housing, mailing, and flying rules.","50-state legal library","Know your state.<br>Then verify it.","A practical 50-state starting point for possession, home grow, medical access, retail status, federal scheduling and property rules, housing, mailing, air travel, and official sources.","",updated=DEC31_DATE,kind="website")
+    page=Page("legal/index.html","Cannabis Laws by State: Official Sources | Big Bud Man","Find dated cannabis law summaries and official links for all 50 states. Check local rules, federal property, and housing requirements separately.","50-state legal library","Know your state.<br>Then verify it.","Start with the official source for the place and activity you are checking. State program summaries, federal rules and property policies answer different questions.","",updated=JAN1_DATE,kind="website")
     cards=[]
     for item in STATE_LAWS:
         search_text=(item['name']+' '+item['code']+' '+STATUS_LABELS[item['status']]+' '+item['summary']+' '+item['policy_pulse']['direction']).lower()
-        cards.append(f'''<a class="state-card state-card--{item['status']}" data-state-card data-status="{item['status']}" data-search="{escape(search_text)}" href="{item['slug']}/"><div class="state-card__top"><b>{item['code']}</b><span>{STATUS_LABELS[item['status']]}</span></div><span class="state-card__signal">Six-month signal · {escape(item['policy_pulse']['direction'])}</span><h2>{item['name']}</h2><p>{escape(item['summary'])}</p><em>Open state guide {icon('arrow')}</em></a>''')
+        review = item.get("updated", REVIEW_DATE)
+        review_iso = datetime.strptime(review, "%B %d, %Y").date().isoformat()
+        cards.append(f'''<a class="state-card state-card--{item['status']}" data-state-card data-status="{item['status']}" data-search="{escape(search_text)}" href="{item['slug']}/"><div class="state-card__top"><b>{item['code']}</b><span>{STATUS_LABELS[item['status']]}</span></div><span class="state-card__signal">State review · <time datetime="{review_iso}">{escape(review)}</time></span><h2>{item['name']}</h2><p>{escape(item['summary'])}</p><em>Open state guide {icon('arrow')}</em></a>''')
     counts={key:sum(item["status"]==key for item in STATE_LAWS) for key in STATUS_LABELS}
-    main=f'''<main id="main-content"><section class="hub-hero legal-hero"><div class="container"><p class="eyebrow">ALL 50 STATES · OFFICIAL LINKS · PURCHASE CREDENTIALS</p><h1>KNOW YOUR STATE.<br><em>THEN VERIFY IT.</em></h1><p>Every state page now separates recreational ID rules from medical cards, certifications, registry enrollment, official application steps, and states where patient retail is not actually available.</p><span class="legal-date">50 STATE PAGES REVIEWED <b>{REVIEW_DATE.upper()}</b></span></div></section>
-<section class="container legal-overview"><div class="legal-summary"><div><b>{counts['adult']}</b><span>adult-use states</span></div><div><b>{counts['medical']}</b><span>medical-only states</span></div><div><b>{counts['limited']}</b><span>limited CBD / defense</span></div><div><b>{counts['restricted']}</b><span>no public program</span></div></div><div class="federal-banner">{icon('alert')}<p><b>December 11 federal hemp changes:</b> Most amended restrictions are scheduled to apply December 11. <a href="federal-hemp-cannabinoid-ban-december-2026/">Read the current federal cannabinoid law bulletin.</a> State program categories below do not determine federal hemp status.</p></div><div class="federal-banner">{icon('alert')}<p><b>Federal law changed narrowly on April 28, 2026.</b> FDA-approved marijuana drug products and marijuana within the final rule's qualifying state medical-license scope moved to Schedule III; the broader proposal remains a separate proceeding. <a href="marijuana-rescheduling-status-november-2026/">Read the dated November 2026 status guide</a> and verify the current <a href="{DEA_SOURCE}" rel="noopener">DEA record</a>.</p></div></section>
+    main=f'''<main id="main-content"><section class="hub-hero legal-hero"><div class="container"><p class="eyebrow">ALL 50 STATES · OFFICIAL LINKS · PURCHASE CREDENTIALS</p><h1>KNOW YOUR STATE.<br><em>THEN VERIFY IT.</em></h1><p>Choose a state for its laws, medical access, and regulator. Read the review date on the card, then verify current rules with the state or local authority before acting.</p><span class="legal-date">HUB UPDATED <b>{JAN1_DATE.upper()}</b> · STATE REVIEW DATES ON CARDS</span></div></section>
+<section class="container legal-overview"><div class="legal-summary"><div><b>{counts['adult']}</b><span>adult-use states</span></div><div><b>{counts['medical']}</b><span>medical-only states</span></div><div><b>{counts['limited']}</b><span>limited CBD / defense</span></div><div><b>{counts['restricted']}</b><span>no public program</span></div></div><div class="federal-banner">{icon('alert')}<p><b>Federal hemp transition:</b> The temporary limit in section 2019 ended December 11, 2026. Check the enacted text and distinguish later proposals from changes already in force. <a href="federal-hemp-cannabinoid-ban-december-2026/">Read the current federal cannabinoid law bulletin.</a> State program categories below do not determine federal hemp status.</p></div><div class="federal-banner">{icon('alert')}<p><b>Federal law changed narrowly on April 28, 2026.</b> FDA-approved marijuana drug products and marijuana within the final rule's qualifying state medical-license scope moved to Schedule III; the broader proposal remains a separate proceeding. <a href="marijuana-rescheduling-status-november-2026/">Read the dated November 2026 status guide</a> and verify the current <a href="{DEA_SOURCE}" rel="noopener">DEA record</a>.</p></div></section>
+<section class="container legal-warning" aria-labelledby="which-rules"><div aria-hidden="true">{icon('scale')}</div><div><h2 id="which-rules">Which rule do you need?</h2><p><b>State or local rules:</b> Open the guide for the place where the activity will occur, then follow its official links. The date on each card applies to the state review, not to this hub update.</p><p><b>Federal land or building:</b> <a href="cannabis-federal-property-rules-guide/">Identify the managing agency and property rule.</a> <b>Federally assisted housing:</b> <a href="cannabis-federally-assisted-housing-guide/">Check your housing program, notice, and deadline.</a> Verify these separately from the state status.</p></div></section>
 <section class="container state-library" data-state-library><div class="state-tools"><label><span>FIND A STATE</span><input type="search" data-state-search placeholder="Type a state or abbreviation…" autocomplete="off"></label><div class="state-filters" aria-label="Filter states by cannabis law status"><button class="is-active" data-state-filter="all">All 50</button><button data-state-filter="adult">Adult use</button><button data-state-filter="medical">Medical only</button><button data-state-filter="limited">Limited CBD</button><button data-state-filter="restricted">No public program</button></div><p aria-live="polite"><span data-state-count>50</span> state guides</p></div><p class="state-empty" data-state-empty hidden>No state matched that search and filter.</p><div class="state-grid">{''.join(cards)}</div></section>
 <section class="container legal-method"><div><p class="eyebrow">HOW TO READ THE MAP</p><h2>Legal is not one switch.</h2></div><div class="legal-method__grid">{''.join(f'<article><span>{STATUS_LABELS[key]}</span><p>{STATUS_DESCRIPTIONS[key]}</p></article>' for key in STATUS_LABELS)}</div></section>
 <section class="container legal-sources"><div><p class="eyebrow">RESEARCH BASELINE</p><h2>Current law first. Direction second.</h2><p>Program categories were cross-checked against NCSL and every page points to a state regulator, health department, commission, statute, or legislature. The six-month signal covers March 1–September 1, 2026 and labels proposals, vetoes, failed bills, and implementation separately from current law.</p></div><a class="button button--dark" href="{NCSL_SOURCE}" rel="noopener">Open the NCSL 50-state report {icon('arrow')}</a></section>
@@ -3948,9 +3955,9 @@ def build() -> None:
     publication_manifest = DEC20_PUBLICATION_MANIFEST
     publication_manifest = DEC21_PUBLICATION_MANIFEST
     publication_manifest = DEC22_PUBLICATION_MANIFEST
-    publication_manifest = DEC31_PUBLICATION
+    publication_manifest = JAN1_PUBLICATION
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(DEC31_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(JAN1_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {

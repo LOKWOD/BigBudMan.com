@@ -855,8 +855,12 @@ def main() -> int:
     try:
         legal_hub = (ROOT / "legal/index.html").read_text(encoding="utf-8")
         if legal_hub.count("data-state-card") != 50: failures.append("Legal hub does not contain exactly 50 state cards")
-        for marker in ('data-state-filter="adult"', 'data-state-filter="medical"', 'data-state-filter="limited"', 'data-state-filter="restricted"', '50 STATE PAGES REVIEWED', 'cannabis-federal-property-rules-guide/'):
+        for marker in ('data-state-filter="adult"', 'data-state-filter="medical"', 'data-state-filter="limited"', 'data-state-filter="restricted"', 'HUB UPDATED', 'id="which-rules"', 'cannabis-federal-property-rules-guide/'):
             if marker not in legal_hub: failures.append(f"Legal hub is missing expected marker: {marker}")
+        if len(re.findall(r'State review · <time datetime="\d{4}-\d{2}-\d{2}">', legal_hub)) != 50:
+            failures.append("Legal hub must show a state-review date for each of its 50 cards")
+        if "Most amended restrictions are scheduled to apply December 11" in legal_hub:
+            failures.append("Legal hub still describes the elapsed December 2026 hemp transition as upcoming")
         state_routes = {f"legal/{state}/index.html" for state in [
             "alabama","alaska","arizona","arkansas","california","colorado","connecticut","delaware","florida","georgia","hawaii","idaho","illinois","indiana","iowa","kansas","kentucky","louisiana","maine","maryland","massachusetts","michigan","minnesota","mississippi","missouri","montana","nebraska","nevada","new-hampshire","new-jersey","new-mexico","new-york","north-carolina","north-dakota","ohio","oklahoma","oregon","pennsylvania","rhode-island","south-carolina","south-dakota","tennessee","texas","utah","vermont","virginia","washington","west-virginia","wisconsin","wyoming"
         ]}
@@ -2633,7 +2637,7 @@ def main() -> int:
             "Active affiliate links: none",
         )
         discovery_checks["site-index/index.html"] = (
-            datetime.strptime(batch["publication_date"], "%Y-%m-%d").strftime("%B %d, %Y"),
+            datetime.strptime(batch["publication_date"], "%Y-%m-%d").strftime("%B %d, %Y").replace(" 0", " "),
             "five non-overlapping section sitemaps",
             "sitemap-index.xml",
             "cannot clear, resubmit or certify a sitemap",

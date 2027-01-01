@@ -1,72 +1,58 @@
 {
-  "publication_date": "2026-12-31",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2027-01-01",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/",
-      "title": "RSO vs FECO: Read the Cannabis Oil Label",
+      "url": "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
+      "title": "Why Does Cannabis Smell Skunky?",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "Identify a concentrate and verify the route, units and lot before relying on its label."
-    },
-    {
-      "url": "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/",
-      "title": "Siskiyou Gold #4: Read the Field Trial",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Identify the exact CBD hemp trial entry and distinguish the two leaf-disease measures from each other and from retail evidence."
-    },
-    {
-      "url": "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/",
-      "title": "Save a Fading Dispensary Receipt",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Save a fading thermal dispensary receipt and compare copy methods by legibility, paper fit, privacy, and cost."
+      "search_intent": "Understand the sulfur chemistry of skunky cannabis and learn what an aroma label leaves out."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/gear/grinders/",
-      "title": "Cannabis Grinder Buying Guide",
-      "department": "gear",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Compare documented screen aperture and replacement fit before paying."
-    },
-    {
-      "url": "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
-      "title": "Federal Hemp Ban: December 11, 2026",
+      "url": "https://bigbudman.com/legal/",
+      "title": "Cannabis Laws by State: Official Sources",
       "department": "legal",
       "portfolio_label": "Data-led",
-      "search_intent": "Distinguish the elapsed statutory transition from proposed changes and property-specific permission."
+      "search_intent": "Start with the right jurisdiction and distinguish a dated state review from the current federal source."
+    },
+    {
+      "url": "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
+      "title": "Home-Grow PPE Guide",
+      "department": "gear",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Verify the respirator model and approval before comparing prices, return terms, or buying a multipack."
     }
   ],
   "improvements": [
     {
-      "portfolio_label": "Exploration",
-      "name": "Published an RSO and FECO label guide with a route-and-units comparison and FDA and NCI evidence boundaries."
+      "portfolio_label": "Data-led",
+      "name": "Corrected the legal hub\u2019s stale federal hemp banner and added a path from jurisdiction to current official sources, without re-dating state reviews."
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Added a grinder screen checkout comparison, including how to read an aperture and reject undocumented fit."
+      "name": "Added a NIOSH approval and seller verification workflow to the home-grow PPE guide, with a comparison worksheet handoff."
     },
     {
-      "portfolio_label": "Data-led",
-      "name": "Updated the federal hemp bulletin and federal-property guide to distinguish the elapsed transition from later proposals and from entry permission."
+      "portfolio_label": "Exploration",
+      "name": "Published an evidence table explaining cannabis\u2019s skunky smell, separating trace sulfur compounds, terpene panels and batch safety."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "decision": "Federal property drew 37 impressions, one click and average position 5.7. Followed its federal-hemp citation and corrected the dated destination alongside the property page rather than writing another version. The two new companion pages instead serve evergreen reader needs and add crawl paths from five established resources. The report's old sitemap submissions are not evidence of the present live sitemap responses.",
-    "ignored_as_weak_or_irrelevant": "A one-impression accessibility guide and two-impression Zkittlez row were too small; Sour Brulee was not targeted from one click."
+    "decision": "Federal-property and federally assisted housing pages earned 37 and 21 impressions at average positions 5.7 and 6.9. Corrected the stale hub copy and made the paths to the existing guides clearer rather than targeting these queries with new pages.",
+    "ignored_as_weak_or_irrelevant": "Did not retarget one-impression accessibility gear, two-impression Zkittlez, or the seven-impression adult-use query. The reported sitemap errors are historical submissions, not proof of current reachability or index coverage."
   },
   "authority": {
-    "action": "Created a named-format route, unit and exact-lot reference, connected to broader concentrates and route guides; separately refreshed federal sources. No outreach logged or sent. Added a four-field crop-evidence card and a five-field thermal-receipt acceptance test with reciprocal links into the plant-evidence and consumer-documentation clusters."
+    "action": "Published a source-checked aroma evidence table with sample and conflict-of-interest boundaries and reciprocal links to both the flower and terpene guides. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No approved active affiliate program. Added a credible parts purchase check and a path to the existing cost calculator."
+    "reason": "No active approved affiliate program. Helped ready-to-buy readers verify a listing and compare confirmed models through the existing worksheet."
   },
   "image_qa": {
     "editorial_placements": 0,
@@ -74,32 +60,22 @@
     "note": "No images added or changed."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/rso-feco-cannabis-oil-label-guide/": "2026-12-31",
-    "https://bigbudman.com/gear/grinders/": "2026-12-31",
-    "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/": "2026-12-31",
-    "https://bigbudman.com/legal/cannabis-federal-property-rules-guide/": "2026-12-31",
-    "https://bigbudman.com/guides/": "2026-12-31",
-    "https://bigbudman.com/gear/": "2026-12-31",
-    "https://bigbudman.com/legal/": "2026-12-31",
-    "https://bigbudman.com/site-index/": "2026-12-31",
-    "https://bigbudman.com/updates/": "2026-12-31",
-    "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/": "2026-12-31",
-    "https://bigbudman.com/gear/cannabis-thermal-receipt-preservation-guide/": "2026-12-31",
-    "https://bigbudman.com/strains/the-wife-cbd-hemp/": "2026-12-31",
-    "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/": "2026-12-31",
-    "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/": "2026-12-31",
-    "https://bigbudman.com/gear/cannabis-product-photo-documentation-kit-buying-guide/": "2026-12-31",
-    "https://bigbudman.com/guides/cannabis-dispensary-return-refund-product-problem-checklist/": "2026-12-31",
-    "https://bigbudman.com/strains/": "2026-12-31"
+    "https://bigbudman.com/guides/why-cannabis-smells-skunky/": "2027-01-01",
+    "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/": "2027-01-01",
+    "https://bigbudman.com/legal/": "2027-01-01",
+    "https://bigbudman.com/guides/": "2027-01-01",
+    "https://bigbudman.com/gear/": "2027-01-01",
+    "https://bigbudman.com/site-index/": "2027-01-01",
+    "https://bigbudman.com/updates/": "2027-01-01"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/guides/cannabis-concentrates-dabs-label-safety-guide/": "2026-12-25",
-    "https://bigbudman.com/guides/cannabis-product-format-route-label-decision-map/": "2026-12-23"
+    "https://bigbudman.com/guides/flower/": "2026-12-24",
+    "https://bigbudman.com/guides/terpenes/": "2026-12-20",
+    "https://bigbudman.com/strains/": "2026-12-31"
   },
   "surfaces": [
     "guide, gear and legal hubs",
     "aggregate and section sitemaps",
-    "site index, search index, content inventory and Atom feed",
-    "Strain hub and clean text-only gear card, plus five reciprocal strain, testing and consumer-record links"
+    "site index, search index, content inventory and Atom feed"
   ]
 }
