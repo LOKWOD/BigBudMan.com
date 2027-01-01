@@ -1006,6 +1006,14 @@ def main() -> int:
             }
             if len(pages) != 3 or set(actual_urls) != expected:
                 failures.append("December 31 publication must include the exact oil-label, CBD field-trial and receipt pages")
+        if batch.get("publication_date") == "2027-01-01":
+            expected = {
+                "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
+                "https://bigbudman.com/strains/pink-kush/",
+                "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
+            }
+            if len(pages) != 3 or set(actual_urls) != expected or batch.get("release_format") != "three-new-pages":
+                failures.append("January 1 publication must include the exact aroma, cultivar and accessibility pages")
         if len(actual_urls) != len(set(actual_urls)):
             failures.append("Publication manifest contains duplicate URLs")
         if any(item.get("portfolio_label") not in {"Data-led", "Authority-expansion", "Exploration"} for item in pages):

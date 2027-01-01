@@ -1,7 +1,7 @@
 {
   "publication_date": "2027-01-01",
-  "page_count": 1,
-  "release_format": "three-improvements",
+  "page_count": 3,
+  "release_format": "three-new-pages",
   "pages": [
     {
       "url": "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
@@ -9,6 +9,20 @@
       "department": "guides",
       "portfolio_label": "Exploration",
       "search_intent": "Understand the sulfur chemistry of skunky cannabis and learn what an aroma label leaves out."
+    },
+    {
+      "url": "https://bigbudman.com/strains/pink-kush/",
+      "title": "Pink Kush: What a Trichome Photo Can\u2019t Prove",
+      "department": "strains",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Read an identified cultivar microscopy comparison and separate visible morphology from claims about handling and the retail lot."
+    },
+    {
+      "url": "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
+      "title": "Check Dispensary Accessibility Before You Go",
+      "department": "guides",
+      "portfolio_label": "Authority-expansion",
+      "search_intent": "Plan the physical and communication steps of an accessible visit before choosing a verified location or handoff."
     }
   ],
   "improved_pages": [
@@ -44,11 +58,11 @@
   "search_console": {
     "report_generated": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "decision": "Federal-property and federally assisted housing pages earned 37 and 21 impressions at average positions 5.7 and 6.9. Corrected the stale hub copy and made the paths to the existing guides clearer rather than targeting these queries with new pages.",
+    "decision": "Federal-property and federally assisted housing pages earned 37 and 21 impressions at average positions 5.7 and 6.9. Corrected the stale hub copy and made the paths to the existing guides clearer rather than targeting these queries with new pages. Added distinct evergreen guides on the limits of cultivar microscopy and planning an accessible visit; neither depends on a weak search signal.",
     "ignored_as_weak_or_irrelevant": "Did not retarget one-impression accessibility gear, two-impression Zkittlez, or the seven-impression adult-use query. The reported sitemap errors are historical submissions, not proof of current reachability or index coverage."
   },
   "authority": {
-    "action": "Published a source-checked aroma evidence table with sample and conflict-of-interest boundaries and reciprocal links to both the flower and terpene guides. No outreach logged or sent."
+    "action": "Published a source-checked aroma evidence table with sample and conflict-of-interest boundaries and reciprocal links to both the flower and terpene guides. No outreach logged or sent. Added a copyable microscopy-evidence card and an accessible-visit confirmation script and channel table, with two reciprocal links for each guide."
   },
   "monetization": {
     "affiliate_links_added": 0,
@@ -66,16 +80,23 @@
     "https://bigbudman.com/guides/": "2027-01-01",
     "https://bigbudman.com/gear/": "2027-01-01",
     "https://bigbudman.com/site-index/": "2027-01-01",
-    "https://bigbudman.com/updates/": "2027-01-01"
+    "https://bigbudman.com/updates/": "2027-01-01",
+    "https://bigbudman.com/strains/pink-kush/": "2027-01-01",
+    "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/": "2027-01-01",
+    "https://bigbudman.com/strains/": "2027-01-01",
+    "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/": "2027-01-01",
+    "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/": "2027-01-01",
+    "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/": "2027-01-01",
+    "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/": "2027-01-01"
   },
   "supporting_surfaces": {
     "https://bigbudman.com/guides/flower/": "2026-12-24",
-    "https://bigbudman.com/guides/terpenes/": "2026-12-20",
-    "https://bigbudman.com/strains/": "2026-12-31"
+    "https://bigbudman.com/guides/terpenes/": "2026-12-20"
   },
   "surfaces": [
     "guide, gear and legal hubs",
     "aggregate and section sitemaps",
-    "site index, search index, content inventory and Atom feed"
+    "site index, search index, content inventory and Atom feed",
+    "Strain hub and four reciprocal links from established consumer evidence and accessibility resources"
   ]
 }

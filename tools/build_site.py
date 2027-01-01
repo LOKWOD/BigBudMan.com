@@ -2764,7 +2764,8 @@ from content_dec30 import DATE as DEC30_DATE, IRR_PAGE, update as dec30_update
 from content_dec30_completion import COMPLETE_LEDGER as DEC30_LEDGER, COMPLETE_PUBLICATION as DEC30_PUBLICATION, LOUNGE_PAGE, MA_LINK, PTC_PAGE, PTC_RECORD, connect as dec30_connect
 from content_dec31 import DATE as DEC31_DATE, RSO_PAGE, update as dec31_update
 from content_dec31_completion import COMPLETE_LEDGER as DEC31_LEDGER, COMPLETE_PUBLICATION as DEC31_PUBLICATION, PAPER_PAGE, SIS_PAGE, SIS_RECORD, connect as dec31_connect
-from content_jan1 import AROMA_PAGE, DATE as JAN1_DATE, LEDGER as JAN1_LEDGER, PUBLICATION as JAN1_PUBLICATION, update as jan1_update
+from content_jan1 import AROMA_PAGE, DATE as JAN1_DATE, update as jan1_update
+from content_jan1_completion import ACCESS_PAGE as VISIT_PAGE, COMPLETE_LEDGER as JAN1_LEDGER, COMPLETE_PUBLICATION as JAN1_PUBLICATION, PINK_PAGE, PINK_RECORD, connect as jan1_connect
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2806,8 +2807,10 @@ GUIDE_PAGES = [dec31_connect(dec31_update(item)) for item in GUIDE_PAGES] + [dec
 OTHER_ARTICLES = [dec31_connect(dec31_update(item)) for item in OTHER_ARTICLES] + [PAPER_PAGE]
 STRAINS = STRAINS + [SIS_RECORD]
 STRAIN_PAGES = [dec31_connect(item) for item in STRAIN_PAGES] + [SIS_PAGE]
-GUIDE_PAGES = [jan1_update(item) for item in GUIDE_PAGES] + [AROMA_PAGE]
-OTHER_ARTICLES = [jan1_update(item) for item in OTHER_ARTICLES]
+GUIDE_PAGES = [jan1_connect(jan1_update(item)) for item in GUIDE_PAGES] + [AROMA_PAGE, VISIT_PAGE]
+OTHER_ARTICLES = [jan1_connect(jan1_update(item)) for item in OTHER_ARTICLES]
+STRAINS = STRAINS + [PINK_RECORD]
+STRAIN_PAGES = STRAIN_PAGES + [PINK_PAGE]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -3098,6 +3101,7 @@ def render_guides_hub() -> tuple[Page,str]:
       card("guides/synthetic-cannabinoids-k2-spice-safety-guide/","SAFETY + PRODUCT IDENTITY","Synthetic cannabinoids, K2 and Spice","Separate plant cannabis, approved cannabinoid medicines, converted cannabinoids, K2/Spice and unknown products; use the emergency gate before the terminology lesson.","alert",p),
       card("guides/why-cannabis-flower-turns-purple/","FLOWER COLOR + EVIDENCE","Why cannabis flower turns purple","Learn which pigments can color flower, then separate visual clues from potency, freshness and contamination evidence.","leaf",p),
       card("guides/why-cannabis-smells-skunky/","AROMA CHEMISTRY","Why cannabis smells skunky","Trace the scent to sulfur compounds and learn what a terpene panel or a pungent smell cannot prove.","leaf",p),
+      card("guides/dispensary-accessibility-before-you-go/","BUYING + ACCESSIBILITY","Check dispensary accessibility before you go","Confirm the entrance, queue, communication and ID handoff before committing to a trip.","check",p),
       card("guides/cannabis-carrier-oils-inactive-ingredients-label-guide/","CBD + LABELS","Cannabis and CBD carrier oils","Read carrier oils, inactive ingredients, flavors, sweeteners, allergens, route, lot and the complete finished formula without upgrading familiar ingredients into approval or effect claims.","tag",p),
       card("guides/cannabis-packaging-recycling-disposal-guide/","PACKAGING + END OF LIFE","Cannabis packaging recycling and disposal","Separate retained safety evidence, residue, batteries, devices, rigid and flexible materials, privacy, and verified local acceptance.","tag",p),
       card("guides/cannabis-plant-sex-male-female-pollen-field-guide/","HOME GROW + PLANT BIOLOGY","Male vs female cannabis plants and pollen","Identify female, male and mixed flower structures; keep a node-level photo log; and contain pollen decisions without seed-shape folklore or guaranteed distances.","leaf",p),
@@ -3367,7 +3371,7 @@ def render_guides_hub() -> tuple[Page,str]:
 
 
 def render_strains_hub() -> tuple[Page,str]:
-    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=DEC31_DATE,kind="website")
+    page=Page("strains/index.html",f"{len(STRAINS)} Cannabis Strain Field Notes | Big Bud Man",f"Search {len(STRAINS)} THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.","Strain library","Famous names.<br>Honest caveats.","Strain culture is useful history and terrible quality control. Use the name to begin the question—not end it.","",updated=JAN1_DATE,kind="website")
     items=[]
     for strain in sorted(STRAINS, key=lambda item: item["name"].lower()):
       aliases = " ".join(strain.get("aliases", []))

@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 468,
+  "page_count": 470,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -494,11 +494,12 @@
       "core_angle": "Keep the original package intact, make a verified accessible label copy, distinguish look-alike lots, and stop when a critical field is uncertain.",
       "department": "gear",
       "published": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
@@ -506,7 +507,8 @@
         "https://bigbudman.com/gear/cannabis-inventory-label-record-kit/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
-        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/"
+        "https://bigbudman.com/guides/cannabis-child-resistant-packaging-home-storage-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/"
       ]
     },
     {
@@ -978,20 +980,22 @@
       "core_angle": "Compare three loupes or pocket microscopes by field of view, working distance, setup cost, annual cost, documentation, care, and evidence limits.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2026-10-11",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/pink-kush/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/cannabis-gear-comparison-worksheet/",
         "https://bigbudman.com/gear/cannabis-label-magnifier-task-light-buying-guide/",
         "https://bigbudman.com/gear/cannabis-tool-cleaning-kit/",
-        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/"
+        "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
+        "https://bigbudman.com/strains/pink-kush/"
       ]
     },
     {
@@ -2395,6 +2399,7 @@
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
@@ -3518,6 +3523,7 @@
         "https://bigbudman.com/guides/cannabis-testing-laboratory-license-accreditation-verification-guide/",
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
         "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/pink-kush/",
         "https://bigbudman.com/strains/siskiyou-gold-4-cbd-hemp/",
         "https://bigbudman.com/updates/"
       ],
@@ -3631,12 +3637,13 @@
       "core_angle": "Prepare for a cannabis dispensary ID check by separating visual inspection, transaction scans, consent, account data, delivery verification and receipt records.",
       "department": "guides",
       "published": "2026-12-19",
-      "updated": "2026-12-19",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/adult-use-cannabis-meaning-law-verification-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/site-index/",
@@ -3645,6 +3652,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-dispensary-loyalty-rewards-value-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-dispensary-payment-receipt-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
         "https://bigbudman.com/legal/",
         "https://bigbudman.com/legal/shop-legal/"
@@ -4055,7 +4063,7 @@
       "core_angle": "Compare cannabis flower by package identity, dates, seal, lot report, moisture evidence, storage directions, condition, recalls, and return policy.",
       "department": "guides",
       "published": "2026-09-29",
-      "updated": "2026-11-23",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/",
@@ -4067,6 +4075,7 @@
         "https://bigbudman.com/guides/why-cannabis-flower-turns-purple/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/hash-plant/",
+        "https://bigbudman.com/strains/pink-kush/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
@@ -4075,7 +4084,8 @@
         "https://bigbudman.com/guides/cannabis-water-activity-moisture-mold-guide/",
         "https://bigbudman.com/guides/flower/",
         "https://bigbudman.com/guides/irradiated-cannabis-flower-label-guide/",
-        "https://bigbudman.com/strains/hash-plant/"
+        "https://bigbudman.com/strains/hash-plant/",
+        "https://bigbudman.com/strains/pink-kush/"
       ]
     },
     {
@@ -6177,6 +6187,29 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
+      "slug": "guides/dispensary-accessibility-before-you-go",
+      "title": "Check Dispensary Accessibility Before You Go",
+      "topic": "Dispensary visit planning, physical access and effective communication",
+      "core_angle": "Confirm a licensed dispensary’s entrance, queue, menu format and ID handoff before you travel. Copy a short accessibility request and make a fallback plan.",
+      "department": "guides",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/",
+        "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
+        "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
+        "https://bigbudman.com/legal/shop-legal/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
       "slug": "guides/dispensary-gift-card-store-credit-guide",
       "title": "Dispensary Gift Cards & Store Credit Guide",
@@ -6705,6 +6738,7 @@
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/",
         "https://bigbudman.com/guides/cannabis-menu-package-receipt-match-checklist/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/legal/shop-legal/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
@@ -8818,6 +8852,7 @@
         "https://bigbudman.com/guides/cannabis-product-price-label-comparison-calculator/",
         "https://bigbudman.com/guides/cannabis-product-recall-batch-checker/",
         "https://bigbudman.com/guides/cannabis-qr-code-coa-verification-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/guides/edibles/",
         "https://bigbudman.com/guides/first-cannabis-dispensary-visit-checklist/",
         "https://bigbudman.com/guides/new-york-cannabis-delivery-online-order-verification-guide/",
@@ -9365,6 +9400,7 @@
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
@@ -9566,6 +9602,7 @@
         "https://bigbudman.com/strains/permanent-marker/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
         "https://bigbudman.com/strains/pineapple-express/",
+        "https://bigbudman.com/strains/pink-kush/",
         "https://bigbudman.com/strains/platinum-og/",
         "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/purple-haze/",
@@ -9654,12 +9691,12 @@
     {
       "url": "https://bigbudman.com/strains/",
       "slug": "strains",
-      "title": "151 Cannabis Strain Field Notes",
+      "title": "152 Cannabis Strain Field Notes",
       "topic": "Strain library",
-      "core_angle": "Search 151 THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
+      "core_angle": "Search 152 THC, THCV, CBD, CBDV, CBG, hemp, grain/fiber, and mixed-ratio field notes with lineage, batch, and evidence caveats.",
       "department": "strains",
       "published": "2026-08-17",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/guides/cbd-hemp-flower-label-legal-guide/",
@@ -9767,6 +9804,7 @@
         "https://bigbudman.com/strains/permanent-marker/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
         "https://bigbudman.com/strains/pineapple-express/",
+        "https://bigbudman.com/strains/pink-kush/",
         "https://bigbudman.com/strains/platinum-og/",
         "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/purple-haze/",
@@ -12016,6 +12054,28 @@
       ]
     },
     {
+      "url": "https://bigbudman.com/strains/pink-kush/",
+      "slug": "strains/pink-kush",
+      "title": "Pink Kush: What a Trichome Photo Can’t Prove",
+      "topic": "Named cannabis cultivar microscopy and photo evidence",
+      "core_angle": "Read the Pink Kush microscopy comparison, learn why a close-up cannot prove a retail batch was hand-trimmed, and record four details before trusting a photo.",
+      "department": "strains",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "contextual_inlinks": [
+        "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
+        "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/",
+        "https://bigbudman.com/guides/cannabis-contaminant-test-results-guide/",
+        "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/"
+      ]
+    },
+    {
       "url": "https://bigbudman.com/strains/platinum-og/",
       "slug": "strains/platinum-og",
       "title": "Platinum OG Strain Guide",
@@ -13393,6 +13453,7 @@
         "https://bigbudman.com/guides/cbg-products-label-evidence-guide/",
         "https://bigbudman.com/guides/cbn-products-label-evidence-guide/",
         "https://bigbudman.com/guides/delta-8-thc-label-safety-guide/",
+        "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
         "https://bigbudman.com/guides/dispensary-gift-card-store-credit-guide/",
         "https://bigbudman.com/guides/disposable-vape-vs-510-cartridge-comparison/",
         "https://bigbudman.com/guides/dot-cannabis-cbd-drug-testing-safety-sensitive-workers/",
@@ -13521,6 +13582,7 @@
         "https://bigbudman.com/strains/nbs-cbd-1-hemp/",
         "https://bigbudman.com/strains/panakeia-beta-hurv19pan/",
         "https://bigbudman.com/strains/pine-walker-seedless/",
+        "https://bigbudman.com/strains/pink-kush/",
         "https://bigbudman.com/strains/ptc8510v-thcv/",
         "https://bigbudman.com/strains/queen-dream-cbd-hemp/",
         "https://bigbudman.com/strains/royal-cbdv-automatic/",
