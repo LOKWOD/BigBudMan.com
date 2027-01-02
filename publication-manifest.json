@@ -1,72 +1,58 @@
 {
-  "publication_date": "2027-01-01",
-  "page_count": 3,
-  "release_format": "three-new-pages",
+  "publication_date": "2027-01-02",
+  "page_count": 1,
+  "release_format": "three-improvements",
   "pages": [
     {
-      "url": "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
-      "title": "Why Does Cannabis Smell Skunky?",
+      "url": "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
+      "title": "What Is Hempcrete? Hemp Hurd vs. Concrete",
       "department": "guides",
       "portfolio_label": "Exploration",
-      "search_intent": "Understand the sulfur chemistry of skunky cannabis and learn what an aroma label leaves out."
-    },
-    {
-      "url": "https://bigbudman.com/strains/pink-kush/",
-      "title": "Pink Kush: What a Trichome Photo Can\u2019t Prove",
-      "department": "strains",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Read an identified cultivar microscopy comparison and separate visible morphology from claims about handling and the retail lot."
-    },
-    {
-      "url": "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
-      "title": "Check Dispensary Accessibility Before You Go",
-      "department": "guides",
-      "portfolio_label": "Authority-expansion",
-      "search_intent": "Plan the physical and communication steps of an accessible visit before choosing a verified location or handoff."
+      "search_intent": "Identify hemp-lime ingredients and scope-check common finished material and wall claims."
     }
   ],
   "improved_pages": [
     {
-      "url": "https://bigbudman.com/legal/",
-      "title": "Cannabis Laws by State: Official Sources",
-      "department": "legal",
-      "portfolio_label": "Data-led",
-      "search_intent": "Start with the right jurisdiction and distinguish a dated state review from the current federal source."
-    },
-    {
-      "url": "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
-      "title": "Home-Grow PPE Guide",
+      "url": "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
+      "title": "Harvest & Trimming Scissors Guide",
       "department": "gear",
       "portfolio_label": "Authority-expansion",
-      "search_intent": "Verify the respirator model and approval before comparing prices, return terms, or buying a multipack."
+      "search_intent": "Distinguish a mirrored blade stack from an ambidextrous grip and compare no-contact fit before paying."
+    },
+    {
+      "url": "https://bigbudman.com/site-index/",
+      "title": "Complete Site Index",
+      "department": "site-index",
+      "portfolio_label": "Data-led",
+      "search_intent": "Jump to article departments or the filter without scrolling through recent entries, with complete crawlable paths."
     }
   ],
   "improvements": [
     {
       "portfolio_label": "Data-led",
-      "name": "Corrected the legal hub\u2019s stale federal hemp banner and added a path from jurisdiction to current official sources, without re-dating state reviews."
+      "name": "Added stable department and filter shortcuts to the complete static site index, and kept them synchronized with visible filtered sections."
     },
     {
       "portfolio_label": "Authority-expansion",
-      "name": "Added a NIOSH approval and seller verification workflow to the home-grow PPE guide, with a comparison worksheet handoff."
+      "name": "Added an exact-model handedness and return-window comparison to the trimming scissors guide."
     },
     {
       "portfolio_label": "Exploration",
-      "name": "Published an evidence table explaining cannabis\u2019s skunky smell, separating trace sulfur compounds, terpene panels and batch safety."
+      "name": "Published a hemp-lime materials explainer with a plant-part map and a reusable material-versus-assembly evidence check."
     }
   ],
   "search_console": {
     "report_generated": "2026-12-30",
     "window": "2026-11-30 through 2026-12-27",
-    "decision": "Federal-property and federally assisted housing pages earned 37 and 21 impressions at average positions 5.7 and 6.9. Corrected the stale hub copy and made the paths to the existing guides clearer rather than targeting these queries with new pages. Added distinct evergreen guides on the limits of cultivar microscopy and planning an accessible visit; neither depends on a weak search signal.",
-    "ignored_as_weak_or_irrelevant": "Did not retarget one-impression accessibility gear, two-impression Zkittlez, or the seven-impression adult-use query. The reported sitemap errors are historical submissions, not proof of current reachability or index coverage."
+    "decision": "The submitted /sitemap.xml record still showed one error and pending status; the legacy entry showed two errors. Verified live delivery independently and reinforced static department paths without implying a new Google crawl or retargeting the recently improved federal cluster.",
+    "ignored_as_weak_or_irrelevant": "Did not use one-impression accessibility gear, two-impression Zkittlez, or the single 510-versus-disposable query impression to select new topics."
   },
   "authority": {
-    "action": "Published a source-checked aroma evidence table with sample and conflict-of-interest boundaries and reciprocal links to both the flower and terpene guides. No outreach logged or sent. Added a copyable microscopy-evidence card and an accessible-visit confirmation script and channel table, with two reciprocal links for each guide."
+    "action": "Published a cited comparison readers can use to separate a hemp crop, raw hurd, product, and completed wall, with reciprocal industrial-hemp links. No outreach logged or sent."
   },
   "monetization": {
     "affiliate_links_added": 0,
-    "reason": "No active approved affiliate program. Helped ready-to-buy readers verify a listing and compare confirmed models through the existing worksheet."
+    "reason": "No active approved affiliate program. The changed guide routes readers to compare documented fits and costs rather than showcasing a seller."
   },
   "image_qa": {
     "editorial_placements": 0,
@@ -74,29 +60,22 @@
     "note": "No images added or changed."
   },
   "freshness_surfaces": {
-    "https://bigbudman.com/guides/why-cannabis-smells-skunky/": "2027-01-01",
-    "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/": "2027-01-01",
-    "https://bigbudman.com/legal/": "2027-01-01",
-    "https://bigbudman.com/guides/": "2027-01-01",
-    "https://bigbudman.com/gear/": "2027-01-01",
-    "https://bigbudman.com/site-index/": "2027-01-01",
-    "https://bigbudman.com/updates/": "2027-01-01",
-    "https://bigbudman.com/strains/pink-kush/": "2027-01-01",
-    "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/": "2027-01-01",
-    "https://bigbudman.com/strains/": "2027-01-01",
-    "https://bigbudman.com/gear/cannabis-loupe-pocket-microscope-guide/": "2027-01-01",
-    "https://bigbudman.com/guides/cannabis-flower-freshness-package-date-buying-guide/": "2027-01-01",
-    "https://bigbudman.com/guides/cannabis-dispensary-id-scan-checkout-privacy-guide/": "2027-01-01",
-    "https://bigbudman.com/gear/cannabis-audio-braille-label-guide/": "2027-01-01"
+    "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/": "2027-01-02",
+    "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/": "2027-01-02",
+    "https://bigbudman.com/site-index/": "2027-01-02",
+    "https://bigbudman.com/guides/": "2027-01-02",
+    "https://bigbudman.com/gear/": "2027-01-02",
+    "https://bigbudman.com/updates/": "2027-01-02"
   },
   "supporting_surfaces": {
-    "https://bigbudman.com/guides/flower/": "2026-12-24",
-    "https://bigbudman.com/guides/terpenes/": "2026-12-20"
+    "https://bigbudman.com/strains/futura-75-industrial-hemp/": "2026-12-21",
+    "https://bigbudman.com/guides/hemp-water-use-claims-guide/": "2026-12-27",
+    "https://bigbudman.com/strains/": "2027-01-01"
   },
   "surfaces": [
-    "guide, gear and legal hubs",
+    "guides and gear hubs",
+    "complete site index",
     "aggregate and section sitemaps",
-    "site index, search index, content inventory and Atom feed",
-    "Strain hub and four reciprocal links from established consumer evidence and accessibility resources"
+    "search index, content inventory, and Atom feed"
   ]
 }

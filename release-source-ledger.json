@@ -1,83 +1,45 @@
 {
-  "generated": "2027-01-01",
-  "scope_note": "Primary aroma experiments, NIOSH product identification guidance and the federal statutory transition; not a fresh 50-state review. Also covers Pink Kush microscopy and official communication and dispensary verification guidance; no storefront or product audit.",
+  "generated": "2027-01-02",
+  "scope_note": "Primary materials and product-design references plus official documentation distinguishing sitemap delivery from index status.",
   "entries": [
     {
-      "page": "https://bigbudman.com/guides/why-cannabis-smells-skunky/",
+      "page": "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
       "label": "Exploration",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "official_sources": [
         {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/34869990/",
-          "role": "Primary study of the skunk-like odor across 13 cultivars; includes the research team's patent disclosure."
+          "url": "https://ag.purdue.edu/hemp-project/processing/fiber.html",
+          "role": "Distinguishes the outer bast fiber from the inner hurd during stalk processing."
         },
         {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37901519/",
-          "role": "Follow-up using rosin extracts and sensory observations; it is not a retail flower survey or independent replication."
+          "url": "https://www.phrc.psu.edu/assets/docs/Publications/PHRC-Research-Report_The-Use-of-Hempcrete-in-Single-Family-Home-Construction.pdf",
+          "role": "Describes typical non-load-bearing use and why a material sample and a complete wall assembly are not the same evidence."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/gear/home-grow-ppe-eye-hand-respiratory-protection-guide/",
+      "page": "https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/",
       "label": "Authority-expansion",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "official_sources": [
         {
-          "url": "https://www.cdc.gov/niosh/ppe/niosh-approved-respirators/index.html",
-          "role": "Required markings and the difference between a device marking and a listing's sales claim."
+          "url": "https://www.fiskars.com/en-us/collections/scissors",
+          "role": "Manufacturer example distinguishing reversed blades and left-hand handles; not a recommendation to buy or a claim about a particular garden model."
         },
         {
-          "url": "https://wwwn.cdc.gov/niosh-cel/",
-          "role": "Official search by testing and certification number."
-        },
-        {
-          "url": "https://www.cdc.gov/niosh/ppe/counterfeit_respirators/index.html",
-          "role": "Why a genuine number can be misused, what evidence to compare, and where to report a suspect product."
+          "url": "https://www.osha.gov/ergonomics",
+          "role": "General workplace context for reducing force and awkward posture, not certification of the fit of a particular tool."
         }
       ]
     },
     {
-      "page": "https://bigbudman.com/legal/",
+      "page": "https://bigbudman.com/site-index/",
       "label": "Data-led",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "official_sources": [
         {
-          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
-          "role": "Primary enacted text specifying the end of the temporary limit on application of the hemp amendments."
-        },
-        {
-          "url": "https://www.govinfo.gov/content/pkg/COMPS-18460/pdf/COMPS-18460.pdf#page=23",
-          "role": "Cross-checks the December 11, 2026 transition in section 2019; does not resolve an individual product or a later court order."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/strains/pink-kush/",
-      "label": "Authority-expansion",
-      "reviewed": "2027-01-01",
-      "official_sources": [
-        {
-          "url": "https://link.springer.com/article/10.1186/s42238-023-00178-9",
-          "role": "Figure 14 and the adjoining results identify the Pink Kush specimens and compare the pictured tissue after two handling methods."
-        },
-        {
-          "url": "https://doi.org/10.1111/tpj.14516",
-          "role": "Primary microscopy and chemistry research on other cannabis material, for context on gland types and what those glands contain; not a replication in Pink Kush."
-        }
-      ]
-    },
-    {
-      "page": "https://bigbudman.com/guides/dispensary-accessibility-before-you-go/",
-      "label": "Authority-expansion",
-      "reviewed": "2027-01-01",
-      "official_sources": [
-        {
-          "url": "https://www.ada.gov/resources/effective-communication/",
-          "role": "Official general ADA guidance on communication methods and aids, including examples from retail. It does not evaluate specific cannabis businesses."
-        },
-        {
-          "url": "https://cannabis.ny.gov/dispensary-location-verification",
-          "role": "New York's official example of how to check a licensed location. It is not an accessibility directory."
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+          "role": "Explains the distinction between supplying a discovery list and demonstrating that Google indexed a page."
         }
       ]
     }

@@ -4,9 +4,25 @@
   <id>https://bigbudman.com/</id>
   <link href="https://bigbudman.com/feed.xml" rel="self"/>
   <link href="https://bigbudman.com/"/>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Big Bud Man Editorial Team</name><uri>https://bigbudman.com/about/</uri></author>
   <subtitle>New and materially reviewed cannabis guides, gear resources, and legal explainers.</subtitle>
+  <entry>
+    <title>What Is Hempcrete? Hemp Hurd vs. Concrete</title>
+    <id>https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/</id>
+    <link href="https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <published>2027-01-02T00:00:00Z</published>
+    <summary>Learn what goes into hempcrete, where hemp hurd comes from, and what to ask when a hemp-lime block or wall makes insulation or performance claims.</summary>
+  </entry>
+  <entry>
+    <title>Harvest &amp; Trimming Scissors Guide</title>
+    <id>https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/</id>
+    <link href="https://bigbudman.com/gear/cannabis-harvest-trimming-scissors-buying-guide/"/>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <published>2026-11-03T00:00:00Z</published>
+    <summary>Compare trimming scissors by blade handedness, grip, spring, lock, cleaning, return fit, and cost before buying.</summary>
+  </entry>
   <entry>
     <title>Why Does Cannabis Smell Skunky?</title>
     <id>https://bigbudman.com/guides/why-cannabis-smells-skunky/</id>
@@ -230,21 +246,5 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <published>2026-11-12T00:00:00Z</published>
     <summary>Compare old and current dehumidifier ratings before buying. Check capacity, efficiency, drainage, and complete ownership cost for a lawful grow space.</summary>
-  </entry>
-  <entry>
-    <title>Henola Hemp Cultivar Field Note</title>
-    <id>https://bigbudman.com/strains/henola-hemp/</id>
-    <link href="https://bigbudman.com/strains/henola-hemp/"/>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <published>2026-11-15T00:00:00Z</published>
-    <summary>Henola hemp field note: USDA cultivar identity, grain and oilseed purpose, trial evidence, seed provenance, testing, and legal boundaries.</summary>
-  </entry>
-  <entry>
-    <title>Earlina 8 FC Grain Hemp: Early vs. High Yield</title>
-    <id>https://bigbudman.com/strains/earlina-8-fc-grain-hemp/</id>
-    <link href="https://bigbudman.com/strains/earlina-8-fc-grain-hemp/"/>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <published>2026-12-29T00:00:00Z</published>
-    <summary>Trace Earlina 8 FC across a Canadian variety record and two U.S. trials. Compare grain timing with cleaned yield and note what the sources did not measure.</summary>
   </entry>
 </feed>

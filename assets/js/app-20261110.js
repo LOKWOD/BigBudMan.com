@@ -1730,6 +1730,7 @@
     const status = $('[data-site-index-status]', siteIndex);
     const results = $('[data-site-index-results]');
     const groups = $$('[data-site-index-group]', results || document);
+    const jumps = new Map($$('[data-site-index-jump]').map((link) => [link.dataset.siteIndexJump, link]));
     const items = $$('[data-site-index-item]', results || document);
     const empty = $('[data-site-index-empty]');
     const renderSiteIndex = () => {
@@ -1744,6 +1745,8 @@
       groups.forEach((group) => {
         const groupVisible = $$('[data-site-index-item]', group).filter((item) => !item.hidden).length;
         group.hidden = groupVisible === 0;
+        const jump = jumps.get(group.id);
+        if (jump) jump.hidden = group.hidden;
         const count = $('[data-site-index-group-count]', group);
         if (count) count.textContent = String(groupVisible);
       });

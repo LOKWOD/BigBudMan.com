@@ -1,7 +1,7 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "scope": "Every indexable canonical BigBudMan.com page. Links are unique internal destinations inside main content; global header and footer navigation are excluded.",
-  "page_count": 470,
+  "page_count": 471,
   "pages": [
     {
       "url": "https://bigbudman.com/",
@@ -187,7 +187,7 @@
       "core_angle": "Search 74 independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.",
       "department": "gear",
       "published": "2026-08-17",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/used-cannabis-accessory-buying-safety-guide/",
         "https://bigbudman.com/site-index/"
@@ -721,10 +721,10 @@
       "slug": "gear/cannabis-harvest-trimming-scissors-buying-guide",
       "title": "Harvest & Trimming Scissors Guide",
       "topic": "Cannabis harvest and trimming scissors buying guide",
-      "core_angle": "Compare harvest and trimming scissors by the exact cutting job, hand fit, blade, spring and lock, cleaning, inspection, return test, and ownership cost.",
+      "core_angle": "Compare trimming scissors by blade handedness, grip, spring, lock, cleaning, return fit, and cost before buying.",
       "department": "gear",
       "published": "2026-11-03",
-      "updated": "2026-11-03",
+      "updated": "2027-01-02",
       "contextual_inlinks": [
         "https://bigbudman.com/gear/",
         "https://bigbudman.com/guides/new-york-home-cannabis-harvest-drying-curing-log/",
@@ -2261,7 +2261,7 @@
       "core_angle": "Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.",
       "department": "guides",
       "published": "2026-08-17",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "contextual_inlinks": [
         "https://bigbudman.com/",
         "https://bigbudman.com/about/",
@@ -2409,6 +2409,7 @@
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
         "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
@@ -6425,6 +6426,7 @@
       "contextual_inlinks": [
         "https://bigbudman.com/guides/",
         "https://bigbudman.com/guides/cbd-capsules-softgels-label-buying-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/earlina-8-fc-grain-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/",
@@ -6453,13 +6455,37 @@
       "contextual_inlinks": [
         "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
         "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/updates/"
       ],
       "contextual_outlinks": [
         "https://bigbudman.com/gear/home-grow-water-quality-test-treatment-buying-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/guides/organic-cannabis-ocal-clean-grown-claims-verification-guide/"
+      ]
+    },
+    {
+      "url": "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
+      "slug": "guides/hempcrete-hemp-lime-hurd-guide",
+      "title": "What Is Hempcrete? Hemp Hurd vs. Concrete",
+      "topic": "Industrial hemp materials and hemp-lime evidence",
+      "core_angle": "Learn what goes into hempcrete, where hemp hurd comes from, and what to ask when a hemp-lime block or wall makes insulation or performance claims.",
+      "department": "guides",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "contextual_inlinks": [
+        "https://bigbudman.com/guides/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+        "https://bigbudman.com/site-index/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/",
+        "https://bigbudman.com/updates/"
+      ],
+      "contextual_outlinks": [
+        "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
+        "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+        "https://bigbudman.com/strains/futura-75-industrial-hemp/"
       ]
     },
     {
@@ -9182,7 +9208,7 @@
       "core_angle": "Browse every indexable Big Bud Man guide, strain field note, gear page, legal resource, and publication page with visible review dates.",
       "department": "site-index",
       "published": "2026-08-17",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "contextual_inlinks": [
         "https://bigbudman.com/about/",
         "https://bigbudman.com/guides/cannabis-health-evidence-library/"
@@ -9410,6 +9436,7 @@
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
         "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",
@@ -11067,6 +11094,7 @@
       "updated": "2026-12-21",
       "contextual_inlinks": [
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/site-index/",
         "https://bigbudman.com/strains/",
         "https://bigbudman.com/strains/carmagnola-industrial-hemp/",
@@ -11075,6 +11103,7 @@
       "contextual_outlinks": [
         "https://bigbudman.com/guides/cannabis-certificate-of-analysis-coa-guide/",
         "https://bigbudman.com/guides/cannabis-strain-cultivar-chemotype-chemovar-lot-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/legal/federal-hemp-cannabinoid-ban-december-2026/",
         "https://bigbudman.com/strains/bialobrzeskie-hemp/",
         "https://bigbudman.com/strains/finola-industrial-hemp/"
@@ -13243,7 +13272,7 @@
       "core_angle": "See newly published and materially reviewed Big Bud Man guides, gear resources, legal explainers, and collection updates in date order.",
       "department": "updates",
       "published": "2026-08-17",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "contextual_inlinks": [
         "https://bigbudman.com/site-index/"
       ],
@@ -13463,6 +13492,7 @@
         "https://bigbudman.com/guides/full-spectrum-broad-spectrum-cbd-isolate/",
         "https://bigbudman.com/guides/hemp-seed-oil-vs-cbd-oil/",
         "https://bigbudman.com/guides/hemp-water-use-claims-guide/",
+        "https://bigbudman.com/guides/hempcrete-hemp-lime-hurd-guide/",
         "https://bigbudman.com/guides/home-grow-between-cycle-sanitation-reset-checklist/",
         "https://bigbudman.com/guides/home-grow-crop-waste-compost-disposal-guide/",
         "https://bigbudman.com/guides/homemade-cannabis-infused-food-storage-safety-checklist/",

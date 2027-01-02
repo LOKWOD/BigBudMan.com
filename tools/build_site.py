@@ -2766,6 +2766,7 @@ from content_dec31 import DATE as DEC31_DATE, RSO_PAGE, update as dec31_update
 from content_dec31_completion import COMPLETE_LEDGER as DEC31_LEDGER, COMPLETE_PUBLICATION as DEC31_PUBLICATION, PAPER_PAGE, SIS_PAGE, SIS_RECORD, connect as dec31_connect
 from content_jan1 import AROMA_PAGE, DATE as JAN1_DATE, update as jan1_update
 from content_jan1_completion import ACCESS_PAGE as VISIT_PAGE, COMPLETE_LEDGER as JAN1_LEDGER, COMPLETE_PUBLICATION as JAN1_PUBLICATION, PINK_PAGE, PINK_RECORD, connect as jan1_connect
+from content_jan2 import DATE as JAN2_DATE, HEMP_PAGE as HEMP_LIME_PAGE, LEDGER as JAN2_LEDGER, PUBLICATION as JAN2_PUBLICATION, update as jan2_update
 from content_dec29_completion import ACCESS_PAGE, EARL_PAGE, EARL_RECORD, COMPLETE_LEDGER as DEC29_LEDGER, COMPLETE_PUBLICATION as DEC29_PUBLICATION, connect as dec29_connect
 
 # Supplemental dated federal-law review; preserve existing state-program evidence dates.
@@ -2811,6 +2812,9 @@ GUIDE_PAGES = [jan1_connect(jan1_update(item)) for item in GUIDE_PAGES] + [AROMA
 OTHER_ARTICLES = [jan1_connect(jan1_update(item)) for item in OTHER_ARTICLES]
 STRAINS = STRAINS + [PINK_RECORD]
 STRAIN_PAGES = STRAIN_PAGES + [PINK_PAGE]
+GUIDE_PAGES = [jan2_update(item) for item in GUIDE_PAGES] + [HEMP_LIME_PAGE]
+OTHER_ARTICLES = [jan2_update(item) for item in OTHER_ARTICLES]
+STRAIN_PAGES = [jan2_update(item) for item in STRAIN_PAGES]
 DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER = hemp_release(DEC10_PUBLICATION_MANIFEST, DEC10_RELEASE_SOURCE_LEDGER)
 DEC10_PUBLICATION_MANIFEST = DEC11_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC11_RELEASE_SOURCE_LEDGER
@@ -2836,8 +2840,8 @@ DEC10_PUBLICATION_MANIFEST = DEC21_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC21_RELEASE_SOURCE_LEDGER
 DEC10_PUBLICATION_MANIFEST = DEC22_PUBLICATION_MANIFEST
 DEC10_RELEASE_SOURCE_LEDGER = DEC22_RELEASE_SOURCE_LEDGER
-DEC10_PUBLICATION_MANIFEST = JAN1_PUBLICATION
-DEC10_RELEASE_SOURCE_LEDGER = JAN1_LEDGER
+DEC10_PUBLICATION_MANIFEST = JAN2_PUBLICATION
+DEC10_RELEASE_SOURCE_LEDGER = JAN2_LEDGER
 
 def make_page(data: dict, kind: str = "article") -> Page:
     keys = {"path","title","description","category","h1","dek","updated","read_time","published"}
@@ -3091,11 +3095,12 @@ def add_collection_itemlist(html: str, page: Page, name: str, card_class: str) -
 
 
 def render_guides_hub() -> tuple[Page,str]:
-    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=JAN1_DATE,kind="website")
+    page=Page("guides/index.html","Practical Cannabis Guides | Big Bud Man","Search cannabis guides by health decision, evidence, official source, product format, label, safety, testing, storage, and responsible-use need.","Guide library","The guide library.","Start with the decision in front of you, then search or sort the complete library.","",updated=JAN2_DATE,kind="website")
     p="../"
     cards="".join([
       card("guides/kief-vs-hash-cannabis-label-guide/","CONCENTRATES + LABELS","Kief vs. hash","Tell loose sift, pressed hash, shake and hash rosin apart. Find the report for the finished lot.","leaf",p),
       card("guides/hemp-water-use-claims-guide/","HEMP + ENVIRONMENTAL EVIDENCE","How much water does hemp use?","Separate irrigation, field water use and yield before comparing environmental claims.","leaf",p),
+      card("guides/hempcrete-hemp-lime-hurd-guide/","HEMP + MATERIALS","What is hempcrete?","Identify hurd, understand why hemp-lime is usually infill, and check whether a claim applies to a block or wall.","leaf",p),
       card("guides/cannabis-cbd-cruise-packing-policy-guide/","CRUISE PACKING","Check the ship’s policy and each port","Verify the operator, terminal, countries, return route and any prescribed medication before packing.","alert",p),
       card("guides/dispensary-gift-card-store-credit-guide/","CONSUMER + STORED VALUE","Dispensary gift cards and store credit","Identify the issuer, reconstruct the balance and protect the claim code when a refund or gift balance is unclear.",prefix=p),
       card("guides/synthetic-cannabinoids-k2-spice-safety-guide/","SAFETY + PRODUCT IDENTITY","Synthetic cannabinoids, K2 and Spice","Separate plant cannabis, approved cannabinoid medicines, converted cannabinoids, K2/Spice and unknown products; use the emergency gate before the terminology lesson.","alert",p),
@@ -3456,7 +3461,7 @@ def render_gear_hub() -> tuple[Page,str]:
         ("cannabis-liquid-measuring-tool-buying-guide/","compare preparation care","MEASUREMENT + LABELS","Choose a liquid measuring tool","Compare the instructed mL task, device type, graduations, capacity, package fit, accessibility, care, return test, and first-year cost.","scale",None,None),
         ("cannabis-label-magnifier-task-light-buying-guide/","compare preparation care","ACCESSIBILITY + LABELS","Choose a label magnifier and task light","Try a mock label with your current setup first. Compare transcription errors, glare, working distance, and hands-free fit before spending.","search",None,None),
         ("cannabis-audio-braille-label-guide/","compare storage care","AUDIO + BRAILLE LABELS","Verify a cannabis label without small print","Compare accessible formats, verify the exact lot, and test for a swapped note without modifying the package.","check",None,None),
-        ("cannabis-harvest-trimming-scissors-buying-guide/","compare preparation care","HARVEST + HAND TOOLS","Choose harvest and trimming scissors","Match the cutting job, hand fit, blade, spring, lock, cleaning, return test, inspection, and ownership cost.","leaf",None,None),
+        ("cannabis-harvest-trimming-scissors-buying-guide/","compare preparation care","HARVEST + HAND TOOLS","Choose harvest and trimming scissors","Check mirrored blades versus a shared grip, then compare the job, lock, cleaning, return fit and cost.","leaf",None,None),
         ("home-grow-timer-controller-buying-guide/","compare powered care","HOME GROW + CONTROL","Choose a timer or controller system","Match exact loads, ratings, control methods, environment, outage and fault states, recalls, support, return test, and ownership cost.","clock",None,None),
         ("home-grow-ph-ec-meter-buying-guide/","compare powered care","HOME GROW + WATER MEASUREMENT","Choose a pH and EC meter system","Separate pH, conductivity, alkalinity, temperature, standards, probe care, acceptance checks, records, and first-year cost.","search",None,None),
         ("home-grow-temperature-humidity-monitor-buying-guide/","compare powered care","HOME GROW + MEASUREMENT","Choose a temperature and humidity monitor","Compare accuracy claims, logging, alarms, placement, verification, power loss, export, and first-year cost.","clock",None,None),
@@ -3496,7 +3501,7 @@ def render_gear_hub() -> tuple[Page,str]:
         for href, categories, kicker, title, description, icon_name, image_src, image_alt in items
     ]
     items.insert(0, ("cannabis-thermal-receipt-preservation-guide/", "compare care", "RECEIPTS + PRIVATE RECORDS", "Save a fading dispensary receipt", "Compare an offline phone capture, flatbed scan and digital receipt. Test legibility and record fit before buying anything.", "check", None, None))
-    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=JAN1_DATE,kind="website")
+    page=Page("gear/index.html","Cannabis Gear Guides | Big Bud Man",f"Search {len(items)} independent cannabis accessory guides by job: measurement, home testing, comparison, storage, accessibility, powered hardware, returns, and care.","Gear library","Gear that solves<br> a real problem.","Start with the job, then compare fit, accessibility, materials, measurement evidence, safety, maintenance, disposal, support, returns, warranty, recalls, and total cost—without affiliate pressure.","",updated=JAN2_DATE,kind="website")
     cards=[]
     for href, categories, kicker, title, description, icon_name, image_src, image_alt in items:
         art = f'<div><img src="{image_src}" alt="{image_alt}"></div>' if image_src else f'<div class="gear-card__icon-art" aria-hidden="true">{icon(icon_name)}</div>'
@@ -3637,11 +3642,11 @@ def render_site_index(pages: list[Page]) -> tuple[Page, str]:
     if not any(item.path == page.path for item in visible):
         visible.append(page)
     groups = [
-        ("Guides and responsible use", lambda item: item.path.startswith("guides/") or item.path in {"start-here/index.html", "responsible-use/index.html"}),
-        ("Gear", lambda item: item.path.startswith("gear/")),
-        ("Law and licensed access", lambda item: item.path.startswith("legal/")),
-        ("Strain field notes", lambda item: item.path.startswith("strains/")),
-        ("About, policies, and contact", lambda item: not any((item.path.startswith("guides/"), item.path.startswith("gear/"), item.path.startswith("legal/"), item.path.startswith("strains/"))) and item.path not in {"start-here/index.html", "responsible-use/index.html"}),
+        ("index-guides", "Guides and responsible use", lambda item: item.path.startswith("guides/") or item.path in {"start-here/index.html", "responsible-use/index.html"}),
+        ("index-gear", "Gear", lambda item: item.path.startswith("gear/")),
+        ("index-law", "Law and licensed access", lambda item: item.path.startswith("legal/")),
+        ("index-strains", "Strain field notes", lambda item: item.path.startswith("strains/")),
+        ("index-policies", "About, policies, and contact", lambda item: not any((item.path.startswith("guides/"), item.path.startswith("gear/"), item.path.startswith("legal/"), item.path.startswith("strains/"))) and item.path not in {"start-here/index.html", "responsible-use/index.html"}),
     ]
 
     def route_for(item: Page) -> str:
@@ -3665,7 +3670,7 @@ def render_site_index(pages: list[Page]) -> tuple[Page, str]:
     )
 
     sections = []
-    for heading, predicate in groups:
+    for group_id, heading, predicate in groups:
         members = sorted((item for item in visible if predicate(item)), key=lambda item: clean_text(item.title).lower())
         links = "".join(
             f'<li data-site-index-item data-search="{escape((clean_text(item.title) + " " + clean_text(item.category)).lower(), quote=True)}">'
@@ -3674,17 +3679,30 @@ def render_site_index(pages: list[Page]) -> tuple[Page, str]:
             for item in members
         )
         sections.append(
-            f'<section data-site-index-group><h2>{heading} '
+            f'<section id="{group_id}" data-site-index-group tabindex="-1"><h2>{heading} '
             f'<small>(<span data-site-index-group-count>{len(members)}</span>)</small></h2>'
             f'<ul class="site-index-list">{links}</ul></section>'
         )
     body = f'''<p class="update-line">Generated from the publication source · {latest_label}</p><p>This page is built from the same source catalog as site search, the Atom feed, the content inventory, and the XML sitemap. Every route below is present in the initial HTML; the filter is an optional reading aid and never creates or hides a crawl path from the source.</p><section class="site-index-recent" data-site-index-recent><h2>Reviewed in the last 14 days <small>({len(recent)})</small></h2><p>New and materially reviewed articles from {recent_cutoff.strftime("%B %d, %Y").replace(" 0", " ")} through {latest_label}.</p><ul class="site-index-list">{recent_links}</ul></section><div class="site-index-tools" data-site-index-filter><label for="site-index-search"><span>FILTER THE COMPLETE INDEX</span><input id="site-index-search" type="search" placeholder="Try PTSD, charger, storage, or New York" autocomplete="off" data-site-index-search aria-controls="site-index-results"></label><button type="button" data-site-index-clear>Clear</button><p data-site-index-status role="status" aria-live="polite"><b>{len(visible)}</b> pages shown</p></div><p class="site-index-empty" data-site-index-empty hidden>No matching pages. Clear the filter or try a broader term.</p><div id="site-index-results" data-site-index-results>{"".join(sections)}</div><section><h2>Machine-readable discovery</h2><p>The public diagnostic records the release date, canonical aggregate sitemap, five non-overlapping section sitemaps, standards-compliant sitemap index, indexable-page count, SHA-256 hashes, robots declarations, content inventory, Atom feed, release source ledger, and legacy compatibility endpoint. Robots declares the aggregate sitemap and the section index; the index separates core, guide, gear, legal and strain URLs so a crawl problem can be isolated without changing canonical pages. These files can expose publication drift and create crawl paths; they cannot clear, resubmit or certify a sitemap inside a search-engine account.</p><p><a class="inline-cta" href="../discovery-status.json">Open the discovery-status record <span>→</span></a></p><p><a class="inline-cta" href="../content-inventory.json">Open the canonical coverage and link inventory <span>→</span></a></p><p><a class="inline-cta" href="../release-source-ledger.json">Open the release source-review ledger <span>→</span></a></p><p><a class="inline-cta" href="../sitemap-index.xml">Open the XML section sitemap index <span>→</span></a></p><p><a class="inline-cta" href="../sitemap.xml">Open the human-readable aggregate sitemap <span>→</span></a></p><p><a class="inline-cta" href="../feed.xml">Open the Atom update feed <span>→</span></a></p></section>'''
     main = f'''<main id="main-content"><header class="standard-hero"><div class="container"><p class="eyebrow">SITE INDEX</p><h1>{page.h1}</h1><p>{page.dek}</p></div></header><div class="container standard-shell"><article class="prose prose--standard">{body}</article></div></main>'''
+    shortcuts = "".join(f'<li data-site-index-jump="{group_id}"><a href="#{group_id}">{heading}</a></li>'
+                        for group_id, heading, _ in groups)
+    main = main.replace(
+        '<section class="site-index-recent"',
+        '<nav class="site-index-jumps" aria-label="Jump within the site index"><ul>'
+        '<li><a href="#index-filter">Filter the complete index</a></li>'
+        f'{shortcuts}<li><a href="#index-sitemaps">XML sitemaps</a></li></ul></nav><section class="site-index-recent"',
+        1,
+    ).replace(
+        '<div class="site-index-tools" data-site-index-filter>',
+        '<div class="site-index-tools" id="index-filter" tabindex="-1" data-site-index-filter>',
+        1,
+    )
     section_links = "".join(f'<li><a href="../sitemap-{name}.xml">{name.title()} sitemap</a></li>'
                             for name in ("core", "guides", "gear", "legal", "strains"))
     main = main.replace(
         "<h2>Machine-readable discovery</h2>",
-        '<h2>Machine-readable discovery</h2><p>Open a section directly:</p>'
+        '<h2 id="index-sitemaps" tabindex="-1">Machine-readable discovery</h2><p>Open a section directly:</p>'
         f'<ul>{section_links}</ul><p>URL records retain their last material review dates. '
         'The section index omits file modification dates because a daily release can leave some sections unchanged. '
         'Neither this HTML list nor the XML index establishes that a search engine has indexed the pages.</p>'
@@ -3959,9 +3977,9 @@ def build() -> None:
     publication_manifest = DEC20_PUBLICATION_MANIFEST
     publication_manifest = DEC21_PUBLICATION_MANIFEST
     publication_manifest = DEC22_PUBLICATION_MANIFEST
-    publication_manifest = JAN1_PUBLICATION
+    publication_manifest = JAN2_PUBLICATION
     write_text(OUT,"publication-manifest.json",json.dumps(publication_manifest,indent=2)+"\n")
-    write_text(OUT,"release-source-ledger.json",json.dumps(JAN1_LEDGER,indent=2)+"\n")
+    write_text(OUT,"release-source-ledger.json",json.dumps(JAN2_LEDGER,indent=2)+"\n")
     indexable=[p for p in pages if p.path not in {"404.html","thank-you/index.html"}]
     write_content_inventory(indexable)
     strain_aliases = {
